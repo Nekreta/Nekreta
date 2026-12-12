@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Găsește locul căruia îi aparții",
+      "text": "Realt AI a pornit de la convingerea că găsirea unei case trebuie să însemne mai mult decât găsirea unui loc în care să locuiești. Trebuie să însemne descoperirea unui loc în care viața chiar poate înflori.",
+      "scroll": "Derulează în jos"
+    },
+    "hero": {
+      "heading": "Cauți o casă nouă? Ești în locul potrivit.",
+      "paragraph1": "Fie că vrei să închiriezi un apartament, să cumperi prima ta casă sau să găsești un loc pentru un nou început, Realt AI te ajută pe tot parcursul drumului. Explorează noi posibilități, descoperă cartiere potrivite stilului tău de viață și primește ajutor să găsești o casă care ți se potrivește cu adevărat – nu doar pe hârtie, ci și în viața de zi cu zi.",
+      "paragraph2": "Și partea cea mai bună? Realt AI este complet gratuit pentru cei care caută o locuință. Fără taxe ascunse, fără upgrade-uri plătite și fără costuri suplimentare. Suntem aici să te ajutăm să găsești locul potrivit – și nu ar trebui să te coste nimic.",
+      "cta": "Găsește-mi următoarea casă"
+    },
+    "showcase": {
+      "label": "Un laptop și un telefon care arată aceeași conversație Realt AI. Cineva scrie unde vrea să locuiască, primește o potrivire de 87 la sută și află că aplicația Realt AI apare pe 15 februarie 2027.",
+      "newSearch": "Căutare nouă",
+      "history": "Conversații recente",
+      "syncedPhone": "Sincronizat cu telefonul",
+      "syncedLaptop": "Sincronizat cu laptopul",
+      "placeholder": "Scrie-i lui Realt AI…",
+      "bestMatch": "Cea mai bună potrivire",
+      "home": "Garsonieră luminoasă cu balcon",
+      "homeFacts": "Södermalm · 54 m² · 3.950.000 kr",
+      "lines": {
+        "q1": "Unde vrei să locuiești? Spune-mi cartierul și orașul.",
+        "q2": "Super. Vrei să închiriezi sau să cumperi?",
+        "a2": "Să cumpăr, un apartament cu o cameră și balcon",
+        "found": "Am analizat locuințele și am găsit-o pe cea care ți se potrivește cel mai bine.",
+        "app": "Apropo, un secret: Realt AI vine ca aplicație pentru iPhone și Android pe 15 februarie 2027. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Despre noi",
+      "statement": "Construim cel mai inteligent mod de a găsi locul căruia îi aparții.",
+      "cols": {
+        "what": {
+          "title": "Ce facem",
+          "text": "Realt AI înțelege nevoile, bugetul și viața ta de zi cu zi și găsește locuințele care ți se potrivesc cu adevărat. Fiecare recomandare este explicată, ca să știi de ce."
+        },
+        "money": {
+          "title": "Cum câștigăm bani",
+          "text": "Realt AI este și va rămâne gratuit pentru cei care caută o locuință. Câștigăm din parteneriate cu agenți imobiliari și companii imobiliare, niciodată de la tine."
+        },
+        "vision": {
+          "title": "Viziunea noastră",
+          "text": "Am început cu studenți și tineri. Acum construim pentru întreaga piață imobiliară, mai întâi în Suedia, apoi în restul lumii."
+        }
+      },
+      "stats": {
+        "freeLabel": "Gratuit pentru cei care caută locuință",
+        "launchLabel": "Lansare în Suedia",
+        "aiLabel": "Care explică fiecare alegere"
+      }
+    },
+    "countdown": {
+      "date": "1 FEB 2027 · 10:00",
+      "eyebrow": "Lansare",
+      "heading": "Lansare pe 1 februarie 2027 la ora 10:00",
+      "sweden": "Începem în Suedia.",
+      "days": "zile",
+      "hours": "ore",
+      "minutes": "minute",
+      "seconds": "secunde",
+      "launched": "Realt AI s-a lansat.",
+      "waitlist": {
+        "heading": "Intră pe lista de așteptare",
+        "description": "Introdu adresa de e-mail și îți vom trimite un singur mesaj când se lansează Realt AI.",
+        "placeholder": "Adresa ta de e-mail",
+        "button": "Înscrie-te",
+        "sending": "Se înscrie…",
+        "success": "Ești pe listă. Îți vom scrie când se lansează Realt AI.",
+        "invalid": "Introdu o adresă de e-mail validă.",
+        "error": "Ceva n-a mers bine. Încearcă din nou.",
+        "consent": "Folosim e-mailul tău doar ca să te anunțăm despre lansare."
+      }
+    },
+    "how": {
+      "heading": "Cum funcționează Realt AI?",
+      "subheading": "Majoritatea site-urilor îți arată locuințe. Realt AI începe cu tine: învață ce contează, cântărește onest și explică fiecare recomandare.",
+      "steps": {
+        "describe": {
+          "title": "Te înțelege în cuvinte simple",
+          "description": "Scrie cum vorbești. Realt AI extrage din cuvintele tale bugetul, naveta, spațiul, stilul de viață și ce excluzi categoric și le transformă într-un profil structurat."
+        },
+        "weights": {
+          "title": "Învață ce contează cel mai mult",
+          "description": "Nu toate dorințele cântăresc la fel. Prioritățile tale devin ponderi, astfel încât ce contează cel mai mult pentru tine să ghideze rezultatul."
+        },
+        "conflicts": {
+          "title": "Observă conflictele înaintea ta",
+          "description": "Când două dorințe trag în direcții opuse, Realt AI îți spune imediat și te ajută să alegi, în loc să se prefacă că poți avea totul."
+        },
+        "score": {
+          "title": "Notează fiecare locuință, transparent",
+          "description": "Fiecare locuință primește un scor de potrivire bazat pe prioritățile tale ponderate, cu motivele pro și contra, fără cutii negre."
+        }
+      },
+      "visual": {
+        "message": "Suntem doi, un apartament cu 3 camere în Stockholm, sub 4 milioane kr, maximum 30 de minute până la serviciu, zonă liniștită.",
+        "chipBudget": "Buget ≤ 4.000.000 kr",
+        "chipCommute": "Navetă ≤ 30 min",
+        "chipSpace": "3 camere",
+        "chipLifestyle": "Zonă liniștită",
+        "weightBudget": "Buget",
+        "weightCommute": "Navetă",
+        "weightSpace": "Spațiu",
+        "conflictTitle": "Conflict de priorități",
+        "conflictA": "Zonă liniștită",
+        "conflictB": "Centru animat",
+        "conflictHint": "Acestea trag adesea în direcții opuse. Ce contează mai mult?",
+        "score": "Potrivire 87%",
+        "reasonBudget": "În bugetul tău",
+        "reasonCommute": "24 min până la serviciu",
+        "reasonTradeoff": "Fără loc de parcare",
+        "caption": "Exemplu ilustrativ."
+      }
+    },
+    "features": {
+      "eyebrow": "Funcționalități",
+      "heading": "Mai mult decât o căutare obișnuită",
+      "caption": "Exemple ilustrative.",
+      "visual": {
+        "work": "Serviciu",
+        "gym": "Sală de sport",
+        "friends": "Prieteni",
+        "minutes": "min"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Descoperă viața din jurul locuinței",
+          "text": "Vezi cât de departe sunt serviciul, sala de sport și prietenii și ce e după colț: magazine, parcuri și transport public. Totul pe o singură hartă, înainte să mergi la vizionare.",
+          "label": "O hartă cu o locuință în centru și timpii de deplasare până la serviciu (22 min), sala de sport (6 min) și prieteni (15 min), plus magazinele, parcurile și transportul public din apropiere.",
+          "filters": {
+            "groceries": "Magazine",
+            "parks": "Parcuri",
+            "transit": "Transport"
+          }
+        },
+        "report": {
+          "title": "Raportul tău de decizie",
+          "text": "După ce Realt AI te cunoaște, primești un raport cu locuințele care ți se potrivesc cel mai bine, de ce se potrivesc și unde ar trebui poate să faci compromisuri. Salvează-l sau trimite-l persoanei cu care vei locui.",
+          "label": "Un raport de decizie în care cea mai bună potrivire este un apartament luminos cu două dormitoare și balcon la 87%, cu motivele pro și contra, plus alte două opțiuni la 81% și 74%.",
+          "visual": {
+            "save": "Salvează",
+            "share": "Distribuie",
+            "title": "Raportul tău de decizie",
+            "bestMatch": "Cea mai bună potrivire",
+            "home": "Apartament luminos cu balcon",
+            "facts": "3 camere · 74 m² · 3.950.000 kr",
+            "pro1": "În bugetul tău",
+            "pro2": "24 min până la serviciu",
+            "pro3": "Stradă liniștită lângă parc",
+            "con1": "Fără lift",
+            "more": "Alte opțiuni bune",
+            "alt1": "Casă înșiruită într-o zonă liniștită",
+            "alt2": "Apartament cu balcon mare"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Deci ce mai aștepți? Găsește casa visurilor tale.",
+      "text": "Durează câteva minute să-i spui lui Realt AI ce contează pentru tine. Complet gratuit, fără capcane.",
+      "steps": {
+        "tell": "Spune-ne ce vrei",
+        "report": "Primește raportul de decizie",
+        "home": "Găsește-ți casa"
+      },
+      "button": "Începe"
+    },
+    "work": {
+      "heading": "Lucrezi în imobiliare? Aruncă o privire la Realt AI Work.",
+      "text": "AI care ajută companiile din imobiliare și construcții în munca de zi cu zi, de la automatizare la instrumente mai inteligente. Ca munca ta să fie mai ușoară și mai rapidă.",
+      "text2": "O mare parte din muncă în domeniu se duce pe aceleași sarcini, iar și iar: strângerea informațiilor, întocmirea documentelor și răspunsul la aceleași întrebări. Realt AI Work se ocupă de aceste părți, ca tu să-ți dedici timpul lucrurilor care chiar au nevoie de tine.",
+      "status": "În lucru acum: Realt AI Work pentru agenți imobiliari",
+      "tablet": {
+        "label": "O tabletă cu Realt AI Work la o întâlnire cu un client: agentul scrie ce caută clientul, Work alege cele trei proprietăți ale agenției care se potrivesc cel mai bine, iar raportul ajunge la client.",
+        "office": "Agenția ta",
+        "nav": {
+          "meeting": "Întâlnire cu clientul",
+          "listings": "Proprietățile noastre",
+          "reports": "Rapoarte"
+        },
+        "onlyOurs": "Doar proprietățile agenției",
+        "placeholder": "Descrie ce caută clientul …",
+        "request": "Familie cu un copil. Casă sau casă înșiruită, maximum 3,2 milioane, aproape de școală și natură.",
+        "found": "Trei proprietăți ale agenției se potrivesc acestui client. Iată-le, cea mai bună prima.",
+        "listings": {
+          "one": {
+            "title": "Casă cu grădină",
+            "facts": "5 camere · 142 m² · 2.950.000 kr"
+          },
+          "two": {
+            "title": "Casă înșiruită lângă școală",
+            "facts": "4 camere · 104 m² · 2.450.000 kr"
+          },
+          "three": {
+            "title": "Duplex luminos",
+            "facts": "4 camere · 118 m² · 3.150.000 kr"
+          }
+        },
+        "send": "Trimite raportul clientului",
+        "sent": "Raportul a fost trimis clientului"
+      },
+      "industries": {
+        "heading": "O singură platformă pentru tot domeniul",
+        "now": "Acum",
+        "soon": "În curând",
+        "agents": {
+          "title": "Agenți imobiliari",
+          "text": "Sprijin AI la întâlnirea cu clientul, care îl potrivește cu proprietățile agenției și pregătește un raport de luat acasă."
+        },
+        "property": {
+          "title": "Companii imobiliare și administratori",
+          "text": "Ajutor la închiriere, întrebările chiriașilor și hârtii, ca să rămână mai mult timp pentru administrarea propriu-zisă."
+        },
+        "build": {
+          "title": "Construcții",
+          "text": "Documente mai inteligente și mai puține sarcini repetitive zi de zi, de la planificare la predare."
+        }
+      },
+      "instagram": "Urmărește Realt AI Work pe Instagram"
+    }
+  },
+  "nav": {
+    "primary": "Navigare principală",
+    "findMyHome": "Găsește-mi casa"
+  },
+  "footer": {
+    "tagline": "Realt AI te ajută să-ți înțelegi prioritățile înainte să te uiți la locuințe.",
+    "copyright": "© {year} Realt AI. Toate drepturile rezervate.",
+    "privacyLink": "Politica de confidențialitate",
+    "termsLink": "Termeni de utilizare",
+    "contactHeading": "Contactează-ne",
+    "contactIntro": "Contactează CEO-ul și dezvoltatorul nostru principal pentru întrebări, parteneriate și altele.",
+    "followHeading": "Urmărește-ne",
+    "legalNav": "Linkuri juridice"
+  },
+  "metadata": {
+    "title": "Realt AI – Ia decizii mai bune despre locuință",
+    "description": "Realt AI este un asistent inteligent de decizie care te ajută să-ți înțelegi prioritățile, să cântărești avantajele și dezavantajele și să alegi cu încredere locuința potrivită."
+  },
+  "common": {
+    "skipToContent": "Salt la conținutul principal"
+  },
+  "locale": {
+    "search": "Caută o limbă",
+    "noResults": "Nicio limbă găsită",
+    "label": "Limbă"
+  },
+  "accountMenu": {
+    "menuLabel": "Meniul contului",
+    "signIn": "Conectează-te",
+    "signInTitle": "Conectează-te",
+    "signInDescription": "Conectează-te ca să salvezi căutările și să continui de unde ai rămas.",
+    "profile": "Profil",
+    "settings": "Setări",
+    "mySearches": "Căutări salvate",
+    "signOut": "Deconectează-te"
+  },
+  "welcome": {
+    "back": "Bine ai revenit, {name}",
+    "first": "Bine ai venit, {name}",
+    "backNoName": "Bine ai revenit",
+    "firstNoName": "Bine ai venit"
+  },
+  "notFound": {
+    "title": "Această pagină nu există",
+    "text": "Linkul poate fi greșit sau pagina a fost mutată.",
+    "home": "La pagina principală",
+    "search": "Găsește-mi următoarea casă"
+  },
+  "theme": {
+    "light": "luminoasă",
+    "dark": "întunecată",
+    "system": "sistem",
+    "switchLabel": "Schimbă tema, acum {theme}"
+  }
+}

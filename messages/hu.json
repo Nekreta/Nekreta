@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Találd meg a helyet, ahová tartozol",
+      "text": "A Realt AI abból a meggyőződésből született, hogy az otthonkeresés több kell legyen, mint egy lakóhely megtalálása. Egy olyan hely felfedezése, ahol az élet valóban kibontakozhat.",
+      "scroll": "Görgess lejjebb"
+    },
+    "hero": {
+      "heading": "Új otthont keresel? Jó helyen jársz.",
+      "paragraph1": "Akár lakást bérelnél, akár az első házadat vennéd meg, akár egy új kezdethez keresel helyet, a Realt AI végig segít az úton. Fedezz fel új lehetőségeket, találj az életstílusodhoz illő környékeket, és kapj segítséget egy olyan otthon megtalálásához, amely tényleg hozzád illik – nemcsak papíron, hanem a hétköznapokban is.",
+      "paragraph2": "És a legjobb? A Realt AI teljesen ingyenes a lakáskeresőknek. Nincsenek rejtett díjak, fizetős bővítések vagy extra költségek. Azért vagyunk itt, hogy segítsünk megtalálni a megfelelő helyet – és ez semmibe sem kerülhet neked.",
+      "cta": "Következő otthonom keresése"
+    },
+    "showcase": {
+      "label": "Egy laptop és egy telefon ugyanazzal a Realt AI-csevegéssel. Valaki beírja, hol szeretne lakni, 87 százalékos egyezést kap, és megtudja, hogy a Realt AI alkalmazás 2027. február 15-én érkezik.",
+      "newSearch": "Új keresés",
+      "history": "Legutóbbi csevegések",
+      "syncedPhone": "Szinkronizálva a telefonnal",
+      "syncedLaptop": "Szinkronizálva a laptoppal",
+      "placeholder": "Írj a Realt AI-nak…",
+      "bestMatch": "Legjobb egyezés",
+      "home": "Világos egyszobás lakás erkéllyel",
+      "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
+      "lines": {
+        "q1": "Hol szeretnél lakni? Mondd meg a környéket és a várost.",
+        "q2": "Szuper. Bérelnél vagy vennél?",
+        "a2": "Vennék, egy egyszobásat erkéllyel",
+        "found": "Átnéztem a lakásokat, és megtaláltam azt, amelyik a legjobban illik hozzád.",
+        "app": "Egyébként egy titok: a Realt AI 2027. február 15-én alkalmazásként érkezik iPhone-ra és Androidra. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Rólunk",
+      "statement": "A legokosabb módot építjük arra, hogy megtaláld a helyet, ahová tartozol.",
+      "cols": {
+        "what": {
+          "title": "Mit csinálunk",
+          "text": "A Realt AI megérti az igényeidet, a költségvetésedet és a mindennapjaidat, és megtalálja azokat az otthonokat, amelyek valóban hozzád illenek. Minden ajánlást megindokol, így tudod, miért."
+        },
+        "money": {
+          "title": "Hogyan keresünk pénzt",
+          "text": "A Realt AI ingyenes a lakáskeresőknek, és az is marad. Ingatlanközvetítőkkel és lakáscégekkel kötött partnerségekből élünk, sosem belőled."
+        },
+        "vision": {
+          "title": "Jövőképünk",
+          "text": "Diákokkal és fiatal felnőttekkel kezdtük. Most az egész lakáspiacnak építünk, először Svédországban, aztán a világ többi részén."
+        }
+      },
+      "stats": {
+        "freeLabel": "Ingyenes a lakáskeresőknek",
+        "launchLabel": "Indulás Svédországban",
+        "aiLabel": "Amely minden döntést megindokol"
+      }
+    },
+    "countdown": {
+      "date": "2027. FEB. 1. · 10:00",
+      "eyebrow": "Indulás",
+      "heading": "Indulás: 2027. február 1., 10:00",
+      "sweden": "Svédországban kezdünk.",
+      "days": "nap",
+      "hours": "óra",
+      "minutes": "perc",
+      "seconds": "másodperc",
+      "launched": "A Realt AI elindult.",
+      "waitlist": {
+        "heading": "Iratkozz fel a várólistára",
+        "description": "Add meg az e-mail-címed, és egyetlen üzenetet küldünk, amikor a Realt AI elindul.",
+        "placeholder": "E-mail-címed",
+        "button": "Feliratkozom",
+        "sending": "Feliratkozás…",
+        "success": "Rajta vagy a listán. Írunk, amikor a Realt AI elindul.",
+        "invalid": "Adj meg egy érvényes e-mail-címet.",
+        "error": "Valami hiba történt. Próbáld újra.",
+        "consent": "Az e-mail-címedet csak arra használjuk, hogy értesítsünk az indulásról."
+      }
+    },
+    "how": {
+      "heading": "Hogyan működik a Realt AI?",
+      "subheading": "A legtöbb keresőszolgáltatás csak lakásokat mutat. A Realt AI veled kezdi: megtanulja, mi számít, őszintén súlyozza, és minden ajánlást megindokol.",
+      "steps": {
+        "describe": {
+          "title": "Egyszerű szavakkal is megért",
+          "description": "Írj úgy, ahogy beszélsz. A Realt AI a saját szavaidból kiolvassa a költségvetést, az ingázást, a méretet, az életstílust és a kizáró szempontokat, és rendezett profilt készít belőlük."
+        },
+        "weights": {
+          "title": "Megtanulja, mi a legfontosabb",
+          "description": "Nem minden kívánság egyformán fontos. A prioritásaid súlyokká válnak, így az dönt az eredményről, ami neked a legfontosabb."
+        },
+        "conflicts": {
+          "title": "Előbb veszi észre az ellentmondásokat, mint te",
+          "description": "Ha két kívánság ellentétes irányba húz, a Realt AI azonnal szól, és segít választani, ahelyett, hogy úgy tenne, mintha mindent megkaphatnál."
+        },
+        "score": {
+          "title": "Átláthatóan értékel minden otthont",
+          "description": "Minden otthon a súlyozott prioritásaid alapján kap egyezési pontszámot, a mellette és ellene szóló érvekkel együtt, fekete dobozok nélkül."
+        }
+      },
+      "visual": {
+        "message": "Ketten vagyunk, háromszobás lakás Stockholmban, 4 millió kr alatt, legfeljebb 30 perc a munkahelyig, csendes környék.",
+        "chipBudget": "Költségvetés ≤ 4 000 000 kr",
+        "chipCommute": "Ingázás ≤ 30 perc",
+        "chipSpace": "3 szoba",
+        "chipLifestyle": "Csendes környék",
+        "weightBudget": "Költségvetés",
+        "weightCommute": "Ingázás",
+        "weightSpace": "Méret",
+        "conflictTitle": "Prioritási ütközés",
+        "conflictA": "Csendes környék",
+        "conflictB": "Pezsgő belváros",
+        "conflictHint": "Ezek gyakran ellentétes irányba húznak. Melyik fontosabb?",
+        "score": "Egyezés 87%",
+        "reasonBudget": "Belefér a költségvetésbe",
+        "reasonCommute": "24 perc a munkahelyig",
+        "reasonTradeoff": "Parkolóhely nélkül",
+        "caption": "Szemléltető példa."
+      }
+    },
+    "features": {
+      "eyebrow": "Funkciók",
+      "heading": "Több mint egy átlagos keresés",
+      "caption": "Szemléltető példák.",
+      "visual": {
+        "work": "Munka",
+        "gym": "Edzőterem",
+        "friends": "Barátok",
+        "minutes": "perc"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Fedezd fel az életet az otthon körül",
+          "text": "Nézd meg, milyen messze van a munkahely, az edzőterem és a barátaid, és mi van a sarkon túl: boltok, parkok és tömegközlekedés. Mindez egy térképen, még a megtekintés előtt.",
+          "label": "Egy térkép, középen egy otthonnal és a menetidőkkel a munkahelyig (22 perc), az edzőteremig (6 perc) és a barátokig (15 perc), valamint a közeli boltokkal, parkokkal és tömegközlekedéssel.",
+          "filters": {
+            "groceries": "Boltok",
+            "parks": "Parkok",
+            "transit": "Tömegközlekedés"
+          }
+        },
+        "report": {
+          "title": "A döntési jelentésed",
+          "text": "Amikor a Realt AI megismert, kapsz egy jelentést a hozzád leginkább illő otthonokról, arról, miért illenek hozzád, és miben kell esetleg kompromisszumot kötnöd. Mentsd el, vagy oszd meg azzal, akivel együtt fogsz lakni.",
+          "label": "Egy döntési jelentés, amelyben a legjobb egyezés egy világos, kéthálószobás, erkélyes lakás 87%-kal, a mellette és ellene szóló érvekkel, valamint két további lehetőség 81%-kal és 74%-kal.",
+          "visual": {
+            "save": "Mentés",
+            "share": "Megosztás",
+            "title": "A döntési jelentésed",
+            "bestMatch": "Legjobb egyezés",
+            "home": "Világos lakás erkéllyel",
+            "facts": "3 szoba · 74 m² · 3 950 000 kr",
+            "pro1": "Belefér a költségvetésbe",
+            "pro2": "24 perc a munkahelyig",
+            "pro3": "Csendes utca a park közelében",
+            "con1": "Nincs lift",
+            "more": "További jó lehetőségek",
+            "alt1": "Sorház csendes környéken",
+            "alt2": "Lakás nagy erkéllyel"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Mire vársz még? Találd meg álmaid otthonát.",
+      "text": "Pár perc az egész, hogy elmondd a Realt AI-nak, mi számít neked. Teljesen ingyenes, nincs apró betű.",
+      "steps": {
+        "tell": "Mondd el, mit szeretnél",
+        "report": "Kapd meg a döntési jelentésed",
+        "home": "Találd meg az otthonod"
+      },
+      "button": "Kezdjük"
+    },
+    "work": {
+      "heading": "Az ingatlanszakmában dolgozol? Nézd meg a Realt AI Workot.",
+      "text": "Mesterséges intelligencia, amely az ingatlan- és építőipari cégeket segíti a napi munkában, az automatizálástól az okosabb eszközökig. Hogy a munkád egyszerűbb és gyorsabb legyen.",
+      "text2": "A szakmában a munka nagy része újra és újra ugyanazokkal a feladatokkal telik: információgyűjtés, dokumentumok összeállítása és ugyanazokra a kérdésekre adott válaszok. A Realt AI Work átveszi ezeket, így az idődet arra fordíthatod, amihez tényleg te kellesz.",
+      "status": "Most készül: Realt AI Work ingatlanközvetítőknek",
+      "tablet": {
+        "label": "Egy tablet Realt AI Workkel egy ügyféltalálkozón: a közvetítő beírja, mit keres az ügyfél, a Work kiválasztja az iroda három legjobban illő ingatlanát, és a jelentés eljut az ügyfélhez.",
+        "office": "Az irodád",
+        "nav": {
+          "meeting": "Ügyféltalálkozó",
+          "listings": "Ingatlanjaink",
+          "reports": "Jelentések"
+        },
+        "onlyOurs": "Csak az iroda ingatlanjai",
+        "placeholder": "Írd le, mit keres az ügyfél …",
+        "request": "Család egy gyerekkel. Ház vagy sorház, legfeljebb 3,2 millió, iskola és természet közelében.",
+        "found": "Az iroda három ingatlana illik ehhez az ügyfélhez. Itt vannak, a legjobbal kezdve.",
+        "listings": {
+          "one": {
+            "title": "Kertes ház",
+            "facts": "5 szoba · 142 m² · 2 950 000 kr"
+          },
+          "two": {
+            "title": "Sorház az iskola közelében",
+            "facts": "4 szoba · 104 m² · 2 450 000 kr"
+          },
+          "three": {
+            "title": "Világos ikerház",
+            "facts": "4 szoba · 118 m² · 3 150 000 kr"
+          }
+        },
+        "send": "Jelentés küldése az ügyfélnek",
+        "sent": "A jelentést elküldtük az ügyfélnek"
+      },
+      "industries": {
+        "heading": "Egy platform az egész szakmának",
+        "now": "Most",
+        "soon": "Hamarosan",
+        "agents": {
+          "title": "Ingatlanközvetítők",
+          "text": "MI-támogatás az ügyféltalálkozón, amely összepárosítja az ügyfelet az iroda saját ingatlanjaival, és hazavihető jelentést készít."
+        },
+        "property": {
+          "title": "Ingatlancégek és kezelők",
+          "text": "Segítség a bérbeadásban, a bérlők kérdéseiben és a papírmunkában, hogy több idő jusson magára a kezelésre."
+        },
+        "build": {
+          "title": "Építőipar",
+          "text": "Okosabb dokumentáció és kevesebb ismétlődő feladat a mindennapokban, a tervezéstől az átadásig."
+        }
+      },
+      "instagram": "Kövesd a Realt AI Workot az Instagramon"
+    }
+  },
+  "nav": {
+    "primary": "Fő navigáció",
+    "findMyHome": "Otthonom keresése"
+  },
+  "footer": {
+    "tagline": "A Realt AI segít megérteni a prioritásaidat, mielőtt lakásokat néznél.",
+    "copyright": "© {year} Realt AI. Minden jog fenntartva.",
+    "privacyLink": "Adatvédelmi irányelvek",
+    "termsLink": "Felhasználási feltételek",
+    "contactHeading": "Kapcsolat",
+    "contactIntro": "Fordulj vezérigazgatónkhoz és vezető fejlesztőnkhöz kérdésekkel, együttműködési ajánlatokkal és egyebekkel.",
+    "followHeading": "Kövess minket",
+    "legalNav": "Jogi hivatkozások"
+  },
+  "metadata": {
+    "title": "Realt AI – Hozz jobb lakhatási döntéseket",
+    "description": "A Realt AI egy intelligens döntéstámogató asszisztens, amely segít megérteni a prioritásaidat, mérlegelni az előnyöket és hátrányokat, és magabiztosan kiválasztani a megfelelő otthont."
+  },
+  "common": {
+    "skipToContent": "Ugrás a fő tartalomhoz"
+  },
+  "locale": {
+    "search": "Nyelv keresése",
+    "noResults": "Nem található nyelv",
+    "label": "Nyelv"
+  },
+  "accountMenu": {
+    "menuLabel": "Fiókmenü",
+    "signIn": "Bejelentkezés",
+    "signInTitle": "Bejelentkezés",
+    "signInDescription": "Jelentkezz be, hogy elmenthesd a kereséseidet, és ott folytathasd, ahol abbahagytad.",
+    "profile": "Profil",
+    "settings": "Beállítások",
+    "mySearches": "Mentett keresések",
+    "signOut": "Kijelentkezés"
+  },
+  "welcome": {
+    "back": "Üdv újra, {name}",
+    "first": "Üdvözlünk, {name}",
+    "backNoName": "Üdv újra",
+    "firstNoName": "Üdvözlünk"
+  },
+  "notFound": {
+    "title": "Ez az oldal nem létezik",
+    "text": "Lehet, hogy hibás a hivatkozás, vagy az oldal elköltözött.",
+    "home": "A kezdőlapra",
+    "search": "Következő otthonom keresése"
+  },
+  "theme": {
+    "light": "világos",
+    "dark": "sötét",
+    "system": "rendszer",
+    "switchLabel": "Téma váltása, jelenleg {theme}"
+  }
+}

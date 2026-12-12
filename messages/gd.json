@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Lorg an t-àite far a bheil thu a' buntainn",
+      "text": "Chaidh Realt AI a stèidheachadh air a' chreideas gum bu chòir do lorg dachaigh a bhith nas motha na dìreach àite airson fuireach a lorg. Bu chòir dha a bhith mu dheidhinn àite a lorg far an urrainn do bheatha fàs gu fìor.",
+      "scroll": "Sgrolaich sìos"
+    },
+    "hero": {
+      "heading": "A' lorg dachaigh ùr? Tha thu san àite cheart.",
+      "paragraph1": "Co-dhiù a tha thu airson flat fhaighinn air màl, a' chiad taigh agad a cheannach no àite a lorg airson tòiseachadh às ùr, cuidichidh Realt AI thu tron lorg dachaigh air fad. Rannsaich cothroman ùra, lorg sgìrean a fhreagras air do dhòigh-beatha agus faigh cuideachadh gus dachaigh a lorg a tha ceart dhut gu fìor – chan ann air pàipear a-mhàin, ach sa bheatha làitheil cuideachd.",
+      "paragraph2": "Agus am pàirt as fheàrr? Tha Realt AI saor an-asgaidh gu tur do dhaoine a tha a' lorg dachaigh. Gun chosgaisean falaichte, gun àrdachaidhean pàighte agus gun chosgaisean a bharrachd. Tha sinn an seo gus do chuideachadh an t-àite ceart a lorg – agus cha bu chòir dha sgillinn a chosg dhut.",
+      "cta": "Lorg an ath dhachaigh agam"
+    },
+    "showcase": {
+      "label": "Laptop agus fòn a' sealltainn an aon chòmhradh Realt AI. Tha cuideigin a' sgrìobhadh far a bheil iad airson fuireach, a' faighinn maids 87 sa cheud agus a' faighinn a-mach gu bheil aplacaid Realt AI a' tighinn air 15 an Gearran 2027.",
+      "newSearch": "Lorg ùr",
+      "history": "Còmhraidhean o chionn ghoirid",
+      "syncedPhone": "Sioncronaichte leis an fhòn",
+      "syncedLaptop": "Sioncronaichte leis an laptop",
+      "placeholder": "Cuir teachdaireachd gu Realt AI…",
+      "bestMatch": "Am maids as fheàrr",
+      "home": "Flat soilleir le aon seòmar-cadail agus balconaidh",
+      "homeFacts": "Södermalm · 54 m² · 3,950,000 kr",
+      "lines": {
+        "q1": "Càite a bu toigh leat fuireach? Innis dhomh an sgìre agus am baile.",
+        "q2": "Sgoinneil. A bheil thu airson màl a phàigheadh no ceannach?",
+        "a2": "Ceannach, aon seòmar-cadail le balconaidh",
+        "found": "Choimhead mi tro na dachaighean agus lorg mi an tè as fheàrr a fhreagras ort.",
+        "app": "Co-dhiù, dìomhaireachd: tha Realt AI a' tighinn mar aplacaid airson iPhone agus Android air 15 an Gearran 2027. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Mu ar deidhinn",
+      "statement": "Tha sinn a' togail an dòigh as glice gus an t-àite far a bheil thu a' buntainn a lorg.",
+      "cols": {
+        "what": {
+          "title": "Na nì sinn",
+          "text": "Tha Realt AI a' tuigsinn d' fheumalachdan, do bhuidseat agus do bheatha làitheil, agus a' lorg dhachaighean a fhreagras ort gu fìor. Thèid gach moladh a mhìneachadh gus am bi fios agad carson."
+        },
+        "money": {
+          "title": "Mar a nì sinn airgead",
+          "text": "Tha Realt AI saor an-asgaidh agus fanaidh e mar sin do dhaoine a tha a' lorg dachaigh. Bidh sinn a' dèanamh airgead tro chom-pàirteachasan le àidseantan thaighean agus companaidhean taigheadais, gu bràth bhuatsa."
+        },
+        "vision": {
+          "title": "Ar lèirsinn",
+          "text": "Thòisich sinn le oileanaich agus daoine òga. A-nis tha sinn a' togail airson margadh an taigheadais air fad, san t-Suain an toiseach agus an uairsin sa chòrr den t-saoghal."
+        }
+      },
+      "stats": {
+        "freeLabel": "Saor an-asgaidh do luchd-lorg dachaigh",
+        "launchLabel": "Cur air bhog san t-Suain",
+        "aiLabel": "A mhìnicheas gach roghainn"
+      }
+    },
+    "countdown": {
+      "date": "1 GEARR 2027 · 10:00",
+      "eyebrow": "Cur air bhog",
+      "heading": "Cur air bhog air 1 an Gearran 2027 aig 10:00",
+      "sweden": "Tha sinn a' tòiseachadh san t-Suain.",
+      "days": "làithean",
+      "hours": "uairean",
+      "minutes": "mionaidean",
+      "seconds": "diogan",
+      "launched": "Chaidh Realt AI a chur air bhog.",
+      "waitlist": {
+        "heading": "Clàraich air an liosta-feitheimh",
+        "description": "Cuir a-steach am post-d agad agus cuiridh sinn aon teachdaireachd thugad nuair a thèid Realt AI a chur air bhog.",
+        "placeholder": "Do sheòladh puist-d",
+        "button": "Clàraich",
+        "sending": "A' clàradh…",
+        "success": "Tha thu air an liosta. Cuiridh sinn post-d thugad nuair a thèid Realt AI a chur air bhog.",
+        "invalid": "Cuir a-steach seòladh puist-d dligheach.",
+        "error": "Chaidh rudeigin ceàrr. Feuch a-rithist.",
+        "consent": "Cha chleachd sinn am post-d agad ach airson innse dhut mun chur air bhog."
+      }
+    },
+    "how": {
+      "heading": "Ciamar a tha Realt AI ag obair?",
+      "subheading": "Cha dèan a' mhòr-chuid de sheirbheisean lorg ach dachaighean a shealltainn. Tòisichidh Realt AI leatsa: ionnsaichidh e dè tha cudromach, cuthaichidh e gu h-onarach e agus mìnichidh e gach moladh.",
+      "steps": {
+        "describe": {
+          "title": "Tuigidh e thu ann an cànan sìmplidh",
+          "description": "Sgrìobh mar a bhruidhneas tu. Leughaidh Realt AI do bhuidseat, do thuras dhan obair, an t-àite, do dhòigh-beatha agus na rudan nach gabh thu idir bho na faclan agad fhèin, agus nì e pròifil structaraichte dhiubh."
+        },
+        "weights": {
+          "title": "Ionnsaichidh e dè as cudromaiche",
+          "description": "Chan eil an aon chudthrom aig gach miann. Bidh na prìomhachasan agad nan cuideaman, gus am bi an rud as motha a tha a' cur dragh ort a' co-dhùnadh an toraidh."
+        },
+        "conflicts": {
+          "title": "Chì e còmhstri romhad",
+          "description": "Nuair a bhios dà mhiann a' tarraing an aghaidh a chèile, innsidh Realt AI dhut sa bhad agus cuidichidh e thu taghadh, an àite leigeil air gum faod a h-uile càil a bhith agad."
+        },
+        "score": {
+          "title": "Bheir e sgòr follaiseach do gach dachaigh",
+          "description": "Gheibh gach dachaigh sgòr maids stèidhichte air na prìomhachasan cuideamaichte agad, le adhbharan air a shon agus na aghaidh, gun bhogsa dubh."
+        }
+      },
+      "visual": {
+        "message": "Tha sinn nar dithis, dachaigh 3 seòmraichean ann an Stockholm, fo 4 millean kr, 30 mionaid aig a' char as motha dhan obair, sgìre shàmhach.",
+        "chipBudget": "Buidseat ≤ 4,000,000 kr",
+        "chipCommute": "Turas ≤ 30 mion",
+        "chipSpace": "3 seòmraichean",
+        "chipLifestyle": "Sgìre shàmhach",
+        "weightBudget": "Buidseat",
+        "weightCommute": "Turas",
+        "weightSpace": "Àite",
+        "conflictTitle": "Còmhstri phrìomhachasan",
+        "conflictA": "Sgìre shàmhach",
+        "conflictB": "Meadhan baile beòthail",
+        "conflictHint": "Bidh an dà rud seo gu tric a' bualadh air a chèile. Dè as cudromaiche?",
+        "score": "87% maids",
+        "reasonBudget": "Taobh a-staigh do bhuidseit",
+        "reasonCommute": "24 mion dhan obair",
+        "reasonTradeoff": "Pàirceadh gun ghabhail a-steach",
+        "caption": "Eisimpleir airson sealltainn."
+      }
+    },
+    "features": {
+      "eyebrow": "Feartan",
+      "heading": "Barrachd air lorg àbhaisteach",
+      "caption": "Eisimpleirean airson sealltainn.",
+      "visual": {
+        "work": "Obair",
+        "gym": "Talla-spòrs",
+        "friends": "Caraidean",
+        "minutes": "mion"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Rannsaich a' bheatha timcheall na dachaigh",
+          "text": "Faic dè cho fada air falbh 's a tha an obair, an talla-spòrs agus caraidean, agus dè tha faisg: bùithtean bìdh, pàircean agus còmhdhail phoblach. A h-uile càil air aon mhapa, mus tèid thu a choimhead.",
+          "label": "Mapa leis an dachaigh sa mheadhan agus amannan siubhail dhan obair (22 mion), dhan talla-spòrs (6 mion) agus gu caraidean (15 mion), a bharrachd air bùithtean bìdh, pàircean agus còmhdhail phoblach faisg air làimh.",
+          "filters": {
+            "groceries": "Bùithtean bìdh",
+            "parks": "Pàirc",
+            "transit": "Còmhdhail"
+          }
+        },
+        "report": {
+          "title": "D' aithisg co-dhùnaidh",
+          "text": "Nuair a dh'aithnicheas Realt AI thu, gheibh thu aithisg leis na dachaighean as fheàrr a fhreagras ort, carson a fhreagras iad agus càite am feum thu gèilleadh 's dòcha. Sàbhail i no co-roinn i leis an neach leis am bi thu a' fuireach.",
+          "label": "Aithisg co-dhùnaidh far a bheil am maids as fheàrr na flat soilleir le dà sheòmar-cadail agus balconaidh aig 87%, le adhbharan air a shon agus na aghaidh, agus dà roghainn eile aig 81% agus 74%.",
+          "visual": {
+            "save": "Sàbhail",
+            "share": "Co-roinn",
+            "title": "D' aithisg co-dhùnaidh",
+            "bestMatch": "Am maids as fheàrr",
+            "home": "Flat soilleir le balconaidh",
+            "facts": "3 seòmraichean · 74 m² · 3,950,000 kr",
+            "pro1": "Taobh a-staigh do bhuidseit",
+            "pro2": "24 mion dhan obair",
+            "pro3": "Sràid shàmhach faisg air pàirc",
+            "con1": "Gun lioft",
+            "more": "Roghainnean math eile",
+            "alt1": "Taigh-sreatha ann an sgìre shàmhach",
+            "alt2": "Flat le balconaidh mhòr"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Mar sin, dè ris a bheil thu a' feitheamh? Lorg dachaigh do bhruadair.",
+      "text": "Cha toir e ach beagan mhionaidean innse do Realt AI dè tha cudromach dhut. Saor an-asgaidh gu tur, gun char sam bith.",
+      "steps": {
+        "tell": "Innis dhuinn dè tha thu ag iarraidh",
+        "report": "Faigh d' aithisg co-dhùnaidh",
+        "home": "Lorg do dhachaigh"
+      },
+      "button": "Tòisich"
+    },
+    "work": {
+      "heading": "Ag obair ann an saoghal na seilbh? Thoir sùil air Realt AI Work.",
+      "text": "Inntleachd fhuadain a chuidicheas companaidhean seilbh agus togail san obair làitheil aca, bho fhèin-obrachadh gu innealan nas glice. Gus am bi an obair agad nas fhasa agus nas luaithe.",
+      "text2": "Tha mòran den obair sa ghnìomhachas a' dol air na h-aon ghnìomhan a-rithist 's a-rithist: fiosrachadh a chruinneachadh, sgrìobhainnean ullachadh agus na h-aon cheistean a fhreagairt. Gabhaidh Realt AI Work os làimh na pàirtean sin, gus an urrainn dhut d' ùine a chaitheamh air na rudan a tha gad fheumachdainn gu fìor.",
+      "status": "Ga leasachadh a-nis: Realt AI Work do dh'àidseantan thaighean",
+      "tablet": {
+        "label": "Tablaid le Realt AI Work aig coinneamh le neach-dèiligidh: sgrìobhaidh an t-àidseant na tha an neach-dèiligidh a' lorg, taghaidh Work na trì seilbhean aig an oifis as fheàrr a fhreagras agus thèid an aithisg a chur chun an neach-dèiligidh.",
+        "office": "D' àidseantachd",
+        "nav": {
+          "meeting": "Coinneamh le neach-dèiligidh",
+          "listings": "Ar seilbhean",
+          "reports": "Aithisgean"
+        },
+        "onlyOurs": "Seilbhean na h-oifis a-mhàin",
+        "placeholder": "Mìnich na tha an neach-dèiligidh a' lorg …",
+        "request": "Teaghlach le aon phàiste. Taigh no taigh-sreatha, 3.2 millean aig a' char as motha, faisg air sgoiltean agus nàdar.",
+        "found": "Freagraidh trì seilbhean aig an oifis air an neach-dèiligidh seo. Seo iad, an tè as fheàrr an toiseach.",
+        "listings": {
+          "one": {
+            "title": "Taigh le gàrradh",
+            "facts": "5 seòmraichean · 142 m² · 2,950,000 kr"
+          },
+          "two": {
+            "title": "Taigh-sreatha faisg air sgoiltean",
+            "facts": "4 seòmraichean · 104 m² · 2,450,000 kr"
+          },
+          "three": {
+            "title": "Leth-thaigh soilleir",
+            "facts": "4 seòmraichean · 118 m² · 3,150,000 kr"
+          }
+        },
+        "send": "Cuir an aithisg chun an neach-dèiligidh",
+        "sent": "Chaidh an aithisg a chur chun an neach-dèiligidh"
+      },
+      "industries": {
+        "heading": "Aon àrd-ùrlar airson a' ghnìomhachais air fad",
+        "now": "A-nis",
+        "soon": "A dh'aithghearr",
+        "agents": {
+          "title": "Àidseantan thaighean",
+          "text": "Taic inntleachd fhuadain aig a' choinneimh le neach-dèiligidh a cheanglas luchd-dèiligidh ri seilbhean na h-oifis fhèin agus a dh'ullaicheas aithisg airson a thoirt dhachaigh."
+        },
+        "property": {
+          "title": "Companaidhean seilbh agus manaidsearan",
+          "text": "Cuideachadh le màl, ceistean bho luchd-màil agus pàipearan, gus am bi barrachd ùine ann airson an rianachd fhèin."
+        },
+        "build": {
+          "title": "Togail",
+          "text": "Clàradh nas glice agus nas lugha de ghnìomhan ath-aithriseach gach latha, bho dhealbhadh gu lìbhrigeadh."
+        }
+      },
+      "instagram": "Lean Realt AI Work air Instagram"
+    }
+  },
+  "nav": {
+    "primary": "Prìomh sheòladaireachd",
+    "findMyHome": "Lorg mo dhachaigh"
+  },
+  "footer": {
+    "tagline": "Cuidichidh Realt AI thu gus na prìomhachasan agad a thuigsinn mus coimhead thu air dachaighean.",
+    "copyright": "© {year} Realt AI. Gach còir glèidhte.",
+    "privacyLink": "Poileasaidh prìobhaideachd",
+    "termsLink": "Teirmichean cleachdaidh",
+    "contactHeading": "Cuir fios thugainn",
+    "contactIntro": "Cuir fios chun an Àrd-oifigeir agus prìomh leasaiche againn airson cheistean, chom-pàirteachasan agus barrachd.",
+    "followHeading": "Lean sinn",
+    "legalNav": "Ceanglaichean laghail"
+  },
+  "metadata": {
+    "title": "Realt AI – Dèan co-dhùnaidhean taigheadais nas fheàrr",
+    "description": "'S e cuidiche co-dhùnaidh glic a th' ann an Realt AI a chuidicheas thu gus na prìomhachasan agad a thuigsinn, na buannachdan 's na h-ana-buannachdan a chuideamachadh agus an dachaigh cheart a thaghadh le misneachd."
+  },
+  "common": {
+    "skipToContent": "Leum gun phrìomh shusbaint"
+  },
+  "locale": {
+    "search": "Lorg cànan",
+    "noResults": "Cha deach cànan a lorg",
+    "label": "Cànan"
+  },
+  "accountMenu": {
+    "menuLabel": "Clàr-taice a' chunntais",
+    "signIn": "Clàraich a-steach",
+    "signInTitle": "Clàraich a-steach",
+    "signInDescription": "Clàraich a-steach gus luirg a shàbhaladh agus cumail a' dol far an do stad thu.",
+    "profile": "Pròifil",
+    "settings": "Roghainnean",
+    "mySearches": "Luirg air an sàbhaladh",
+    "signOut": "Clàraich a-mach"
+  },
+  "welcome": {
+    "back": "Fàilte air ais, {name}",
+    "first": "Fàilte, {name}",
+    "backNoName": "Fàilte air ais",
+    "firstNoName": "Fàilte"
+  },
+  "notFound": {
+    "title": "Chan eil an duilleag seo ann",
+    "text": "Dh'fhaoidte gu bheil an ceangal ceàrr, no gun deach an duilleag a ghluasad.",
+    "home": "Rach dhan duilleag-dhachaigh",
+    "search": "Lorg an ath dhachaigh agam"
+  },
+  "theme": {
+    "light": "soilleir",
+    "dark": "dorcha",
+    "system": "siostam",
+    "switchLabel": "Atharraich an t-ùrlar, an-dràsta {theme}"
+  }
+}

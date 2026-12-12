@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Özüňi öýdäki ýaly duýjak ýeriňi tap",
+      "text": "Realt AI jaý gözlemek diňe ýaşamak üçin ýer tapmakdan has köp bolmaly diýen ynam bilen döredildi. Bu durmuşyň hakykatdan hem gülläp biljek ýerini açmak bolmaly.",
+      "scroll": "Aşak süýşür"
+    },
+    "hero": {
+      "heading": "Täze jaý gözleýärsiňmi? Dogry ýere geldiň.",
+      "paragraph1": "Kwartira kärendesine almak, ilkinji jaýyňy satyn almak ýa-da täzeden başlamak üçin ýer tapmak isleýärsiňmi, Realt AI jaý gözlegiň ähli ýolunda saňa kömek edýär. Täze mümkinçilikleri öwren, durmuş ýörelgäňe laýyk etraplary tap we saňa hakykatdan laýyk jaýy tapmakda kömek al – diňe kagyz ýüzünde däl, gündelik durmuşda hem.",
+      "paragraph2": "Iň gowusy näme? Realt AI jaý gözleýänler üçin düýbünden mugt. Gizlin tölegler, tölegli täzelenmeler we goşmaça çykdajylar ýok. Biz saňa dogry ýeri tapmakda kömek etmek üçin şu ýerde – we munuň saňa bir teňňe-de düşmeli däl.",
+      "cta": "Indiki jaýymy tap"
+    },
+    "showcase": {
+      "label": "Şol bir Realt AI söhbetdeşligini görkezýän noutbuk we telefon. Kimdir biri nirede ýaşamak isleýändigini ýazýar, 87 göterim gabat gelme alýar we Realt AI programmasynyň 2027-nji ýylyň 15-nji fewralynda çykjakdygyny bilýär.",
+      "newSearch": "Täze gözleg",
+      "history": "Soňky söhbetdeşlikler",
+      "syncedPhone": "Telefon bilen sinhronlandy",
+      "syncedLaptop": "Noutbuk bilen sinhronlandy",
+      "placeholder": "Realt AI-a ýaz…",
+      "bestMatch": "Iň gowy gabat gelme",
+      "home": "Balkonly ýagty bir otagly kwartira",
+      "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
+      "lines": {
+        "q1": "Nirede ýaşamak isleýärsiň? Maňa etraby we şäheri aýt.",
+        "q2": "Ajaýyp. Kärendesine almak isleýärsiňmi ýa-da satyn almak?",
+        "a2": "Satyn almak, balkonly bir ýatylýan otag",
+        "found": "Men jaýlary gözden geçirdim we saňa iň laýygyny tapdym.",
+        "app": "Aýtmaga, bir syr: Realt AI 2027-nji ýylyň 15-nji fewralynda iPhone we Android üçin programma hökmünde çykar. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Biz barada",
+      "statement": "Biz özüňi öýdäki ýaly duýjak ýeriňi tapmagyň iň akylly usulyny döredýäris.",
+      "cols": {
+        "what": {
+          "title": "Biz näme edýäris",
+          "text": "Realt AI isleglerini, býujetiňi we gündelik durmuşyňy düşünýär hem-de saňa hakykatdan laýyk jaýlary tapýar. Her bir maslahat düşündirilýär, şonda sebäbini bilýärsiň."
+        },
+        "money": {
+          "title": "Nädip girdeji gazanýarys",
+          "text": "Realt AI jaý gözleýänler üçin mugt we mugt bolmagynda galar. Biz gozgalmaýan emläk agentleri we ýaşaýyş jaý kompaniýalary bilen hyzmatdaşlykdan girdeji gazanýarys, hiç haçan senden däl."
+        },
+        "vision": {
+          "title": "Biziň garaýşymyz",
+          "text": "Biz talyplardan we ýaşlardan başladyk. Indi tutuş ýaşaýyş jaý bazary üçin döredýäris, ilki Şwesiýada, soňra dünýäniň galan böleginde."
+        }
+      },
+      "stats": {
+        "freeLabel": "Jaý gözleýänler üçin mugt",
+        "launchLabel": "Şwesiýada işe girizmek",
+        "aiLabel": "Her bir saýlawy düşündirýän"
+      }
+    },
+    "countdown": {
+      "date": "1 FEW 2027 · 10:00",
+      "eyebrow": "Işe girizmek",
+      "heading": "Işe girizmek 2027-nji ýylyň 1-nji fewralynda sagat 10:00-da",
+      "sweden": "Biz Şwesiýadan başlaýarys.",
+      "days": "gün",
+      "hours": "sagat",
+      "minutes": "minut",
+      "seconds": "sekunt",
+      "launched": "Realt AI işe girizildi.",
+      "waitlist": {
+        "heading": "Garaşma sanawyna goşul",
+        "description": "E-poçtaňy giriz, Realt AI işe girizilende saňa diňe bir habar ugradarys.",
+        "placeholder": "E-poçta salgyň",
+        "button": "Goşulmak",
+        "sending": "Goşulýar…",
+        "success": "Sen sanawda. Realt AI işe girizilende saňa hat ýazarys.",
+        "invalid": "Dogry e-poçta salgysyny giriz.",
+        "error": "Bir zat ýalňyş boldy. Täzeden synanyş.",
+        "consent": "E-poçtaňy diňe işe girizmek barada habar bermek üçin ulanýarys."
+      }
+    },
+    "how": {
+      "heading": "Realt AI nähili işleýär?",
+      "subheading": "Gözleg hyzmatlarynyň köpüsi diňe jaýlary görkezýär. Realt AI senden başlaýar: nämäniň möhümdigini öwrenýär, ony dogruçyllyk bilen ölçeýär we her bir maslahaty düşündirýär.",
+      "steps": {
+        "describe": {
+          "title": "Seni ýönekeý dilde düşünýär",
+          "description": "Gürleýşiň ýaly ýaz. Realt AI öz sözleriňden býujeti, işe ýoly, meýdany, durmuş ýörelgäňi we asla kabul etmeýän zatlaryňy anyklap, olary düzümleýin profile öwürýär."
+        },
+        "weights": {
+          "title": "Iň möhümini öwrenýär",
+          "description": "Ähli islegleriň agramy deň däl. Ileri tutýan zatlaryň agrama öwrülýär, netijäni seniň üçin iň möhüm zat kesgitleýär."
+        },
+        "conflicts": {
+          "title": "Gapma-garşylyklary senden öň görýär",
+          "description": "Iki isleg garşylykly tarapa çekende, Realt AI muny derrew aýdýar we saýlamaga kömek edýär, hemme zada eýe bolup biljek ýaly görkezmeýär."
+        },
+        "score": {
+          "title": "Her jaýa aç-açan baha berýär",
+          "description": "Her bir jaý seniň agramlandyrylan ileri tutýan zatlaryňa esaslanan gabat gelme balyny alýar, peýdasy we zyýany boýunça sebäpleri bilen, gara gutusyz."
+        }
+      },
+      "visual": {
+        "message": "Biz iki adam, Stokgolmda 3 otagly jaý, 4 million kr-dan aşak, işe iň köp 30 minut, asuda etrap.",
+        "chipBudget": "Býujet ≤ 4 000 000 kr",
+        "chipCommute": "Ýol ≤ 30 min",
+        "chipSpace": "3 otag",
+        "chipLifestyle": "Asuda etrap",
+        "weightBudget": "Býujet",
+        "weightCommute": "Ýol",
+        "weightSpace": "Meýdan",
+        "conflictTitle": "Ileri tutmalaryň çaknyşygy",
+        "conflictA": "Asuda etrap",
+        "conflictB": "Janly şäher merkezi",
+        "conflictHint": "Bu ikisi köplenç çaknyşýar. Haýsysy has möhüm?",
+        "score": "87% gabat gelme",
+        "reasonBudget": "Býujetiňe laýyk",
+        "reasonCommute": "Işe 24 min",
+        "reasonTradeoff": "Awtoduralga goşulmaýar",
+        "caption": "Mysal hökmünde."
+      }
+    },
+    "features": {
+      "eyebrow": "Aýratynlyklar",
+      "heading": "Adaty gözlegden has köp",
+      "caption": "Mysal hökmünde.",
+      "visual": {
+        "work": "Iş",
+        "gym": "Sport zaly",
+        "friends": "Dostlar",
+        "minutes": "min"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Jaýyň töweregindäki durmuşy öwren",
+          "text": "Işiň, sport zalynyň we dostlaryň näçe uzakdadygyny we golaýda nämäniň bardygyny gör: dükanlar, seýilgähler we jemgyýetçilik ulaglary. Hemmesi bir kartada, görmäge gitmezden öň.",
+          "label": "Ortasynda jaý ýerleşýän karta: işe (22 min), sport zalyna (6 min) we dostlara (15 min) çenli ýol wagty, şeýle hem golaýdaky dükanlar, seýilgähler we jemgyýetçilik ulaglary.",
+          "filters": {
+            "groceries": "Dükan",
+            "parks": "Seýilgäh",
+            "transit": "Ulag"
+          }
+        },
+        "report": {
+          "title": "Karar hasabatyň",
+          "text": "Realt AI seni tanandan soň, saňa iň laýyk jaýlar, olaryň näme üçin laýykdygy we nirede ylalaşyga gitmeli bolmagyň mümkindigi barada hasabat alýarsyň. Ony sakla ýa-da bile ýaşajak adamyň bilen paýlaş.",
+          "label": "Iň gowy gabat gelme 87% bilen balkonly ýagty iki otagly kwartira bolan karar hasabaty, peýdasy we zyýany boýunça sebäpleri bilen, şeýle hem 81% we 74% bilen ýene iki wariant.",
+          "visual": {
+            "save": "Saklamak",
+            "share": "Paýlaşmak",
+            "title": "Karar hasabatyň",
+            "bestMatch": "Iň gowy gabat gelme",
+            "home": "Balkonly ýagty kwartira",
+            "facts": "3 otag · 74 m² · 3 950 000 kr",
+            "pro1": "Býujetiňe laýyk",
+            "pro2": "Işe 24 min",
+            "pro3": "Seýilgähiň golaýynda asuda köçe",
+            "con1": "Lift ýok",
+            "more": "Beýleki gowy wariantlar",
+            "alt1": "Asuda etrapda taunhaus",
+            "alt2": "Uly balkonly kwartira"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Onda näme garaşýarsyň? Arzuwlaýan jaýyňy tap.",
+      "text": "Realt AI-a seniň üçin nämäniň möhümdigini aýtmak bary-ýogy birnäçe minut alýar. Düýbünden mugt, gizlin şertsiz.",
+      "steps": {
+        "tell": "Näme isleýändigiňi bize aýt",
+        "report": "Karar hasabatyňy al",
+        "home": "Jaýyňy tap"
+      },
+      "button": "Başla"
+    },
+    "work": {
+      "heading": "Gozgalmaýan emläk pudagynda işleýärsiňmi? Realt AI Work-a seret.",
+      "text": "Gozgalmaýan emläk we gurluşyk kompaniýalaryna gündelik işde kömek edýän emeli aň, awtomatlaşdyrmadan has akylly gurallara çenli. Işiň aňsat we çalt bolar ýaly.",
+      "text2": "Pudakdaky işiň köp bölegi şol bir wezipelere gaýta-gaýta gidýär: maglumat toplamak, resminamalary taýýarlamak we şol bir soraglara jogap bermek. Realt AI Work şol bölekleri öz üstüne alýar, şonda wagtyňy hakykatdan saňa mätäç işlere sarp edip bilersiň.",
+      "status": "Häzir işlenip düzülýär: gozgalmaýan emläk agentleri üçin Realt AI Work",
+      "tablet": {
+        "label": "Müşderi bilen duşuşykda Realt AI Work bolan planşet: agent müşderiniň näme gözleýändigini ýazýar, Work edaranyň iň laýyk üç obýektini saýlaýar we hasabat müşderä ugradylýar.",
+        "office": "Seniň agentligiň",
+        "nav": {
+          "meeting": "Müşderi bilen duşuşyk",
+          "listings": "Biziň obýektlerimiz",
+          "reports": "Hasabatlar"
+        },
+        "onlyOurs": "Diňe edaranyň obýektleri",
+        "placeholder": "Müşderiniň näme gözleýändigini beýan et …",
+        "request": "Bir çagaly maşgala. Jaý ýa-da taunhaus, iň köp 3,2 million, mekdebe we tebigata ýakyn.",
+        "found": "Edaranyň üç obýekti bu müşderä laýyk gelýär. Ine olar, iň gowusy birinji.",
+        "listings": {
+          "one": {
+            "title": "Bagly jaý",
+            "facts": "5 otag · 142 m² · 2 950 000 kr"
+          },
+          "two": {
+            "title": "Mekdeplere ýakyn taunhaus",
+            "facts": "4 otag · 104 m² · 2 450 000 kr"
+          },
+          "three": {
+            "title": "Ýagty jübüt jaý",
+            "facts": "4 otag · 118 m² · 3 150 000 kr"
+          }
+        },
+        "send": "Hasabaty müşderä ugrat",
+        "sent": "Hasabat müşderä ugradyldy"
+      },
+      "industries": {
+        "heading": "Tutuş pudak üçin bir platforma",
+        "now": "Häzir",
+        "soon": "Ýakynda",
+        "agents": {
+          "title": "Gozgalmaýan emläk agentleri",
+          "text": "Müşderi bilen duşuşykda müşderini edaranyň öz obýektleri bilen gabat getirýän we öýe alyp gitmek üçin hasabat taýýarlaýan emeli aň goldawy."
+        },
+        "property": {
+          "title": "Emläk kompaniýalary we dolandyryjylar",
+          "text": "Kärende, kärendeçileriň soraglary we resminamalar bilen kömek, hakyky dolandyryş üçin has köp wagt galar ýaly."
+        },
+        "build": {
+          "title": "Gurluşyk",
+          "text": "Meýilleşdirmekden tabşyrmaga çenli, has akylly resminamalaşdyrma we her gün azrak gaýtalanýan wezipeler."
+        }
+      },
+      "instagram": "Realt AI Work-y Instagram-da yzarla"
+    }
+  },
+  "nav": {
+    "primary": "Esasy nawigasiýa",
+    "findMyHome": "Jaýymy tap"
+  },
+  "footer": {
+    "tagline": "Realt AI jaýlara seretmezden öň ileri tutýan zatlaryňy düşünmäge kömek edýär.",
+    "copyright": "© {year} Realt AI. Ähli hukuklar goralandyr.",
+    "privacyLink": "Gizlinlik syýasaty",
+    "termsLink": "Ulanyş şertleri",
+    "contactHeading": "Biz bilen habarlaş",
+    "contactIntro": "Soraglar, hyzmatdaşlyk we beýleki meseleler boýunça baş direktorymyz we baş işläp düzüjimiz bilen habarlaş.",
+    "followHeading": "Bizi yzarla",
+    "legalNav": "Hukuk salgylanmalary"
+  },
+  "metadata": {
+    "title": "Realt AI – Jaý barada has gowy karar kabul et",
+    "description": "Realt AI ileri tutýan zatlaryňy düşünmäge, artykmaçlyklary we kemçilikleri ölçemäge hem-de dogry jaýy ynam bilen saýlamaga kömek edýän akylly karar kömekçisidir."
+  },
+  "common": {
+    "skipToContent": "Esasy mazmuna geç"
+  },
+  "locale": {
+    "search": "Dil gözle",
+    "noResults": "Dil tapylmady",
+    "label": "Dil"
+  },
+  "accountMenu": {
+    "menuLabel": "Hasap menýusy",
+    "signIn": "Girmek",
+    "signInTitle": "Girmek",
+    "signInDescription": "Gözlegleri saklamak we galan ýeriňden dowam etmek üçin gir.",
+    "profile": "Profil",
+    "settings": "Sazlamalar",
+    "mySearches": "Saklanan gözlegler",
+    "signOut": "Çykmak"
+  },
+  "welcome": {
+    "back": "Gaýdyp gelmegiň bilen, {name}",
+    "first": "Hoş geldiň, {name}",
+    "backNoName": "Gaýdyp gelmegiň bilen",
+    "firstNoName": "Hoş geldiň"
+  },
+  "notFound": {
+    "title": "Bu sahypa ýok",
+    "text": "Salgylanma ýalňyş bolup biler ýa-da sahypa başga ýere geçirilen.",
+    "home": "Baş sahypa geç",
+    "search": "Indiki jaýymy tap"
+  },
+  "theme": {
+    "light": "ýagty",
+    "dark": "garaňky",
+    "system": "ulgam",
+    "switchLabel": "Temany üýtget, häzir {theme}"
+  }
+}

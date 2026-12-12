@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Vakasaqara na vanua o vakila ni nomu",
+      "text": "A tauyavutaki na Realt AI ena vakabauta ni vakasaqara vale e dodonu me levu cake mai na kunei ga ni dua na vanua mo tiko kina. E dodonu me baleta na kunei ni dua na vanua e rawa ni bula vakavinaka dina kina na bula.",
+      "scroll": "Toso i ra"
+    },
+    "hero": {
+      "heading": "O vakasaqara tiko e dua na vale vou? O tiko ena vanua dodonu.",
+      "paragraph1": "Se o via vakaisaukelea e dua na rumu, voli na nomu imatai ni vale se vakasaqara e dua na vanua mo tekivu vou kina, e vukei iko na Realt AI ena ilakolako taucoko ni vakasaqara vale. Vakadikeva na madigi vou, kunea na yasana e veiraurau kei na nomu ivakarau ni bula ka rawata na veivuke mo kunea e dua na vale e veiganiti dina vei iko – sega ga ena pepa, ia ena bula ni veisiga talega.",
+      "paragraph2": "Ia na ka e vinaka duadua? E sega ni saumi na Realt AI vei ira na vakasaqara vale. E sega na isau vuni, sega na vakavinakataki e saumi ka sega na isau tale eso. Eda tiko eke meda vukei iko mo kunea na vanua dodonu – ka sega ni dodonu me saumi kina e dua na sede.",
+      "cta": "Kunea na noqu vale tarava"
+    },
+    "showcase": {
+      "label": "E dua na laptop kei na talevoni e rau vakaraitaka tiko na veivosaki vata ga ni Realt AI. E volavola e dua na tamata na vanua e via tiko kina, rawata na veiraurau e 87 na pasede ka kila ni na yaco mai na app ni Realt AI ena 15 Feperueri 2027.",
+      "newSearch": "Vakasaqara vou",
+      "history": "Veivosaki vou",
+      "syncedPhone": "Sa sotava vata kei na talevoni",
+      "syncedLaptop": "Sa sotava vata kei na laptop",
+      "placeholder": "Volavola vei Realt AI…",
+      "bestMatch": "Veiraurau duadua",
+      "home": "Rumu rarama e dua na rumu ni moce kei na balakoni",
+      "homeFacts": "Södermalm · 54 m² · 3,950,000 kr",
+      "lines": {
+        "q1": "O via tiko e vei? Tukuna mai na yasana kei na koro levu.",
+        "q2": "Vinaka. O via vakaisaukelea se voli?",
+        "a2": "Voli, dua na rumu ni moce kei na balakoni",
+        "found": "Au sa raica na vale ka sa kunea na kena e veiraurau duadua vei iko.",
+        "app": "Ia, e dua na ka vuni: ena yaco mai na Realt AI me app ni iPhone kei na Android ena 15 Feperueri 2027. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Me baleti keimami",
+      "statement": "Keimami tara tiko na sala vuku duadua mo kunea kina na vanua o vakila ni nomu.",
+      "cols": {
+        "what": {
+          "title": "Na ka keimami cakava",
+          "text": "E kila na Realt AI na nomu gagadre, na nomu itavi ni ilavo kei na nomu bula ni veisiga, ka kunea na vale e veiganiti dina vei iko. E vakamacalataki na ivakasala kece me o kila kina na vuna."
+        },
+        "money": {
+          "title": "Na sala keimami rawata kina na ilavo",
+          "text": "E sega ni saumi na Realt AI ka na tiko ga vakakina vei ira na vakasaqara vale. Keimami rawata na ilavo ena cakacaka vata kei ira na mata ni volivoli vale kei na kabani ni vale, sega vakadua mai vei iko."
+        },
+        "vision": {
+          "title": "Neimami raivotu",
+          "text": "Keimami tekivu kei ira na gonevuli kei na itabagone. Oqo keimami tara tiko me baleta na makete taucoko ni vale, e Suiteni taumada ka qai vuravura taucoko."
+        }
+      },
+      "stats": {
+        "freeLabel": "Sega ni saumi vei ira na vakasaqara vale",
+        "launchLabel": "Tekivutaki e Suiteni",
+        "aiLabel": "Ka vakamacalataka na digidigi kece"
+      }
+    },
+    "countdown": {
+      "date": "1 FEP 2027 · 10:00",
+      "eyebrow": "Tekivutaki",
+      "heading": "Tekivutaki ena 1 Feperueri 2027 ena 10:00",
+      "sweden": "Keimami tekivu e Suiteni.",
+      "days": "siga",
+      "hours": "aua",
+      "minutes": "miniti",
+      "seconds": "sekodi",
+      "launched": "Sa tekivutaki na Realt AI.",
+      "waitlist": {
+        "heading": "Curu ena lisi ni waraki",
+        "description": "Vakacuruma na nomu imeli ka keimami na vakauta e dua bau ga na itukutuku ni sa tekivutaki na Realt AI.",
+        "placeholder": "Na nomu itikotiko ni imeli",
+        "button": "Curu",
+        "sending": "Curu tiko…",
+        "success": "O sa tiko ena lisi. Keimami na imeli vei iko ni sa tekivutaki na Realt AI.",
+        "invalid": "Yalovinaka vakacuruma e dua na itikotiko ni imeli dodonu.",
+        "error": "E dua na ka e cala. Tovolea tale.",
+        "consent": "Keimami vakayagataka ga na nomu imeli me vakaroti iko kina me baleta na tekivutaki."
+      }
+    },
+    "how": {
+      "heading": "E cakacaka vakacava na Realt AI?",
+      "subheading": "E levu na veiqaravi ni vakasaqara e vakaraitaka ga na vale. E tekivu vei iko na Realt AI: vulica na ka bibi, vakatautauvatataka vakadodonu ka vakamacalataka na ivakasala kece.",
+      "steps": {
+        "describe": {
+          "title": "E kilai iko ena vosa rawarawa",
+          "description": "Volavola me vaka na nomu vosa. E wilika na Realt AI na nomu itavi ni ilavo, ilakolako i na cakacaka, na vanua, na ivakarau ni bula kei na ka o sega vakadua ni ciqoma mai na nomu vosa, ka vukica me dua na itukutuku vakarautaki vinaka."
+        },
+        "weights": {
+          "title": "E vulica na ka e bibi duadua",
+          "description": "E sega ni tautauvata na bibi ni gagadre kece. Na ka o vakaliuca e yaco me bibi, me ka e bibi duadua vei iko me lewa na kena itinitini."
+        },
+        "conflicts": {
+          "title": "E raica na veisaqasaqa e liu vei iko",
+          "description": "Ni rau dreta e rua na gagadre ena sala veibasai, e tukuna sara vei iko na Realt AI ka vukei iko mo digitaka, ka sega ni vakaibalebale ni rawa mo rawata na ka kece."
+        },
+        "score": {
+          "title": "E solia na maka matata ki na vale kece",
+          "description": "E rawata na vale kece e dua na maka ni veiraurau e yavutaki ena ka o vakaliuca ka vakabibitaki, kei na vuna ni tokona kei na saqata, sega ni dua na kato loaloa."
+        }
+      },
+      "visual": {
+        "message": "Keirau le rua, e dua na vale e 3 na rumu e Stockholm, e ra ni 4 na milioni kr, 30 na miniti i na cakacaka ena levu duadua, yasana vakacegu.",
+        "chipBudget": "Itavi ni ilavo ≤ 4,000,000 kr",
+        "chipCommute": "Ilakolako ≤ 30 min",
+        "chipSpace": "3 na rumu",
+        "chipLifestyle": "Yasana vakacegu",
+        "weightBudget": "Itavi ni ilavo",
+        "weightCommute": "Ilakolako",
+        "weightSpace": "Vanua",
+        "conflictTitle": "Veisaqasaqa ni ka vakaliuci",
+        "conflictA": "Yasana vakacegu",
+        "conflictB": "Lomadonu ni koro levu e bula",
+        "conflictHint": "E rau dau veisaqasaqa na rua oqo. E cava e bibi cake?",
+        "score": "87% veiraurau",
+        "reasonBudget": "Ena loma ni nomu itavi ni ilavo",
+        "reasonCommute": "24 min i na cakacaka",
+        "reasonTradeoff": "E sega ni okati kina na vanua ni vakaitikotiko ni motoka",
+        "caption": "Ivakaraitaki ga."
+      }
+    },
+    "features": {
+      "eyebrow": "Ka e tiko",
+      "heading": "Levu cake mai na vakasaqara vakaitamera",
+      "caption": "Ivakaraitaki ga.",
+      "visual": {
+        "work": "Cakacaka",
+        "gym": "Vale ni vakatarausa",
+        "friends": "Veitokani",
+        "minutes": "min"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Vakadikeva na bula e wavolita na vale",
+          "text": "Raica na yawa ni cakacaka, vale ni vakatarausa kei na veitokani, kei na ka e voleka: sitoa ni kakana, rara ni vakacegu kei na iyaya ni lakolako ni lewenivanua. Ka kece ena dua ga na mape, ni bera ni o lako mo raica.",
+          "label": "E dua na mape e tiko e lomadonu kina na vale kei na gauna ni ilakolako i na cakacaka (22 min), vale ni vakatarausa (6 min) kei na veitokani (15 min), kei na sitoa ni kakana, rara ni vakacegu kei na iyaya ni lakolako ni lewenivanua e voleka.",
+          "filters": {
+            "groceries": "Sitoa ni kakana",
+            "parks": "Rara ni vakacegu",
+            "transit": "Lakolako"
+          }
+        },
+        "report": {
+          "title": "Na nomu ripote ni vakatulewa",
+          "text": "Ni sa kilai iko na Realt AI, o na rawata e dua na ripote ni vale e veiraurau duadua, na vuna era veiraurau kina kei na vanua ena rawa ni o veisoliyaka kina. Maroroya se wasea vata kei na tamata o na tiko vata kaya.",
+          "label": "E dua na ripote ni vakatulewa e kena veiraurau duadua e dua na rumu rarama e rua na rumu ni moce kei na balakoni ena 87%, kei na vuna ni tokona kei na saqata, kei na rua tale na digidigi ena 81% kei na 74%.",
+          "visual": {
+            "save": "Maroroya",
+            "share": "Wasea",
+            "title": "Na nomu ripote ni vakatulewa",
+            "bestMatch": "Veiraurau duadua",
+            "home": "Rumu rarama kei na balakoni",
+            "facts": "3 na rumu · 74 m² · 3,950,000 kr",
+            "pro1": "Ena loma ni nomu itavi ni ilavo",
+            "pro2": "24 min i na cakacaka",
+            "pro3": "Sala vakacegu e voleka ni rara ni vakacegu",
+            "con1": "Sega na lifi",
+            "more": "Digidigi vinaka tale eso",
+            "alt1": "Vale semati ena yasana vakacegu",
+            "alt2": "Rumu kei na balakoni levu"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "O cava sara o waraka tiko? Kunea na vale ni nomu tadra.",
+      "text": "E vica ga na miniti mo tukuna vua na Realt AI na ka e bibi vei iko. E sega vakadua ni saumi, sega ni dua na ka vuni.",
+      "steps": {
+        "tell": "Tukuna mai na ka o vinakata",
+        "report": "Rawata na nomu ripote ni vakatulewa",
+        "home": "Kunea na nomu vale"
+      },
+      "button": "Tekivu"
+    },
+    "work": {
+      "heading": "O cakacaka ena volivoli vale? Raica na Realt AI Work.",
+      "text": "AI ka vukei ira na kabani ni vale kei na tara vale ena cakacaka ni veisiga, mai na cakacaka vakaiyaya ki na iyaya vuku cake. Me rawarawa ka totolo cake kina na nomu cakacaka.",
+      "text2": "E levu na cakacaka ena tabana oqo e lako ki na cakacaka vata ga ena veigauna: kumuni itukutuku, vakarautaki ni ivola kei na saumi ni taro vata ga. E taura na Realt AI Work na tikina oya, me rawa ni o vakayagataka na nomu gauna ena ka e gadrevi iko dina.",
+      "status": "Vakatorocaketaki tiko oqo: Realt AI Work me baleti ira na mata ni volivoli vale",
+      "tablet": {
+        "label": "E dua na tablet kei na Realt AI Work ena dua na soqoni kei na kasitama: e volavola na mata na ka e vakasaqara tiko na kasitama, e digitaka na Work e tolu na iyau ni valenivolavola e veiraurau duadua ka vakau na ripote vua na kasitama.",
+        "office": "Na nomu tabana",
+        "nav": {
+          "meeting": "Soqoni kei na kasitama",
+          "listings": "Neimami iyau",
+          "reports": "Ripote"
+        },
+        "onlyOurs": "Iyau ga ni valenivolavola",
+        "placeholder": "Vakamacalataka na ka e vakasaqara tiko na kasitama …",
+        "request": "Matavuvale e dua na luvedra. Vale se vale semati, 3.2 na milioni ena levu duadua, voleka ni koronivuli kei na veika vakaitaukei.",
+        "found": "E tolu na iyau ni valenivolavola e veiraurau kei na kasitama oqo. Oqo, na kena vinaka duadua e liu.",
+        "listings": {
+          "one": {
+            "title": "Vale kei na were",
+            "facts": "5 na rumu · 142 m² · 2,950,000 kr"
+          },
+          "two": {
+            "title": "Vale semati voleka ni koronivuli",
+            "facts": "4 na rumu · 104 m² · 2,450,000 kr"
+          },
+          "three": {
+            "title": "Vale veiwatini rarama",
+            "facts": "4 na rumu · 118 m² · 3,150,000 kr"
+          }
+        },
+        "send": "Vakauta na ripote vua na kasitama",
+        "sent": "Sa vakau na ripote vua na kasitama"
+      },
+      "industries": {
+        "heading": "Dua ga na yavu me baleta na tabana taucoko",
+        "now": "Oqo",
+        "soon": "Ena sega ni dede",
+        "agents": {
+          "title": "Mata ni volivoli vale",
+          "text": "Veitokoni ni AI ena soqoni kei na kasitama ka veiraurautaka na kasitama kei na iyau dina ni valenivolavola ka vakarautaka e dua na ripote me kau i vale."
+        },
+        "property": {
+          "title": "Kabani ni iyau kei na dauvakatulewa",
+          "text": "Veivuke ena vakaisaukeletaki, taro ni dauvakaisaukele kei na pepa, me levu cake na gauna ni veiliutaki dina."
+        },
+        "build": {
+          "title": "Tara vale",
+          "text": "Ivola vuku cake kei na lailai ni cakacaka vakavuqa ena veisiga, mai na vakarautaki ki na soli."
+        }
+      },
+      "instagram": "Muria na Realt AI Work ena Instagram"
+    }
+  },
+  "nav": {
+    "primary": "Idusidusi levu",
+    "findMyHome": "Kunea na noqu vale"
+  },
+  "footer": {
+    "tagline": "E vukei iko na Realt AI mo kila na ka o vakaliuca ni bera ni o raica na vale.",
+    "copyright": "© {year} Realt AI. Maroroi na dodonu kece.",
+    "privacyLink": "Lawa ni vuni",
+    "termsLink": "Ivakarau ni vakayagataki",
+    "contactHeading": "Veitaratara mai",
+    "contactIntro": "Veitaratara kei na neimami iliuliu levu kei na daubuli levu me baleta na taro, cakacaka vata kei na so tale.",
+    "followHeading": "Muri keimami",
+    "legalNav": "Isema vakalawa"
+  },
+  "metadata": {
+    "title": "Realt AI – Cakava na vakatulewa vinaka cake me baleta na vale",
+    "description": "Na Realt AI e dua na dauveivuke vuku ni vakatulewa ka vukei iko mo kila na ka o vakaliuca, vakatautauvatataka na vinaka kei na ca ka digitaka na vale dodonu ena vakabauta."
+  },
+  "common": {
+    "skipToContent": "Lade ki na ka levu e tiko"
+  },
+  "locale": {
+    "search": "Vakasaqara vosa",
+    "noResults": "Sega ni kunei e dua na vosa",
+    "label": "Vosa"
+  },
+  "accountMenu": {
+    "menuLabel": "Lisi ni akaunti",
+    "signIn": "Curu",
+    "signInTitle": "Curu",
+    "signInDescription": "Curu mo maroroya na vakasaqara ka tomana mai na vanua o vakacegu kina.",
+    "profile": "Itukutuku",
+    "settings": "Ituvatuva",
+    "mySearches": "Vakasaqara maroroi",
+    "signOut": "Lako i tuba"
+  },
+  "welcome": {
+    "back": "Bula vinaka ni lesu mai, {name}",
+    "first": "Bula vinaka, {name}",
+    "backNoName": "Bula vinaka ni lesu mai",
+    "firstNoName": "Bula vinaka"
+  },
+  "notFound": {
+    "title": "E sega na tabana oqo",
+    "text": "E rawa ni cala na isema, se sa toso na tabana.",
+    "home": "Lako ki na imatai ni tabana",
+    "search": "Kunea na noqu vale tarava"
+  },
+  "theme": {
+    "light": "rarama",
+    "dark": "butobuto",
+    "system": "ituvatuva",
+    "switchLabel": "Veisau na ulutaga, oqo {theme}"
+  }
+}

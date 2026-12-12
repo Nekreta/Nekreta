@@ -1,0 +1,1540 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Löydä paikka, johon kuulut",
+      "text": "Realt AI perustettiin siihen uskoon, että kodin löytämisen pitäisi olla muutakin kuin asunnon löytämistä. Sen pitäisi olla paikan löytämistä, jossa elämä voi todella kukoistaa.",
+      "scroll": "Vieritä alas"
+    },
+    "hero": {
+      "heading": "Etsitkö uutta kotia? Olet oikeassa paikassa.",
+      "paragraph1": "Halusitpa vuokrata asunnon, ostaa ensimmäisen talosi tai löytää paikan aloittaa alusta, Realt AI auttaa sinua koko asumisen polun ajan. Tutki uusia mahdollisuuksia, löydä elämäntyyliisi sopivia alueita ja saa apua kodin löytämiseen, joka tuntuu oikealta – ei vain paperilla vaan arjessa.",
+      "paragraph2": "Ja parasta? Realt AI on täysin ilmainen kotia etsiville. Ei piilomaksuja, ei maksullisia päivityksiä eikä lisäkuluja. Olemme täällä auttaaksemme sinua löytämään oikean paikan – eikä sen pitäisi maksaa sinulle mitään.",
+      "cta": "Löydä seuraava kotini"
+    },
+    "showcase": {
+      "label": "Kannettava tietokone ja puhelin, joissa näkyy sama Realt AI -keskustelu. Joku kirjoittaa, missä haluaa asua, saa 87 prosentin osuman ja kuulee, että Realt AI -sovellus julkaistaan 15. helmikuuta 2027.",
+      "newSearch": "Uusi haku",
+      "history": "Viimeisimmät keskustelut",
+      "syncedPhone": "Synkronoitu puhelimen kanssa",
+      "syncedLaptop": "Synkronoitu tietokoneen kanssa",
+      "placeholder": "Kirjoita Realt AI:lle…",
+      "bestMatch": "Paras osuma",
+      "home": "Valoisa kaksio parvekkeella",
+      "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
+      "lines": {
+        "q1": "Missä haluat asua? Kerro alue ja kaupunki.",
+        "q2": "Hienoa. Haluatko vuokrata vai ostaa?",
+        "a2": "Ostaa, kaksio parvekkeella",
+        "found": "Kävin asunnot läpi ja löysin sen, joka sopii sinulle parhaiten.",
+        "app": "Muuten, salaisuus: Realt AI tulee sovelluksena iPhonelle ja Androidille 15. helmikuuta 2027. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Tietoa meistä",
+      "statement": "Rakennamme fiksuimman tavan löytää paikka, johon kuulut.",
+      "cols": {
+        "what": {
+          "title": "Mitä teemme",
+          "text": "Realt AI ymmärtää tarpeesi, budjettisi ja arkesi ja löytää kodit, jotka todella sopivat sinulle. Jokainen suositus perustellaan, joten tiedät miksi."
+        },
+        "money": {
+          "title": "Miten ansaitsemme rahaa",
+          "text": "Realt AI on ja pysyy ilmaisena kotia etsiville. Ansaitsemme yhteistyöstä kiinteistönvälittäjien ja asuntoyhtiöiden kanssa, emme koskaan sinulta."
+        },
+        "vision": {
+          "title": "Visiomme",
+          "text": "Aloitimme opiskelijoista ja nuorista aikuisista. Nyt rakennamme koko asuntomarkkinalle, ensin Ruotsissa ja sitten muualla maailmassa."
+        }
+      },
+      "stats": {
+        "freeLabel": "Ilmainen kodin etsijöille",
+        "launchLabel": "Julkaisu Ruotsissa",
+        "aiLabel": "Joka perustelee jokaisen valinnan"
+      }
+    },
+    "countdown": {
+      "date": "1.2.2027 · KLO 10.00",
+      "eyebrow": "Julkaisu",
+      "heading": "Julkaisu 1. helmikuuta 2027 klo 10.00",
+      "sweden": "Aloitamme Ruotsista.",
+      "days": "päivää",
+      "hours": "tuntia",
+      "minutes": "minuuttia",
+      "seconds": "sekuntia",
+      "launched": "Realt AI on julkaistu.",
+      "waitlist": {
+        "heading": "Liity jonotuslistalle",
+        "description": "Anna sähköpostiosoitteesi, niin lähetämme sinulle yhden viestin, kun Realt AI julkaistaan.",
+        "placeholder": "Sähköpostiosoitteesi",
+        "button": "Liity",
+        "sending": "Liitytään…",
+        "success": "Olet listalla. Lähetämme sinulle sähköpostia, kun Realt AI julkaistaan.",
+        "invalid": "Anna kelvollinen sähköpostiosoite.",
+        "error": "Jokin meni vikaan. Yritä uudelleen.",
+        "consent": "Käytämme sähköpostiosoitettasi vain kertoaksemme julkaisusta."
+      }
+    },
+    "how": {
+      "heading": "Miten Realt AI toimii?",
+      "subheading": "Useimmat hakupalvelut näyttävät sinulle asuntoja. Realt AI aloittaa sinusta: se oppii, mikä on tärkeää, punnitsee sen rehellisesti ja perustelee jokaisen suosituksen.",
+      "steps": {
+        "describe": {
+          "title": "Ymmärtää sinua tavallisella kielellä",
+          "description": "Kirjoita niin kuin puhut. Realt AI poimii omista sanoistasi budjetin, työmatkan, tilan, elämäntavan ja ehdottomat ei-asiat ja muuttaa ne jäsennellyksi profiiliksi."
+        },
+        "weights": {
+          "title": "Oppii, mikä painaa eniten",
+          "description": "Kaikki toiveet eivät paina yhtä paljon. Prioriteeteistasi tulee painoja, joten sinulle tärkeimmät asiat ohjaavat tulosta."
+        },
+        "conflicts": {
+          "title": "Huomaa ristiriidat ennen sinua",
+          "description": "Kun kaksi toivetta vetää eri suuntiin, Realt AI kertoo sen heti ja auttaa sinua valitsemaan sen sijaan, että teeskentelisi kaiken olevan mahdollista."
+        },
+        "score": {
+          "title": "Pisteyttää jokaisen kodin avoimesti",
+          "description": "Jokainen koti saa osumapisteet painotettujen prioriteettiesi perusteella, ja perusteet puolesta ja vastaan näytetään, joten mustia laatikoita ei ole."
+        }
+      },
+      "visual": {
+        "message": "Meitä on kaksi, kolmio Tukholmassa, alle 4 miljoonaa kr, enintään 30 minuuttia töihin, rauhallinen alue.",
+        "chipBudget": "Budjetti ≤ 4 000 000 kr",
+        "chipCommute": "Työmatka ≤ 30 min",
+        "chipSpace": "3 huonetta",
+        "chipLifestyle": "Rauhallinen alue",
+        "weightBudget": "Budjetti",
+        "weightCommute": "Työmatka",
+        "weightSpace": "Tila",
+        "conflictTitle": "Prioriteettiristiriita",
+        "conflictA": "Rauhallinen alue",
+        "conflictB": "Vilkas keskusta",
+        "conflictHint": "Nämä vetävät usein eri suuntiin. Kumpi on tärkeämpi?",
+        "score": "Osuma 87 %",
+        "reasonBudget": "Sopii budjettiisi",
+        "reasonCommute": "24 min töihin",
+        "reasonTradeoff": "Ei pysäköintipaikkaa",
+        "caption": "Havainnollistava esimerkki."
+      }
+    },
+    "features": {
+      "eyebrow": "Ominaisuudet",
+      "heading": "Enemmän kuin tavallinen haku",
+      "caption": "Havainnollistavia esimerkkejä.",
+      "visual": {
+        "work": "Työ",
+        "gym": "Kuntosali",
+        "friends": "Ystävät",
+        "minutes": "min"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Tutustu elämään kodin ympärillä",
+          "text": "Katso, kuinka pitkä matka on töihin, kuntosalille ja ystävien luo, ja mitä löytyy kulman takaa: ruokakaupat, puistot ja julkinen liikenne. Kaikki yhdellä kartalla ennen kuin menet näytölle.",
+          "label": "Kartta, jonka keskellä on koti ja matka-ajat töihin (22 min), kuntosalille (6 min) ja ystävien luo (15 min) sekä lähellä olevat ruokakaupat, puistot ja julkinen liikenne.",
+          "filters": {
+            "groceries": "Ruokakaupat",
+            "parks": "Puistot",
+            "transit": "Julkinen liikenne"
+          }
+        },
+        "report": {
+          "title": "Päätösraporttisi",
+          "text": "Kun Realt AI on oppinut tuntemaan sinut, saat raportin kodeista, jotka sopivat sinulle parhaiten, miksi ne sopivat ja missä saatat joutua tekemään kompromisseja. Tallenna se tai jaa se sen kanssa, jonka kanssa aiot asua.",
+          "label": "Päätösraportti, jossa paras osuma on valoisa kolmio parvekkeella 87 %:lla, perusteet puolesta ja vastaan sekä kaksi muuta vaihtoehtoa 81 %:lla ja 74 %:lla.",
+          "visual": {
+            "save": "Tallenna",
+            "share": "Jaa",
+            "title": "Päätösraporttisi",
+            "bestMatch": "Paras osuma",
+            "home": "Valoisa asunto parvekkeella",
+            "facts": "3 huonetta · 74 m² · 3 950 000 kr",
+            "pro1": "Budjettisi rajoissa",
+            "pro2": "24 min töihin",
+            "pro3": "Rauhallinen katu puiston lähellä",
+            "con1": "Ei hissiä",
+            "more": "Lisää hyviä vaihtoehtoja",
+            "alt1": "Rivitalo rauhallisella alueella",
+            "alt2": "Kaksio isolla parvekkeella"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Mitä siis odotat? Löydä unelmiesi koti.",
+      "text": "Muutamassa minuutissa voit kertoa Realt AI:lle, mikä sinulle on tärkeää. Täysin ilmainen, ei koukkuja.",
+      "steps": {
+        "tell": "Kerro, mitä haluat",
+        "report": "Saat päätösraporttisi",
+        "home": "Löydä kotisi"
+      },
+      "button": "Aloita"
+    },
+    "work": {
+      "heading": "Toimitko kiinteistöalalla? Tutustu Realt AI Workiin.",
+      "text": "Tekoäly, joka auttaa kiinteistö- ja rakennusalan yrityksiä arjen työssä automaatiosta fiksumpiin työkaluihin. Jotta työsi olisi helpompaa ja nopeampaa.",
+      "text2": "Suuri osa alan työstä kuluu samoihin tehtäviin yhä uudelleen: tietojen keräämiseen, asiakirjojen kokoamiseen ja samoihin kysymyksiin vastaamiseen. Realt AI Work hoitaa nämä osat, jotta voit käyttää aikasi siihen, mikä todella vaatii sinua.",
+      "status": "Työn alla juuri nyt: Realt AI Work kiinteistönvälittäjille",
+      "tablet": {
+        "label": "Tabletti, jossa Realt AI Work on käytössä asiakastapaamisessa: välittäjä kirjoittaa, mitä asiakas etsii, Work valitsee toimiston kolme parhaiten sopivaa kotia ja raportti lähetetään asiakkaalle.",
+        "office": "Välitystoimistosi",
+        "nav": {
+          "meeting": "Asiakastapaaminen",
+          "listings": "Kotimme",
+          "reports": "Raportit"
+        },
+        "onlyOurs": "Vain toimiston kodit",
+        "placeholder": "Kuvaile, mitä asiakas etsii …",
+        "request": "Perhe, jossa yksi lapsi. Omakotitalo tai rivitalo, enintään 3,2 miljoonaa, lähellä koulua ja luontoa.",
+        "found": "Kolme toimiston kodeista sopii tälle asiakkaalle. Tässä ne ovat, paras ensin.",
+        "listings": {
+          "one": {
+            "title": "Omakotitalo puutarhalla",
+            "facts": "5 huonetta · 142 m² · 2 950 000 kr"
+          },
+          "two": {
+            "title": "Rivitalo koulun lähellä",
+            "facts": "4 huonetta · 104 m² · 2 450 000 kr"
+          },
+          "three": {
+            "title": "Valoisa paritalo",
+            "facts": "4 huonetta · 118 m² · 3 150 000 kr"
+          }
+        },
+        "send": "Lähetä raportti asiakkaalle",
+        "sent": "Raportti on lähetetty asiakkaalle"
+      },
+      "industries": {
+        "heading": "Yksi alusta koko alalle",
+        "now": "Nyt",
+        "soon": "Tulossa pian",
+        "agents": {
+          "title": "Kiinteistönvälittäjät",
+          "text": "Tekoälytukea asiakastapaamiseen: se yhdistää asiakkaan toimiston omiin koteihin ja kokoaa raportin, jonka asiakas voi viedä kotiin."
+        },
+        "property": {
+          "title": "Kiinteistöyhtiöt ja isännöitsijät",
+          "text": "Apua vuokraukseen, vuokralaisten kysymyksiin ja paperitöihin, jotta enemmän aikaa jää varsinaiseen kiinteistönhoitoon."
+        },
+        "build": {
+          "title": "Rakentaminen",
+          "text": "Fiksumpia asiakirjoja ja vähemmän toistuvia tehtäviä arjessa suunnittelusta luovutukseen."
+        }
+      },
+      "instagram": "Seuraa Realt AI Workia Instagramissa"
+    }
+  },
+  "nav": {
+    "primary": "Päänavigaatio",
+    "findMyHome": "Löydä kotini"
+  },
+  "footer": {
+    "tagline": "Realt AI auttaa sinua ymmärtämään prioriteettisi ennen kuin katsot asuntoja.",
+    "copyright": "© {year} Realt AI. Kaikki oikeudet pidätetään.",
+    "privacyLink": "Tietosuojaseloste",
+    "termsLink": "Käyttöehdot",
+    "contactHeading": "Ota yhteyttä",
+    "contactIntro": "Ota yhteyttä toimitusjohtajaamme ja pääkehittäjäämme kysymyksissä, yhteistyöasioissa ja muussa.",
+    "followHeading": "Seuraa meitä",
+    "legalNav": "Juridiset linkit"
+  },
+  "metadata": {
+    "title": "Realt AI – Tee parempia asumispäätöksiä",
+    "description": "Realt AI on älykäs päätösavustaja, joka auttaa sinua ymmärtämään prioriteettisi, punnitsemaan hyviä ja huonoja puolia ja valitsemaan oikean kodin varmalla mielellä."
+  },
+  "common": {
+    "skipToContent": "Siirry pääsisältöön"
+  },
+  "locale": {
+    "search": "Hae kieltä",
+    "noResults": "Kieltä ei löytynyt",
+    "label": "Kieli"
+  },
+  "accountMenu": {
+    "menuLabel": "Tilivalikko",
+    "signIn": "Kirjaudu sisään",
+    "signInTitle": "Kirjaudu sisään",
+    "signInDescription": "Kirjaudu sisään tallentaaksesi hakuja ja jatkaaksesi siitä, mihin jäit.",
+    "profile": "Profiili",
+    "settings": "Asetukset",
+    "mySearches": "Tallennetut haut",
+    "signOut": "Kirjaudu ulos"
+  },
+  "welcome": {
+    "back": "Tervetuloa takaisin, {name}",
+    "first": "Tervetuloa, {name}",
+    "backNoName": "Tervetuloa takaisin",
+    "firstNoName": "Tervetuloa"
+  },
+  "notFound": {
+    "title": "Tätä sivua ei ole olemassa",
+    "text": "Linkki voi olla väärä, tai sivu on siirretty.",
+    "home": "Etusivulle",
+    "search": "Löydä seuraava kotini"
+  },
+  "theme": {
+    "light": "vaalea",
+    "dark": "tumma",
+    "system": "järjestelmä",
+    "switchLabel": "Vaihda teemaa, nyt {theme}"
+  },
+  "onboarding": {
+    "metaTitle": "Kerro meille, mitä etsit",
+    "metaDescription": "Kuvaile prioriteettisi, jotta Realt AI ymmärtää, mikä sinulle on tärkeää.",
+    "progressLabel": "Aloituksen edistyminen",
+    "describe": {
+      "heading": "Kerro meille, mitä etsit",
+      "description": "Kuvaile unelmakotisi omin sanoin. Kerro tärkeimmät asiat — budjetti, työmatka, tila, turvallisuus, koulut tai elämäntyyli.",
+      "label": "Prioriteettisi",
+      "placeholder": "Olemme nelihenkinen perhe ja etsimme 3–4 makuuhuoneen kotia alle 6 000 000 kr, mieluiten enintään 30 minuutin automatkan päässä keskustasta, rauhalliselta ja lapsiystävälliseltä alueelta, jossa on hyvät koulut. Piha olisi kiva, ja kaikki ilman pysäköintipaikkaa karsitaan.",
+      "hint": "Realt AI käyttää vain sitä, mitä kirjoitat tähän — se ei keksi yksityiskohtia, joita et maininnut.",
+      "submit": "Jatka",
+      "submitting": "Ymmärretään prioriteettejasi…"
+    },
+    "review": {
+      "heading": "Tarkista prioriteettisi",
+      "description": "Tämän Realt AI ymmärsi. Muuta mitä tahansa ennen kuin etsimme sopivia koteja.",
+      "offlineTitle": "Toimii offline-tilassa",
+      "offlineDescription": "Tekoälymallia ei ole määritetty, joten prioriteetit poimittiin yksinkertaisemmalla sääntöpohjaisella lukijalla. Tarkista alla olevat kentät huolellisesti.",
+      "back": "Takaisin",
+      "confirm": "Näytä sopivat kodit"
+    },
+    "clarify": {
+      "heading": "Pari nopeaa kysymystä",
+      "intro": "Vain tiedot, joita tarvitsemme hyvien kotien löytämiseen — ei mitään muuta.",
+      "skip": "En ole varma — ohita",
+      "continue": "Jatka",
+      "budget": {
+        "question": "Mikä on budjettisi haarukka?",
+        "hint": "Suuntaa-antava haarukka riittää — voit tarkentaa sitä myöhemmin.",
+        "min": "Vähintään",
+        "max": "Enintään"
+      },
+      "commute": {
+        "question": "Miten haluat liikkua, ja mikä on pisin työmatka, jonka hyväksyt?",
+        "questionTime": "Mikä on pisin matka töihin tai kouluun, jonka hyväksyt?",
+        "mode": "Kulkutapa",
+        "maxMinutes": "Pisin työmatka (minuuttia)"
+      },
+      "space": {
+        "question": "Montako makuuhuonetta ja kylpyhuonetta tarvitset vähintään, ja suunnilleen montako neliömetriä?",
+        "bedrooms": "Makuuhuoneet",
+        "bathrooms": "Kylpyhuoneet"
+      },
+      "weights": {
+        "question": "Mikä näistä on sinulle tärkein? Valitse enintään kaksi.",
+        "hint": "Painotamme näitä enemmän kotien pisteytyksessä.",
+        "balanced": "Mikään ei erotu — pidä tasapainossa"
+      }
+    },
+    "summary": {
+      "heading": "Tämän ymmärsimme",
+      "description": "Tätä Realt AI käyttää sopivien kotien löytämiseen ja pisteyttämiseen.",
+      "budget": "Budjetti",
+      "commute": "Työmatka",
+      "commuteValue": "{mode}, enintään {minutes} min",
+      "space": "Tila",
+      "spaceValue": "Makuuhuoneita vähintään {bedrooms}, kylpyhuoneita vähintään {bathrooms}",
+      "topPriorities": "Mikä on tärkeintä",
+      "topPrioritiesBalanced": "Kaikki tekijät yhtä painavia",
+      "mustHaves": "Ehdottomat",
+      "dealBreakers": "Poissulkevat",
+      "lifestyle": "Elämäntyyli",
+      "assumedNote": "Käytimme oletusarvoa näille: {fields} — muuta sitä milloin tahansa kohdassa ”Muokkaa tietoja”.",
+      "edit": "Muokkaa tietoja",
+      "confirm": "Näytä sopivat kodit",
+      "fieldLabels": {
+        "budget": "budjetti",
+        "commute": "työmatka",
+        "space": "tila",
+        "weights": "prioriteettijärjestys"
+      }
+    },
+    "errors": {
+      "generic": "Jokin meni pieleen."
+    },
+    "fields": {
+      "budget": {
+        "legend": "Budjetti",
+        "min": "Vähintään",
+        "max": "Enintään"
+      },
+      "commute": {
+        "legend": "Työmatka",
+        "maxMinutes": "Pisin työmatka (minuuttia)",
+        "mode": "Kulkutapa",
+        "modes": {
+          "drive": "Auto",
+          "transit": "Julkinen liikenne",
+          "walk": "Kävely",
+          "bike": "Pyöräily"
+        }
+      },
+      "space": {
+        "legend": "Tila",
+        "bedrooms": "Makuuhuoneita vähintään",
+        "bathrooms": "Kylpyhuoneita vähintään"
+      },
+      "mustHaves": {
+        "label": "Ehdottomat",
+        "description": "Varusteet, jotka kodissa on ehdottomasti oltava.",
+        "placeholder": "esim. pysäköinti"
+      },
+      "dealBreakers": {
+        "label": "Poissulkevat",
+        "description": "Kaikki, mikä sulkee kodin pois.",
+        "placeholder": "esim. ei hissiä"
+      },
+      "lifestyle": {
+        "label": "Elämäntyyli",
+        "description": "Millainen tunnelma asuinalueella pitäisi olla.",
+        "placeholder": "esim. kävelyystävällinen"
+      },
+      "importance": {
+        "legend": "Kuinka tärkeä kukin tekijä on?",
+        "levelLabel": "{level}/5"
+      },
+      "categories": {
+        "budget": "Budjetti",
+        "commute": "Työmatka",
+        "space": "Tila",
+        "safety": "Turvallisuus",
+        "schools": "Koulut",
+        "lifestyle": "Elämäntyyli"
+      }
+    },
+    "tags": {
+      "remove": "Poista {tag}",
+      "selected": "{label} valittu"
+    }
+  },
+  "recommendations": {
+    "metaTitle": "Realt-päätösraporttisi",
+    "metaDescription": "Kattava ja perusteltu erittely prioriteeteistasi, kompromisseistasi ja parhaiten sopivista kodeista.",
+    "loading": "Päätösraporttiasi laaditaan…",
+    "missing": {
+      "heading": "Aloitetaan ensin prioriteeteistasi",
+      "description": "Meillä ei ole vielä prioriteettejasi tässä istunnossa.",
+      "cta": "Kerro meille, mitä etsit"
+    },
+    "error": {
+      "generic": "Päätösraporttia ei voitu ladata. Yritä uudelleen.",
+      "retry": "Yritä uudelleen"
+    },
+    "conflict": {
+      "severity": {
+        "low": "Huomionarvoista",
+        "medium": "Merkittävä kompromissi",
+        "high": "Suora ristiriita"
+      },
+      "optionsToggle": "Katso realistiset kompromissit",
+      "consequenceLabel": "Pitkän aikavälin kompromissi:"
+    }
+  },
+  "report": {
+    "v2": {
+      "title": "Päätösraportti",
+      "upTo": "Enintään {max}",
+      "back": "Takaisin kaikkiin koteihin",
+      "analysisHeading": "Koko analyysi",
+      "weight": "paino {weight}/5",
+      "headlineBest": "{title} sopii sinulle parhaiten.",
+      "basis1": "Perustuu omiin vastauksiisi.",
+      "basis2": "Luotu {date}.",
+      "basis3": "Realt AI ei valitse puolestasi, vaan näyttää, mikä puhuu puolesta ja mikä vastaan.",
+      "nextStep": "Seuraava askel",
+      "agent": {
+        "shownBy": "Esittelijä: {name}.",
+        "brokerText": "Tätä kotia myydään kiinteistönvälittäjän kautta.",
+        "landlordText": "Tätä kotia vuokraa vuokranantaja.",
+        "rentalSiteText": "Tämä koti on ilmoitettu vuokrasivustolla.",
+        "brokerCta": "Välittäjän ilmoitukseen",
+        "landlordCta": "Vuokranantajan ilmoitukseen",
+        "rentalSiteCta": "Ilmoitukseen vuokrasivustolla",
+        "comingSoon": "Linkki tulee näkyviin, kun oikeat ilmoitukset on yhdistetty.",
+        "toNamed": "Ilmoitukseen: {name}",
+        "openListing": "Siirry ilmoitukseen",
+        "opensNewTab": "avautuu uuteen välilehteen",
+        "yourListing": "Ilmoituksesi"
+      },
+      "map": "Kartta",
+      "mapLabel": "Kartta: {place}",
+      "mapOpen": "Avaa kohteen {place} kartta koko näytölle",
+      "mapExpand": "Avaa kartta",
+      "mapClose": "Sulje",
+      "mapView": "Karttanäkymä",
+      "mapViewMap": "Kartta",
+      "mapViewSatellite": "Satelliitti",
+      "mapNoLocation": "Kartta näkyy, kun kodilla on sijainti.",
+      "nearby": {
+        "title": "Tämän kodin lähellä",
+        "subtitle": "Lähin ensin",
+        "loading": "Etsitään lähimpiä paikkoja…",
+        "error": "Lähellä olevia paikkoja ei voitu nyt ladata.",
+        "noneWithin": "Ei mitään {km} km:n säteellä",
+        "km": "{km} km",
+        "meters": "{meters} m",
+        "minutes": "{minutes} min",
+        "unnamed": "Nimetön paikka",
+        "searching": "Haetaan…",
+        "unavailable": "Haku ei nyt vastaa. Lisää osoite keskusteluun, niin paikka löytyy varmasti.",
+        "notFound": "Osoitetta ei löytynyt",
+        "approx": "≈ {value}",
+        "hours": "{hours} h",
+        "hoursMinutes": "{hours} h {minutes} min",
+        "emptyMine": "Lisää työ, koulu, perhe, ystävät ja harrastukset keskusteluun, niin ne näkyvät tässä reitin ja matka-ajan kanssa.",
+        "tabs": {
+          "mine": "Valintasi",
+          "essential": "Perusasiat"
+        },
+        "modeLabel": "Kulkutapa",
+        "modeButtons": {
+          "foot": "Kävely",
+          "bike": "Pyörä",
+          "car": "Auto"
+        },
+        "categories": {
+          "gym": "Kuntosali",
+          "padel": "Padel",
+          "tennis": "Tennis",
+          "golf": "Golfkenttä",
+          "swimming": "Uimahalli",
+          "climbing": "Kiipeily",
+          "football": "Jalkapallokenttä",
+          "grocery": "Ruokakauppa",
+          "pharmacy": "Apteekki",
+          "mall": "Kauppakeskus",
+          "fuel": "Huoltoasema",
+          "parking": "Pysäköinti",
+          "charging": "Sähköauton lataus",
+          "healthcare": "Terveysasema",
+          "hospital": "Sairaala",
+          "transit": "Bussi- tai juna-asema",
+          "work": "Työ tai koulu",
+          "people": "Perhe ja ystävät",
+          "hobby": "Vapaa-aika"
+        }
+      },
+      "f": {
+        "budgetOk": "Hinta {price}, budjettisi sisällä",
+        "budgetOver": "Hinta {price} – yli enimmäisbudjettisi {max}",
+        "budgetUnder": "Hinta {price}, alle budjettisi",
+        "commuteOk": "{minutes} min {mode}, {max} minuutin rajasi sisällä",
+        "commuteOver": "{minutes} min {mode} – yli {max} minuutin rajasi",
+        "commuteUnknown": "Työmatkan kestoa ei vielä tiedetä",
+        "spaceOk": "{bedrooms, plural, one {# makuuhuone} other {# makuuhuonetta}} ja {bathrooms, plural, one {# kylpyhuone} other {# kylpyhuonetta}} – tilaa kaikille",
+        "spaceBedrooms": "Pienempi kuin tarvitset: {bedrooms, plural, one {# makuuhuone} other {# makuuhuonetta}} eikä {min}",
+        "spaceBathrooms": "Vähemmän kylpyhuoneita kuin tarvitset: {bathrooms} eikä {min}",
+        "safetyOk": "Turvallinen alue: {score}/100",
+        "safetyLow": "Matalampi turvallisuuspistemäärä: {score}/100",
+        "schoolsOk": "Hyvät koulut lähellä: {rating}/10",
+        "schoolsLow": "Lähikoulujen arvio {rating}/10",
+        "lifestyleOk": "Sopii elämäntyylitoiveisiisi",
+        "lifestyleLow": "Ei sovi elämäntyylitoiveisiisi",
+        "lifestyleSome": "Täyttää {matched}/{total} elämäntyylitoivetta",
+        "missingMustHave": "Ei ole: {item}, jonka merkitsit ehdottomaksi"
+      },
+      "contextBuy": "Osto: {place}",
+      "contextRent": "Vuokra: {place}",
+      "contextAny": "{place}",
+      "share": "Jaa",
+      "settings": "Asetukset",
+      "settingsLanguage": "Kieli",
+      "settingsTheme": "Teema",
+      "themeLight": "Vaalea",
+      "themeDark": "Tumma",
+      "themeSystem": "Laitteen mukaan",
+      "allSettings": "Kaikki asetukset",
+      "linkCopied": "Linkki kopioitu",
+      "pdf": "Lataa PDF",
+      "oneMinute": "Päätöksesi minuutissa",
+      "headlineWithChecks": "{title} sopii sinulle parhaiten – mutta tarkista ensin {count, plural, one {yksi asia} other {# asiaa}}.",
+      "headlineClean": "{title} sopii sinulle parhaiten, eikä mikään iso asia ole tiellä.",
+      "headlineNone": "Mikään saatavilla oleva ei vielä sovi hyvin – tässä, mikä voisi muuttaa sen.",
+      "basis": "Perustuu omiin vastauksiisi. Luotu {date}. Realt AI ei valitse puolestasi, vaan näyttää, mikä puhuu puolesta ja mikä vastaan.",
+      "bestMatch": "PARAS VAIHTOEHTO",
+      "ofCount": "1/{count} kodista",
+      "compareLink": "Katso miksi ja vertaa muihin →",
+      "scoreAria": "Realt-pisteet {score}/100",
+      "score": {
+        "strong": "Vahva vastaavuus siihen, mitä kerroit.",
+        "partial": "Kohtuullinen vastaavuus, jossa on todellisia kompromisseja harkittavaksi.",
+        "weak": "Mikään ei vielä sovi vahvasti. Harkitse haun laajentamista.",
+        "none": "Ei vielä pisteytettävää kotia."
+      },
+      "confidence": "Kuinka varma raportti on",
+      "confidenceText": {
+        "high": "Korkea – perustuu itse antamiisi vastauksiin.",
+        "medium": "Keskitaso – osa perustuu oletusarvoihin.",
+        "low": "Matala – muutamaan lisäkysymykseen vastaaminen tarkentaisi sitä."
+      },
+      "doFirst": "Tarkista ensin tämä",
+      "homesEyebrow": "Parhaiten sopivat kotisi",
+      "homesHeading": "{count, plural, one {# koti} other {# kotia}} sopivuuden mukaan järjestettynä",
+      "homesEmpty": "Mikään saatavilla oleva koti ei vielä läpäise poissulkevia ehtojasi. Kokeile muuttaa jotain ehdotonta.",
+      "tier": {
+        "strong": "Vahva",
+        "partial": "Hyvä",
+        "weak": "Heikko"
+      },
+      "met": "Täyttää toiveesi",
+      "notMet": "Jää vajaaksi",
+      "fullAnalysis": "Koko analyysi",
+      "compareHeading": "Rinnakkain",
+      "youAskedFor": "Mitä pyysit",
+      "rowBudget": "Hinta, enintään {max}",
+      "rowBedrooms": "Vähintään {min, plural, one {# makuuhuone} other {# makuuhuonetta}}",
+      "rowCommute": "Työmatka, enintään {max} min",
+      "rowSafety": "Alueen turvallisuus",
+      "rowSchools": "Lähikoulut",
+      "minutes": "{minutes} min",
+      "cat": {
+        "budget": "Budjetti",
+        "commute": "Työmatka",
+        "space": "Tila",
+        "safety": "Turvallisuus",
+        "schools": "Koulut",
+        "lifestyle": "Elämäntyyli"
+      },
+      "youEyebrow": "Mitä tiedämme sinusta",
+      "youHeading": "Raportti perustuu tähän",
+      "changeAnswers": "Muuta vastauksia keskustelussa",
+      "commuteValue": "Enintään {minutes} min, {mode}",
+      "spaceValue": "Vähintään {bedrooms, plural, one {# makuuhuone} other {# makuuhuonetta}}, {bathrooms, plural, one {# kylpyhuone} other {# kylpyhuonetta}}",
+      "weightsEyebrow": "Mikä painaa eniten",
+      "tradeoffsEyebrow": "Kompromissit",
+      "tradeoffsHeading": "Missä toiveesi vetävät eri suuntiin",
+      "severity": {
+        "high": "Suuri kompromissi",
+        "medium": "Kannattaa punnita",
+        "low": "Pieni"
+      },
+      "appreciate": "12 kuukauden päästä arvostat todennäköisesti",
+      "appreciateEmpty": "Mikään ei vielä erotu.",
+      "regret": "Katumisen riski",
+      "regretEmpty": "Parhaalla vaihtoehdollasi ei ole merkittäviä riskejä.",
+      "checkEyebrow": "Ennen kuin päätät",
+      "checkHeading": "Tarkistuslistasi",
+      "checkHeadingFor": "Tarkistuslista: {title}",
+      "checkProgress": "{done}/{total} tehty · rastit tallentuvat tälle laitteelle",
+      "openQuestions": "Kysymykset, joihin vain sinä voit vastata",
+      "askHeading": "Kysy Realt AI:lta raportista",
+      "askHint": "Esimerkiksi: ”Mitä tapahtuu, jos nostamme budjettia vähän?”",
+      "askCta": "Avaa keskustelu",
+      "disclaimer": "Realt AI on päätöksenteon apuväline, ei talous- tai oikeusneuvontaa. Näytetyt ilmoitukset ovat esimerkkejä, kunnes oikeat ilmoitukset on yhdistetty. Tarkista tärkeät tiedot ennen päätöstä.",
+      "photos": {
+        "gallery": "kuvaesitys",
+        "alt": "{title}, kuva {number}/{total}",
+        "previous": "Edellinen kuva",
+        "next": "Seuraava kuva",
+        "show": "Näytä kuva {number}/{total}"
+      },
+      "agentWords": {
+        "broker": "Välittäjän sanat",
+        "landlord": "Vuokranantajan sanat",
+        "rentalSite": "Vuokrasivuston sanat",
+        "quote": "”{text}”"
+      },
+      "shareClient": {
+        "button": "Jaa asiakkaalle",
+        "title": "Jaa raportti asiakkaallesi",
+        "description": "Luo yksityinen linkki, jonka asiakkaasi voi avata puhelimella tai tietokoneella.",
+        "working": "Luodaan linkkiä…",
+        "error": "Linkkiä ei voitu nyt luoda. Yritä uudelleen.",
+        "retry": "Yritä uudelleen",
+        "linkLabel": "Linkki asiakkaasi raporttiin",
+        "expires": "Linkki toimii {date} asti.",
+        "copy": "Kopioi linkki",
+        "copied": "Kopioitu",
+        "send": "Lähetä",
+        "open": "Avaa",
+        "privacy": "Kuka tahansa, jolla on linkki, näkee raportin, myös asiakkaasi vastaukset kotitaloudesta ja taloudesta. Lähetä se vain asiakkaallesi.",
+        "shareTitle": "Kotiraporttisi"
+      },
+      "sharedFrom": "Raportti: {office}. Linkki toimii {date} asti.",
+      "sharedPrivacy": {
+        "title": "Tietojesi käsittely",
+        "text": "Tämän raportin on laatinut {office} Realt AI:n avulla sen perusteella, mitä kerroit välittäjälle. {office} vastaa tiedoistasi, ja Realt AI käsittelee niitä vain näyttääkseen sinulle tämän raportin. Sen voi avata vain tällä linkillä, ja se poistetaan 30 päivän kuluttua. Jos haluat sen poistettavan aiemmin tai sinulla on kysyttävää tiedoistasi, ota yhteyttä välittäjääsi."
+      },
+      "disclaimerBroker": "Realt AI on päätöksenteon tuki, ei talous- tai oikeusneuvontaa. Tarkista tärkeät tiedot välittäjältä ennen päätöstä.",
+      "perMonth": "{price}/kk",
+      "commuteNoWorkplace": "Työpaikkaa tai koulua ei annettu, joten työmatkaa ei lasketa",
+      "question": {
+        "budget": "Mikä hintahaarukka todella pätee? Raportti käyttää toistaiseksi oletusarvoa.",
+        "commute": "Kuinka pitkän työmatkan todella siedät, ja miten kuljet?",
+        "space": "Montako makuuhuonetta ja kylpyhuonetta todella tarvitset?",
+        "weights": "Mikä on tärkeintä: budjetti, työmatka, tila, turvallisuus, koulut vai elämäntyyli? Mitään ei ole vielä nostettu esiin.",
+        "conflict": "{title}: kumpi on sinulle tärkeämpi?"
+      },
+      "frame": {
+        "appreciate": {
+          "budget": "Taloudellinen liikkumavara muuttuu ajan myötä yleensä tärkeämmäksi, ei vähemmän tärkeäksi.",
+          "commute": "Lyhyt työmatka kertautuu: säästetty aika on vuodessa monta tuntia.",
+          "space": "Riittävä tila tuntuu harvoin luksukselta muutaman kuukauden jälkeen. Siitä tulee normaali, josta et halua luopua.",
+          "safety": "Turvallista aluetta on helppo pitää itsestäänselvyytenä, ja se on ensimmäinen asia, jota kaipaisit muuton jälkeen.",
+          "schools": "Hyvät koulut ovat päätös, jonka arvo näkyy vuosissa, ei viikoissa.",
+          "lifestyle": "Elämäntapaasi sopivan alueen huomaat joka päivä, ei vain muuttopäivänä."
+        },
+        "regret": {
+          "budget": "Tiukka budjetti voi aluksi tuntua hyvältä, mutta jättää vähän liikkumavaraa, jos elämä muuttuu.",
+          "commute": "Pitkä työmatka tuntuu harvoin paremmalta kuin ensimmäisenä päivänä, ja se kertautuu vuosien mittaan.",
+          "space": "Ahtauden tunne korostuu ajan myötä, etenkin jos kotitalous kasvaa.",
+          "safety": "Turvattomuuden tunteen hyväksyy helposti muuton innossa, mutta sen kanssa on vaikeampi elää, kun into laantuu.",
+          "schools": "Koulun laatua on vaikea muuttaa muuton jälkeen, joten varmista asia nyt.",
+          "lifestyle": "Alue, joka ei aivan sovi elämääsi, on pientä päivittäistä kitkaa, joka kasvaa enemmän kuin luulisi."
+        }
+      },
+      "empty": {
+        "noneInArea": "Realt AI:ssa ei ole vielä koteja kohteessa {place}. Kokeile laajempaa aluetta tai toista paikkakuntaa.",
+        "noneForRent": "Realt AI:ssa ei ole vielä sopivia vuokra-asuntoja. Kokeile hakea ostettavaa tai palaa, kun lisää vuokranantajia on liittynyt.",
+        "noneForSale": "Sopivia myytäviä koteja ei ole vielä. Kokeile hakea vuokra-asuntoa.",
+        "allExcluded": "Mikään koti ei nyt täytä vaatimuksiasi, yleensä budjetin tai poissulkevan ehdon vuoksi. Kokeile muuttaa yhtä niistä keskustelussa.",
+        "brokerNoListings": "Toimistolla ei ole vielä koteja Realt AI:ssa.",
+        "cta": "Muuta hakua keskustelussa"
+      },
+      "conflict": {
+        "inverted-budget-range": {
+          "title": "Syöttämäsi budjettihaarukka ei täsmää",
+          "description": "Vähimmäisbudjetti on suurempi kuin enimmäisbudjetti. Kyseessä on todennäköisimmin kirjoitusvirhe eikä todellinen toive.",
+          "o1": {
+            "label": "Korjaa luvut",
+            "description": "Vaihda tai korjaa vähimmäis- ja enimmäisarvo, jotta haarukka kertoo, paljonko voit todella käyttää.",
+            "consequence": "Ennen korjausta jokaista pistemäärää verrataan haarukkaan, jota ei voi olla, joten järjestykseen ei voi luottaa."
+          }
+        },
+        "budget-vs-location": {
+          "title": "Budjetti vai sijainti",
+          "description": "Haluat sekä lyhyen työmatkan että tiukan budjetin, ja molemmat ovat sinulle hyvin tärkeitä. Työpaikkojen ja liikenteen lähellä olevat kodit maksavat lähes aina enemmän kuin vastaava tila kauempana. Tämä on yksi Ruotsin asuntomarkkinoiden selvimmistä ilmiöistä.",
+          "o1": {
+            "label": "Painota sijaintia",
+            "description": "Pidä lyhyt työmatka ja anna budjetin joustaa oikean kodin vuoksi.",
+            "consequence": "Saat aikaa takaisin joka päivä niin kauan kuin asut siellä, mutta maksat enemmän tai pidät pienemmän puskurin."
+          },
+          "o2": {
+            "label": "Painota budjettia",
+            "description": "Pidä budjetista kiinni ja hyväksy pidempi työmatka tai vähemmän keskeinen alue.",
+            "consequence": "Säilytät taloudellisen vapautesi, mutta työmatka kertautuu. Muutamassa vuodessa siitä tulee viikkoja elämästäsi matkoilla."
+          },
+          "o3": {
+            "label": "Kohtaa puolivälissä",
+            "description": "Löysää työmatkarajaa hieman, esimerkiksi 15:stä 30 minuuttiin, sen sijaan että lukitsisit kumman tahansa.",
+            "consequence": "Mukaan tulee enemmän koteja ilman, että luovut mistään kokonaan, mutta päätä, kumpi on arjessa tärkeämpi."
+          }
+        },
+        "space-vs-budget-scale": {
+          "title": "Paljon tilaa vai budjetti",
+          "description": "Neljä tai useampi makuuhuone on iso harppaus sekä hinnassa että koossa, ja arvioit tilan ja budjetin yhtä tärkeiksi. Suuret kodit, jotka sopivat myös tiukkaan budjettiin, ovat harvinaisia useimmissa Ruotsin kaupungeissa.",
+          "o1": {
+            "label": "Pidä makuuhuoneet, jousta budjetissa",
+            "description": "Pidä tilavaatimus ja pidä budjetin kattoa lähtökohtana, jota voi venyttää.",
+            "consequence": "Saat tarvitsemasi tilan nyt, mutta korkeampi kustannus on pitkä sitoumus, joka voi kestää tarvetta pidempään."
+          },
+          "o2": {
+            "label": "Pidä budjetti, jousta makuuhuoneissa",
+            "description": "Mieti, voisivatko kolme makuuhuonetta ja joustava pohja, esimerkiksi työhuone, toimia neljän sijaan.",
+            "consequence": "Pysyt tänään budjetissa, mutta jos tila loppuu, joudut ehkä muuttamaan aiemmin, ja muutto maksaa."
+          }
+        },
+        "commute-vs-lifestyle-nature": {
+          "title": "Rauha ja luonto tarkoittavat yleensä pidempää työmatkaa",
+          "description": "Haluat asua lähellä luontoa ja viheralueita, mutta haluat myös lyhyen työmatkan. Aidon vehreyden ja hiljaisuuden kodit ovat yleensä kauempana suurista työpaikoista, joten nämä vetävät vastakkaisiin suuntiin.",
+          "o1": {
+            "label": "Hyväksy pidempi työmatka",
+            "description": "Anna itsellesi 10–15 minuuttia pidempi työmatka, jotta pääset alueille, joilla on aitoa luontoa.",
+            "consequence": "Hieman pidempi päivittäinen työmatka on pieni ja ennustettava hinta ympäristöstä, jossa elät joka päivä."
+          },
+          "o2": {
+            "label": "Etsi viheralueita kaupungista",
+            "description": "Suosi koteja kaupungin puistojen tai vesistöjen läheltä maaseudun luonnon sijaan.",
+            "consequence": "Työmatka pysyy lyhyenä, mutta rauhan ja tilan tunne on pienempi kuin esikaupungissa tai maalla."
+          }
+        },
+        "family-growth-vs-space": {
+          "title": "Perhesuunnitelmat vai tämän päivän tilantarve",
+          "description": "Suunnittelet perheen kasvua, mutta makuuhuoneiden määrä perustuu nykyiseen kotitalouteesi. Nyt riittävä koti voi tuntua ahtaalta muutaman vuoden päästä.",
+          "o1": {
+            "label": "Osta tulevaisuutta varten",
+            "description": "Nosta makuuhuoneiden vähimmäismäärää yhdellä jo nyt, vaikka et vielä tarvitse sitä.",
+            "consequence": "Korkeampi kustannus tänään, mutta vältät uuden muuton muutaman vuoden päästä."
+          },
+          "o2": {
+            "label": "Osta tähän hetkeen ja muuta myöhemmin",
+            "description": "Pidä nykyinen vaatimus ja ajattele tätä kotia tietyn ajanjakson kotina.",
+            "consequence": "Pienempi kustannus nyt, mutta uusi muutto maksaa myös: välityspalkkio, muutto ja hässäkkä, vielä lasten kanssa."
+          }
+        },
+        "safety-vs-affordability": {
+          "title": "Turvallisuus vai budjetti",
+          "description": "Arvioit sekä turvallisuuden että budjetin kriittisiksi, mutta tiukka budjetti johtaa usein alueille, joilla turvallisuus on heikompaa. Nämä kaksi liittyvät usein toisiinsa.",
+          "o1": {
+            "label": "Suojaa turvallisuus",
+            "description": "Tee turvallisuudesta vaatimus ja anna budjetin kattaa erotus.",
+            "consequence": "Maksat mielenrauhasta monta vuotta, ja muuhun jää vähemmän."
+          },
+          "o2": {
+            "label": "Etsi laajemmalta alueelta",
+            "description": "Katso kauempaa keskustasta, missä turvallisuus ja hinta ovat samalla rahalla usein molemmat parempia kuin lähempänä.",
+            "consequence": "Voit vaihtaa vähän työmatka-aikaa alueeseen, joka täyttää molemmat. Kokeile ennen kuin oletat, ettei se onnistu."
+          }
+        },
+        "nature-vs-city-center": {
+          "title": "Luontoa ja keskusta-asumista on vaikea saada yhtä aikaa",
+          "description": "Mainitsit sekä luonnon ja viheralueet että keskustassa asumisen. Ne ovat eri ympäristöjä, ja yksi koti tarjoaa harvoin molempia täysin. Päätä, kumpi on tärkeämpi.",
+          "o1": {
+            "label": "Valitse luonto",
+            "description": "Suosi vehreyttä ja hiljaisuutta ja hyväksy asuminen kauempana keskustasta.",
+            "consequence": "Saat rauhallisemman arjen, mutta matka kaupungin kauppoihin, ravintoloihin ja yöelämään pitenee."
+          },
+          "o2": {
+            "label": "Valitse keskusta",
+            "description": "Suosi kävelyetäisyyksiä ja kaupunkielämää ja hyväksy vähemmän viheralueita.",
+            "consequence": "Saat arkeen helppoutta ja energiaa, mutta luontoon pääsy vaatii tietoista vaivaa sen sijaan, että se olisi kulman takana."
+          },
+          "o3": {
+            "label": "Etsi keskitie",
+            "description": "Harkitse alueita, jotka tunnetaan puistoistaan tai vesistöistään mutta ovat silti keskeisiä.",
+            "consequence": "Sopivia koteja on vähemmän, koska yhdistelmä on harvinaisempi ja usein kalliimpi."
+          }
+        },
+        "nightlife-vs-noise-sensitivity": {
+          "title": "Yöelämä ja hiljaisuus vetävät vastakkaisiin suuntiin",
+          "description": "Haluat asua lähellä yöelämää, mutta sanoit myös, että hiljaisuus on tärkeää. Alueet, joilla on aitoa yöelämää, ovat lähes aina meluisampia, etenkin iltaisin ja viikonloppuisin, kun olet todennäköisesti kotona.",
+          "o1": {
+            "label": "Painota yöelämää",
+            "description": "Hyväksy hieman melua hintana siitä, että baarit ja ravintolat ovat lähellä.",
+            "consequence": "Sillä on vähemmän merkitystä, jos käyt usein ulkona, mutta se voi alkaa kuluttaa, jos tottumuksesi muuttuvat."
+          },
+          "o2": {
+            "label": "Painota hiljaisuutta",
+            "description": "Asu pienen matkan päässä yöelämästä sen keskellä asumisen sijaan: tarpeeksi lähellä kävellä, tarpeeksi kaukana nukkua.",
+            "consequence": "Luovut vähän spontaaniudesta, mutta tämä on yleensä kestävin kompromissi."
+          }
+        },
+        "wfh-vs-layout": {
+          "title": "Etätyö vai tilantarpeesi",
+          "description": "Teet etätöitä, mutta makuuhuoneiden määrä ei jätä selvää paikkaa työpisteelle. Pitkäaikainen työskentely makuuhuoneesta tai olohuoneesta on yleinen katumuksen syy.",
+          "o1": {
+            "label": "Lisää sille huone",
+            "description": "Nosta makuuhuoneiden vähimmäismäärää yhdellä omaa työhuonetta varten, vaikka pientäkin.",
+            "consequence": "Korkeampi kustannus nyt, mutta todellinen raja työn ja kodin välillä. Se merkitsee enemmän muutaman kuukauden jälkeen kuin etsinnän aikana."
+          },
+          "o2": {
+            "label": "Suunnittele joustava tila",
+            "description": "Etsi isompi olohuone tai nurkkaus, johon mahtuu työpöytä.",
+            "consequence": "Pienempi kustannus, mutta ole rehellinen sen suhteen, pystytkö samassa huoneessa sekä keskittymään että rentoutumaan."
+          }
+        },
+        "pets-vs-rental-restrictions": {
+          "title": "Lemmikit voivat rajata vaihtoehtojasi",
+          "description": "Sinulla on lemmikkejä. Monissa taloissa eläimiä rajoitetaan tai ne on kielletty, etenkin vuokra-asunnoissa mutta myös joissakin taloyhtiöissä. Se ei aina näy ilmoituksessa, joten kysy äläkä oleta.",
+          "o1": {
+            "label": "Tarkista lemmikkisäännöt ajoissa",
+            "description": "Kysy lemmikkisäännöistä suoraan, yhdistyksen säännöistä tai vuokranantajalta, ennen kuin kiinnyt kotiin.",
+            "consequence": "Pieni selvitystyö säästää paljon suuremmalta pettymykseltä, jos saat myöhemmin kieltävän vastauksen."
+          },
+          "o2": {
+            "label": "Tee lemmikkiystävällisyydestä ehdoton",
+            "description": "Lisää se ehdottomiin, jos et ole vielä tehnyt niin.",
+            "consequence": "Siitä tulee näkyvä osa vertailua sen sijaan, että saisit tietää siitä myöhään."
+          }
+        },
+        "future-plans-vs-budget": {
+          "title": "Tulevaisuuden suunnitelmat vai tämän päivän budjetti",
+          "description": "Suunnitelmasi, kuten lisää lapsia tai pitkä asuminen samassa paikassa, tarkoittavat yleensä suurempia tarpeita myöhemmin, kun taas budjetti on tänään tiukka. Ostaminen aivan budjetin rajalla jättää vähän liikkumavaraa, jos suunnitelmat toteutuvat.",
+          "o1": {
+            "label": "Jätä puskuri",
+            "description": "Jätä väliä enimmäisbudjettisi ja sen välille, mitä voit lainata tai haluat käyttää.",
+            "consequence": "Tänään vähemmän koteja valittavana, mutta et ole tiukoilla, jos elämä muuttuu suunnitellusti."
+          },
+          "o2": {
+            "label": "Varaudu muuttamaan uudelleen",
+            "description": "Optimoi tämän päivän budjetin mukaan ja pidä kotia välietappina.",
+            "consequence": "Pienempi riski nyt, mutta uudella muutolla on todelliset kustannukset. Hyvä valinta vain, jos odotat sitä alusta asti."
+          }
+        },
+        "ownership-vs-flexibility": {
+          "title": "Haluat sekä pitkäaikaista vakautta että joustavuutta",
+          "description": "Mainitsit sekä pitkäaikaisen kodin että joustavuuden tai lyhyemmän asumisen. Ne viittaavat yleensä hyvin erilaisiin koteihin, ostoon tai vuokraan, pitkään tai lyhyeen sopimukseen, ja ne kannattaa ratkaista ensin.",
+          "o1": {
+            "label": "Päätä todellinen aikajänne",
+            "description": "Päätä rehellisesti, onko seuraava muutto 1–2 vuoden päästä vai täysin avoin. Vastaus muuttaa sitä, mitä kannattaa optimoida.",
+            "consequence": "Lyhyellä aikajänteellä ostaessa kulut voivat syödä mahdollisen hyödyn, ja pitkä vuokralla asuminen asettumisen jälkeen tarkoittaa maksamista joustavuudesta, jota et käytä."
+          },
+          "o2": {
+            "label": "Vuokraa nyt, osta myöhemmin",
+            "description": "Ajattele tätä kahtena peräkkäisenä päätöksenä yhden molempia hoitavan kodin sijaan.",
+            "consequence": "Säilytät joustavuuden, kun suunnitelmasi muotoutuvat, mutta et kerrytä varallisuutta sillä välin."
+          }
+        },
+        "parking-vs-central-location": {
+          "title": "Pysäköinti vai keskeinen sijainti",
+          "description": "Haluat pysäköintipaikan ja lyhyen, keskeisen työmatkan. Oma pysäköintipaikka on keskusta-alueilla harvinainen ja usein kallis, joten nämä kilpailevat samoista harvoista paikoista.",
+          "o1": {
+            "label": "Pidä pysäköinti, jousta työmatkassa",
+            "description": "Hyväksy hieman pidempi työmatka turvallisemman ja halvemman pysäköinnin vuoksi.",
+            "consequence": "Ennustettavammat autokulut muutaman ylimääräisen minuutin hinnalla päivässä."
+          },
+          "o2": {
+            "label": "Pidä sijainti, käytä julkista liikennettä",
+            "description": "Mieti, tarvitsetko autoa näin keskeisesti asuessasi. Julkinen liikenne voi kattaa suurimman osan.",
+            "consequence": "Voisit säästää paljon pysäköinnissä, vakuutuksessa ja ehkä itse autossakin, mutta vain jos liikkumisesi todella sopii siihen."
+          }
+        },
+        "accessibility-vs-older-buildings": {
+          "title": "Esteettömyys vai luonteikkaat vanhat talot",
+          "description": "Tarvitset esteettömyyttä ja pidät myös luonteikkaista vanhoista taloista. Vanhemmista taloista, etenkin kaupunkien keskustoissa, puuttuu useammin hissi, porrastomat sisäänkäynnit ja muut ominaisuudet, joita uudisrakennuksilta vaaditaan.",
+          "o1": {
+            "label": "Painota esteettömyyttä",
+            "description": "Tee esteettömyydestä vaatimus ja katso hyvin rakennettuja uudempia taloja.",
+            "consequence": "Menetät hieman luonnetta, mutta arki toimii joka päivä, ja viehätyksen huomaa ajan myötä yhä vähemmän."
+          },
+          "o2": {
+            "label": "Etsi remontoituja poikkeuksia",
+            "description": "Joihinkin vanhempiin taloihin on lisätty hissi tai porrastomat sisäänkäynnit. Niitä on, mutta harvemmin, joten kysy erikseen.",
+            "consequence": "Jos löydät sellaisen, molemmat toiveet voivat täyttyä, mutta valikoima pienenee paljon."
+          }
+        }
+      }
+    },
+    "header": {
+      "eyebrow": "Realt-päätösraportti",
+      "heading": "Päätöksesi selitettynä",
+      "subheading": "Ei ilmoitussivu — vaan kattava ja rehellinen erittely siitä, mitä etsit, missä se on ristiriidassa itsensä kanssa ja mitä se tarkoittaa pitkällä aikavälillä.",
+      "generatedOn": "Luotu {date}",
+      "print": "Tulosta / Tallenna PDF:nä",
+      "realtScoreLabel": "Realt-pisteet",
+      "realtScoreExplain": {
+        "strong": "Paras saatavilla oleva vaihtoehtosi sopii vahvasti siihen, mitä kerroit.",
+        "partial": "Paras saatavilla oleva vaihtoehtosi sopii kohtuullisesti, ja siinä on todellisia kompromisseja harkittavaksi.",
+        "weak": "Mikään saatavilla oleva ei nyt sovi vahvasti — prioriteetteja kannattaa miettiä uudelleen tai hakua laajentaa."
+      },
+      "confidenceScoreLabel": "Luotettavuuspisteet",
+      "confidenceScoreExplain": {
+        "high": "Tämä raportti perustuu itse vahvistamiisi prioriteetteihin, ei oletusarvoihin.",
+        "medium": "Osa tästä raportista perustuu vielä oletusarvoihin — katso avoimet kysymykset alta.",
+        "low": "Suurin osa tästä raportista perustuu oletusarvoihin. Muutamaan lisäkysymykseen vastaaminen tarkentaisi sitä huomattavasti."
+      }
+    },
+    "profile": {
+      "heading": "Profiilisi omin sanoin"
+    },
+    "priorityRanking": {
+      "heading": "Mikä on tärkeintä, järjestyksessä",
+      "description": "Järjestetty kullekin tekijälle antamasi tärkeyden mukaan — juuri näin yllä oleva pistemäärä on painotettu."
+    },
+    "conflicts": {
+      "heading": "Havaitut ristiriidat",
+      "description": "Jännitteitä toiveissasi, ei ilmoitusten ongelmia. Niiden ymmärtäminen on yleensä ero hyvän ja hätäisen päätöksen välillä.",
+      "empty": "Kertomastasi ei havaittu merkittäviä ristiriitoja."
+    },
+    "compromises": {
+      "heading": "Kompromissianalyysi",
+      "description": "Mistä paras saatavilla oleva vaihtoehtosi pyytää sinua luopumaan, jos mistään.",
+      "empty": "Paras vaihtoehtosi ei pyydä luopumaan mistään, minkä merkitsit ehdottomaksi."
+    },
+    "longTermConsequences": {
+      "heading": "Pitkän aikavälin seuraukset",
+      "description": "Miten yllä olevat ristiriidat yleensä kehittyvät ajan myötä riippuen siitä, kumpaan suuntaan kallistut.",
+      "empty": "Kertomastasi ei tunnistettu merkittäviä pitkän aikavälin kompromisseja."
+    },
+    "appreciate": {
+      "heading": "Arvostat todennäköisesti 12 kuukauden päästä",
+      "description": "Perustuu parhaan vaihtoehtosi todellisiin vahvuuksiin — sellaisiin, jotka tulevat ajan myötä tärkeämmiksi, eivät vähemmän tärkeiksi.",
+      "empty": "Parhaasta vaihtoehdostasi ei vielä erottunut vahvaa, kestävää vahvuutta."
+    },
+    "regret": {
+      "heading": "Mahdollinen katuminen 12 kuukauden päästä",
+      "description": "Perustuu parhaan vaihtoehtosi todellisiin riskitekijöihin — kannattaa miettiä ennen päätöstä.",
+      "empty": "Parhaalle vaihtoehdollesi ei tunnistettu merkittäviä pitkän aikavälin riskitekijöitä."
+    },
+    "openQuestions": {
+      "heading": "Tärkeitä vastaamattomia kysymyksiä",
+      "description": "Realt AI ei valitse puolestasi — nämä ovat aukkoja, jotka kannattaa ratkaista itse ennen kuin luotat raporttiin täysin.",
+      "empty": "Mitään tärkeää ei ole jäänyt ratkaisematta — raportti perustuu kokonaiskuvaan."
+    },
+    "matches": {
+      "heading": "Ehdotetut kodit",
+      "description": "Valikoitu, ei kattava — kaikkeen yllä olevaan parhaiten sopivat kodit, parhaasta heikoimpaan.",
+      "empty": "Mikään saatavilla oleva koti ei nyt läpäise poissulkevia ehtojasi. Harkitse ehdottomien tai poissulkevien ehtojen uudelleenarviointia."
+    }
+  },
+  "matchScore": {
+    "strong": "Vahva vastaavuus",
+    "partial": "Osittainen vastaavuus",
+    "weak": "Heikko vastaavuus",
+    "ariaLabel": "Vastaavuuspisteet {score}/100, {tier}"
+  },
+  "propertyCard": {
+    "whyItFits": "Miksi se sopii",
+    "risks": "Riskit",
+    "criticalConcern": "Vakava huolenaihe",
+    "compromises": "Kompromissit",
+    "viewOriginalListing": "Näytä alkuperäinen ilmoitus",
+    "originalListingTooltip": "Reaaliaikaiset ilmoitukset (Hemnet, Booli, välittäjät, vuokranantajat) ovat tulossa pian — ei vielä yhdistetty.",
+    "seeFullAnalysis": "Katso pistemäärän taustalla oleva koko analyysi",
+    "breakdown": {
+      "toggle": "Katso koko vastaavuuserittely",
+      "importance": "Tärkeys: {level}/5"
+    }
+  },
+  "account": {
+    "signIn": "Kirjaudu sisään",
+    "signOut": "Kirjaudu ulos",
+    "mySearches": "Tallennetut haut",
+    "signedInAs": "Kirjautuneena: {email}",
+    "dialog": {
+      "title": "Kirjaudu sisään",
+      "description": "Kirjaudu sisään tallentaaksesi hakuja ja jatkaaksesi siitä, mihin jäit.",
+      "providerUnavailable": "Tämä kirjautumistapa ei ole vielä käytettävissä. Käytä toistaiseksi sähköpostia.",
+      "notConfigured": "Kirjautumista ei ole vielä määritetty.",
+      "emailLabel": "Sähköposti",
+      "emailPlaceholder": "you@example.com",
+      "passwordLabel": "Salasana",
+      "passwordPlaceholder": "••••••••",
+      "continueWith": {
+        "google": "Jatka Googlella",
+        "microsoft": "Jatka Microsoftilla",
+        "apple": "Jatka Applella"
+      },
+      "orDivider": "tai",
+      "signIn": "Kirjaudu sisään",
+      "createAccount": "Luo tili",
+      "signingIn": "Kirjaudutaan…",
+      "creatingAccount": "Luodaan tiliä…",
+      "toggleToSignUp": "Eikö sinulla ole tiliä? Luo tili",
+      "toggleToSignIn": "Onko sinulla jo tili? Kirjaudu sisään",
+      "forgotPassword": "Unohditko salasanan?",
+      "sendResetLink": "Lähetä palautuslinkki",
+      "sendingReset": "Lähetetään…",
+      "resetSent": "Jos osoitteelle {email} on tili, lähetimme salasanan palautuslinkin.",
+      "backToSignIn": "Takaisin kirjautumiseen",
+      "passwordTooShort": "Salasanassa on oltava vähintään {min} merkkiä.",
+      "error": "Jokin meni pieleen. Yritä uudelleen.",
+      "firstNameLabel": "Etunimi",
+      "lastNameLabel": "Sukunimi",
+      "displayNameLabel": "Miksi Realt AI saa kutsua sinua?",
+      "displayNamePlaceholder": "Lempinimesi",
+      "ageConfirm": "Vahvistan, että olen vähintään 13-vuotias.",
+      "namesRequired": "Anna etu- ja sukunimesi.",
+      "ageRequired": "Sinun on vahvistettava, että olet vähintään 13-vuotias."
+    }
+  },
+  "resetPassword": {
+    "metaTitle": "Palauta salasana",
+    "metaDescription": "Aseta uusi salasana Realt AI -tilillesi.",
+    "heading": "Aseta uusi salasana",
+    "subheading": "Valitse tilillesi uusi salasana.",
+    "notConfigured": "Salasanan palautusta ei ole vielä määritetty.",
+    "newPasswordLabel": "Uusi salasana",
+    "confirmPasswordLabel": "Vahvista uusi salasana",
+    "submit": "Päivitä salasana",
+    "submitting": "Päivitetään…",
+    "successHeading": "Salasana päivitetty",
+    "successDescription": "Salasanasi on vaihdettu. Olet kirjautuneena uudella salasanalla.",
+    "backHome": "Takaisin etusivulle",
+    "passwordTooShort": "Salasanassa on oltava vähintään {min} merkkiä.",
+    "passwordsDontMatch": "Salasanat eivät täsmää."
+  },
+  "saveSearch": {
+    "save": "Tallenna tämä haku",
+    "saving": "Tallennetaan…",
+    "saved": "Tallennettu",
+    "signInPrompt": "Kirjaudu sisään tallentaaksesi haun",
+    "error": "Hakua ei voitu tallentaa. Yritä uudelleen."
+  },
+  "mySearches": {
+    "metaTitle": "Tallennetut haut",
+    "metaDescription": "Tallennetut haut, joihin voit palata milloin tahansa.",
+    "heading": "Tallennetut haut",
+    "subheading": "Päätösraportista tallentamasi haut. Avaa yksi nähdäksesi sopivat kodit uudelleen.",
+    "savedOn": "Tallennettu {date}",
+    "viewMatches": "Näytä sopivat kodit",
+    "delete": "Poista",
+    "loading": "Ladataan tallennettuja hakujasi…",
+    "error": "Tallennettuja hakujasi ei voitu ladata. Yritä uudelleen.",
+    "empty": {
+      "heading": "Ei vielä tallennettuja hakuja",
+      "description": "Tallenna haku päätösraportistasi, niin näet sen tässä.",
+      "cta": "Aloita uusi haku"
+    },
+    "signInRequired": {
+      "heading": "Kirjaudu sisään nähdäksesi tallennetut hakusi",
+      "description": "Tallennetut haut on sidottu testitiliisi.",
+      "cta": "Kirjaudu sisään"
+    },
+    "intent": {
+      "buy": "Kodin ostaminen",
+      "rent": "Kodin vuokraaminen",
+      "any": "Kodin etsiminen"
+    },
+    "itemDetails": "{budget} · vähintään {bedrooms, plural, one {# makuuhuone} other {# makuuhuonetta}}",
+    "upTo": "enintään {max}"
+  },
+  "assistant": {
+    "name": "Realt AI -avustaja",
+    "metaTitle": "Realt AI -avustaja",
+    "metaDescription": "Keskustele Realt AI -avustajan kanssa kodista, jota etsit.",
+    "greeting": "Hei! Olen Realt AI -avustaja. Kerro omin sanoin kodista, jota etsit — budjetti, työmatka, tila, turvallisuus, koulut tai elämäntyyli.",
+    "placeholder": "Kuvaile unelmakotiasi…",
+    "inputLabel": "Viestisi",
+    "send": "Lähetä",
+    "voiceStart": "Sano vastauksesi",
+    "voiceStop": "Lopeta kuuntelu",
+    "suggestPlace1": "Södermalm, Tukholma",
+    "suggestPlace2": "Göteborgin keskusta",
+    "suggestPlace3": "Västra Hamnen, Malmö",
+    "thinking": "Mietin…",
+    "summaryIntro": "Kiitos! Tämän ymmärsin. Tarkista ja muuta mitä tahansa ennen kuin etsin sopivat kodit.",
+    "emptyHeading": "Millaista kotia etsit?",
+    "newChat": "Uusi haku",
+    "newChatTitle": "Uusi haku",
+    "history": "Aiemmat keskustelut",
+    "noHistory": "Hakusi näkyvät täällä.",
+    "deleteChat": "Poista",
+    "showMenu": "Avaa sivupalkki",
+    "hideMenu": "Sulje sivupalkki",
+    "backToSite": "Takaisin sivustolle",
+    "situationTitle": "Tilanteesi",
+    "conflictsTitle": "Prioriteettiristiriita",
+    "gate": {
+      "title": "Kirjaudu sisään jatkaaksesi",
+      "subtitle": "Kirjaudu sisään tai luo ilmainen tili keskustellaksesi avustajan kanssa.",
+      "back": "Takaisin etusivulle"
+    },
+    "pinned": "Kiinnitetyt",
+    "pin": "Kiinnitä",
+    "unpin": "Poista kiinnitys",
+    "rename": "Nimeä uudelleen",
+    "moreOptions": "Lisää vaihtoehtoja",
+    "composerMenu": "Lisää vaihtoehtoja",
+    "forBrokers": "Kiinteistönvälittäjille",
+    "workTagline": "Kiinteistönvälittäjille",
+    "forBrokersText": "Avaa Realt AI välittäjille omassa keskustelussaan.",
+    "forSeekers": "Kodin etsijöille",
+    "forSeekersText": "Takaisin kodin etsijöiden keskusteluun.",
+    "metaTitleBroker": "Realt AI kiinteistönvälittäjille",
+    "metaDescriptionBroker": "Keskustele Realt AI:n kanssa ilmoituksistasi ja ostajistasi.",
+    "tenureAckRentArea": "Selvä, haluat vuokrata alueelta {area}, {city}. Asetan haun sinne.",
+    "tenureAckBuyArea": "Selvä, haluat ostaa alueelta {area}, {city}. Asetan haun sinne.",
+    "firstQuestion": "Missä haluat asua? Kerro paikka ja kaupunki.",
+    "placeholderLocation": "esim. Södermalm, Tukholma",
+    "placeholderTenure": "Vuokra vai osto?",
+    "askTenure": "Hienoa. Haluatko vuokrata vai ostaa?",
+    "askTenureAgain": "Valitse vuokra tai osto.",
+    "rent": "Vuokra",
+    "buy": "Osto",
+    "rentNext": "Selvä, vuokra-asunto kaupungissa {city}. Ohjaan sinut siellä oleviin vuokra-asuntoihin. (Vuokrasivu tulossa pian.)",
+    "buyNext": "Selvä, osto kaupungissa {city}. Yhdistän sinut siellä toimivaan välittäjään. (Välittäjäyhteydet tulossa pian.)",
+    "continuePrompt": "Sillä välin kerro omin sanoin kodista, jota etsit — budjetti, työmatka, tila, turvallisuus, koulut tai elämäntyyli.",
+    "startLate": "Löydetään seuraava kotisi, {name}.",
+    "startLateNoName": "Löydetään seuraava kotisi.",
+    "you": "Sinä",
+    "disclaimer": "Realt AI voi tehdä virheitä. Tarkista tärkeät tiedot ennen asumispäätöstäsi.",
+    "tenureAckRent": "Selvä, haluat vuokrata kohteesta {place}. Asetan haun kohteeseen {place}.",
+    "tenureAckBuy": "Selvä, haluat ostaa kohteesta {place}. Asetan haun kohteeseen {place}.",
+    "scopeAsk": "Haenko vain alueelta {area}, vai myös viereisiltä alueilta ja ehkä vähän laajemmalti? Sinä päätät, ja voit muuttaa sitä myöhemmin.",
+    "scopeOnly": "Vain {area}",
+    "scopeNearby": "{area} ja lähialueet",
+    "scopeWider": "Myös laajempi alue",
+    "scopeOnlyReply": "Selvä, keskityn vain alueeseen {area}.",
+    "scopeNearbyReply": "Hyvä idea. Otan mukaan myös naapurialueet, jotta näet enemmän vaihtoehtoja läheltä aluetta {area}.",
+    "scopeWiderReply": "Selvä, haen myös laajemmalti ja näytän, kuinka kaukana kukin koti on alueesta {area}.",
+    "scopeAgain": "Valitse: vain {area}, myös lähialueet tai laajempi alue.",
+    "householdAsk": "Seuraavaksi: kuka siellä asuu ja montako teitä on?",
+    "householdAgain": "En aivan ymmärtänyt. Kuka siellä asuu? Esimerkiksi ”minä ja tyttöystäväni” tai ”kaksi kaverusta”.",
+    "householdCountAsk": "Montako teitä on yhteensä? Esimerkiksi ”kaksi aikuista ja kaksi lasta”.",
+    "greetMorning1": "Hyvää huomenta, {name}",
+    "greetMorning2": "Huomenta, {name}",
+    "greetMorning3": "Herätys, uusi päivä",
+    "greetMorning4": "Ensin kahvi, sitten kodin etsintä?",
+    "greetMorning5": "Aikainen aloitus tänään?",
+    "greetMorning6": "Uusi alku etsinnällesi",
+    "greetMorning7": "Hyvää huomenta. Valmiina katselemaan?",
+    "greetMorning8": "Huomenta! Mistä tänään etsitään?",
+    "greetMorning9": "Aikaisin hereillä, {name}?",
+    "greetMorning10": "Aloitetaan päivä seuraavalla kodillasi",
+    "greetDay1": "Hei, {name}",
+    "greetDay2": "Hyvää päivää, {name}",
+    "greetDay3": "Hei",
+    "greetDay4": "Tervetuloa takaisin, {name}",
+    "greetDay5": "Kiva nähdä, {name}",
+    "greetDay6": "Kodin etsintää tauolla?",
+    "greetDay7": "Löydetään paikkasi",
+    "greetDay8": "Mitä tänään etsitään?",
+    "greetDay9": "Valmiina, kun sinäkin olet",
+    "greetDay10": "Hei {name}, minne seuraavaksi?",
+    "greetEvening1": "Hyvää iltaa, {name}",
+    "greetEvening2": "Ihana ilta, {name}",
+    "greetEvening3": "Rauhoittumassa?",
+    "greetEvening4": "Kodikas ilta kodin etsintään",
+    "greetEvening5": "Hei taas, {name}",
+    "greetEvening6": "Aika unelmoida vähän?",
+    "greetEvening7": "Löydetään koti, johon tulet mielelläsi takaisin",
+    "greetEvening8": "Illan suunnitelma: uusi koti?",
+    "greetEvening9": "Ota rennosti, minä etsin",
+    "greetEvening10": "Kiva nähdä tänä iltana, {name}",
+    "greetLate1": "Valvotko myöhään, {name}?",
+    "greetLate2": "Vielä hereillä, {name}?",
+    "greetLate3": "Yökyöpelitila?",
+    "greetLate4": "Eikö uni tule? Katsellaan koteja",
+    "greetLate5": "Myöhäinen ilta, suuret suunnitelmat",
+    "greetLate6": "Unelmoitko uudesta kodista, {name}?",
+    "greetLate7": "Hiljaiset tunnit sopivat suunnitteluun",
+    "greetLate8": "Myöhään hereillä, {name}?",
+    "greetLate9": "Yöllinen etsintä, vain me kaksi",
+    "greetLate10": "Vielä yksi vilkaisu ennen nukkumaanmenoa?",
+    "startLine1": "Aloitetaan seuraavan kotisi etsiminen.",
+    "startLine2": "Löydetään paikka, joka sopii elämääsi.",
+    "startLine3": "Kerro, mitä koti sinulle merkitsee.",
+    "startLine4": "Seuraava kotisi alkaa muutamasta kysymyksestä.",
+    "startLine5": "Kerro, missä haluaisit asua, niin jatketaan siitä.",
+    "startLine6": "Seuraava kotisi on vain muutaman kysymyksen päässä.",
+    "startLine7": "Tehdään tästä päätöksestä vähän helpompi.",
+    "startLine8": "Edetään askel kerrallaan.",
+    "ask_reason": "Ensin: miksi haluat muuttaa? Se kertoo minulle, minkä pitää olla paremmin seuraavassa kodissa.",
+    "placeholder_reason": "esim. asuntomme on liian pieni vauvan syntymän jälkeen",
+    "why_reason": "Miksi kysyn: muuton syy on usein tärkein asia saada oikein.",
+    "reasonSmall": "Tarvitsen lisää tilaa",
+    "reasonCost": "Nyt liian kallis",
+    "reasonWork": "Uusi työ tai opinnot",
+    "reasonLife": "Elämänmuutos (kumppani, lapset, ero)",
+    "reasonArea": "Haluan eri alueelle",
+    "reasonFirst": "Muutan ensimmäistä kertaa omaan",
+    "profile_reason": "Miksi muutat",
+    "ask_current": "Miten asut nyt?",
+    "placeholder_current": "esim. vuokralla kaksiossa Lundissa",
+    "why_current": "Miksi kysyn: jos omistat asunnon nyt, joudut ehkä myymään ensin, ja se kertoo myös, mihin olet tottunut.",
+    "currentParents": "Vanhempieni luona",
+    "currentRent": "Vuokralla",
+    "currentSublet": "Alivuokralla tai toisen käden vuokralla",
+    "currentOwn": "Omistusasunnossa",
+    "currentStudent": "Opiskelija-asunnossa",
+    "profile_current": "Nykyinen asuminen",
+    "ask_hobbyAddress": "Haluatko lisätä vapaa-ajan paikkojesi, kuten kuntosalin tai seuran, osoitteet? Silloin näytän reitin sinne jokaisesta kodista, ja haku tarkentuu. Kirjoita esimerkiksi ”Kuntosali: Storgatan 5, Hultsfred”. Erota useat osoitteet puolipisteellä. Uusi kaupungissa? Napauta painiketta, niin löydän uusia paikkoja jokaisen kodin läheltä.",
+    "why_hobbyAddress": "Miksi kysyn: osoitteen avulla näet tarkalleen, kuinka kaukana omat paikkasi ovat, etkä vain lähimmät.",
+    "placeholder_hobbyAddress": "esim. Kuntosali: Storgatan 5, Hultsfred; Padel: Industrigatan 3, Hultsfred",
+    "profile_hobbyAddress": "Vapaa-ajan paikkojen osoitteet",
+    "hobbyFindForMe": "Etsi minulle uusia paikkoja",
+    "ask_networkAddress": "Haluatko lisätä perheen tai ystävien osoitteen? Silloin näytän kartalla, kuinka kaukana se on ja mitä reittiä kulkisit kustakin kodista. Kirjoita esimerkiksi ”Äiti: Storgatan 5, Lund”. Erota useat osoitteet puolipisteellä.",
+    "placeholder_networkAddress": "esim. Äiti: Storgatan 5, Lund; Alex: Möllevångsgatan 12, Malmö",
+    "why_networkAddress": "Miksi kysyn: voin näyttää matka-ajan ihmisiin, joita näet useimmin. Osoitteita käytetään vain karttaasi varten.",
+    "profile_networkAddress": "Perheen ja ystävien osoitteet",
+    "ask_workAddress": "Mikä on työpaikkasi tai koulusi osoite? Silloin näytän reitin ja matka-ajan sinne jokaisesta kodista.",
+    "placeholder_workAddress": "esim. Stortorget 1, Malmö",
+    "why_workAddress": "Miksi kysyn: pitkä matka töihin tai kouluun on asia, jota moni katuu muuton jälkeen.",
+    "profile_workAddress": "Työpaikan tai koulun osoite",
+    "parkEv": "Kyllä, sähköauton latauksella",
+    "ask_rentalTerms": "Haluatko kalustetun vai kalustamattoman, ja kuinka pitkäksi aikaa?",
+    "placeholder_rentalTerms": "esim. kalustamaton, vähintään kaksi vuotta",
+    "why_rentalTerms": "Miksi kysyn: lyhytaikaiset ja kalustetut vuokra-asunnot ovat eri markkina eri hinnoilla.",
+    "termUnfurnishedLong": "Kalustamaton, pitkäaikainen",
+    "termFurnishedLong": "Kalustettu, pitkäaikainen",
+    "termShort": "Lyhytaikainenkin käy",
+    "termAny": "Ei väliä",
+    "profile_rentalTerms": "Vuokraehdot",
+    "mhSmokeFree": "Savuton talo",
+    "mhAllergy": "Allergiaystävällinen",
+    "mhLaundry": "Pesukone asunnossa",
+    "mhStorage": "Paljon säilytystilaa",
+    "moveAsap": "Mahdollisimman pian",
+    "ask_financing": "Miten rahoitat oston?",
+    "placeholder_financing": "esim. lainalupaus pankiltani, 15 % käsiraha",
+    "why_financing": "Miksi kysyn: lainalupaus kertoo, paljonko voit tarjota, ja voin muistuttaa, mitä hoitaa ennen näyttöjä.",
+    "finPromise": "Minulla on lainalupaus",
+    "finApplying": "Haen sitä nyt",
+    "finCash": "Maksan käteisellä",
+    "finNotYet": "En ole vielä aloittanut",
+    "profile_financing": "Rahoitus",
+    "ask_moneyPriority": "Ja raha-asioissa, mikä on sinulle tärkeintä?",
+    "placeholder_moneyPriority": "esim. pitää puskuri joka kuukausi",
+    "why_moneyPriority": "Miksi kysyn: se ratkaisee, kallistunko halvimpaan vaihtoehtoon, parhaaseen kotiin vai turvallisimpaan valintaan.",
+    "moneyLowest": "Mahdollisimman pieni kustannus",
+    "moneyBest": "Paras koti budjettini sisällä",
+    "moneySafe": "Pieni riski ja puskuri",
+    "moneyInvest": "Hyvä pitkän aikavälin sijoitus",
+    "profile_moneyPriority": "Rahaprioriteetti",
+    "ackBudgetMax": "Kirjattu: enintään {max} kr.",
+    "ackRentMax": "Kirjattu: enintään {max} kr kuukaudessa.",
+    "budgetUpTo": "Enintään {max}",
+    "budgetUpToMonth": "Enintään {max} kuukaudessa",
+    "placeholder_budgetRent": "esim. enintään 12 000 kr kuukaudessa",
+    "sectionIntroNumbers": "Viimeinen osa. Vain muutama tieto, jotta voin pisteyttää kodit oikein puolestasi.",
+    "placeholder_budget": "esim. 3–4 miljoonaa, 15 % käsiraha",
+    "ask_parking": "Tarvitsetko oman pysäköintipaikan?",
+    "placeholder_parking": "esim. kyllä, mieluiten autotalli",
+    "parkYes": "Kyllä, tarvitsen pysäköintipaikan",
+    "parkMaybe": "Olisi kiva",
+    "parkNo": "Ei tarvetta",
+    "vibeSafe": "Turvallinen ja rauhallinen",
+    "profile_parking": "Pysäköinti",
+    "profileHint": "Napsauta vastausta muuttaaksesi sitä.",
+    "profileSave": "Tallenna",
+    "profileEdit": "Muuta: {field}",
+    "why_budget": "Miksi kysyn: budjetti ratkaisee, mitkä alueet ja kodit ovat realistisia, joten kysyn sitä aikaisin.",
+    "why_pets": "Miksi kysyn: jotkin talot ja vuokranantajat rajoittavat lemmikkejä, ja koirat tarvitsevat viheralueita lähelle.",
+    "why_hobbies": "Miksi kysyn: se kertoo, mitä haluat lähellesi, kuten polkuja, kuntosaleja, vettä tai ravintoloita.",
+    "why_network": "Miksi kysyn: läheisyys sinulle tärkeisiin ihmisiin merkitsee usein enemmän kuin itse koti.",
+    "why_work": "Miksi kysyn: se määrittää työmatkasi ja sen, tarvitsetko tilaa kotitoimistolle.",
+    "why_transport": "Miksi kysyn: se ratkaisee, ovatko julkinen liikenne, pyörätiet vai pysäköinti tärkeimpiä.",
+    "why_parking": "Miksi kysyn: pysäköintiä voi joillakin alueilla olla niukasti ja se voi olla kallista.",
+    "why_vibe": "Miksi kysyn: kaksi kotia voi olla identtisiä mutta tuntua täysin erilaisilta alueen takia.",
+    "why_schools": "Miksi kysyn: koulujen oppilaaksiottoalueet voivat muuttaa sekä valintaa että hintaa.",
+    "why_future": "Miksi kysyn: muutaman seuraavan vuoden suunnittelu voi säästää sinut yhdeltä muutolta.",
+    "why_housing": "Miksi kysyn: se rajaa haun oikeanlaisiin koteihin.",
+    "why_outdoor": "Miksi kysyn: ulkotila vaikuttaa hintaan paljon, eikä sitä ole helppo lisätä myöhemmin.",
+    "why_environment": "Miksi kysyn: valo ja melu vaikuttavat siihen, miltä koti tuntuu joka päivä.",
+    "why_accessibility": "Miksi kysyn: jotta en koskaan ehdota koteja, jotka eivät sovi sinulle.",
+    "why_condition": "Miksi kysyn: remonttia vaativat kodit voivat olla halvempia, mutta vievät aikaa ja rahaa.",
+    "why_contract": "Miksi kysyn: sopimustyyppi ratkaisee, kuinka turvattua asumisesi on.",
+    "why_mustHaves": "Miksi kysyn: ehdottomat suodattavat, poissulkevat karsivat kodit kokonaan.",
+    "why_moveIn": "Miksi kysyn: se kertoo, kuinka kiireellistä tämä on ja mitä ilmoituksia seurata.",
+    "why_stayLength": "Miksi kysyn: se vaikuttaa siihen, onko vuokraaminen vai ostaminen järkevämpää.",
+    "why_monthly": "Miksi kysyn: kuukausikulut ratkaisevat usein todella sen, toimiiko koti.",
+    "progressLabel": "Osa {n}/{total}",
+    "sectionBasics": "Perusasiat",
+    "sectionLife": "Arkesi",
+    "sectionHome": "Itse koti",
+    "sectionTiming": "Aikataulu ja kulut",
+    "sectionNumbers": "Viimeiset tiedot",
+    "sectionIntroLife": "Nyt haluaisin tutustua vähän arkeesi. Se auttaa minua löytämään alueen, joka todella sopii sinulle, ei vain kotia. Voit ohittaa minkä tahansa kysymyksen.",
+    "sectionIntroHome": "Hienoa. Nyt muutama kysymys itse kodista.",
+    "sectionIntroTiming": "Melkein valmista. Muutama nopea kysymys aikataulusta ja kuluista.",
+    "skipQuestion": "Ohita",
+    "ask_pets": "Onko sinulla lemmikkejä, tai aiotko hankkia sellaisen? Se vaikuttaa siihen, mitkä kodit ja talot käyvät.",
+    "ask_hobbies": "Mitä tykkäät tehdä vapaa-ajallasi? Treenaaminen, luonto, ulkona käyminen tai rauhalliset illat kotona auttavat minua valitsemaan oikean alueen.",
+    "ask_network": "Missä perheesi ja ystäväsi asuvat? Ovatko he samassa kaupungissa, ja onko tärkeää asua heidän lähellään?",
+    "ask_work": "Missä työskentelet tai opiskelet, ja teetkö joinain päivinä etätöitä? Jos teet, saatat haluta tilaa kotitoimistolle.",
+    "ask_transport": "Miten liikut arjessa useimmiten?",
+    "ask_vibe": "Millainen asuinalueen tunnelman pitäisi olla?",
+    "ask_schools": "Kuinka tärkeitä hyvät koulut ja päiväkodit lähellä ovat? Halutessasi voit kertoa lasten iät.",
+    "ask_future": "Näetkö elämäsi muuttuvan lähivuosina? Esimerkiksi lapsia, joku muuttaa kanssasi tai enemmän etätöitä.",
+    "ask_housing": "Millaista kotia kuvittelet: kerrostaloasunto, omakotitalo, rivitalo vai oletko avoin kaikelle?",
+    "ask_outdoor": "Haluatko oman ulkotilan?",
+    "ask_environment": "Mikä on sinulle tärkeää valon, melun ja asuinkerroksen suhteen?",
+    "ask_environment_house": "Mikä on sinulle tärkeää valon ja melun suhteen?",
+    "ask_accessibility_house": "Onko sinulla tai jollakulla taloudessasi erityistarpeita, kuten portaattomuus tai terveyspalvelujen läheisyys?",
+    "ask_accessibility": "Onko sinulla tai jollakulla, jonka kanssa asut, esteettömyystarpeita, kuten hissi, portaattomuus tai terveyspalvelujen läheisyys?",
+    "ask_condition": "Harkitsisitko remonttia vaativaa kotia, vai haluatko sen olevan muuttovalmis?",
+    "ask_contract": "Tarvitsetko ensikäden sopimuksen, vai käykö myös toisen käden sopimus (alivuokra)?",
+    "ask_mustHaves": "Onko jotain, mitä kodissa on pakko olla, ja jotain, mikä sulkisi sen pois?",
+    "ask_moveIn": "Milloin haluaisit muuttaa?",
+    "ask_stayLength": "Kuinka kauan arvelet asuvasi siellä?",
+    "ask_monthly": "Mikä on suurin summa, jonka maksaisit kuukaudessa mukavasti kaikki kulut mukaan lukien (vuokra tai vastike, sähkö, lämmitys, vakuutus)?",
+    "placeholder_pets": "esim. koira tai ei lemmikkejä",
+    "placeholder_hobbies": "esim. juoksu, kahvilat, luonto",
+    "placeholder_network": "esim. perhe Lundissa, ystävät Malmössä",
+    "placeholder_work": "esim. Malmö Central, etänä kaksi päivää",
+    "placeholder_transport": "esim. kesällä pyörä, talvella bussi",
+    "placeholder_vibe": "esim. rauhallinen mutta lähellä kahviloita",
+    "placeholder_schools": "esim. erittäin tärkeää, lapset ovat 3- ja 7-vuotiaita",
+    "placeholder_future": "esim. suunnittelemme lapsia 2–3 vuoden päästä",
+    "placeholder_housing": "esim. kerrostaloasunto parvekkeella",
+    "placeholder_outdoor": "esim. etelään antava parveke",
+    "placeholder_environment": "esim. paljon valoa, ei pohjakerrosta",
+    "placeholder_accessibility": "esim. tarvitsen hissin",
+    "placeholder_condition": "esim. maalaus käy, täysremontti ei",
+    "placeholder_contract": "esim. vain ensikäden",
+    "placeholder_mustHaves": "esim. parveke; ei pohjakerrosta",
+    "placeholder_moveIn": "esim. kesään mennessä",
+    "placeholder_stayLength": "esim. vähintään viisi vuotta",
+    "placeholder_monthly": "esim. enintään 9 000 kr kuukaudessa yhteensä",
+    "petsNone": "Ei lemmikkejä",
+    "petsDog": "Koira",
+    "petsCat": "Kissa",
+    "petsMore": "Useampi kuin yksi lemmikki",
+    "trCar": "Auto",
+    "trTransit": "Julkinen liikenne",
+    "trBike": "Pyörä",
+    "trWalk": "Enimmäkseen kävellen",
+    "vibeQuiet": "Rauhallinen ja vehreä",
+    "vibeLively": "Eloisa, lähellä keskustaa",
+    "vibeFamily": "Lapsiystävällinen",
+    "vibeNature": "Lähellä luontoa ja merta",
+    "schoolsImportant": "Hyvät koulut ovat erittäin tärkeitä",
+    "schoolsSome": "Jonkin verran tärkeää",
+    "schoolsNo": "Ei tärkeää juuri nyt",
+    "futureKids": "Suunnittelen perhettä",
+    "futurePartner": "Joku saattaa muuttaa kanssani",
+    "futureRemote": "Enemmän etätöitä",
+    "futureSame": "Luultavasti samanlaista kuin nyt",
+    "housingApartment": "Kerrostaloasunto",
+    "housingHouse": "Omakotitalo",
+    "housingTownhouse": "Rivitalo",
+    "housingAny": "Avoin kaikelle",
+    "outBalcony": "Parveke",
+    "outGarden": "Piha",
+    "outTerrace": "Terassi tai patio",
+    "outNone": "Ei väliä",
+    "envQuiet": "Hiljainen katu",
+    "envLight": "Paljon päivänvaloa",
+    "envHigh": "Ylhäällä oleva kerros",
+    "envNone": "Ei vahvaa mieltymystä",
+    "accElevator": "Tarvitsen hissin",
+    "accStepFree": "Portaaton sisäänkäynti",
+    "accCare": "Lähellä terveyspalveluja",
+    "accNone": "Ei erityistarpeita",
+    "condReady": "Muuttovalmis",
+    "condSmall": "Pienet korjaukset käyvät",
+    "condRenovate": "Remontoin mielelläni",
+    "contractFirst": "Vain ensikäden",
+    "contractSecond": "Toisen käden käy",
+    "contractEither": "Kumpi tahansa käy",
+    "moveSoon": "3 kuukauden sisällä",
+    "move3to6": "3–6 kuukauden päästä",
+    "move6to12": "6–12 kuukauden päästä",
+    "moveLooking": "Vasta katselen",
+    "stay1to2": "1–2 vuotta",
+    "stay3to5": "3–5 vuotta",
+    "stay5plus": "5 vuotta tai enemmän",
+    "stayUnsure": "En ole vielä varma",
+    "extraAck1": "Kiitos, tämä on hyödyllistä.",
+    "extraAck2": "Selvä, pidän sen mielessä.",
+    "extraAck3": "Hyvä tietää.",
+    "extraAck4": "Kirjattu.",
+    "extraAck5": "Tämä auttaa, kiitos.",
+    "extraAck6": "Täydellistä, otan sen huomioon.",
+    "extraAckSkip": "Ei haittaa, jatketaan.",
+    "profileTitle": "Elämäsi ja toiveesi",
+    "profile_pets": "Lemmikit",
+    "profile_hobbies": "Vapaa-aika",
+    "profile_network": "Perhe ja ystävät",
+    "profile_work": "Työ tai opinnot",
+    "profile_transport": "Liikkuminen",
+    "profile_vibe": "Asuinalue",
+    "profile_schools": "Koulut",
+    "profile_future": "Tulevat vuodet",
+    "profile_housing": "Asuntotyyppi",
+    "profile_outdoor": "Ulkotila",
+    "profile_environment": "Valo ja melu",
+    "profile_accessibility": "Esteettömyystarpeet",
+    "profile_condition": "Kunto",
+    "profile_contract": "Sopimus",
+    "profile_mustHaves": "Ehdottomat",
+    "profile_moveIn": "Muutto",
+    "profile_stayLength": "Asumisaika",
+    "profile_monthly": "Kuukausikulut",
+    "checklistTitle": "Ennen kuin päätät",
+    "checklistIntro": "Asioita, jotka kannattaa tarkistaa jokaisesta kodista, jota harkitset vakavasti. Autan sinua niissä jokaisen vaihtoehdon kohdalla.",
+    "checkBuy1": "Bostadsrätt-asunnossa (osuusasunto): lue yhdistyksen vuosikertomus ja tarkista velka neliömetriä kohden.",
+    "checkBuy2": "Kysy suunnitelluista vastikkeen korotuksista, kunnossapitosuunnitelmasta ja siitä, milloin putket on viimeksi uusittu.",
+    "checkBuy3": "Omakotitalossa: teetä riippumaton kuntotarkastus (kosteus, katto, viemärit, sähköt).",
+    "checkBuy4": "Katso energiatodistus ja todelliset käyttökulut, ei pelkkää hintaa.",
+    "checkBuy5": "Hanki lainalupaus ennen tarjousta ja laske, miten korkeampi korko vaikuttaisi sinuun.",
+    "checkBuy6": "Tarkista omistusoikeus, kiinnitykset ja mahdolliset riidat, ja hanki oikeudellista neuvontaa, jos jokin on epäselvää.",
+    "checkRent1": "Varmista, että vuokranantaja on todellinen ja omistaa asunnon. Älä koskaan maksa ennen kuin olet nähnyt asunnon ja allekirjoittanut sopimuksen.",
+    "checkRent2": "Alivuokralla: tarkista, onko omistaja tai yhdistys hyväksynyt sen ja kuinka pitkään se voi jatkua.",
+    "checkRent3": "Lue sopimus: vuokran taso, mitä siihen sisältyy, irtisanomisaika ja vakuus.",
+    "checkRent4": "Vertaa vuokraa alueen vastaaviin koteihin.",
+    "checkRent5": "Valokuvaa asunnon kunto muuttaessasi.",
+    "checkAll1": "Käy eri vuorokaudenaikoina kuullaksesi melun ja nähdäksesi valon.",
+    "checkAll2": "Kokeile työmatkaa siihen aikaan, jolloin oikeasti kulkisit.",
+    "checkAll3": "Selvitä alueen suunnitellut rakennushankkeet, tiet ja tulvariski.",
+    "titleRent": "Vuokra: {place}",
+    "titleBuy": "Osto: {place}",
+    "ackBudget": "Kirjattu: budjetti {min}–{max} kr.",
+    "ackCommute": "Kirjattu: enintään {minutes} minuuttia, {mode}.",
+    "mode_drive": "autolla",
+    "mode_transit": "julkisilla",
+    "mode_walk": "kävellen",
+    "mode_bike": "pyörällä",
+    "hhAlone": "Vain minä",
+    "hhCouple": "Minä ja kumppanini",
+    "hhFamily": "Lapsiperhe",
+    "hhFriends": "Minä ja kaveri",
+    "hhSiblings": "Minä ja sisarukseni",
+    "roomsCouple": "Jaatteko makuuhuoneen, vai haluatteko omat huoneet?",
+    "roomsFriends": "Oletan, että haluatte omat makuuhuoneet. Pitääkö paikkansa?",
+    "roomsOther": "Pitäisikö jokaisella olla oma huone, vai voivatko jotkut teistä jakaa?",
+    "roomsShare": "Yhteinen makuuhuone",
+    "roomsSeparate": "Omat huoneet",
+    "roomsYesSeparate": "Kyllä, omat huoneet",
+    "roomsNoShare": "Ei, voimme jakaa",
+    "roomsOwn": "Jokainen saa oman huoneen",
+    "roomsSome": "Osa meistä voi jakaa",
+    "roomsAgain": "Valitse jokin vaihtoehdoista.",
+    "budgetRent": "Puhutaan budjetista heti alkuun, koska se ratkaisee eniten. Mikä on suurin kuukausivuokra, joka sopii sinulle?",
+    "budgetBuy": "Puhutaan budjetista heti alkuun, koska se ratkaisee eniten. Mitä hintahaarukkaa katsot, ja maksatko asuntolainalla, käteisellä vai molemmilla?",
+    "stepReading": "Luetaan vastauksiasi…",
+    "stepPlace": "Asetetaan haku kohteeseen {place}…",
+    "stepAreas": "Tarkistetaan, mitkä alueet rajautuvat alueeseen {area}…",
+    "placeholderScope": "Vain tämä alue vai myös lähialueet?",
+    "placeholderHousehold": "esim. minä ja tyttöystäväni",
+    "placeholderRooms": "Yhteiset vai omat huoneet?",
+    "tags": {
+      "dishwasher": "Astianpesukone",
+      "washing-machine": "Pesukone",
+      "storage-unit": "Varasto",
+      "fireplace": "Takka",
+      "garage": "Autotalli",
+      "pet-friendly": "Lemmikkiystävällinen",
+      "quiet": "Hiljainen",
+      "walkable": "Kävelyystävällinen",
+      "family-friendly": "Lapsiystävällinen",
+      "urban": "Kaupunkielämä",
+      "suburban": "Esikaupunki",
+      "nightlife": "Yöelämä",
+      "near-parks": "Lähellä puistoja",
+      "city-center": "Keskeinen",
+      "nature": "Lähellä luontoa",
+      "pets": "Lemmikit",
+      "home-office": "Kotitoimisto",
+      "accessible": "Esteetön",
+      "historic-character": "Luonteikas vanha talo",
+      "flexible-tenure": "Joustava asuminen",
+      "long-term-ownership": "Pitkäaikainen koti",
+      "family-growth-planned": "Perheen suunnittelu",
+      "parking": "Pysäköinti",
+      "balcony": "Parveke",
+      "elevator": "Hissi",
+      "garden": "Piha"
+    }
+  },
+  "settings": {
+    "metaTitle": "Asetukset",
+    "metaDescription": "Muuta Realt AI:n ulkoasua ja kieltä.",
+    "title": "Asetukset",
+    "back": "Takaisin keskusteluun",
+    "appearance": "Ulkoasu",
+    "appearanceDescription": "Valitse, miltä Realt AI näyttää. ”Järjestelmä” seuraa laitettasi.",
+    "language": "Kieli",
+    "languageDescription": "Valitse kieli, jolla sovellus näytetään.",
+    "moreSoon": "Lisää asetuksia on tulossa.",
+    "appearanceSystem": "Ulkoasu (vaalea tai tumma) seuraa automaattisesti laitteesi asetusta.",
+    "subtitle": "Hallitse ulkoasua, kieltä ja tietojasi.",
+    "sectionGeneral": "Yleiset",
+    "sectionData": "Tiedot",
+    "themeSystem": "Järjestelmä",
+    "themeLight": "Vaalea",
+    "themeDark": "Tumma",
+    "clearTitle": "Tyhjennä hakuhistoria",
+    "clearDescription": "Poistaa tallennetut hakusi tästä selaimesta.",
+    "clearButton": "Tyhjennä",
+    "clearConfirm": "Vahvista napsauttamalla uudelleen",
+    "clearDone": "Tyhjennetty",
+    "nav": {
+      "account": "Tili",
+      "app": "Sovellus",
+      "profile": "Profiili",
+      "general": "Yleiset",
+      "backToApp": "Takaisin sovellukseen"
+    }
+  },
+  "profile": {
+    "metaTitle": "Profiili",
+    "metaDescription": "Realt AI -tilisi.",
+    "title": "Profiili",
+    "back": "Takaisin keskusteluun",
+    "email": "Sähköposti",
+    "nameSoon": "Nimesi ja nimikirjaimesi näkyvät tässä, kun voit syöttää ne rekisteröityessäsi.",
+    "signedOut": "Et ole kirjautunut sisään.",
+    "signOut": "Kirjaudu ulos",
+    "subtitle": "Tarkista tilisi tiedot.",
+    "sectionDetails": "Tiedot",
+    "name": "Nimi",
+    "nameDescription": "Tiliisi liitetty nimi",
+    "displayName": "Lempinimi",
+    "displayNameDescription": "Miksi Realt AI kutsuu sinua",
+    "emailDescription": "Tiliisi liitetty sähköpostiosoite",
+    "plan": "Paketti",
+    "planDescription": "Realt AI on ilmainen kaikille kotia etsiville",
+    "planValue": "Ilmainen"
+  }
+}

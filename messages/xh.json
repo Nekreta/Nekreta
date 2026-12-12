@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Fumana indawo oziva ungowayo",
+      "text": "I-Realt AI yasekwa ngenkolelo yokuba ukukhangela ikhaya kufanele kube ngaphezu nje kokufumana indawo yokuhlala. Kufanele kube malunga nokufumana indawo apho ubomi bunokuchuma ngokwenene.",
+      "scroll": "Skrolela ezantsi"
+    },
+    "hero": {
+      "heading": "Ukhangela ikhaya elitsha? Ukwindawo efanelekileyo.",
+      "paragraph1": "Nokuba ufuna ukuqesha iflethi, ukuthenga ikhaya lakho lokuqala okanye ukufumana indawo yokuqala ngokutsha, i-Realt AI ikunceda kulo lonke uhambo lokukhangela indawo yokuhlala. Phonononga amathuba amatsha, fumana iindawo ezihambelana nendlela yakho yokuphila, kwaye ufumane uncedo lokufumana ikhaya elikufaneleyo ngokwenene – hayi nje ephepheni, kodwa nakubomi bemihla ngemihla.",
+      "paragraph2": "Kwaye eyona nto intle? I-Realt AI isimahla ngokupheleleyo kubantu abakhangela amakhaya. Akukho mirhumo ifihliweyo, akukho kuphuculwa okuhlawulelwayo kwaye akukho zindleko ezongezelelweyo. Silapha ukukunceda ufumane indawo efanelekileyo – kwaye akufuneki ikubize nokuba yisenti.",
+      "cta": "Fumana ikhaya lam elilandelayo"
+    },
+    "showcase": {
+      "label": "Ilaptop nefowuni ebonisa incoko efanayo ye-Realt AI. Umntu uchwetheza apho afuna ukuhlala khona, ufumana ukufana kweepesenti ezingama-87 kwaye ufumanisa ukuba usetyenziso lwe-Realt AI luza nge-15 kaFebruwari 2027.",
+      "newSearch": "Ukukhangela okutsha",
+      "history": "Iincoko zakutshanje",
+      "syncedPhone": "Ivumelaniswe nefowuni",
+      "syncedLaptop": "Ivumelaniswe nelaptop",
+      "placeholder": "Bhalela i-Realt AI…",
+      "bestMatch": "Okona kufana",
+      "home": "Iflethi eqaqambileyo enegumbi lokulala elinye nebhalkhoni",
+      "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
+      "lines": {
+        "q1": "Ufuna ukuhlala phi? Ndixelele ummandla nesixeko.",
+        "q2": "Kuhle kakhulu. Ufuna ukuqesha okanye ukuthenga?",
+        "a2": "Ukuthenga, igumbi lokulala elinye nebhalkhoni",
+        "found": "Ndijongile amakhaya kwaye ndifumene elona likufaneleyo.",
+        "app": "Kakade, imfihlo: i-Realt AI iza njengosetyenziso lwe-iPhone ne-Android nge-15 kaFebruwari 2027. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Malunga nathi",
+      "statement": "Sakha eyona ndlela ilumkileyo yokufumana indawo oziva ungowayo.",
+      "cols": {
+        "what": {
+          "title": "Esikwenzayo",
+          "text": "I-Realt AI iyazazi iimfuno zakho, uhlahlo-lwabiwo-mali lwakho nobomi bakho bemihla ngemihla, kwaye ifumana amakhaya akufaneleyo ngokwenene. Ingcebiso nganye iyacaciswa ukuze wazi isizathu."
+        },
+        "money": {
+          "title": "Indlela esenza ngayo imali",
+          "text": "I-Realt AI isimahla kwaye iya kuhlala isimahla kubantu abakhangela amakhaya. Senza imali ngentsebenziswano neearhente zezindlu neenkampani zezindlu, hayi kuwe nanini na."
+        },
+        "vision": {
+          "title": "Umbono wethu",
+          "text": "Saqala ngabafundi nabantu abatsha. Ngoku sakhela yonke imarike yezindlu, kuqala eSweden emva koko kwihlabathi liphela."
+        }
+      },
+      "stats": {
+        "freeLabel": "Simahla kubakhangeli bamakhaya",
+        "launchLabel": "Ukusungulwa eSweden",
+        "aiLabel": "Echaza ukhetho ngalunye"
+      }
+    },
+    "countdown": {
+      "date": "1 FEB 2027 · 10:00",
+      "eyebrow": "Ukusungulwa",
+      "heading": "Ukusungulwa nge-1 kaFebruwari 2027 ngo-10:00",
+      "sweden": "Siqala eSweden.",
+      "days": "iintsuku",
+      "hours": "iiyure",
+      "minutes": "imizuzu",
+      "seconds": "imizuzwana",
+      "launched": "I-Realt AI isungulwe.",
+      "waitlist": {
+        "heading": "Joyina uluhlu lokulinda",
+        "description": "Faka i-imeyile yakho kwaye siya kukuthumelela umyalezo omnye xa i-Realt AI isungulwa.",
+        "placeholder": "Idilesi yakho ye-imeyile",
+        "button": "Joyina",
+        "sending": "Iyajoyina…",
+        "success": "Ukuluhlu. Siya kukuthumelela i-imeyile xa i-Realt AI isungulwa.",
+        "invalid": "Nceda ufake idilesi ye-imeyile esebenzayo.",
+        "error": "Kukho into engahambanga kakuhle. Zama kwakhona.",
+        "consent": "Sisebenzisa i-imeyile yakho kuphela ukukwazisa ngokusungulwa."
+      }
+    },
+    "how": {
+      "heading": "I-Realt AI isebenza njani?",
+      "subheading": "Uninzi lweenkonzo zokukhangela zikubonisa amakhaya kuphela. I-Realt AI iqala ngawe: ifunda okubalulekileyo, ikulinganisa ngokunyaniseka kwaye icacise ingcebiso nganye.",
+      "steps": {
+        "describe": {
+          "title": "Ikuqonda ngolwimi olulula",
+          "description": "Bhala njengoko uthetha. I-Realt AI ifunda uhlahlo-lwabiwo-mali, uhambo oluya emsebenzini, indawo, indlela yokuphila nezinto ongazamkeliyo konke konke kumazwi akho, ize izenze iprofayile ecwangcisiweyo."
+        },
+        "weights": {
+          "title": "Ifunda okona kubalulekileyo",
+          "description": "Ayizizo zonke iminqweno ezinobunzima obufanayo. Izinto ozibeka phambili ziba bubunzima, ukuze oko kubaluleke kakhulu kuwe kumisele isiphumo."
+        },
+        "conflicts": {
+          "title": "Ibona iingxabano phambi kwakho",
+          "description": "Xa iminqweno emibini itsala kumacala achaseneyo, i-Realt AI ikuxelela kwangoko kwaye ikuncede ukhethe, endaweni yokwenza ngathi ungafumana yonke into."
+        },
+        "score": {
+          "title": "Inika ikhaya ngalinye amanqaku ngokucacileyo",
+          "description": "Ikhaya ngalinye lifumana amanqaku okufana asekelwe kwizinto ozibeka phambili ezinobunzima, nezizathu zokuxhasa nokuchasa, akukho bhokisi emnyama."
+        }
+      },
+      "visual": {
+        "message": "Sibabini, ikhaya lamagumbi ama-3 eStockholm, ngaphantsi kwezigidi ezi-4 kr, ubuninzi bemizuzu engama-30 ukuya emsebenzini, indawo ezolileyo.",
+        "chipBudget": "Uhlahlo-lwabiwo-mali ≤ 4 000 000 kr",
+        "chipCommute": "Uhambo ≤ 30 imiz",
+        "chipSpace": "Amagumbi ama-3",
+        "chipLifestyle": "Indawo ezolileyo",
+        "weightBudget": "Uhlahlo-lwabiwo-mali",
+        "weightCommute": "Uhambo",
+        "weightSpace": "Indawo",
+        "conflictTitle": "Ungquzulwano lwezinto eziphambili",
+        "conflictA": "Indawo ezolileyo",
+        "conflictB": "Embindini wedolophu ophilayo",
+        "conflictHint": "Ezi zimbini zihlala zingquzulana. Yeyiphi ebaluleke ngakumbi?",
+        "score": "87% ukufana",
+        "reasonBudget": "Ngaphakathi kohlahlo-lwabiwo-mali lwakho",
+        "reasonCommute": "Imiz 24 ukuya emsebenzini",
+        "reasonTradeoff": "Indawo yokupaka ayibandakanywanga",
+        "caption": "Umzekelo nje."
+      }
+    },
+    "features": {
+      "eyebrow": "Iimpawu",
+      "heading": "Ngaphezu kokukhangela okuqhelekileyo",
+      "caption": "Imizekelo nje.",
+      "visual": {
+        "work": "Umsebenzi",
+        "gym": "Ijimu",
+        "friends": "Abahlobo",
+        "minutes": "imiz"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Phonononga ubomi obujikeleze ikhaya",
+          "text": "Bona ukuba umsebenzi, ijimu nabahlobo bakude kangakanani, nokuba yintoni ekufutshane: iivenkile zokutya, iipaki nezothutho zikawonke-wonke. Konke kwimaphu enye, phambi kokuba uye kujonga.",
+          "label": "Imaphu enekhaya embindini namaxesha okuhamba ukuya emsebenzini (imiz 22), ejimini (imiz 6) nakubahlobo (imiz 15), kunye neevenkile zokutya, iipaki nezothutho zikawonke-wonke ezikufutshane.",
+          "filters": {
+            "groceries": "Iivenkile zokutya",
+            "parks": "Ipaki",
+            "transit": "Ezothutho"
+          }
+        },
+        "report": {
+          "title": "Ingxelo yakho yesigqibo",
+          "text": "Xa i-Realt AI ikwazi, ufumana ingxelo yamakhaya akufaneleyo kakhulu, isizathu sokuba efanelekile kunye nalapho unokufuna ukunikezela khona. Yigcine okanye wabelane ngayo nomntu oza kuhlala naye.",
+          "label": "Ingxelo yesigqibo apho okona kufana iflethi eqaqambileyo enamagumbi okulala amabini nebhalkhoni kwi-87%, nezizathu zokuxhasa nokuchasa, kunye nezinye iinketho ezimbini kwi-81% nakwi-74%.",
+          "visual": {
+            "save": "Gcina",
+            "share": "Yabelana",
+            "title": "Ingxelo yakho yesigqibo",
+            "bestMatch": "Okona kufana",
+            "home": "Iflethi eqaqambileyo enebhalkhoni",
+            "facts": "Amagumbi ama-3 · 74 m² · 3 950 000 kr",
+            "pro1": "Ngaphakathi kohlahlo-lwabiwo-mali lwakho",
+            "pro2": "Imiz 24 ukuya emsebenzini",
+            "pro3": "Isitrato esizolileyo kufuphi nepaki",
+            "con1": "Akukho lifti",
+            "more": "Ezinye iinketho ezilungileyo",
+            "alt1": "Indlu edityanisiweyo kwindawo ezolileyo",
+            "alt2": "Iflethi enebhalkhoni enkulu"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Ngoko ulinde ntoni? Fumana ikhaya lamaphupha akho.",
+      "text": "Kuthatha nje imizuzu embalwa ukuxelela i-Realt AI okubalulekileyo kuwe. Simahla ngokupheleleyo, akukho nto ifihliweyo.",
+      "steps": {
+        "tell": "Sixelele ukuba ufuna ntoni",
+        "report": "Fumana ingxelo yakho yesigqibo",
+        "home": "Fumana ikhaya lakho"
+      },
+      "button": "Qala"
+    },
+    "work": {
+      "heading": "Usebenza kwicandelo lezindlu? Jonga i-Realt AI Work.",
+      "text": "I-AI enceda iinkampani zezindlu nezokwakha kumsebenzi wemihla ngemihla, ukusuka kwizinto ezizenzekelayo ukuya kwizixhobo ezilumkileyo. Ukuze umsebenzi wakho ube lula kwaye ukhawuleze.",
+      "text2": "Uninzi lomsebenzi kweli candelo luya kwimisebenzi efanayo kaninzi: ukuqokelela ulwazi, ukulungisa amaxwebhu nokuphendula imibuzo efanayo. I-Realt AI Work ithatha ezo nxalenye, ukuze ukwazi ukuchitha ixesha lakho kwizinto ezikufunayo ngokwenene.",
+      "status": "Ngoku iyaphuhliswa: i-Realt AI Work yeearhente zezindlu",
+      "tablet": {
+        "label": "Ithebhulethi ene-Realt AI Work kwintlanganiso nomthengi: iarhente ichwetheza oko umthengi akufunayo, i-Work ikhetha iipropati ezintathu zeofisi ezifaneleke kakhulu kwaye ingxelo ithunyelwa kumthengi.",
+        "office": "I-arhente yakho",
+        "nav": {
+          "meeting": "Intlanganiso nomthengi",
+          "listings": "Iipropati zethu",
+          "reports": "Iingxelo"
+        },
+        "onlyOurs": "Iipropati zeofisi kuphela",
+        "placeholder": "Chaza oko umthengi akufunayo …",
+        "request": "Usapho olunomntwana omnye. Indlu okanye indlu edityanisiweyo, ubuninzi bezigidi ezi-3,2, kufutshane nezikolo nendalo.",
+        "found": "Iipropati ezintathu zeofisi zifanele lo mthengi. Nazi, eyona ilungileyo kuqala.",
+        "listings": {
+          "one": {
+            "title": "Indlu enegadi",
+            "facts": "Amagumbi ama-5 · 142 m² · 2 950 000 kr"
+          },
+          "two": {
+            "title": "Indlu edityanisiweyo kufutshane nezikolo",
+            "facts": "Amagumbi ama-4 · 104 m² · 2 450 000 kr"
+          },
+          "three": {
+            "title": "Indlu eqaqambileyo ekwabelwana ngayo",
+            "facts": "Amagumbi ama-4 · 118 m² · 3 150 000 kr"
+          }
+        },
+        "send": "Thumela ingxelo kumthengi",
+        "sent": "Ingxelo ithunyelwe kumthengi"
+      },
+      "industries": {
+        "heading": "Iqonga elinye lecandelo lonke",
+        "now": "Ngoku",
+        "soon": "Kungekudala",
+        "agents": {
+          "title": "Iiarhente zezindlu",
+          "text": "Inkxaso ye-AI kwintlanganiso nomthengi edibanisa abathengi neepropati zeofisi ngokwayo kwaye ilungiselele ingxelo yokuthatha ekhaya."
+        },
+        "property": {
+          "title": "Iinkampani zepropati nabaphathi",
+          "text": "Uncedo ngokuqeshisa, imibuzo yabaqeshi namaphepha, ukuze kubekho ixesha elingakumbi lolawulo lwenene."
+        },
+        "build": {
+          "title": "Ukwakha",
+          "text": "Amaxwebhu alumkileyo nemisebenzi ephindaphindwayo embalwa yonke imihla, ukusuka ekucwangciseni ukuya ekunikezeleni."
+        }
+      },
+      "instagram": "Landela i-Realt AI Work kwi-Instagram"
+    }
+  },
+  "nav": {
+    "primary": "Ukuhamba okuphambili",
+    "findMyHome": "Fumana ikhaya lam"
+  },
+  "footer": {
+    "tagline": "I-Realt AI ikunceda uqonde izinto ozibeka phambili phambi kokuba ujonge amakhaya.",
+    "copyright": "© {year} Realt AI. Onke amalungelo agciniwe.",
+    "privacyLink": "Umgaqo-nkqubo wabucala",
+    "termsLink": "Imiqathango yokusetyenziswa",
+    "contactHeading": "Qhagamshelana nathi",
+    "contactIntro": "Qhagamshelana nomlawuli wethu oyintloko nomphuhlisi okhokelayo malunga nemibuzo, intsebenziswano nokunye.",
+    "followHeading": "Silandele",
+    "legalNav": "Amakhonkco asemthethweni"
+  },
+  "metadata": {
+    "title": "Realt AI – Thatha izigqibo ezingcono zezindlu",
+    "description": "I-Realt AI ngumncedisi wezigqibo olumkileyo okunceda uqonde izinto ozibeka phambili, ulinganise iingenelo nezingeloncedo kwaye ukhethe ikhaya elifanelekileyo ngokuzithemba."
+  },
+  "common": {
+    "skipToContent": "Tsibela kumxholo ophambili"
+  },
+  "locale": {
+    "search": "Khangela ulwimi",
+    "noResults": "Akukho lwimi lufunyenweyo",
+    "label": "Ulwimi"
+  },
+  "accountMenu": {
+    "menuLabel": "Imenyu yeakhawunti",
+    "signIn": "Ngena",
+    "signInTitle": "Ngena",
+    "signInDescription": "Ngena ukuze ugcine ukukhangela kwaye uqhubeke apho uyeke khona.",
+    "profile": "Iprofayile",
+    "settings": "Iisetingi",
+    "mySearches": "Ukukhangela okugciniweyo",
+    "signOut": "Phuma"
+  },
+  "welcome": {
+    "back": "Wamkelekile kwakhona, {name}",
+    "first": "Wamkelekile, {name}",
+    "backNoName": "Wamkelekile kwakhona",
+    "firstNoName": "Wamkelekile"
+  },
+  "notFound": {
+    "title": "Eli phepha alikho",
+    "text": "Ikhonkco lisenokuba alichanekanga, okanye iphepha lishenxisiwe.",
+    "home": "Yiya kwiphepha lasekhaya",
+    "search": "Fumana ikhaya lam elilandelayo"
+  },
+  "theme": {
+    "light": "ukukhanya",
+    "dark": "ubumnyama",
+    "system": "isixokelelwano",
+    "switchLabel": "Tshintsha umxholo, okwangoku {theme}"
+  }
+}

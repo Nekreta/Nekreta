@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Chọta ebe ị na-eche na ọ bụ nke gị",
+      "text": "E hiwere Realt AI n'okwukwe na ịchọ ụlọ kwesịrị ịbụ ihe karịrị naanị ịchọta ebe obibi. O kwesịrị ịbụ maka ịchọpụta ebe ndụ nwere ike isi na-eto n'ezie.",
+      "scroll": "Pịgharịa ala"
+    },
+    "hero": {
+      "heading": "Ị na-achọ ụlọ ọhụrụ? Ị nọ n'ebe kwesịrị ekwesị.",
+      "paragraph1": "Ma ị chọrọ ịgbazite ụlọ, ịzụta ụlọ mbụ gị ma ọ bụ ịchọta ebe ịmalite ọhụrụ, Realt AI na-enyere gị aka n'oge njem ịchọ ụlọ niile. Nyochaa ohere ọhụrụ, chọta mpaghara dabara n'ụzọ ndụ gị ma nweta enyemaka ịchọta ụlọ dabara gị n'ezie – ọ bụghị naanị n'akwụkwọ, kamakwa na ndụ kwa ụbọchị.",
+      "paragraph2": "Ma ihe kacha mma? Realt AI bụ n'efu kpamkpam maka ndị na-achọ ụlọ. Enweghị ụgwọ zoro ezo, enweghị nkwalite a na-akwụ ụgwọ, enweghịkwa mmefu ọzọ. Anyị nọ ebe a inyere gị aka ịchọta ebe kwesịrị ekwesị – ọ gaghịkwa efu gị ọbụna otu kobo.",
+      "cta": "Chọta ụlọ m na-esote"
+    },
+    "showcase": {
+      "label": "Laptọọpụ na ekwentị na-egosi otu mkparịta ụka Realt AI. Mmadụ na-ede ebe ọ chọrọ ibi, nweta njikọ pasentị 87 ma mara na ngwa Realt AI ga-abịa na 15 Febụwarị 2027.",
+      "newSearch": "Ọchụchọ ọhụrụ",
+      "history": "Mkparịta ụka na nso nso a",
+      "syncedPhone": "Ejikọtara ya na ekwentị",
+      "syncedLaptop": "Ejikọtara ya na laptọọpụ",
+      "placeholder": "Dee Realt AI…",
+      "bestMatch": "Njikọ kacha mma",
+      "home": "Ụlọ nwere otu ọnụ ụlọ ihi ụra na-enwu enwu nwere mbara ihu",
+      "homeFacts": "Södermalm · 54 m² · 3,950,000 kr",
+      "lines": {
+        "q1": "Olee ebe ị chọrọ ibi? Gwa m mpaghara na obodo.",
+        "q2": "Ọ dị mma. Ị chọrọ ịgbazite ka ịzụta?",
+        "a2": "Ịzụta, otu ọnụ ụlọ ihi ụra nwere mbara ihu",
+        "found": "Elechaala m ụlọ niile ma chọta nke kacha dabara gị.",
+        "app": "Ka o sina dị, otu ihe nzuzo: Realt AI na-abịa dịka ngwa maka iPhone na Android na 15 Febụwarị 2027. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Gbasara anyị",
+      "statement": "Anyị na-ewu ụzọ kacha amamihe isi chọta ebe ị na-eche na ọ bụ nke gị.",
+      "cols": {
+        "what": {
+          "title": "Ihe anyị na-eme",
+          "text": "Realt AI na-aghọta mkpa gị, mmefu ego gị na ndụ gị kwa ụbọchị, ma chọta ụlọ dabara gị n'ezie. A na-akọwa ndụmọdụ ọ bụla ka ị mara ihe kpatara ya."
+        },
+        "money": {
+          "title": "Otu anyị si enweta ego",
+          "text": "Realt AI bụ n'efu ma ọ ga-anọgide n'efu maka ndị na-achọ ụlọ. Anyị na-enweta ego site na mmekọrịta ya na ndị nnọchi anya ụlọ na ụlọ ọrụ ụlọ obibi, ọ bụghị n'aka gị ma ọlị."
+        },
+        "vision": {
+          "title": "Ọhụụ anyị",
+          "text": "Anyị malitere site n'ụmụ akwụkwọ na ndị ntorobịa. Ugbu a anyị na-ewu maka ahịa ụlọ niile, nke mbụ na Sweden, mgbe ahụ n'ụwa niile."
+        }
+      },
+      "stats": {
+        "freeLabel": "N'efu maka ndị na-achọ ụlọ",
+        "launchLabel": "Mmalite na Sweden",
+        "aiLabel": "Nke na-akọwa nhọrọ ọ bụla"
+      }
+    },
+    "countdown": {
+      "date": "1 FEB 2027 · 10:00",
+      "eyebrow": "Mmalite",
+      "heading": "Mmalite na 1 Febụwarị 2027 n'elekere 10:00",
+      "sweden": "Anyị na-amalite na Sweden.",
+      "days": "ụbọchị",
+      "hours": "awa",
+      "minutes": "nkeji",
+      "seconds": "sekọnd",
+      "launched": "Realt AI amalitela.",
+      "waitlist": {
+        "heading": "Sonye na ndepụta nchere",
+        "description": "Tinye ozi-e gị, anyị ga-ezitere gị naanị otu ozi mgbe Realt AI malitere.",
+        "placeholder": "Adreesị ozi-e gị",
+        "button": "Sonye",
+        "sending": "Na-esonye…",
+        "success": "Ị nọ na ndepụta. Anyị ga-ezitere gị ozi-e mgbe Realt AI malitere.",
+        "invalid": "Tinye adreesị ozi-e ziri ezi.",
+        "error": "Ihe adịghị mma mere. Nwaa ọzọ.",
+        "consent": "Anyị na-eji ozi-e gị naanị ịgwa gị maka mmalite."
+      }
+    },
+    "how": {
+      "heading": "Kedu ka Realt AI si arụ ọrụ?",
+      "subheading": "Ọtụtụ ọrụ ọchụchọ na-egosi gị naanị ụlọ. Realt AI na-amalite site n'aka gị: ọ na-amụta ihe dị mkpa, tụọ ya n'eziokwu ma kọwaa ndụmọdụ ọ bụla.",
+      "steps": {
+        "describe": {
+          "title": "Ọ na-aghọta gị n'asụsụ dị mfe",
+          "description": "Dee ka i si ekwu okwu. Realt AI na-agụ mmefu ego gị, njem gaa ọrụ, ohere, ụzọ ndụ na ihe ị na-agaghị anabata ma ọlị site n'okwu nke gị, wee mee ha profaịlụ ahaziri ahazi."
+        },
+        "weights": {
+          "title": "Ọ na-amụta ihe kacha mkpa",
+          "description": "Ọ bụghị ọchịchọ niile nwere otu ịdị arọ. Ihe ndị ị na-ebute ụzọ na-aghọ ịdị arọ, ka ihe kacha mkpa nye gị kpebie nsonaazụ."
+        },
+        "conflicts": {
+          "title": "Ọ na-ahụ esemokwu tupu gị",
+          "description": "Mgbe ọchịchọ abụọ na-adọkpụ n'ụzọ dị iche, Realt AI na-agwa gị ozugbo ma nyere gị aka ịhọrọ, kama ime ka à ga-asị na ị nwere ike inweta ihe niile."
+        },
+        "score": {
+          "title": "Ọ na-enye ụlọ ọ bụla akara n'ụzọ doro anya",
+          "description": "Ụlọ ọ bụla na-enweta akara njikọ dabere n'ihe ndị ị na-ebute ụzọ tụrụ atụ, ya na ihe kpatara na-akwado ma na-emegide, enweghị igbe ojii."
+        }
+      },
+      "visual": {
+        "message": "Anyị bụ mmadụ abụọ, ụlọ nwere ọnụ ụlọ 3 na Stockholm, n'okpuru nde kr 4, kacha nkeji 30 gaa ọrụ, mpaghara dị jụụ.",
+        "chipBudget": "Mmefu ego ≤ 4,000,000 kr",
+        "chipCommute": "Njem ≤ nkeji 30",
+        "chipSpace": "Ọnụ ụlọ 3",
+        "chipLifestyle": "Mpaghara dị jụụ",
+        "weightBudget": "Mmefu ego",
+        "weightCommute": "Njem",
+        "weightSpace": "Ohere",
+        "conflictTitle": "Esemokwu ihe ndị a na-ebute ụzọ",
+        "conflictA": "Mpaghara dị jụụ",
+        "conflictB": "Etiti obodo jupụtara na ndụ",
+        "conflictHint": "Ndị a abụọ na-agbakarị. Kedu nke ka mkpa?",
+        "score": "Njikọ 87%",
+        "reasonBudget": "N'ime mmefu ego gị",
+        "reasonCommute": "Nkeji 24 gaa ọrụ",
+        "reasonTradeoff": "Ebe ịdọba ụgbọ agụnyeghị",
+        "caption": "Ihe atụ."
+      }
+    },
+    "features": {
+      "eyebrow": "Atụmatụ",
+      "heading": "Karịa ọchụchọ nkịtị",
+      "caption": "Ihe atụ.",
+      "visual": {
+        "work": "Ọrụ",
+        "gym": "Ebe mgbatị ahụ",
+        "friends": "Ndị enyi",
+        "minutes": "nkeji"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Nyochaa ndụ gburugburu ụlọ ahụ",
+          "text": "Hụ ka ọrụ, ebe mgbatị ahụ na ndị enyi si dị anya, na ihe dị nso: ụlọ ahịa nri, ogige ntụrụndụ na njem ọha. Ha niile n'otu maapụ, tupu ị gaa ilele.",
+          "label": "Maapụ nwere ụlọ n'etiti ya na oge njem gaa ọrụ (nkeji 22), ebe mgbatị ahụ (nkeji 6) na ndị enyi (nkeji 15), tinyere ụlọ ahịa nri, ogige ntụrụndụ na njem ọha dị nso.",
+          "filters": {
+            "groceries": "Ụlọ ahịa nri",
+            "parks": "Ogige",
+            "transit": "Njem"
+          }
+        },
+        "report": {
+          "title": "Akụkọ mkpebi gị",
+          "text": "Mgbe Realt AI matara gị, ị ga-enweta akụkọ gbasara ụlọ kacha dabara, ihe kpatara ha ji dabara na ebe ị nwere ike ịkwado nkwekọrịta. Chekwaa ya ma ọ bụ kesaa ya na onye gị na ya ga-ebi.",
+          "label": "Akụkọ mkpebi ebe njikọ kacha mma bụ ụlọ nwere ọnụ ụlọ ihi ụra abụọ na-enwu enwu nwere mbara ihu na 87%, ya na ihe kpatara na-akwado ma na-emegide, na nhọrọ abụọ ọzọ na 81% na 74%.",
+          "visual": {
+            "save": "Chekwaa",
+            "share": "Kesaa",
+            "title": "Akụkọ mkpebi gị",
+            "bestMatch": "Njikọ kacha mma",
+            "home": "Ụlọ na-enwu enwu nwere mbara ihu",
+            "facts": "Ọnụ ụlọ 3 · 74 m² · 3,950,000 kr",
+            "pro1": "N'ime mmefu ego gị",
+            "pro2": "Nkeji 24 gaa ọrụ",
+            "pro3": "Okporo ụzọ dị jụụ n'akụkụ ogige",
+            "con1": "Enweghị igwe mbuli",
+            "more": "Nhọrọ ndị ọzọ dị mma",
+            "alt1": "Ụlọ jikọrọ ọnụ na mpaghara dị jụụ",
+            "alt2": "Ụlọ nwere nnukwu mbara ihu"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Ya mere, gịnị ka ị na-eche? Chọta ụlọ nrọ gị.",
+      "text": "Ọ na-ewe naanị nkeji ole na ole ịgwa Realt AI ihe dị mkpa nye gị. N'efu kpamkpam, enweghị ihe zoro ezo.",
+      "steps": {
+        "tell": "Gwa anyị ihe ị chọrọ",
+        "report": "Nweta akụkọ mkpebi gị",
+        "home": "Chọta ụlọ gị"
+      },
+      "button": "Malite"
+    },
+    "work": {
+      "heading": "Ị na-arụ ọrụ n'ụlọ na ala? Lee Realt AI Work.",
+      "text": "AI na-enyere ụlọ ọrụ ụlọ na ala na ụlọ ọrụ owuwu aka n'ọrụ kwa ụbọchị, site na akpaaka ruo ngwaọrụ ka amamihe. Ka ọrụ gị dị mfe ma dịkwa ngwa.",
+      "text2": "Ọtụtụ ọrụ n'ụlọ ọrụ a na-aga n'otu ọrụ ugboro ugboro: ịchịkọta ozi, ịkwadebe akwụkwọ na ịza otu ajụjụ ahụ. Realt AI Work na-eweghara akụkụ ndị ahụ, ka i nwee ike itinye oge gị n'ihe chọrọ gị n'ezie.",
+      "status": "A na-emepụta ya ugbu a: Realt AI Work maka ndị nnọchi anya ụlọ",
+      "tablet": {
+        "label": "Tablet nwere Realt AI Work na nzukọ onye ahịa: onye nnọchi anya na-ede ihe onye ahịa na-achọ, Work na-ahọrọ ihe onwunwe atọ nke ụlọ ọrụ kacha dabara ma ziga akụkọ ahụ nye onye ahịa.",
+        "office": "Ụlọ ọrụ gị",
+        "nav": {
+          "meeting": "Nzukọ onye ahịa",
+          "listings": "Ihe onwunwe anyị",
+          "reports": "Akụkọ"
+        },
+        "onlyOurs": "Naanị ihe onwunwe ụlọ ọrụ",
+        "placeholder": "Kọwaa ihe onye ahịa na-achọ …",
+        "request": "Ezinụlọ nwere otu nwa. Ụlọ ma ọ bụ ụlọ jikọrọ ọnụ, kacha nde 3.2, nso ụlọ akwụkwọ na okike.",
+        "found": "Ihe onwunwe atọ nke ụlọ ọrụ dabara onye ahịa a. Lee ha, nke kacha mma buru ụzọ.",
+        "listings": {
+          "one": {
+            "title": "Ụlọ nwere ubi",
+            "facts": "Ọnụ ụlọ 5 · 142 m² · 2,950,000 kr"
+          },
+          "two": {
+            "title": "Ụlọ jikọrọ ọnụ nso ụlọ akwụkwọ",
+            "facts": "Ọnụ ụlọ 4 · 104 m² · 2,450,000 kr"
+          },
+          "three": {
+            "title": "Ụlọ ejima na-enwu enwu",
+            "facts": "Ọnụ ụlọ 4 · 118 m² · 3,150,000 kr"
+          }
+        },
+        "send": "Ziga akụkọ nye onye ahịa",
+        "sent": "Ezigala akụkọ ahụ nye onye ahịa"
+      },
+      "industries": {
+        "heading": "Otu ikpo okwu maka ụlọ ọrụ niile",
+        "now": "Ugbu a",
+        "soon": "N'oge na-adịghị anya",
+        "agents": {
+          "title": "Ndị nnọchi anya ụlọ",
+          "text": "Nkwado AI na nzukọ onye ahịa nke na-ejikọ ndị ahịa na ihe onwunwe ụlọ ọrụ n'onwe ya ma kwadebe akụkọ a ga-eburu laa."
+        },
+        "property": {
+          "title": "Ụlọ ọrụ ihe onwunwe na ndị njikwa",
+          "text": "Enyemaka maka ịgbazinye, ajụjụ ndị mgbazinye na akwụkwọ, ka e nwee oge karịa maka njikwa n'onwe ya."
+        },
+        "build": {
+          "title": "Owuwu",
+          "text": "Akwụkwọ ka amamihe na ọrụ ugboro ugboro ole na ole kwa ụbọchị, site na atụmatụ ruo nnyefe."
+        }
+      },
+      "instagram": "Soro Realt AI Work na Instagram"
+    }
+  },
+  "nav": {
+    "primary": "Nduzi isi",
+    "findMyHome": "Chọta ụlọ m"
+  },
+  "footer": {
+    "tagline": "Realt AI na-enyere gị aka ịghọta ihe ndị ị na-ebute ụzọ tupu ị lee ụlọ.",
+    "copyright": "© {year} Realt AI. Ikike niile echekwabara.",
+    "privacyLink": "Iwu nzuzo",
+    "termsLink": "Usoro ojiji",
+    "contactHeading": "Kpọtụrụ anyị",
+    "contactIntro": "Kpọtụrụ onye isi ụlọ ọrụ anyị na onye mmepe isi maka ajụjụ, mmekọrịta na ihe ndị ọzọ.",
+    "followHeading": "Soro anyị",
+    "legalNav": "Njikọ iwu"
+  },
+  "metadata": {
+    "title": "Realt AI – Mee mkpebi ụlọ ka mma",
+    "description": "Realt AI bụ onye enyemaka mkpebi nwere amamihe nke na-enyere gị aka ịghọta ihe ndị ị na-ebute ụzọ, tụọ uru na ọghọm ma jiri obi ike họrọ ụlọ kwesịrị ekwesị."
+  },
+  "common": {
+    "skipToContent": "Wụfee gaa na isi ọdịnaya"
+  },
+  "locale": {
+    "search": "Chọọ asụsụ",
+    "noResults": "Achọtaghị asụsụ ọ bụla",
+    "label": "Asụsụ"
+  },
+  "accountMenu": {
+    "menuLabel": "Menu akaụntụ",
+    "signIn": "Banye",
+    "signInTitle": "Banye",
+    "signInDescription": "Banye ka ị chekwaa ọchụchọ ma gaa n'ihu site n'ebe ị kwụsịrị.",
+    "profile": "Profaịlụ",
+    "settings": "Ntọala",
+    "mySearches": "Ọchụchọ echekwara",
+    "signOut": "Pụọ"
+  },
+  "welcome": {
+    "back": "Nnọọ ọzọ, {name}",
+    "first": "Nnọọ, {name}",
+    "backNoName": "Nnọọ ọzọ",
+    "firstNoName": "Nnọọ"
+  },
+  "notFound": {
+    "title": "Ibe a adịghị",
+    "text": "Njikọ ahụ nwere ike ịbụ ihe na-ezighị ezi, ma ọ bụ a kwagaala ibe ahụ.",
+    "home": "Gaa na ibe mbụ",
+    "search": "Chọta ụlọ m na-esote"
+  },
+  "theme": {
+    "light": "ìhè",
+    "dark": "ọchịchịrị",
+    "system": "sistemụ",
+    "switchLabel": "Gbanwee isiokwu, ugbu a {theme}"
+  }
+}

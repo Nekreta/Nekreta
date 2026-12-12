@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Bona lefelo le o ikutlwang o le wa lone",
+      "text": "Realt AI e tlhomilwe ka tumelo ya gore go batla ntlo go tshwanetse go feta go bona lefelo la go nna fela. Go tshwanetse go nna ka go bona lefelo le botshelo bo ka atlegang mo go lone tota.",
+      "scroll": "Sutisetsa kwa tlase"
+    },
+    "hero": {
+      "heading": "O batla legae le lesha? O mo lefelong le le siameng.",
+      "paragraph1": "Le fa o batla go hira foleti, go reka ntlo ya gago ya ntlha kgotsa go bona lefelo la go simolola sesha, Realt AI e go thusa mo loetong lotlhe lwa go batla bonno. Tlhotlhomisa ditšhono tse dintšhwa, bona mafelo a a dumalanang le tsela ya gago ya botshelo, mme o bone thuso ya go bona legae le le go siametseng tota – e seng mo pampiring fela, mme le mo botshelong jwa letsatsi le letsatsi.",
+      "paragraph2": "Mme selo se se gaisang? Realt AI ke mahala ka botlalo go batho ba ba batlang matlo. Ga go na dituelo tse di fitlhegileng, ga go na dikgodiso tse di duelelwang e bile ga go na ditshenyegelo tse di oketsegileng. Re fano go go thusa go bona lefelo le le siameng – mme ga go a tshwanela go go tura le fa e le sente.",
+      "cta": "Bona legae la me le le latelang"
+    },
+    "showcase": {
+      "label": "Laptop le founu tse di bontshang puisano e e tshwanang ya Realt AI. Motho o kwala kwa a batlang go nna teng, o bona tshwano ya diperesente di le 87 mme o utlwa gore app ya Realt AI e tla ka di 15 Tlhakole 2027.",
+      "newSearch": "Patlo e ntšhwa",
+      "history": "Dipuisano tsa bosheng",
+      "syncedPhone": "E tsamaisanngwe le founu",
+      "syncedLaptop": "E tsamaisanngwe le laptop",
+      "placeholder": "Kwalela Realt AI…",
+      "bestMatch": "Tshwano e e gaisang",
+      "home": "Foleti e e phatsimang ya phaposi e le nngwe ya borobalo e e nang le balkoni",
+      "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
+      "lines": {
+        "q1": "O batla go nna kae? Mpolelele kgaolo le toropo.",
+        "q2": "Go siame thata. O batla go hira kgotsa go reka?",
+        "a2": "Go reka, phaposi e le nngwe ya borobalo e e nang le balkoni",
+        "found": "Ke lebile matlo mme ke bone le le go siametseng go gaisa.",
+        "app": "Ka tsela, sephiri: Realt AI e tla jaaka app ya iPhone le Android ka di 15 Tlhakole 2027. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Ka ga rona",
+      "statement": "Re aga tsela e e botlhale go gaisa ya go bona lefelo le o ikutlwang o le wa lone.",
+      "cols": {
+        "what": {
+          "title": "Se re se dirang",
+          "text": "Realt AI e tlhaloganya ditlhokego tsa gago, tekanyetsokabo ya gago le botshelo jwa gago jwa letsatsi le letsatsi, mme e bona matlo a a go siametseng tota. Tshitshinyo nngwe le nngwe e a tlhalosiwa gore o itse lebaka."
+        },
+        "money": {
+          "title": "Tsela e re dirang madi ka yone",
+          "text": "Realt AI ke mahala mme e tla nna e le mahala go batho ba ba batlang matlo. Re dira madi ka tirisanommogo le baemedi ba matlo le dikhampani tsa matlo, e seng mo go wena le ka motlha."
+        },
+        "vision": {
+          "title": "Ponelopele ya rona",
+          "text": "Re simolotse ka baithuti le basha. Jaanong re agela mmaraka otlhe wa matlo, pele kwa Sweden mme morago ga moo mo lefatsheng lotlhe."
+        }
+      },
+      "stats": {
+        "freeLabel": "Mahala go ba ba batlang matlo",
+        "launchLabel": "Go simololwa kwa Sweden",
+        "aiLabel": "E e tlhalosang kgetho nngwe le nngwe"
+      }
+    },
+    "countdown": {
+      "date": "1 TLH 2027 · 10:00",
+      "eyebrow": "Go simololwa",
+      "heading": "Go simololwa ka di 1 Tlhakole 2027 ka 10:00",
+      "sweden": "Re simolola kwa Sweden.",
+      "days": "malatsi",
+      "hours": "diura",
+      "minutes": "metsotso",
+      "seconds": "metsotswana",
+      "launched": "Realt AI e simolotse.",
+      "waitlist": {
+        "heading": "Tsena mo lenaaneng la go leta",
+        "description": "Tsenya imeile ya gago mme re tla go romelela molaetsa o le mongwe fela fa Realt AI e simolola.",
+        "placeholder": "Aterese ya gago ya imeile",
+        "button": "Tsena",
+        "sending": "E a tsena…",
+        "success": "O mo lenaaneng. Re tla go romelela imeile fa Realt AI e simolola.",
+        "invalid": "Tsweetswee tsenya aterese ya imeile e e siameng.",
+        "error": "Sengwe ga se a tsamaya sentle. Leka gape.",
+        "consent": "Re dirisa imeile ya gago fela go go itsise ka go simololwa."
+      }
+    },
+    "how": {
+      "heading": "Realt AI e dira jang?",
+      "subheading": "Ditirelo di le dintsi tsa patlo di go bontsha matlo fela. Realt AI e simolola ka wena: e ithuta se se botlhokwa, e se lekanya ka boikanyego mme e tlhalose tshitshinyo nngwe le nngwe.",
+      "steps": {
+        "describe": {
+          "title": "E go tlhaloganya ka puo e e motlhofo",
+          "description": "Kwala jaaka o bua. Realt AI e bala tekanyetsokabo, loeto lwa go ya kwa tirong, lefelo, tsela ya botshelo le dilo tse o sa di amogeleng gotlhelele mo mafokong a gago, mme e di dira porofaele e e rulaganeng."
+        },
+        "weights": {
+          "title": "E ithuta se se botlhokwa go gaisa",
+          "description": "Ga se dikeletso tsotlhe tse di nang le boima bo bo lekanang. Dilo tse o di bayang pele di fetoga boima, gore se se botlhokwa thata mo go wena se swetse sephetho."
+        },
+        "conflicts": {
+          "title": "E bona dikgotlhang pele ga gago",
+          "description": "Fa dikeletso di le pedi di goga ka ditsela tse di farologaneng, Realt AI e go bolelela ka bonako mme e go thuse go tlhopha, go na le go itira jaaka o ka bona sengwe le sengwe."
+        },
+        "score": {
+          "title": "E naya ntlo nngwe le nngwe maduo ka go bonala",
+          "description": "Ntlo nngwe le nngwe e bona maduo a tshwano a a theilweng mo dilong tse o di bayang pele tse di nang le boima, ka mabaka a go tshegetsa le go ganetsa, ga go na lebokoso le lentsho."
+        }
+      },
+      "visual": {
+        "message": "Re babedi, ntlo ya diphaposi di le 3 kwa Stockholm, ka fa tlase ga dimilione di le 4 kr, metsotso e le 30 go ya kwa tirong bogolo, lefelo le le didimetseng.",
+        "chipBudget": "Tekanyetsokabo ≤ 4 000 000 kr",
+        "chipCommute": "Loeto ≤ 30 mts",
+        "chipSpace": "Diphaposi di le 3",
+        "chipLifestyle": "Lefelo le le didimetseng",
+        "weightBudget": "Tekanyetsokabo",
+        "weightCommute": "Loeto",
+        "weightSpace": "Lefelo",
+        "conflictTitle": "Kgotlhang ya dilo tse di beilweng pele",
+        "conflictA": "Lefelo le le didimetseng",
+        "conflictB": "Bogare jwa toropo jo bo tshelang",
+        "conflictHint": "Tse pedi tse gantsi di a thulana. Ke efe e e botlhokwa go feta?",
+        "score": "87% tshwano",
+        "reasonBudget": "Mo teng ga tekanyetsokabo ya gago",
+        "reasonCommute": "Mts 24 go ya kwa tirong",
+        "reasonTradeoff": "Lefelo la go paka ga le akaretswe",
+        "caption": "Sekai fela."
+      }
+    },
+    "features": {
+      "eyebrow": "Dikarolo",
+      "heading": "Go feta patlo e e tlwaelegileng",
+      "caption": "Dikai fela.",
+      "visual": {
+        "work": "Tiro",
+        "gym": "Jimi",
+        "friends": "Ditsala",
+        "minutes": "mts"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Tlhotlhomisa botshelo jo bo dikologileng ntlo",
+          "text": "Bona gore tiro, jimi le ditsala di kgakala go le kae, le gore go na le eng gaufi: mabenkele a dijo, dirapa le dipalamo tsa setšhaba. Tsotlhe mo mmapeng o le mongwe, pele o ya go leba.",
+          "label": "Mmapa o o nang le ntlo mo bogareng le dinako tsa loeto go ya kwa tirong (mts 22), kwa jiming (mts 6) le kwa ditsaleng (mts 15), mmogo le mabenkele a dijo, dirapa le dipalamo tsa setšhaba tse di gaufi.",
+          "filters": {
+            "groceries": "Mabenkele a dijo",
+            "parks": "Serapa",
+            "transit": "Dipalamo"
+          }
+        },
+        "report": {
+          "title": "Pegelo ya gago ya tshwetso",
+          "text": "Fa Realt AI e go itse, o bona pegelo ya matlo a a go siametseng go gaisa, gore ke ka ntlha yang a siame le kwa o ka tlhokang go ineela teng. E boloke kgotsa o e abelane le motho yo o tla nnang le ene.",
+          "label": "Pegelo ya tshwetso fa tshwano e e gaisang e leng foleti e e phatsimang ya diphaposi di le pedi tsa borobalo e e nang le balkoni ka 87%, ka mabaka a go tshegetsa le go ganetsa, le dikgetho tse dingwe di le pedi ka 81% le 74%.",
+          "visual": {
+            "save": "Boloka",
+            "share": "Abelana",
+            "title": "Pegelo ya gago ya tshwetso",
+            "bestMatch": "Tshwano e e gaisang",
+            "home": "Foleti e e phatsimang e e nang le balkoni",
+            "facts": "Diphaposi di le 3 · 74 m² · 3 950 000 kr",
+            "pro1": "Mo teng ga tekanyetsokabo ya gago",
+            "pro2": "Mts 24 go ya kwa tirong",
+            "pro3": "Mmila o o didimetseng gaufi le serapa",
+            "con1": "Ga go na lifiti",
+            "more": "Dikgetho tse dingwe tse di siameng",
+            "alt1": "Ntlo e e golaganeng mo lefelong le le didimetseng",
+            "alt2": "Foleti e e nang le balkoni e kgolo"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Jaanong o emetse eng? Bona legae la ditoro tsa gago.",
+      "text": "Go tsaya metsotso e se kae fela go bolelela Realt AI se se botlhokwa mo go wena. Mahala ka botlalo, ga go na maretlwa.",
+      "steps": {
+        "tell": "Re bolelele se o se batlang",
+        "report": "Bona pegelo ya gago ya tshwetso",
+        "home": "Bona legae la gago"
+      },
+      "button": "Simolola"
+    },
+    "work": {
+      "heading": "O dira mo lephateng la matlo? Leba Realt AI Work.",
+      "text": "AI e e thusang dikhampani tsa matlo le kago mo tirong ya letsatsi le letsatsi, go tswa mo go itiriseng go ya kwa didirisiwa tse di botlhale. Gore tiro ya gago e nne motlhofo le go itlhaganela.",
+      "text2": "Bontsi jwa tiro mo lephateng leno bo ya kwa ditirong tse di tshwanang gangwe le gape: go kokoanya tshedimosetso, go baakanya dikwalo le go araba dipotso tse di tshwanang. Realt AI Work e tsaya dikarolo tseo, gore o kgone go dirisa nako ya gago mo go se se go tlhokang tota.",
+      "status": "Jaanong e a tlhabololwa: Realt AI Work ya baemedi ba matlo",
+      "tablet": {
+        "label": "Tablete e e nang le Realt AI Work mo kopanong le moreki: moemedi o kwala se moreki a se batlang, Work e tlhopha dithoto tse tharo tsa ofisi tse di siameng go gaisa mme pegelo e romelwa kwa morekiing.",
+        "office": "Ejensi ya gago",
+        "nav": {
+          "meeting": "Kopano le moreki",
+          "listings": "Dithoto tsa rona",
+          "reports": "Dipegelo"
+        },
+        "onlyOurs": "Dithoto tsa ofisi fela",
+        "placeholder": "Tlhalosa se moreki a se batlang …",
+        "request": "Lelapa le le nang le ngwana a le mongwe. Ntlo kgotsa ntlo e e golaganeng, dimilione di le 3,2 bogolo, gaufi le dikolo le tlhago.",
+        "found": "Dithoto tse tharo tsa ofisi di siametse moreki yo. Ke tse, e e gaisang pele.",
+        "listings": {
+          "one": {
+            "title": "Ntlo e e nang le tshingwana",
+            "facts": "Diphaposi di le 5 · 142 m² · 2 950 000 kr"
+          },
+          "two": {
+            "title": "Ntlo e e golaganeng gaufi le dikolo",
+            "facts": "Diphaposi di le 4 · 104 m² · 2 450 000 kr"
+          },
+          "three": {
+            "title": "Ntlo e e phatsimang e e abelanwang",
+            "facts": "Diphaposi di le 4 · 118 m² · 3 150 000 kr"
+          }
+        },
+        "send": "Romela pegelo kwa morekiing",
+        "sent": "Pegelo e rometswe kwa morekiing"
+      },
+      "industries": {
+        "heading": "Sefala se le sengwe sa lephata lotlhe",
+        "now": "Jaanong",
+        "soon": "Go ise go ye kae",
+        "agents": {
+          "title": "Baemedi ba matlo",
+          "text": "Tshegetso ya AI mo kopanong le moreki e e tsamaisanyang bareki le dithoto tsa ofisi ka boyone mme e baakanye pegelo ya go isa gae."
+        },
+        "property": {
+          "title": "Dikhampani tsa dithoto le batsamaisi",
+          "text": "Thuso ka go hirisa, dipotso tsa bahiri le tiro ya dipampiri, gore go nne le nako e ntsi ya tsamaiso ka boyone."
+        },
+        "build": {
+          "title": "Kago",
+          "text": "Dikwalo tse di botlhale le ditiro tse di boelediwang di le mmalwa letsatsi le letsatsi, go tswa mo thulaganyong go ya kwa go neeleng."
+        }
+      },
+      "instagram": "Latela Realt AI Work mo Instagram"
+    }
+  },
+  "nav": {
+    "primary": "Kaelo e kgolo",
+    "findMyHome": "Bona legae la me"
+  },
+  "footer": {
+    "tagline": "Realt AI e go thusa go tlhaloganya dilo tse o di bayang pele pele o leba matlo.",
+    "copyright": "© {year} Realt AI. Ditshwanelo tsotlhe di sireleditswe.",
+    "privacyLink": "Pholisi ya sephiri",
+    "termsLink": "Dipeelo tsa tiriso",
+    "contactHeading": "Ikgolaganye le rona",
+    "contactIntro": "Ikgolaganye le motsamaisi wa rona yo mogolo le modiri yo o eteletseng pele mo dipotsong, tirisanommogo le tse dingwe.",
+    "followHeading": "Re latele",
+    "legalNav": "Dikgolagano tsa molao"
+  },
+  "metadata": {
+    "title": "Realt AI – Dira ditshwetso tse di botoka tsa matlo",
+    "description": "Realt AI ke mothusi wa ditshwetso yo o botlhale yo o go thusang go tlhaloganya dilo tse o di bayang pele, go lekanya mesola le mathata le go tlhopha legae le le siameng ka boitshepo."
+  },
+  "common": {
+    "skipToContent": "Tlolela kwa diteng tse dikgolo"
+  },
+  "locale": {
+    "search": "Batla puo",
+    "noResults": "Ga go na puo e e bonweng",
+    "label": "Puo"
+  },
+  "accountMenu": {
+    "menuLabel": "Lenaane la akhaonte",
+    "signIn": "Tsena",
+    "signInTitle": "Tsena",
+    "signInDescription": "Tsena go boloka dipatlo le go tswelela fa o emisitseng teng.",
+    "profile": "Porofaele",
+    "settings": "Ditlhophiso",
+    "mySearches": "Dipatlo tse di bolokilweng",
+    "signOut": "Tswa"
+  },
+  "welcome": {
+    "back": "Re a go amogela gape, {name}",
+    "first": "Re a go amogela, {name}",
+    "backNoName": "Re a go amogela gape",
+    "firstNoName": "Re a go amogela"
+  },
+  "notFound": {
+    "title": "Tsebe e ga e yo",
+    "text": "Kgolagano e ka nna e phoso, kgotsa tsebe e sutisitswe.",
+    "home": "Ya kwa tsebeng ya gae",
+    "search": "Bona legae la me le le latelang"
+  },
+  "theme": {
+    "light": "lesedi",
+    "dark": "lefifi",
+    "system": "thulaganyo",
+    "switchLabel": "Fetola setlhogo, jaanong {theme}"
+  }
+}

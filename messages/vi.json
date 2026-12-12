@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Tìm nơi bạn thuộc về",
+      "text": "Realt AI được thành lập với niềm tin rằng tìm nhà không chỉ là tìm một chỗ để ở. Đó phải là việc khám phá một nơi mà cuộc sống thật sự có thể nở hoa.",
+      "scroll": "Cuộn xuống"
+    },
+    "hero": {
+      "heading": "Bạn đang tìm nhà mới? Bạn đã đến đúng nơi.",
+      "paragraph1": "Dù bạn muốn thuê căn hộ, mua ngôi nhà đầu tiên hay tìm một nơi để bắt đầu lại, Realt AI đồng hành cùng bạn trên suốt hành trình tìm nhà. Khám phá những khả năng mới, tìm những khu vực hợp với lối sống của bạn và nhận trợ giúp để tìm một ngôi nhà thật sự phù hợp – không chỉ trên giấy tờ mà cả trong cuộc sống hằng ngày.",
+      "paragraph2": "Điều tuyệt nhất? Realt AI hoàn toàn miễn phí cho người tìm nhà. Không phí ẩn, không nâng cấp trả phí và không chi phí phát sinh. Chúng tôi ở đây để giúp bạn tìm đúng nơi – và điều đó không nên tốn của bạn đồng nào.",
+      "cta": "Tìm ngôi nhà tiếp theo của tôi"
+    },
+    "showcase": {
+      "label": "Một máy tính xách tay và một điện thoại hiển thị cùng một cuộc trò chuyện Realt AI. Ai đó nhập nơi họ muốn sống, nhận được mức phù hợp 87 phần trăm và biết rằng ứng dụng Realt AI sẽ ra mắt vào ngày 15 tháng 2 năm 2027.",
+      "newSearch": "Tìm kiếm mới",
+      "history": "Cuộc trò chuyện gần đây",
+      "syncedPhone": "Đã đồng bộ với điện thoại",
+      "syncedLaptop": "Đã đồng bộ với máy tính",
+      "placeholder": "Nhắn tin cho Realt AI…",
+      "bestMatch": "Phù hợp nhất",
+      "home": "Căn hộ một phòng ngủ sáng sủa có ban công",
+      "homeFacts": "Södermalm · 54 m² · 3.950.000 kr",
+      "lines": {
+        "q1": "Bạn muốn sống ở đâu? Cho tôi biết khu vực và thành phố.",
+        "q2": "Tuyệt. Bạn muốn thuê hay mua?",
+        "a2": "Mua, căn một phòng ngủ có ban công",
+        "found": "Tôi đã xem qua các căn nhà và tìm được căn phù hợp với bạn nhất.",
+        "app": "À, một bí mật nhé: Realt AI sẽ có ứng dụng cho iPhone và Android vào ngày 15 tháng 2 năm 2027. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Về chúng tôi",
+      "statement": "Chúng tôi đang xây dựng cách thông minh nhất để tìm nơi bạn thuộc về.",
+      "cols": {
+        "what": {
+          "title": "Chúng tôi làm gì",
+          "text": "Realt AI hiểu nhu cầu, ngân sách và cuộc sống hằng ngày của bạn, rồi tìm những ngôi nhà thật sự phù hợp. Mỗi gợi ý đều được giải thích, để bạn biết vì sao."
+        },
+        "money": {
+          "title": "Chúng tôi kiếm tiền thế nào",
+          "text": "Realt AI đang và sẽ luôn miễn phí cho người tìm nhà. Chúng tôi kiếm tiền từ hợp tác với môi giới bất động sản và công ty nhà ở, không bao giờ từ bạn."
+        },
+        "vision": {
+          "title": "Tầm nhìn của chúng tôi",
+          "text": "Chúng tôi bắt đầu với sinh viên và người trẻ. Giờ chúng tôi xây dựng cho cả thị trường nhà ở, trước tiên ở Thụy Điển, sau đó là phần còn lại của thế giới."
+        }
+      },
+      "stats": {
+        "freeLabel": "Miễn phí cho người tìm nhà",
+        "launchLabel": "Ra mắt tại Thụy Điển",
+        "aiLabel": "Giải thích mọi lựa chọn"
+      }
+    },
+    "countdown": {
+      "date": "1 THG 2 2027 · 10:00",
+      "eyebrow": "Ra mắt",
+      "heading": "Ra mắt ngày 1 tháng 2 năm 2027 lúc 10:00",
+      "sweden": "Chúng tôi bắt đầu tại Thụy Điển.",
+      "days": "ngày",
+      "hours": "giờ",
+      "minutes": "phút",
+      "seconds": "giây",
+      "launched": "Realt AI đã ra mắt.",
+      "waitlist": {
+        "heading": "Tham gia danh sách chờ",
+        "description": "Nhập email của bạn và chúng tôi sẽ gửi đúng một tin nhắn khi Realt AI ra mắt.",
+        "placeholder": "Địa chỉ email của bạn",
+        "button": "Tham gia",
+        "sending": "Đang tham gia…",
+        "success": "Bạn đã có tên trong danh sách. Chúng tôi sẽ email cho bạn khi Realt AI ra mắt.",
+        "invalid": "Vui lòng nhập địa chỉ email hợp lệ.",
+        "error": "Đã có lỗi xảy ra. Vui lòng thử lại.",
+        "consent": "Chúng tôi chỉ dùng email của bạn để báo tin ra mắt."
+      }
+    },
+    "how": {
+      "heading": "Realt AI hoạt động thế nào?",
+      "subheading": "Hầu hết các công cụ tìm kiếm chỉ cho bạn xem nhà. Realt AI bắt đầu từ bạn: tìm hiểu điều gì quan trọng, cân nhắc một cách trung thực và giải thích mọi gợi ý.",
+      "steps": {
+        "describe": {
+          "title": "Hiểu bạn bằng lời nói đơn giản",
+          "description": "Hãy viết như bạn nói. Realt AI đọc từ chính lời bạn ngân sách, quãng đường đi làm, diện tích, lối sống và những điều bạn tuyệt đối không chấp nhận, rồi biến chúng thành một hồ sơ có cấu trúc."
+        },
+        "weights": {
+          "title": "Hiểu điều gì quan trọng nhất",
+          "description": "Không phải mong muốn nào cũng nặng như nhau. Ưu tiên của bạn trở thành trọng số, để điều bạn quan tâm nhất định hướng kết quả."
+        },
+        "conflicts": {
+          "title": "Phát hiện mâu thuẫn trước bạn",
+          "description": "Khi hai mong muốn kéo về hai hướng ngược nhau, Realt AI nói ngay và giúp bạn chọn, thay vì giả vờ rằng bạn có thể có tất cả."
+        },
+        "score": {
+          "title": "Chấm điểm mọi ngôi nhà một cách minh bạch",
+          "description": "Mỗi ngôi nhà nhận điểm phù hợp dựa trên các ưu tiên có trọng số của bạn, kèm lý do ủng hộ và phản đối, không có hộp đen."
+        }
+      },
+      "visual": {
+        "message": "Chúng tôi có hai người, căn 3 phòng ở Stockholm, dưới 4 triệu kr, tối đa 30 phút đi làm, khu yên tĩnh.",
+        "chipBudget": "Ngân sách ≤ 4.000.000 kr",
+        "chipCommute": "Đi làm ≤ 30 phút",
+        "chipSpace": "3 phòng",
+        "chipLifestyle": "Khu yên tĩnh",
+        "weightBudget": "Ngân sách",
+        "weightCommute": "Đi làm",
+        "weightSpace": "Diện tích",
+        "conflictTitle": "Xung đột ưu tiên",
+        "conflictA": "Khu yên tĩnh",
+        "conflictB": "Trung tâm sôi động",
+        "conflictHint": "Hai điều này thường mâu thuẫn. Điều nào quan trọng hơn?",
+        "score": "Mức phù hợp 87%",
+        "reasonBudget": "Vừa ngân sách",
+        "reasonCommute": "24 phút đi làm",
+        "reasonTradeoff": "Không có chỗ đỗ xe",
+        "caption": "Ví dụ minh họa."
+      }
+    },
+    "features": {
+      "eyebrow": "Tính năng",
+      "heading": "Hơn cả một lần tìm kiếm thông thường",
+      "caption": "Ví dụ minh họa.",
+      "visual": {
+        "work": "Nơi làm",
+        "gym": "Phòng gym",
+        "friends": "Bạn bè",
+        "minutes": "phút"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Khám phá cuộc sống quanh ngôi nhà",
+          "text": "Xem nơi làm, phòng gym và bạn bè cách bao xa, và quanh góc phố có gì: siêu thị, công viên và phương tiện công cộng. Tất cả trên một bản đồ, trước khi bạn đi xem nhà.",
+          "label": "Bản đồ có một ngôi nhà ở giữa và thời gian di chuyển đến nơi làm (22 phút), phòng gym (6 phút) và nhà bạn bè (15 phút), cùng siêu thị, công viên và phương tiện công cộng gần đó.",
+          "filters": {
+            "groceries": "Siêu thị",
+            "parks": "Công viên",
+            "transit": "Giao thông"
+          }
+        },
+        "report": {
+          "title": "Báo cáo quyết định của bạn",
+          "text": "Khi Realt AI đã hiểu bạn, bạn nhận được báo cáo về những ngôi nhà phù hợp nhất, vì sao chúng phù hợp và bạn có thể phải nhượng bộ điều gì. Lưu lại hoặc chia sẻ với người sẽ sống cùng bạn.",
+          "label": "Một báo cáo quyết định trong đó lựa chọn phù hợp nhất là căn hộ hai phòng ngủ sáng sủa có ban công với 87%, kèm lý do ủng hộ và phản đối, cùng hai lựa chọn khác với 81% và 74%.",
+          "visual": {
+            "save": "Lưu",
+            "share": "Chia sẻ",
+            "title": "Báo cáo quyết định của bạn",
+            "bestMatch": "Phù hợp nhất",
+            "home": "Căn hộ sáng sủa có ban công",
+            "facts": "3 phòng · 74 m² · 3.950.000 kr",
+            "pro1": "Trong ngân sách",
+            "pro2": "24 phút đi làm",
+            "pro3": "Con phố yên tĩnh gần công viên",
+            "con1": "Không có thang máy",
+            "more": "Thêm lựa chọn tốt",
+            "alt1": "Nhà liền kề ở khu yên tĩnh",
+            "alt2": "Căn hộ có ban công lớn"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Vậy bạn còn chờ gì nữa? Hãy tìm ngôi nhà mơ ước.",
+      "text": "Chỉ mất vài phút để cho Realt AI biết điều gì quan trọng với bạn. Hoàn toàn miễn phí, không có điều kiện ẩn.",
+      "steps": {
+        "tell": "Cho chúng tôi biết bạn muốn gì",
+        "report": "Nhận báo cáo quyết định",
+        "home": "Tìm ngôi nhà của bạn"
+      },
+      "button": "Bắt đầu"
+    },
+    "work": {
+      "heading": "Bạn làm trong ngành bất động sản? Hãy xem Realt AI Work.",
+      "text": "AI giúp các công ty bất động sản và xây dựng trong công việc hằng ngày, từ tự động hóa đến công cụ thông minh hơn. Để công việc của bạn dễ hơn và nhanh hơn.",
+      "text2": "Phần lớn công việc trong ngành là lặp đi lặp lại cùng một việc: thu thập thông tin, soạn hồ sơ và trả lời những câu hỏi giống nhau. Realt AI Work đảm nhận những phần đó, để bạn dành thời gian cho những việc thật sự cần đến bạn.",
+      "status": "Đang phát triển: Realt AI Work cho môi giới bất động sản",
+      "tablet": {
+        "label": "Máy tính bảng chạy Realt AI Work trong buổi gặp khách hàng: môi giới nhập điều khách đang tìm, Work chọn ba bất động sản phù hợp nhất của văn phòng và báo cáo được gửi cho khách.",
+        "office": "Văn phòng của bạn",
+        "nav": {
+          "meeting": "Gặp khách hàng",
+          "listings": "Bất động sản của chúng tôi",
+          "reports": "Báo cáo"
+        },
+        "onlyOurs": "Chỉ bất động sản của văn phòng",
+        "placeholder": "Mô tả điều khách hàng đang tìm …",
+        "request": "Gia đình có một con. Nhà riêng hoặc nhà liền kề, tối đa 3,2 triệu, gần trường học và thiên nhiên.",
+        "found": "Ba bất động sản của văn phòng phù hợp với khách hàng này. Đây là chúng, tốt nhất trước.",
+        "listings": {
+          "one": {
+            "title": "Nhà có vườn",
+            "facts": "5 phòng · 142 m² · 2.950.000 kr"
+          },
+          "two": {
+            "title": "Nhà liền kề gần trường",
+            "facts": "4 phòng · 104 m² · 2.450.000 kr"
+          },
+          "three": {
+            "title": "Nhà song lập sáng sủa",
+            "facts": "4 phòng · 118 m² · 3.150.000 kr"
+          }
+        },
+        "send": "Gửi báo cáo cho khách hàng",
+        "sent": "Đã gửi báo cáo cho khách hàng"
+      },
+      "industries": {
+        "heading": "Một nền tảng cho cả ngành",
+        "now": "Hiện có",
+        "soon": "Sắp ra mắt",
+        "agents": {
+          "title": "Môi giới bất động sản",
+          "text": "Hỗ trợ AI trong buổi gặp khách, ghép khách hàng với bất động sản của văn phòng và soạn báo cáo để mang về."
+        },
+        "property": {
+          "title": "Công ty bất động sản và đơn vị quản lý",
+          "text": "Hỗ trợ cho thuê, câu hỏi của người thuê và giấy tờ, để có thêm thời gian cho việc quản lý thực sự."
+        },
+        "build": {
+          "title": "Xây dựng",
+          "text": "Hồ sơ thông minh hơn và ít việc lặp lại hơn mỗi ngày, từ lập kế hoạch đến bàn giao."
+        }
+      },
+      "instagram": "Theo dõi Realt AI Work trên Instagram"
+    }
+  },
+  "nav": {
+    "primary": "Điều hướng chính",
+    "findMyHome": "Tìm nhà của tôi"
+  },
+  "footer": {
+    "tagline": "Realt AI giúp bạn hiểu các ưu tiên của mình trước khi xem nhà.",
+    "copyright": "© {year} Realt AI. Bảo lưu mọi quyền.",
+    "privacyLink": "Chính sách quyền riêng tư",
+    "termsLink": "Điều khoản sử dụng",
+    "contactHeading": "Liên hệ",
+    "contactIntro": "Liên hệ CEO kiêm trưởng nhóm phát triển của chúng tôi về câu hỏi, hợp tác và nhiều hơn nữa.",
+    "followHeading": "Theo dõi chúng tôi",
+    "legalNav": "Liên kết pháp lý"
+  },
+  "metadata": {
+    "title": "Realt AI – Đưa ra quyết định nhà ở tốt hơn",
+    "description": "Realt AI là trợ lý ra quyết định thông minh giúp bạn hiểu các ưu tiên, cân nhắc ưu nhược điểm và tự tin chọn đúng ngôi nhà."
+  },
+  "common": {
+    "skipToContent": "Chuyển đến nội dung chính"
+  },
+  "locale": {
+    "search": "Tìm ngôn ngữ",
+    "noResults": "Không tìm thấy ngôn ngữ",
+    "label": "Ngôn ngữ"
+  },
+  "accountMenu": {
+    "menuLabel": "Menu tài khoản",
+    "signIn": "Đăng nhập",
+    "signInTitle": "Đăng nhập",
+    "signInDescription": "Đăng nhập để lưu tìm kiếm và tiếp tục từ chỗ bạn dừng lại.",
+    "profile": "Hồ sơ",
+    "settings": "Cài đặt",
+    "mySearches": "Tìm kiếm đã lưu",
+    "signOut": "Đăng xuất"
+  },
+  "welcome": {
+    "back": "Chào mừng trở lại, {name}",
+    "first": "Chào mừng, {name}",
+    "backNoName": "Chào mừng trở lại",
+    "firstNoName": "Chào mừng"
+  },
+  "notFound": {
+    "title": "Trang này không tồn tại",
+    "text": "Liên kết có thể sai hoặc trang đã được chuyển.",
+    "home": "Về trang chủ",
+    "search": "Tìm ngôi nhà tiếp theo của tôi"
+  },
+  "theme": {
+    "light": "sáng",
+    "dark": "tối",
+    "system": "hệ thống",
+    "switchLabel": "Đổi giao diện, hiện tại {theme}"
+  }
+}

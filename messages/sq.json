@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Gjej vendin ku i përket",
+      "text": "Realt AI u themelua me bindjen se gjetja e një shtëpie duhet të jetë më shumë se gjetja e një vendi për të jetuar. Duhet të jetë zbulimi i një vendi ku jeta mund të lulëzojë vërtet.",
+      "scroll": "Lëviz poshtë"
+    },
+    "hero": {
+      "heading": "Po kërkon një shtëpi të re? Je në vendin e duhur.",
+      "paragraph1": "Qoftë që do të marrësh me qira një apartament, të blesh shtëpinë tënde të parë apo të gjesh një vend për një fillim të ri, Realt AI të ndihmon gjatë gjithë rrugëtimit. Eksploro mundësi të reja, zbulo lagje që i përshtaten stilit tënd të jetesës dhe merr ndihmë për të gjetur një shtëpi që ndihet vërtet e duhura për ty – jo vetëm në letër, por edhe në jetën e përditshme.",
+      "paragraph2": "Dhe pjesa më e mirë? Realt AI është plotësisht falas për ata që kërkojnë shtëpi. Pa tarifa të fshehura, pa përmirësime me pagesë dhe pa kosto shtesë. Jemi këtu për të të ndihmuar të gjesh vendin e duhur – dhe kjo nuk duhet të të kushtojë asgjë.",
+      "cta": "Gjej shtëpinë time të radhës"
+    },
+    "showcase": {
+      "label": "Një laptop dhe një telefon që shfaqin të njëjtën bisedë të Realt AI. Dikush shkruan ku dëshiron të jetojë, merr një përputhje prej 87 përqind dhe mëson se aplikacioni Realt AI vjen më 15 shkurt 2027.",
+      "newSearch": "Kërkim i ri",
+      "history": "Bisedat e fundit",
+      "syncedPhone": "Sinkronizuar me telefonin",
+      "syncedLaptop": "Sinkronizuar me laptopin",
+      "placeholder": "Shkruaji Realt AI…",
+      "bestMatch": "Përputhja më e mirë",
+      "home": "Apartament i ndritshëm 1+1 me ballkon",
+      "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
+      "lines": {
+        "q1": "Ku do të jetosh? Më thuaj lagjen dhe qytetin.",
+        "q2": "Shkëlqyeshëm. Do ta marrësh me qira apo ta blesh?",
+        "a2": "Ta blej, një 1+1 me ballkon",
+        "found": "I shqyrtova shtëpitë dhe gjeta atë që të përshtatet më mirë.",
+        "app": "Meqë ra fjala, një sekret: Realt AI vjen si aplikacion për iPhone dhe Android më 15 shkurt 2027. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Rreth nesh",
+      "statement": "Po ndërtojmë mënyrën më të zgjuar për të gjetur vendin ku i përket.",
+      "cols": {
+        "what": {
+          "title": "Çfarë bëjmë",
+          "text": "Realt AI kupton nevojat, buxhetin dhe jetën tënde të përditshme dhe gjen shtëpitë që të përshtaten vërtet. Çdo rekomandim shpjegohet, që ta dish pse."
+        },
+        "money": {
+          "title": "Si fitojmë para",
+          "text": "Realt AI është dhe do të mbetet falas për ata që kërkojnë shtëpi. Fitojmë nga partneritetet me agjentët e pasurive të paluajtshme dhe kompanitë e banesave, kurrë nga ti."
+        },
+        "vision": {
+          "title": "Vizioni ynë",
+          "text": "Filluam me studentët dhe të rinjtë. Tani po ndërtojmë për gjithë tregun e banesave, fillimisht në Suedi, pastaj në pjesën tjetër të botës."
+        }
+      },
+      "stats": {
+        "freeLabel": "Falas për ata që kërkojnë shtëpi",
+        "launchLabel": "Nisja në Suedi",
+        "aiLabel": "Që shpjegon çdo zgjedhje"
+      }
+    },
+    "countdown": {
+      "date": "1 SHK 2027 · 10:00",
+      "eyebrow": "Nisja",
+      "heading": "Nisja më 1 shkurt 2027 në orën 10:00",
+      "sweden": "Po fillojmë në Suedi.",
+      "days": "ditë",
+      "hours": "orë",
+      "minutes": "minuta",
+      "seconds": "sekonda",
+      "launched": "Realt AI u nis.",
+      "waitlist": {
+        "heading": "Bashkohu me listën e pritjes",
+        "description": "Shkruaj email-in tënd dhe do të të dërgojmë një mesazh të vetëm kur të niset Realt AI.",
+        "placeholder": "Adresa jote e email-it",
+        "button": "Bashkohu",
+        "sending": "Duke u bashkuar…",
+        "success": "Je në listë. Do të të shkruajmë kur të niset Realt AI.",
+        "invalid": "Shkruaj një adresë të vlefshme email-i.",
+        "error": "Diçka shkoi keq. Provo përsëri.",
+        "consent": "Email-in tënd e përdorim vetëm për të të njoftuar për nisjen."
+      }
+    },
+    "how": {
+      "heading": "Si funksionon Realt AI?",
+      "subheading": "Shumica e mjeteve të kërkimit të tregojnë shtëpi. Realt AI fillon nga ti: mëson çfarë ka rëndësi, e peshon me ndershmëri dhe shpjegon çdo rekomandim.",
+      "steps": {
+        "describe": {
+          "title": "Të kupton me fjalë të thjeshta",
+          "description": "Shkruaj siç flet. Realt AI nxjerr nga fjalët e tua buxhetin, rrugën për në punë, hapësirën, stilin e jetesës dhe ato që nuk i pranon kurrsesi, dhe i kthen në një profil të strukturuar."
+        },
+        "weights": {
+          "title": "Mëson çfarë ka më shumë rëndësi",
+          "description": "Jo çdo dëshirë ka të njëjtën peshë. Prioritetet e tua bëhen pesha, që ato që të interesojnë më shumë të drejtojnë rezultatin."
+        },
+        "conflicts": {
+          "title": "I dallon konfliktet para teje",
+          "description": "Kur dy dëshira tërheqin në drejtime të kundërta, Realt AI ta thotë menjëherë dhe të ndihmon të zgjedhësh, në vend që të shtiret se mund t'i kesh të gjitha."
+        },
+        "score": {
+          "title": "Vlerëson çdo shtëpi me transparencë",
+          "description": "Çdo shtëpi merr një pikë përputhjeje të ndërtuar mbi prioritetet e tua të peshuara, me arsyet pro dhe kundër, pa kuti të zeza."
+        }
+      },
+      "visual": {
+        "message": "Jemi dy, një apartament me 3 dhoma në Stokholm, nën 4 milionë kr, maksimumi 30 minuta deri në punë, lagje e qetë.",
+        "chipBudget": "Buxheti ≤ 4 000 000 kr",
+        "chipCommute": "Rruga ≤ 30 min",
+        "chipSpace": "3 dhoma",
+        "chipLifestyle": "Lagje e qetë",
+        "weightBudget": "Buxheti",
+        "weightCommute": "Rruga për në punë",
+        "weightSpace": "Hapësira",
+        "conflictTitle": "Konflikt prioritetesh",
+        "conflictA": "Lagje e qetë",
+        "conflictB": "Qendër e gjallë qyteti",
+        "conflictHint": "Këto shpesh tërheqin në drejtime të kundërta. Cila ka më shumë rëndësi?",
+        "score": "Përputhje 87%",
+        "reasonBudget": "Brenda buxhetit tënd",
+        "reasonCommute": "24 min deri në punë",
+        "reasonTradeoff": "Pa vend parkimi",
+        "caption": "Shembull ilustrues."
+      }
+    },
+    "features": {
+      "eyebrow": "Veçoritë",
+      "heading": "Më shumë se një kërkim i zakonshëm",
+      "caption": "Shembuj ilustrues.",
+      "visual": {
+        "work": "Puna",
+        "gym": "Palestra",
+        "friends": "Shokët",
+        "minutes": "min"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Eksploro jetën rreth shtëpisë",
+          "text": "Shiko sa larg janë puna, palestra dhe shokët e tu, dhe çfarë ka afër: dyqane ushqimore, parqe dhe transport publik. Të gjitha në një hartë, para se të shkosh ta shohësh.",
+          "label": "Një hartë me një shtëpi në qendër dhe kohët e udhëtimit deri në punë (22 min), palestër (6 min) dhe te shokët (15 min), si dhe dyqanet, parqet dhe transporti publik aty pranë.",
+          "filters": {
+            "groceries": "Dyqane",
+            "parks": "Parqe",
+            "transit": "Transport"
+          }
+        },
+        "report": {
+          "title": "Raporti yt i vendimit",
+          "text": "Pasi Realt AI të njeh, merr një raport me shtëpitë që të përshtaten më mirë, pse të përshtaten dhe ku mund të duhet të bësh kompromis. Ruaje ose ndaje me personin me të cilin do të jetosh.",
+          "label": "Një raport vendimi ku përputhja më e mirë është një apartament i ndritshëm me dy dhoma gjumi dhe ballkon me 87%, me arsyet pro dhe kundër, dhe dy mundësi të tjera me 81% dhe 74%.",
+          "visual": {
+            "save": "Ruaj",
+            "share": "Ndaj",
+            "title": "Raporti yt i vendimit",
+            "bestMatch": "Përputhja më e mirë",
+            "home": "Apartament i ndritshëm me ballkon",
+            "facts": "3 dhoma · 74 m² · 3 950 000 kr",
+            "pro1": "Brenda buxhetit tënd",
+            "pro2": "24 min deri në punë",
+            "pro3": "Rrugë e qetë pranë parkut",
+            "con1": "Pa ashensor",
+            "more": "Mundësi të tjera të mira",
+            "alt1": "Shtëpi në rresht në lagje të qetë",
+            "alt2": "Apartament me ballkon të madh"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Pra, çfarë pret? Gjej shtëpinë e ëndrrave të tua.",
+      "text": "Duhen vetëm pak minuta për t'i thënë Realt AI çfarë ka rëndësi për ty. Plotësisht falas, pa kurth.",
+      "steps": {
+        "tell": "Na thuaj çfarë do",
+        "report": "Merr raportin tënd të vendimit",
+        "home": "Gjej shtëpinë tënde"
+      },
+      "button": "Fillo"
+    },
+    "work": {
+      "heading": "Punon në sektorin e pasurive të paluajtshme? Hidhi një sy Realt AI Work.",
+      "text": "AI që ndihmon kompanitë e pasurive të paluajtshme dhe të ndërtimit në punën e përditshme, nga automatizimi te mjete më të zgjuara. Që puna jote të jetë më e lehtë dhe më e shpejtë.",
+      "text2": "Një pjesë e madhe e punës në sektor shkon te të njëjtat detyra vazhdimisht: mbledhja e informacionit, përgatitja e dokumenteve dhe përgjigjja e të njëjtave pyetje. Realt AI Work i merr përsipër këto pjesë, që ta kalosh kohën me atë që ka vërtet nevojë për ty.",
+      "status": "Në zhvillim tani: Realt AI Work për agjentët e pasurive të paluajtshme",
+      "tablet": {
+        "label": "Një tablet me Realt AI Work në një takim me klientin: agjenti shkruan çfarë kërkon klienti, Work zgjedh tri pronat e agjencisë që përshtaten më mirë dhe raporti i dërgohet klientit.",
+        "office": "Agjencia jote",
+        "nav": {
+          "meeting": "Takim me klientin",
+          "listings": "Pronat tona",
+          "reports": "Raportet"
+        },
+        "onlyOurs": "Vetëm pronat e agjencisë",
+        "placeholder": "Përshkruaj çfarë kërkon klienti …",
+        "request": "Familje me një fëmijë. Shtëpi ose shtëpi në rresht, maksimumi 3,2 milionë, pranë shkollës dhe natyrës.",
+        "found": "Tri prona të agjencisë i përshtaten këtij klienti. Ja ku janë, më e mira e para.",
+        "listings": {
+          "one": {
+            "title": "Shtëpi me kopsht",
+            "facts": "5 dhoma · 142 m² · 2 950 000 kr"
+          },
+          "two": {
+            "title": "Shtëpi në rresht pranë shkollës",
+            "facts": "4 dhoma · 104 m² · 2 450 000 kr"
+          },
+          "three": {
+            "title": "Shtëpi binjake e ndritshme",
+            "facts": "4 dhoma · 118 m² · 3 150 000 kr"
+          }
+        },
+        "send": "Dërgoja raportin klientit",
+        "sent": "Raporti iu dërgua klientit"
+      },
+      "industries": {
+        "heading": "Një platformë për gjithë sektorin",
+        "now": "Tani",
+        "soon": "Së shpejti",
+        "agents": {
+          "title": "Agjentët e pasurive të paluajtshme",
+          "text": "Mbështetje me AI në takimin me klientin, që e lidh klientin me pronat e agjencisë dhe përgatit një raport për ta marrë në shtëpi."
+        },
+        "property": {
+          "title": "Kompanitë e pasurive të paluajtshme dhe administratorët",
+          "text": "Ndihmë me qiradhënien, pyetjet e qiramarrësve dhe dokumentet, që të mbetet më shumë kohë për vetë administrimin."
+        },
+        "build": {
+          "title": "Ndërtimi",
+          "text": "Dokumente më të zgjuara dhe më pak detyra të përsëritura në punën e përditshme, nga planifikimi te dorëzimi."
+        }
+      },
+      "instagram": "Ndiq Realt AI Work në Instagram"
+    }
+  },
+  "nav": {
+    "primary": "Navigimi kryesor",
+    "findMyHome": "Gjej shtëpinë time"
+  },
+  "footer": {
+    "tagline": "Realt AI të ndihmon të kuptosh prioritetet e tua përpara se të shikosh shtëpi.",
+    "copyright": "© {year} Realt AI. Të gjitha të drejtat e rezervuara.",
+    "privacyLink": "Politika e privatësisë",
+    "termsLink": "Kushtet e përdorimit",
+    "contactHeading": "Na kontakto",
+    "contactIntro": "Kontakto drejtorin tonë ekzekutiv dhe zhvilluesin kryesor për pyetje, partneritete dhe më shumë.",
+    "followHeading": "Na ndiq",
+    "legalNav": "Lidhje ligjore"
+  },
+  "metadata": {
+    "title": "Realt AI – Merr vendime më të mira për banesën",
+    "description": "Realt AI është një asistent i zgjuar vendimmarrjeje që të ndihmon të kuptosh prioritetet e tua, të peshosh të mirat dhe të këqijat dhe të zgjedhësh me siguri shtëpinë e duhur."
+  },
+  "common": {
+    "skipToContent": "Kalo te përmbajtja kryesore"
+  },
+  "locale": {
+    "search": "Kërko gjuhë",
+    "noResults": "Nuk u gjet asnjë gjuhë",
+    "label": "Gjuha"
+  },
+  "accountMenu": {
+    "menuLabel": "Menyja e llogarisë",
+    "signIn": "Hyr",
+    "signInTitle": "Hyr",
+    "signInDescription": "Hyr për të ruajtur kërkimet dhe për të vazhduar aty ku e le.",
+    "profile": "Profili",
+    "settings": "Cilësimet",
+    "mySearches": "Kërkimet e ruajtura",
+    "signOut": "Dil"
+  },
+  "welcome": {
+    "back": "Mirë se u ktheve, {name}",
+    "first": "Mirë se erdhe, {name}",
+    "backNoName": "Mirë se u ktheve",
+    "firstNoName": "Mirë se erdhe"
+  },
+  "notFound": {
+    "title": "Kjo faqe nuk ekziston",
+    "text": "Lidhja mund të jetë e gabuar ose faqja është zhvendosur.",
+    "home": "Te faqja kryesore",
+    "search": "Gjej shtëpinë time të radhës"
+  },
+  "theme": {
+    "light": "e çelët",
+    "dark": "e errët",
+    "system": "e sistemit",
+    "switchLabel": "Ndrysho temën, aktualisht {theme}"
+  }
+}

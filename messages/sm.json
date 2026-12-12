@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Su'e le nofoaga e te lagona ai o lou",
+      "text": "Na faavaeina Realt AI i luga o le talitonuga e tatau ona sili atu le su'eina o se fale nai lo le na o le mauaina o se nofoaga e nofo ai. E tatau ona faatatau i le mauaina o se nofoaga e mafai ai ona olaola moni le olaga.",
+      "scroll": "Ta'avale i lalo"
+    },
+    "hero": {
+      "heading": "O e su'e se fale fou? O lo'o e i le nofoaga sa'o.",
+      "paragraph1": "Pe e te mana'o e mautotogi se fale mautotogi, faatau lou fale muamua pe su'e se nofoaga e amata fou ai, o le a fesoasoani Realt AI ia te oe i le malaga atoa o le su'eina o se nofoaga e nofo ai. Su'esu'e avanoa fou, su'e nofoaga e fetaui ma lou olaga ma maua se fesoasoani e su'e ai se fale e fetaui moni ia te oe – e le gata i luga o pepa, ae faapea foi i le olaga i aso uma.",
+      "paragraph2": "Ae o le mea e sili ona lelei? E fua fua atoa Realt AI mo i latou o lo'o su'e fale. E leai ni totogi natia, leai ni faaleleiga e totogi ma leai ni tupe faaopoopo. O lo'o matou i inei e fesoasoani ia te oe e maua le nofoaga sa'o – ma e le tatau ona e totogia se sene e tasi.",
+      "cta": "Su'e lo'u fale e soso'o ai"
+    },
+    "showcase": {
+      "label": "O se komepiuta feavea'i ma se telefoni o lo'o faaali ai le talanoaga lava e tasi a Realt AI. E tusi e se tasi le mea e mana'o e nofo ai, maua le fetaui e 87 pasene ma iloa ai o le a sau le polokalame a Realt AI i le aso 15 Fepuari 2027.",
+      "newSearch": "Su'esu'ega fou",
+      "history": "Talanoaga talu ai nei",
+      "syncedPhone": "Ua fesootai ma le telefoni",
+      "syncedLaptop": "Ua fesootai ma le komepiuta",
+      "placeholder": "Tusi ia Realt AI…",
+      "bestMatch": "Sili ona fetaui",
+      "home": "Fale mautotogi malamalama e tasi le potu moe ma le faapaologa",
+      "homeFacts": "Södermalm · 54 m² · 3,950,000 kr",
+      "lines": {
+        "q1": "O fea e te mana'o e nofo ai? Ta'u mai le nofoaga ma le taulaga.",
+        "q2": "Manaia. E te mana'o e mautotogi pe faatau?",
+        "a2": "Faatau, e tasi le potu moe ma le faapaologa",
+        "found": "Ua ou va'ai i fale ma ua ou maua le tasi e sili ona fetaui ia te oe.",
+        "app": "Ae, o se mealilo: o le a sau Realt AI o se polokalame mo iPhone ma Android i le aso 15 Fepuari 2027. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "E uiga ia i matou",
+      "statement": "O lo'o matou fausia le auala sili ona atamai e su'e ai le nofoaga e te lagona ai o lou.",
+      "cols": {
+        "what": {
+          "title": "Mea matou te faia",
+          "text": "E malamalama Realt AI i ou mana'oga, lau paketi ma lou olaga i aso uma, ma su'e fale e fetaui moni ia te oe. E faamatala fautuaga uma ina ia e iloa ai le mafuaaga."
+        },
+        "money": {
+          "title": "Le auala matou te maua ai tupe",
+          "text": "E fua fua Realt AI ma o le a tumau pea ona fua fua mo i latou o lo'o su'e fale. Matou te maua tupe e ala i le galulue faatasi ma sui faatau fale ma kamupani o fale, ae le mai ia te oe."
+        },
+        "vision": {
+          "title": "La matou va'aiga",
+          "text": "Na matou amata i tamaiti a'oga ma talavou. O lea ua matou fausia mo le maketi atoa o fale, muamua i Suetena ona sosoo ai lea ma le lalolagi atoa."
+        }
+      },
+      "stats": {
+        "freeLabel": "Fua fua mo e su'e fale",
+        "launchLabel": "Faalauiloaina i Suetena",
+        "aiLabel": "E faamatala filifiliga uma"
+      }
+    },
+    "countdown": {
+      "date": "1 FEP 2027 · 10:00",
+      "eyebrow": "Faalauiloaina",
+      "heading": "Faalauiloaina i le aso 1 Fepuari 2027 i le 10:00",
+      "sweden": "O lo'o matou amata i Suetena.",
+      "days": "aso",
+      "hours": "itula",
+      "minutes": "minute",
+      "seconds": "sekone",
+      "launched": "Ua faalauiloaina Realt AI.",
+      "waitlist": {
+        "heading": "Auai i le lisi faatali",
+        "description": "Tu'u lau imeli ma o le a matou auina atu na o le tasi le savali pe a faalauiloaina Realt AI.",
+        "placeholder": "Lau tuatusi imeli",
+        "button": "Auai",
+        "sending": "O lo'o auai…",
+        "success": "O lo'o e i le lisi. O le a matou imeli atu pe a faalauiloaina Realt AI.",
+        "invalid": "Fa'amolemole tu'u se tuatusi imeli sa'o.",
+        "error": "Ua iai se mea na sese. Toe taumafai.",
+        "consent": "Matou te faaaogaina lau imeli na o le logo atu ia te oe e uiga i le faalauiloaina."
+      }
+    },
+    "how": {
+      "heading": "E faapefea ona galue Realt AI?",
+      "subheading": "O le tele o auaunaga su'esu'e e na ona faaali atu fale. E amata Realt AI ia te oe: a'oa'o mea taua, fua faamaoni ma faamatala fautuaga uma.",
+      "steps": {
+        "describe": {
+          "title": "E malamalama ia te oe i se gagana faigofie",
+          "description": "Tusi e pei ona e tautala ai. E faitau e Realt AI lau paketi, malaga i le galuega, avanoa, lou olaga ma mea e te le taliaina lava mai au lava upu, ma liliu ai i se faamatalaga faatulagaina."
+        },
+        "weights": {
+          "title": "E a'oa'o mea e sili ona taua",
+          "description": "E le tutusa le mamafa o mana'oga uma. E avea au mea muamua ma mamafa, ina ia o le mea e sili ona taua ia te oe e filifilia ai le i'uga."
+        },
+        "conflicts": {
+          "title": "E va'ai i feteenaiga a'o le'i va'ai i ai oe",
+          "description": "A toso mana'oga e lua i itu eseese, e ta'u atu loa e Realt AI ma fesoasoani ia te oe e filifili, nai lo le faafoliga e mafai ona e maua mea uma."
+        },
+        "score": {
+          "title": "E tu'u togi manino i fale uma",
+          "description": "E maua e fale uma se togi fetaui e faavae i au mea muamua ua fuaina, faatasi ai ma mafuaaga e lagolago ai ma tete'e ai, e leai se pusa uliuli."
+        }
+      },
+      "visual": {
+        "message": "O i matou e to'alua, o se fale e 3 potu i Stockholm, i lalo ifo o le 4 miliona kr, 30 minute le umi i le galuega, o se nofoaga filemu.",
+        "chipBudget": "Paketi ≤ 4,000,000 kr",
+        "chipCommute": "Malaga ≤ 30 min",
+        "chipSpace": "3 potu",
+        "chipLifestyle": "Nofoaga filemu",
+        "weightBudget": "Paketi",
+        "weightCommute": "Malaga",
+        "weightSpace": "Avanoa",
+        "conflictTitle": "Feteenaiga o mea muamua",
+        "conflictA": "Nofoaga filemu",
+        "conflictB": "Ogatotonu o le taulaga olaola",
+        "conflictHint": "E masani ona feteenai nei mea e lua. O le fea e sili atu ona taua?",
+        "score": "87% fetaui",
+        "reasonBudget": "I totonu o lau paketi",
+        "reasonCommute": "24 min i le galuega",
+        "reasonTradeoff": "E le aofia ai le paka",
+        "caption": "Na o se faataitaiga."
+      }
+    },
+    "features": {
+      "eyebrow": "Vaega",
+      "heading": "Sili atu nai lo se su'esu'ega masani",
+      "caption": "Na o ni faataitaiga.",
+      "visual": {
+        "work": "Galuega",
+        "gym": "Faleta'alo",
+        "friends": "Uo",
+        "minutes": "min"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Su'esu'e le olaga i le si'osi'omaga o le fale",
+          "text": "Va'ai le mamao o le galuega, faleta'alo ma uo, ma mea e latalata mai: faleoloa mea'ai, paka ma felauaiga lautele. O mea uma i le faafanua e tasi, a'o le'i alu e va'ai.",
+          "label": "O se faafanua o lo'o i le ogatotonu le fale ma taimi malaga i le galuega (22 min), faleta'alo (6 min) ma uo (15 min), faatasi ai ma faleoloa mea'ai, paka ma felauaiga lautele latalata.",
+          "filters": {
+            "groceries": "Faleoloa mea'ai",
+            "parks": "Paka",
+            "transit": "Felauaiga"
+          }
+        },
+        "report": {
+          "title": "Lau lipoti o le faaiuga",
+          "text": "A iloa oe e Realt AI, e te maua se lipoti o fale e sili ona fetaui, pe aisea e fetaui ai ma le mea atonu e te mana'omia ai ona fetuuna'i. Teu pe faasoa atu i le tagata e te nonofo faatasi.",
+          "label": "O se lipoti o le faaiuga e sili ona fetaui ai se fale mautotogi malamalama e lua potu moe ma le faapaologa i le 87%, faatasi ai ma mafuaaga e lagolago ai ma tete'e ai, ma isi filifiliga e lua i le 81% ma le 74%.",
+          "visual": {
+            "save": "Teu",
+            "share": "Faasoa",
+            "title": "Lau lipoti o le faaiuga",
+            "bestMatch": "Sili ona fetaui",
+            "home": "Fale mautotogi malamalama ma le faapaologa",
+            "facts": "3 potu · 74 m² · 3,950,000 kr",
+            "pro1": "I totonu o lau paketi",
+            "pro2": "24 min i le galuega",
+            "pro3": "Auala filemu latalata i le paka",
+            "con1": "Leai se lifi",
+            "more": "Isi filifiliga lelei",
+            "alt1": "Fale fesootai i se nofoaga filemu",
+            "alt2": "Fale mautotogi ma le faapaologa tele"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "O le a la le mea o e faatali ai? Su'e le fale o au miti.",
+      "text": "E na o ni nai minute e ta'u atu ai ia Realt AI mea e taua ia te oe. Fua fua atoa, leai se mailei.",
+      "steps": {
+        "tell": "Ta'u mai le mea e te mana'o ai",
+        "report": "Maua lau lipoti o le faaiuga",
+        "home": "Su'e lou fale"
+      },
+      "button": "Amata"
+    },
+    "work": {
+      "heading": "E te galue i fanua ma fale? Va'ai Realt AI Work.",
+      "text": "AI e fesoasoani i kamupani o fale ma fausaga i galuega i aso uma, mai le otometi i meafaigaluega e sili atu ona atamai. Ina ia faigofie ma vave lau galuega.",
+      "text2": "O le tele o galuega i lenei pisinisi e alu i galuega tutusa i taimi uma: aoina faamatalaga, sauniuni pepa ma tali fesili tutusa. E ave e Realt AI Work na vaega, ina ia mafai ona e faaaogaina lou taimi i mea e mana'omia moni ai oe.",
+      "status": "O lo'o atia'e nei: Realt AI Work mo sui faatau fale",
+      "tablet": {
+        "label": "O se papa komepiuta ma Realt AI Work i se fonotaga ma se tagata faatau: e tusi e le sui le mea o lo'o su'e e le tagata faatau, e filifili e Work meatotino e tolu a le ofisa e sili ona fetaui ma auina atu le lipoti i le tagata faatau.",
+        "office": "Lau ofisa",
+        "nav": {
+          "meeting": "Fonotaga ma le tagata faatau",
+          "listings": "A matou meatotino",
+          "reports": "Lipoti"
+        },
+        "onlyOurs": "Na o meatotino a le ofisa",
+        "placeholder": "Faamatala le mea o lo'o su'e e le tagata faatau …",
+        "request": "Aiga e tasi le tamaitiiti. Fale pe fale fesootai, 3.2 miliona le maualuga, latalata i a'oga ma le natura.",
+        "found": "E tolu meatotino a le ofisa e fetaui ma lenei tagata faatau. O i latou nei, o le sili ona lelei muamua.",
+        "listings": {
+          "one": {
+            "title": "Fale ma le togalaau",
+            "facts": "5 potu · 142 m² · 2,950,000 kr"
+          },
+          "two": {
+            "title": "Fale fesootai latalata i a'oga",
+            "facts": "4 potu · 104 m² · 2,450,000 kr"
+          },
+          "three": {
+            "title": "Fale masaga malamalama",
+            "facts": "4 potu · 118 m² · 3,150,000 kr"
+          }
+        },
+        "send": "Auina le lipoti i le tagata faatau",
+        "sent": "Ua auina atu le lipoti i le tagata faatau"
+      },
+      "industries": {
+        "heading": "Tasi le tulaga mo le pisinisi atoa",
+        "now": "Nei",
+        "soon": "O le a sau",
+        "agents": {
+          "title": "Sui faatau fale",
+          "text": "Lagolago AI i le fonotaga ma le tagata faatau e faafetaui ai tagata faatau ma meatotino a le ofisa lava ia ma sauni se lipoti e ave i le fale."
+        },
+        "property": {
+          "title": "Kamupani meatotino ma pule",
+          "text": "Fesoasoani i le mautotogi, fesili a tagata mautotogi ma pepa, ina ia tele atu le taimi mo le pulega moni."
+        },
+        "build": {
+          "title": "Fausaga",
+          "text": "Pepa e sili atu ona atamai ma itiiti galuega toe faia i aso uma, mai le fuafuaga i le tuuina atu."
+        }
+      },
+      "instagram": "Mulimuli ia Realt AI Work i Instagram"
+    }
+  },
+  "nav": {
+    "primary": "Faatonuga autu",
+    "findMyHome": "Su'e lo'u fale"
+  },
+  "footer": {
+    "tagline": "E fesoasoani Realt AI ia te oe e malamalama i au mea muamua a'o le'i va'ai i fale.",
+    "copyright": "© {year} Realt AI. Ua puipuia aia tatau uma.",
+    "privacyLink": "Faiga faavae tumaoti",
+    "termsLink": "Tuutuuga o le faaaogaina",
+    "contactHeading": "Faafesootai mai",
+    "contactIntro": "Faafesootai le matou pule sili ma le atia'e sili mo fesili, galulue faatasi ma isi mea.",
+    "followHeading": "Mulimuli mai ia i matou",
+    "legalNav": "So'oga faaletulafono"
+  },
+  "metadata": {
+    "title": "Realt AI – Fai ni faaiuga sili atu e uiga i fale",
+    "description": "O Realt AI o se fesoasoani atamai i faaiuga e fesoasoani ia te oe e malamalama i au mea muamua, fua aoga ma mea le lelei ma filifili le fale sa'o ma le mautinoa."
+  },
+  "common": {
+    "skipToContent": "Oso i le anotusi autu"
+  },
+  "locale": {
+    "search": "Su'e gagana",
+    "noResults": "E leai se gagana na maua",
+    "label": "Gagana"
+  },
+  "accountMenu": {
+    "menuLabel": "Lisi o le teugatupe",
+    "signIn": "Ulufale",
+    "signInTitle": "Ulufale",
+    "signInDescription": "Ulufale e teu ai su'esu'ega ma faaauau mai le mea na e tu ai.",
+    "profile": "Faamatalaga",
+    "settings": "Seti",
+    "mySearches": "Su'esu'ega ua teuina",
+    "signOut": "Alu ese"
+  },
+  "welcome": {
+    "back": "Afio mai toe, {name}",
+    "first": "Afio mai, {name}",
+    "backNoName": "Afio mai toe",
+    "firstNoName": "Afio mai"
+  },
+  "notFound": {
+    "title": "E le o iai lenei itulau",
+    "text": "Atonu e sese le so'oga, pe ua siitia le itulau.",
+    "home": "Alu i le itulau autu",
+    "search": "Su'e lo'u fale e soso'o ai"
+  },
+  "theme": {
+    "light": "malamalama",
+    "dark": "pogisa",
+    "system": "faiga",
+    "switchLabel": "Sui le autu, nei {theme}"
+  }
+}

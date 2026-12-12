@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Özıñdı üidegıdei sezınetın jerdı tap",
+      "text": "Realt AI baspana ızdeu tek tūratyn jer tabudan artyq boluy kerek degen senımmen qūryldy. Būl ömır şynymen güldene alatyn jerdı aşu boluy kerek.",
+      "scroll": "Tömen ainaldyr"
+    },
+    "hero": {
+      "heading": "Jaña üi ızdep jürsıñ be? Dūrys jerge keldıñ.",
+      "paragraph1": "Päter jaldağyñ kele me, alğaşqy üiıñdı satyp alğyñ kele me, älde jañadan bastaityn jer ızdeisıñ be, Realt AI baspana ızdeudıñ bükıl jolynda sağan kömektesedı. Jaña mümkındıkterdı zerttep, ömır saltyña sai audandardy tauyp, şynymen laiyq üi tabuğa kömek al – qağaz jüzınde ğana emes, kündelıktı ömırde de.",
+      "paragraph2": "Al eñ jaqsysy? Realt AI baspana ızdeuşıler üşın tolyğymen tegın. Jasyryn tölemder, aqyly jañartular jäne qosymşa şyğyndar joq. Bız sağan dūrys jerdı tabuğa kömektesu üşın osyndamyz – jäne būl sağan bır tiyn da tūrmauy kerek.",
+      "cta": "Kelesı üiımdı tabu"
+    },
+    "showcase": {
+      "label": "Bır noutbuk pen bır telefonda Realt AI-dıñ bır chaty körsetılgen. Bıreu qaida tūrğysy keletının jazady, 87 paiyzdyq säikestık alady jäne Realt AI qosymşasy 2027 jylğy 15 aqpanda şyğatynyn bıledı.",
+      "newSearch": "Jaña ızdeu",
+      "history": "Soñğy chattar",
+      "syncedPhone": "Telefonmen sinhrondaldy",
+      "syncedLaptop": "Noutbukpen sinhrondaldy",
+      "placeholder": "Realt AI-ge jaz…",
+      "bestMatch": "Eñ jaqsy säikestık",
+      "home": "Balkony bar jaryq bır bölmelı päter",
+      "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
+      "lines": {
+        "q1": "Qaida tūrğyñ keledı? Audandy jäne qalany ait.",
+        "q2": "Keremet. Jaldağyñ kele me, älde satyp alğyñ kele me?",
+        "a2": "Satyp alu, balkony bar bır jatyn bölme",
+        "found": "Men baspanalardy qarap şyqtym jäne sağan eñ laiyğyn taptym.",
+        "app": "Aitpaqşy, bır qūpiia: Realt AI 2027 jylğy 15 aqpanda iPhone jäne Android üşın qosymşa retınde şyğady. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Bız turaly",
+      "statement": "Bız özıñdı üidegıdei sezınetın jerdı tabudyñ eñ aqyldy jolyn jasap jatyrmyz.",
+      "cols": {
+        "what": {
+          "title": "Bız ne ısteimız",
+          "text": "Realt AI senıñ qajettılıkterıñdı, biudjetıñdı jäne kündelıktı ömırıñdı tüsınıp, sağan şynymen laiyq baspanalardy tabady. Är ūsynys tüsındırıledı, sondyqtan nege ekenın bılesıñ."
+        },
+        "money": {
+          "title": "Bız qalai tabys tabamyz",
+          "text": "Realt AI baspana ızdeuşıler üşın tegın jäne tegın bolyp qala beredı. Bız jyljymaityn mülık agentterımen jäne tūrğyn üi kompaniialarymen serıktestıkten tabys tabamyz, eşqaşan senen emes."
+        },
+        "vision": {
+          "title": "Bızdıñ közqarasymyz",
+          "text": "Bız studentter men jastardan bastadyq. Endı bız bükıl tūrğyn üi naryğy üşın jasap jatyrmyz, aldymen Şvetsiiada, sodan keiın älemnıñ qalğan bölıgınde."
+        }
+      },
+      "stats": {
+        "freeLabel": "Baspana ızdeuşıler üşın tegın",
+        "launchLabel": "Şvetsiiada ıske qosu",
+        "aiLabel": "Är tañdaudy tüsındıretın"
+      }
+    },
+    "countdown": {
+      "date": "2027 AQP 1 · 10:00",
+      "eyebrow": "Iske qosu",
+      "heading": "Iske qosu 2027 jylğy 1 aqpanda sağat 10:00-de",
+      "sweden": "Bız Şvetsiiadan bastaimyz.",
+      "days": "kün",
+      "hours": "sağat",
+      "minutes": "minut",
+      "seconds": "sekund",
+      "launched": "Realt AI ıske qosyldy.",
+      "waitlist": {
+        "heading": "Kütu tızımıne qosyl",
+        "description": "Elektrondyq poştañdy engız, Realt AI ıske qosylğanda bız bır ğana habar jıberemız.",
+        "placeholder": "Elektrondyq poşta mekenjaiyñ",
+        "button": "Qosylu",
+        "sending": "Qosyluda…",
+        "success": "Sen tızımdesıñ. Realt AI ıske qosylğanda sağan hat jıberemız.",
+        "invalid": "Jaramdy elektrondyq poşta mekenjaiyn engız.",
+        "error": "Bırdeñe dūrys bolmady. Qaitalap kör.",
+        "consent": "Bız poştañdy tek ıske qosu turaly habarlau üşın paidalanamyz."
+      }
+    },
+    "how": {
+      "heading": "Realt AI qalai jūmys ısteidı?",
+      "subheading": "Köptegen ızdeu qyzmetterı jai ğana baspanalardy körsetedı. Realt AI senen bastaidy: ne mañyzdy ekenın üirenedı, ony adal tarazylaidy jäne är ūsynysty tüsındıredı.",
+      "steps": {
+        "describe": {
+          "title": "Senı qarapaiym tılde tüsınedı",
+          "description": "Söilegendei jaz. Realt AI senıñ sözderıñnen biudjettı, jūmysqa deiıngı joldy, kölemdı, ömır saltyn jäne müldem kelıspeitın närselerıñdı anyqtap, qūrylymdy profilge ainaldyrady."
+        },
+        "weights": {
+          "title": "Eñ mañyzdysyn üirenedı",
+          "description": "Barlyq tılektıñ salmağy bırdei emes. Basymdyqtaryñ salmaqqa ainalady, sondyqtan nätijenı sağan eñ mañyzdy närse anyqtaidy."
+        },
+        "conflicts": {
+          "title": "Qaişylyqtardy senen būryn baiqaidy",
+          "description": "Ekı tılek qarama-qarsy jaqqa tartqanda, Realt AI bırden aityp, tañdauğa kömektesedı, bärın aluğa bolatyndai tür körsetpeidı."
+        },
+        "score": {
+          "title": "Är baspanany aşyq bağalaidy",
+          "description": "Är baspana senıñ salmaqtalğan basymdyqtaryña negızdelgen säikestık ūpaiyn alady, oñ jäne terıs sebepterımen, qara jäşıksız."
+        }
+      },
+      "visual": {
+        "message": "Bız ekeumız, Stokgolmde 3 bölmelı baspana, 4 million kr-dan tömen, jūmysqa deiın eñ köbı 30 minut, tynyş audan.",
+        "chipBudget": "Biudjet ≤ 4 000 000 kr",
+        "chipCommute": "Jol ≤ 30 min",
+        "chipSpace": "3 bölme",
+        "chipLifestyle": "Tynyş audan",
+        "weightBudget": "Biudjet",
+        "weightCommute": "Jol",
+        "weightSpace": "Kölem",
+        "conflictTitle": "Basymdyqtar qaişylyğy",
+        "conflictA": "Tynyş audan",
+        "conflictB": "Qyzu qala ortalyğy",
+        "conflictHint": "Būl ekeuı jiı qaişy keledı. Qaisysy mañyzdyraq?",
+        "score": "87% säikestık",
+        "reasonBudget": "Biudjetıñe sai",
+        "reasonCommute": "Jūmysqa 24 min",
+        "reasonTradeoff": "Tūraq kırmeidı",
+        "caption": "İlliustratsiialyq mysal."
+      }
+    },
+    "features": {
+      "eyebrow": "Mümkındıkter",
+      "heading": "Kädımgı ızdeuden artyq",
+      "caption": "İlliustratsiialyq mysaldar.",
+      "visual": {
+        "work": "Jūmys",
+        "gym": "Sportzal",
+        "friends": "Dostar",
+        "minutes": "min"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Baspana mañyndağy ömırdı zertteñız",
+          "text": "Jūmys, sportzal jäne dostar qanşalyqty alys ekenın jäne jaqyn mañda ne bar ekenın kör: dükender, saiabaqtar jäne qoğamdyq kölık. Barlyğy bır kartada, qarauğa barar aldynda.",
+          "label": "Ortasynda baspana bar karta: jūmysqa (22 min), sportzalğa (6 min) jäne dostarğa (15 min) deiıngı jol uaqyty, sondai-aq jaqyn mañdağy dükender, saiabaqtar jäne qoğamdyq kölık.",
+          "filters": {
+            "groceries": "Dükender",
+            "parks": "Saiabaq",
+            "transit": "Kölık"
+          }
+        },
+        "report": {
+          "title": "Şeşım esebıñ",
+          "text": "Realt AI senı tanyğan soñ, sağan eñ laiyq baspanalar, olardyñ nege laiyq ekenı jäne qai jerde mämılege keluge tura keletını bar esep berıledı. Ony saqta nemese bırge tūratyn adammen bölıs.",
+          "label": "Şeşım esebı: eñ jaqsy säikestık – 87% balkony bar jaryq ekı bölmelı päter, oñ jäne terıs sebepterımen, sondai-aq 81% jäne 74% bolatyn tağy ekı nūsqa.",
+          "visual": {
+            "save": "Saqtau",
+            "share": "Bölısu",
+            "title": "Şeşım esebıñ",
+            "bestMatch": "Eñ jaqsy säikestık",
+            "home": "Balkony bar jaryq päter",
+            "facts": "3 bölme · 74 m² · 3 950 000 kr",
+            "pro1": "Biudjetıñe sai",
+            "pro2": "Jūmysqa 24 min",
+            "pro3": "Saiabaq mañyndağy tynyş köşe",
+            "con1": "Lift joq",
+            "more": "Basqa jaqsy nūsqalar",
+            "alt1": "Tynyş audandağy taunhaus",
+            "alt2": "Ülken balkony bar päter"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Endeşe nege kütesıñ? Arman üiıñdı tap.",
+      "text": "Realt AI-ge sağan ne mañyzdy ekenın aitu bırneşe minutty ğana alady. Tolyğymen tegın, jasyryn şartsyz.",
+      "steps": {
+        "tell": "Ne qalaitynyñdy ait",
+        "report": "Şeşım esebıñdı al",
+        "home": "Üiıñdı tap"
+      },
+      "button": "Bastau"
+    },
+    "work": {
+      "heading": "Jyljymaityn mülık salasynda jūmys ısteisıñ be? Realt AI Work-tı qara.",
+      "text": "Jyljymaityn mülık jäne qūrylys kompaniialaryna kündelıktı jūmysta kömektesetın Jİ, avtomattandyrudan bastap aqyldy qūraldarğa deiın. Jūmysyñ jeñıl ärı jyldam boluy üşın.",
+      "text2": "Saladağy jūmystyñ köp bölıgı bırdei tapsyrmalarğa qaita-qaita ketedı: aqparat jinau, qūjattar daiyndau jäne sol sūraqtarğa jauap beru. Realt AI Work osy bölıkterdı öz moinyna alady, sonda sen uaqytyñdy şynymen sağan qajet ısterge jūmsai alasyñ.",
+      "status": "Qazır äzırlenude: jyljymaityn mülık agentterıne arnalğan Realt AI Work",
+      "tablet": {
+        "label": "Klientpen kezdesudegı Realt AI Work bar planşet: agent klienttıñ ne ızdeitının jazady, Work keñsenıñ eñ laiyq üş nysanyn tañdaidy jäne esep klientke jıberıledı.",
+        "office": "Senıñ agenttıgıñ",
+        "nav": {
+          "meeting": "Klientpen kezdesu",
+          "listings": "Bızdıñ nysandar",
+          "reports": "Esepter"
+        },
+        "onlyOurs": "Tek keñse nysandary",
+        "placeholder": "Klienttıñ ne ızdeitının sipatta …",
+        "request": "Bır balasy bar otbasy. Üi nemese taunhaus, eñ köbı 3,2 million, mektep pen tabiğatqa jaqyn.",
+        "found": "Keñsenıñ üş nysany osy klientke sai keledı. Mıne, eñ jaqsysy bırınşı.",
+        "listings": {
+          "one": {
+            "title": "Baqşasy bar üi",
+            "facts": "5 bölme · 142 m² · 2 950 000 kr"
+          },
+          "two": {
+            "title": "Mektepke jaqyn taunhaus",
+            "facts": "4 bölme · 104 m² · 2 450 000 kr"
+          },
+          "three": {
+            "title": "Jaryq ekı otbasylyq üi",
+            "facts": "4 bölme · 118 m² · 3 150 000 kr"
+          }
+        },
+        "send": "Eseptı klientke jıberu",
+        "sent": "Esep klientke jıberıldı"
+      },
+      "industries": {
+        "heading": "Bükıl salağa arnalğan bır platforma",
+        "now": "Qazır",
+        "soon": "Jaqynda",
+        "agents": {
+          "title": "Jyljymaityn mülık agentterı",
+          "text": "Klientpen kezdesude klienttı keñsenıñ öz nysandarymen säikestendıretın jäne üige alyp ketuge esep daiyndaityn Jİ kömegı."
+        },
+        "property": {
+          "title": "Jyljymaityn mülık kompaniialary men basqaruşylar",
+          "text": "Jalğa beru, jalğa aluşylardyñ sūraqtary jäne qūjattarmen kömek, naqty basqaruğa köbırek uaqyt qaluy üşın."
+        },
+        "build": {
+          "title": "Qūrylys",
+          "text": "Josparlaudan tapsyruğa deiın, aqyldyraq qūjattama jäne kün saiyn azyraq qaitalanatyn tapsyrmalar."
+        }
+      },
+      "instagram": "Realt AI Work-ke Instagram-da jazyl"
+    }
+  },
+  "nav": {
+    "primary": "Negızgı navigatsiia",
+    "findMyHome": "Üiımdı tabu"
+  },
+  "footer": {
+    "tagline": "Realt AI baspana qaramas būryn basymdyqtaryñdy tüsınuge kömektesedı.",
+    "copyright": "© {year} Realt AI. Barlyq qūqyqtar qorğalğan.",
+    "privacyLink": "Qūpiialylyq saiasaty",
+    "termsLink": "Paidalanu şarttary",
+    "contactHeading": "Bızben bailanys",
+    "contactIntro": "Sūraqtar, serıktestık jäne basqa da mäseleler boiynşa bas direktorymyz ärı jetekşı äzırleuşımızben bailanys.",
+    "followHeading": "Bızge jazyl",
+    "legalNav": "Qūqyqtyq sıltemeler"
+  },
+  "metadata": {
+    "title": "Realt AI – Baspana turaly jaqsyraq şeşım qabylda",
+    "description": "Realt AI – basymdyqtaryñdy tüsınuge, artyqşylyqtar men kemşılıkterdı tarazylauğa jäne dūrys baspanany senımmen tañdauğa kömektesetın aqyldy şeşım kömekşısı."
+  },
+  "common": {
+    "skipToContent": "Negızgı mazmūnğa ötu"
+  },
+  "locale": {
+    "search": "Tıl ızdeu",
+    "noResults": "Tıl tabylmady",
+    "label": "Tıl"
+  },
+  "accountMenu": {
+    "menuLabel": "Tırkelgı mäzırı",
+    "signIn": "Kıru",
+    "signInTitle": "Kıru",
+    "signInDescription": "Izdeulerdı saqtau jäne toqtağan jerden jalğastyru üşın kır.",
+    "profile": "Profil",
+    "settings": "Baptaular",
+    "mySearches": "Saqtalğan ızdeuler",
+    "signOut": "Şyğu"
+  },
+  "welcome": {
+    "back": "Qaita qoş keldıñ, {name}",
+    "first": "Qoş keldıñ, {name}",
+    "backNoName": "Qaita qoş keldıñ",
+    "firstNoName": "Qoş keldıñ"
+  },
+  "notFound": {
+    "title": "Būl bet joq",
+    "text": "Sılteme qate boluy mümkın nemese bet basqa jerge köşırılgen.",
+    "home": "Basty betke ötu",
+    "search": "Kelesı üiımdı tabu"
+  },
+  "theme": {
+    "light": "aşyq",
+    "dark": "qarañğy",
+    "system": "jüielık",
+    "switchLabel": "Taqyrypty özgertu, qazır {theme}"
+  }
+}

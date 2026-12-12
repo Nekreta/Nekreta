@@ -31,11 +31,37 @@
     "switchLabel": "Switch theme, currently {theme}"
   },
   "locale": {
+    "search": "Search language",
+    "noResults": "No language found",
     "label": "Language",
     "sv": "Svenska",
     "en": "English"
   },
   "home": {
+    "showcase": {
+      "label": "A laptop and a phone showing the same Realt AI chat. Someone types where they want to live, gets an 87 percent match and learns that the Realt AI app arrives on 15 February 2027.",
+      "newSearch": "New search",
+      "history": "Recent chats",
+      "syncedPhone": "Synced with phone",
+      "syncedLaptop": "Synced with laptop",
+      "placeholder": "Message Realt AI…",
+      "bestMatch": "Best match",
+      "home": "Bright one-bed with balcony",
+      "homeFacts": "Södermalm · 54 m² · 3,950,000 kr",
+      "lines": {
+        "q1": "Where do you want to live? Tell me the area and the city.",
+        "a1": "Södermalm, Stockholm",
+        "q2": "Great. Do you want to rent or buy?",
+        "a2": "Buy, a one-bed with a balcony",
+        "found": "I've gone through the homes and found the one that fits you best.",
+        "app": "By the way, a secret: Realt AI is coming as an app for iPhone and Android on 15 February 2027. 📱"
+      }
+    },
+    "intro": {
+      "heading": "Find where you belong",
+      "text": "Realt AI was founded on the belief that finding a home should be about more than finding a place to live. It should be about discovering a place where life can truly unfold.",
+      "scroll": "Scroll down"
+    },
     "badge": "An AI-first decision assistant",
     "hero": {
       "heading": "Looking for a new home? You've found the right place.",
@@ -52,6 +78,30 @@
       }
     },
     "about": {
+      "stats": {
+        "freeValue": "100%",
+        "freeLabel": "Free for home seekers",
+        "launchValue": "2027",
+        "launchLabel": "Launching in Sweden",
+        "aiValue": "AI",
+        "aiLabel": "That explains every choice"
+      },
+      "cols": {
+        "what": {
+          "title": "What we do",
+          "text": "Realt AI understands your needs, your budget and your everyday life, and finds the homes that truly fit you. Every recommendation is explained, so you know why."
+        },
+        "money": {
+          "title": "How we make money",
+          "text": "Realt AI is and will stay free for people looking for a home. We earn from partnerships with estate agents and housing companies, never from you."
+        },
+        "vision": {
+          "title": "Our vision",
+          "text": "We started with students and young adults. Now we're building for the whole housing market, first in Sweden, then the rest of the world."
+        }
+      },
+      "statement": "We're building the smartest way to find where you belong.",
+      "eyebrow": "About us",
       "heading": "About us",
       "p1": "Realt AI is an AI-driven housing intelligence company built to transform how people discover, evaluate and choose their next home.",
       "p2": "Realt AI was first created to help students and young adults find housing that fits their finances, education and lifestyle. We then realised that the same challenges exist across the entire housing market.",
@@ -61,6 +111,7 @@
       "tagline": "Realt AI — A smarter way to find where you belong."
     },
     "countdown": {
+      "date": "1 FEB 2027 · 10:00",
       "eyebrow": "Launch",
       "heading": "Launching 1 February 2027 at 10:00",
       "sweden": "We are starting in Sweden.",
@@ -139,6 +190,12 @@
       "heading": "So what are you waiting for? Find your dream home.",
       "paragraph1": "It takes just a few minutes to tell Realt AI what matters to you. Write in your own words, answer a couple of quick questions and see how your priorities shape the homes that fit you best.",
       "paragraph2": "And once again: Realt AI is completely free for people looking for a home. No hidden fees, no paid upgrades, no catch. There is no good reason not to try it. The worst that can happen is that you understand your own priorities a little better, and the best is that you find the place where you belong.",
+      "text": "It takes a few minutes to tell Realt AI what matters to you. Completely free, no catch.",
+      "steps": {
+        "tell": "Tell us what you want",
+        "report": "Get your decision report",
+        "home": "Find your home"
+      },
       "button": "Get started"
     },
     "contact": {
@@ -149,7 +206,7 @@
       "business": "An estate agent, landlord or company that wants to know more? Write to us and we will tell you what a collaboration could look like."
     },
     "features": {
-      "heading": "Our key features",
+      "heading": "More than an ordinary search",
       "analysis": {
         "title": "Personalised AI analysis",
         "subtitle": "Housing decisions, built around you.",
@@ -169,6 +226,39 @@
         "p1": "Realt AI goes beyond traditional housing filters by evaluating properties according to your individual needs, preferences and priorities. Instead of simply showing you listings that match a set of search criteria, our AI analyses how well each housing option aligns with the way you want to live.",
         "p2": "Each recommendation is designed to help you understand why a particular property may be a good fit, highlighting relevant advantages, potential disadvantages and important factors to consider. You can compare different options based on what matters most to you, rather than getting lost in endless listings.",
         "p3": "The result is a more focused and intelligent housing search, where every recommendation has a purpose — helping you spend less time searching and more time discovering a place that truly feels right."
+      },
+      "eyebrow": "Features",
+      "spotlight": {
+        "area": {
+          "title": "Explore life around the home",
+          "text": "See how far it is to work, the gym and your friends, and what's around the corner: grocery stores, parks and public transport. All on one map, before you go to a viewing.",
+          "label": "A map with a home in the middle and travel times to work (22 min), the gym (6 min) and friends (15 min), plus grocery stores, parks and public transport nearby.",
+          "filters": {
+            "groceries": "Groceries",
+            "parks": "Parks",
+            "transit": "Transit"
+          }
+        },
+        "report": {
+          "title": "Your decision report",
+          "text": "Once Realt AI has got to know you, you get a report with the homes that suit you best, why they fit and what you might have to compromise on. Save it, or share it with the person you'll live with.",
+          "label": "A decision report where the best match is a bright two-bedroom flat with a balcony at 87%, with the reasons for and against, and two more options at 81% and 74%.",
+          "visual": {
+            "save": "Save",
+            "share": "Share",
+            "title": "Your decision report",
+            "bestMatch": "Best match",
+            "home": "Bright flat with a balcony",
+            "facts": "3 rooms · 74 m² · SEK 3,950,000",
+            "pro1": "Within your budget",
+            "pro2": "24 min to work",
+            "pro3": "Quiet street near the park",
+            "con1": "No lift",
+            "more": "More good options",
+            "alt1": "Townhouse in a quiet area",
+            "alt2": "Flat with a big balcony"
+          }
+        }
       },
       "more": "Click to see more",
       "less": "Show less",
@@ -229,7 +319,8 @@
       }
     },
     "work": {
-      "heading": "In the property business? Take a look at Realt AI Work.",
+      "heading": "In the property business? Take a look at Realt AI Work."
+,
       "text": "AI that helps companies in property and construction with their everyday work, from automation to smarter tools. So your job gets easier and faster.",
       "text2": "A lot of the work in the industry goes into the same tasks over and over: gathering information, putting together paperwork and answering the same questions. Realt AI Work takes care of those parts, so you can spend your time on what actually needs you.",
       "images": {
@@ -240,6 +331,54 @@
         "keys": "Keys to a new home handed over at the door"
       },
       "status": "In the works right now: Realt AI Work for estate agents",
+      "eyebrow": "Realt AI Work",
+      "tablet": {
+        "label": "A tablet with Realt AI Work in a client meeting: the agent types what the client is looking for, Work picks the three office homes that fit best and the report goes to the client.",
+        "office": "Your agency",
+        "nav": {
+          "meeting": "Client meeting",
+          "listings": "Our homes",
+          "reports": "Reports"
+        },
+        "onlyOurs": "Only the office's homes",
+        "placeholder": "Describe what the client is looking for …",
+        "request": "Family with one child. House or townhouse, max 3.2 million, close to a school and nature.",
+        "found": "Three of the office's homes fit this client. Here they are, best first.",
+        "listings": {
+          "one": {
+            "title": "House with a garden",
+            "facts": "5 rooms · 142 m² · SEK 2,950,000"
+          },
+          "two": {
+            "title": "Townhouse near the school",
+            "facts": "4 rooms · 104 m² · SEK 2,450,000"
+          },
+          "three": {
+            "title": "Bright semi-detached house",
+            "facts": "4 rooms · 118 m² · SEK 3,150,000"
+          }
+        },
+        "send": "Send the report to the client",
+        "sent": "The report has been sent to the client"
+      },
+      "industries": {
+        "heading": "One platform for the whole industry",
+        "now": "Now",
+        "soon": "Coming soon",
+        "agents": {
+          "title": "Estate agents",
+          "text": "AI support in the client meeting that matches the client with the office's own homes and puts together a report to take home."
+        },
+        "property": {
+          "title": "Property companies and managers",
+          "text": "Help with letting, tenants' questions and paperwork, so more time goes to the actual management."
+        },
+        "build": {
+          "title": "Construction",
+          "text": "Smarter paperwork and fewer repeated tasks in everyday work, from planning to handover."
+        }
+      },
+      "instagram": "Follow Realt AI Work on Instagram",
       "card": {
         "title": "How we help estate agents",
         "more": "Read more",
@@ -1217,6 +1356,25 @@
     "backToSite": "Back to the site",
     "situationTitle": "Your situation",
     "conflictsTitle": "Priority conflict",
+    "conflictHeadsUp": "Heads up",
+    "conflictQuestion": "What matters most to you?",
+    "conflictChosen": "Got it. I'll keep that in mind when I compare homes.",
+    "conflictShort": {
+      "inverted-budget-range": "Your lowest budget is higher than your highest, so no home can match.",
+      "budget-vs-location": "A short commute and a tight budget rarely go together. Central homes cost more.",
+      "space-vs-budget-scale": "Many bedrooms on a tight budget leaves very few homes to choose from.",
+      "commute-vs-lifestyle-nature": "Calm and green areas are usually further out, so the commute gets longer.",
+      "family-growth-vs-space": "You plan for a bigger family, but the size you asked for fits you today.",
+      "safety-vs-affordability": "The safest areas are often the most expensive ones.",
+      "nature-vs-city-center": "Living in the city center and close to nature is hard to get at the same time.",
+      "nightlife-vs-noise-sensitivity": "Nightlife and quiet evenings rarely live on the same street.",
+      "wfh-vs-layout": "You work from home, but the size you asked for has no room for an office.",
+      "pets-vs-rental-restrictions": "Not all homes allow pets, so the choice gets smaller.",
+      "future-plans-vs-budget": "Your plans ahead may need more than today's budget allows.",
+      "ownership-vs-flexibility": "You want both to stay long and to be able to move easily.",
+      "parking-vs-central-location": "Central homes rarely come with parking.",
+      "accessibility-vs-older-buildings": "Older buildings often lack lifts and step-free entrances."
+    },
     "gate": {
       "title": "Sign in to continue",
       "subtitle": "Log in or create a free account to talk to the assistant.",
@@ -1602,6 +1760,7 @@
       "back": "To Realt AI for home seekers"
     },
     "broker": {
+      "conflictQuestion": "What matters most to the client?",
       "ask_hobbyAddress": "Would you like to add the addresses of the places the client goes in their free time, like the gym or club? Then I show the way there from every home, and the search gets more precise. Write for example “Gym: Storgatan 5, Hultsfred”. Separate several addresses with semicolons. Is the client new in town? Tap the button and I will find new places near every home.",
       "why_hobbyAddress": "Why I ask: with the address the client sees exactly how far it is to their own places, not just to the nearest ones.",
       "hobbyFindForMe": "Find new places for the client",

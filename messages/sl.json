@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Najdi kraj, kamor spadaš",
+      "text": "Realt AI je nastal iz prepričanja, da mora biti iskanje doma več kot le iskanje kraja za bivanje. Biti mora odkrivanje kraja, kjer se življenje lahko zares razcveti.",
+      "scroll": "Pomakni se navzdol"
+    },
+    "hero": {
+      "heading": "Iščeš nov dom? Na pravem mestu si.",
+      "paragraph1": "Ne glede na to, ali želiš najeti stanovanje, kupiti svojo prvo hišo ali najti kraj za nov začetek, ti Realt AI pomaga na celotni poti. Odkrij nove možnosti, poišči soseske, ki ustrezajo tvojemu načinu življenja, in dobi pomoč pri iskanju doma, ki ti zares ustreza – ne le na papirju, ampak tudi v vsakdanu.",
+      "paragraph2": "Najboljše pa? Realt AI je za iskalce stanovanj popolnoma brezplačen. Brez skritih stroškov, plačljivih nadgradenj in dodatnih stroškov. Tu smo, da ti pomagamo najti pravi kraj – in to te ne bi smelo nič stati.",
+      "cta": "Najdi moj naslednji dom"
+    },
+    "showcase": {
+      "label": "Prenosnik in telefon z istim klepetom Realt AI. Nekdo napiše, kje želi živeti, dobi 87-odstotno ujemanje in izve, da aplikacija Realt AI izide 15. februarja 2027.",
+      "newSearch": "Novo iskanje",
+      "history": "Nedavni klepeti",
+      "syncedPhone": "Sinhronizirano s telefonom",
+      "syncedLaptop": "Sinhronizirano s prenosnikom",
+      "placeholder": "Piši Realt AI…",
+      "bestMatch": "Najboljše ujemanje",
+      "home": "Svetlo enosobno stanovanje z balkonom",
+      "homeFacts": "Södermalm · 54 m² · 3.950.000 kr",
+      "lines": {
+        "q1": "Kje želiš živeti? Povej mi sosesko in mesto.",
+        "q2": "Odlično. Bi najel ali kupil?",
+        "a2": "Kupil, enosobno z balkonom",
+        "found": "Pregledal sem stanovanja in našel tisto, ki ti najbolj ustreza.",
+        "app": "Mimogrede, skrivnost: Realt AI pride kot aplikacija za iPhone in Android 15. februarja 2027. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "O nas",
+      "statement": "Gradimo najpametnejši način, da najdeš kraj, kamor spadaš.",
+      "cols": {
+        "what": {
+          "title": "Kaj počnemo",
+          "text": "Realt AI razume tvoje potrebe, proračun in vsakdan ter najde domove, ki ti zares ustrezajo. Vsako priporočilo je pojasnjeno, da veš zakaj."
+        },
+        "money": {
+          "title": "Kako služimo",
+          "text": "Realt AI je in bo ostal brezplačen za iskalce stanovanj. Služimo s partnerstvi z nepremičninskimi posredniki in stanovanjskimi podjetji, nikoli na tvoj račun."
+        },
+        "vision": {
+          "title": "Naša vizija",
+          "text": "Začeli smo s študenti in mladimi. Zdaj gradimo za celoten stanovanjski trg, najprej na Švedskem, nato pa še v preostalem svetu."
+        }
+      },
+      "stats": {
+        "freeLabel": "Brezplačno za iskalce stanovanj",
+        "launchLabel": "Zagon na Švedskem",
+        "aiLabel": "Ki pojasni vsako izbiro"
+      }
+    },
+    "countdown": {
+      "date": "1. FEB 2027 · 10:00",
+      "eyebrow": "Zagon",
+      "heading": "Zagon 1. februarja 2027 ob 10:00",
+      "sweden": "Začenjamo na Švedskem.",
+      "days": "dni",
+      "hours": "ur",
+      "minutes": "minut",
+      "seconds": "sekund",
+      "launched": "Realt AI je zagnan.",
+      "waitlist": {
+        "heading": "Pridruži se čakalni listi",
+        "description": "Vpiši svoj e-poštni naslov in ob zagonu Realt AI ti bomo poslali eno samo sporočilo.",
+        "placeholder": "Tvoj e-poštni naslov",
+        "button": "Pridruži se",
+        "sending": "Pridruževanje…",
+        "success": "Si na seznamu. Pisali ti bomo, ko se Realt AI zažene.",
+        "invalid": "Vpiši veljaven e-poštni naslov.",
+        "error": "Nekaj je šlo narobe. Poskusi znova.",
+        "consent": "Tvoj e-poštni naslov uporabljamo le zato, da te obvestimo o zagonu."
+      }
+    },
+    "how": {
+      "heading": "Kako deluje Realt AI?",
+      "subheading": "Večina iskalnikov ti le pokaže stanovanja. Realt AI začne pri tebi: spozna, kaj je pomembno, to pošteno pretehta in pojasni vsako priporočilo.",
+      "steps": {
+        "describe": {
+          "title": "Razume te z vsakdanjimi besedami",
+          "description": "Piši, kot govoriš. Realt AI iz tvojih besed razbere proračun, pot do dela, prostor, življenjski slog in tisto, kar ne pride v poštev, ter iz tega naredi urejen profil."
+        },
+        "weights": {
+          "title": "Spozna, kaj je najpomembnejše",
+          "description": "Niso vse želje enako pomembne. Tvoje prioritete postanejo uteži, tako da rezultat vodi tisto, kar ti je najbolj pomembno."
+        },
+        "conflicts": {
+          "title": "Opazi navzkrižja pred tabo",
+          "description": "Ko dve želji vlečeta v nasprotni smeri, ti Realt AI to takoj pove in ti pomaga izbrati, namesto da bi se pretvarjal, da lahko imaš vse."
+        },
+        "score": {
+          "title": "Vsak dom oceni pregledno",
+          "description": "Vsak dom dobi oceno ujemanja na podlagi tvojih obteženih prioritet, z razlogi za in proti, brez črnih škatel."
+        }
+      },
+      "visual": {
+        "message": "Sva dva, trisobno stanovanje v Stockholmu, pod 4 milijone kr, največ 30 minut do dela, mirna soseska.",
+        "chipBudget": "Proračun ≤ 4.000.000 kr",
+        "chipCommute": "Pot do dela ≤ 30 min",
+        "chipSpace": "3 sobe",
+        "chipLifestyle": "Mirna soseska",
+        "weightBudget": "Proračun",
+        "weightCommute": "Pot do dela",
+        "weightSpace": "Prostor",
+        "conflictTitle": "Navzkrižje prioritet",
+        "conflictA": "Mirna soseska",
+        "conflictB": "Živahno središče mesta",
+        "conflictHint": "To pogosto vleče v nasprotni smeri. Kaj je pomembnejše?",
+        "score": "Ujemanje 87 %",
+        "reasonBudget": "V okviru proračuna",
+        "reasonCommute": "24 min do dela",
+        "reasonTradeoff": "Brez parkirnega mesta",
+        "caption": "Ponazoritveni primer."
+      }
+    },
+    "features": {
+      "eyebrow": "Funkcije",
+      "heading": "Več kot običajno iskanje",
+      "caption": "Ponazoritveni primeri.",
+      "visual": {
+        "work": "Delo",
+        "gym": "Fitnes",
+        "friends": "Prijatelji",
+        "minutes": "min"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Odkrij življenje okoli doma",
+          "text": "Poglej, kako daleč so delo, fitnes in prijatelji ter kaj je tik za vogalom: trgovine, parki in javni prevoz. Vse na enem zemljevidu, še pred ogledom.",
+          "label": "Zemljevid z domom v sredini in časom poti do dela (22 min), fitnesa (6 min) in prijateljev (15 min) ter bližnjimi trgovinami, parki in javnim prevozom.",
+          "filters": {
+            "groceries": "Trgovine",
+            "parks": "Parki",
+            "transit": "Prevoz"
+          }
+        },
+        "report": {
+          "title": "Tvoje poročilo za odločitev",
+          "text": "Ko te Realt AI spozna, dobiš poročilo z domovi, ki ti najbolj ustrezajo, zakaj ustrezajo in kje boš morda moral popustiti. Shrani ga ali ga deli z osebo, s katero boš živel.",
+          "label": "Poročilo za odločitev, v katerem je najboljše ujemanje svetlo dvosobno stanovanje z balkonom z 87 %, z razlogi za in proti, ter še dve možnosti z 81 % in 74 %.",
+          "visual": {
+            "save": "Shrani",
+            "share": "Deli",
+            "title": "Tvoje poročilo za odločitev",
+            "bestMatch": "Najboljše ujemanje",
+            "home": "Svetlo stanovanje z balkonom",
+            "facts": "3 sobe · 74 m² · 3.950.000 kr",
+            "pro1": "V okviru proračuna",
+            "pro2": "24 min do dela",
+            "pro3": "Mirna ulica blizu parka",
+            "con1": "Brez dvigala",
+            "more": "Še več dobrih možnosti",
+            "alt1": "Vrstna hiša v mirni soseski",
+            "alt2": "Stanovanje z velikim balkonom"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Torej, kaj še čakaš? Najdi dom svojih sanj.",
+      "text": "Le nekaj minut je treba, da Realt AI poveš, kaj ti je pomembno. Popolnoma brezplačno, brez zank.",
+      "steps": {
+        "tell": "Povej nam, kaj želiš",
+        "report": "Prejmi poročilo za odločitev",
+        "home": "Najdi svoj dom"
+      },
+      "button": "Začni"
+    },
+    "work": {
+      "heading": "Delaš na področju nepremičnin? Oglej si Realt AI Work.",
+      "text": "Umetna inteligenca, ki podjetjem s področja nepremičnin in gradbeništva pomaga pri vsakdanjem delu, od avtomatizacije do pametnejših orodij. Da bo tvoje delo lažje in hitrejše.",
+      "text2": "Velik del dela v panogi gre za ista opravila znova in znova: zbiranje informacij, pripravo dokumentacije in odgovarjanje na ista vprašanja. Realt AI Work prevzame ta del, da lahko svoj čas posvetiš tistemu, kar zares potrebuje tebe.",
+      "status": "Trenutno v razvoju: Realt AI Work za nepremičninske posrednike",
+      "tablet": {
+        "label": "Tablica z Realt AI Work na sestanku s stranko: posrednik vpiše, kaj stranka išče, Work izbere tri najprimernejše nepremičnine agencije in poročilo se pošlje stranki.",
+        "office": "Tvoja agencija",
+        "nav": {
+          "meeting": "Sestanek s stranko",
+          "listings": "Naše nepremičnine",
+          "reports": "Poročila"
+        },
+        "onlyOurs": "Samo nepremičnine agencije",
+        "placeholder": "Opiši, kaj stranka išče …",
+        "request": "Družina z enim otrokom. Hiša ali vrstna hiša, največ 3,2 milijona, blizu šole in narave.",
+        "found": "Tej stranki ustrezajo tri nepremičnine agencije. Tukaj so, najboljša prva.",
+        "listings": {
+          "one": {
+            "title": "Hiša z vrtom",
+            "facts": "5 sob · 142 m² · 2.950.000 kr"
+          },
+          "two": {
+            "title": "Vrstna hiša blizu šole",
+            "facts": "4 sobe · 104 m² · 2.450.000 kr"
+          },
+          "three": {
+            "title": "Svetel dvojček",
+            "facts": "4 sobe · 118 m² · 3.150.000 kr"
+          }
+        },
+        "send": "Pošlji poročilo stranki",
+        "sent": "Poročilo je bilo poslano stranki"
+      },
+      "industries": {
+        "heading": "Ena platforma za celotno panogo",
+        "now": "Zdaj",
+        "soon": "Kmalu",
+        "agents": {
+          "title": "Nepremičninski posredniki",
+          "text": "Podpora umetne inteligence na sestanku s stranko, ki stranko poveže z nepremičninami agencije in pripravi poročilo za domov."
+        },
+        "property": {
+          "title": "Nepremičninska podjetja in upravniki",
+          "text": "Pomoč pri oddajanju, vprašanjih najemnikov in papirologiji, da ostane več časa za samo upravljanje."
+        },
+        "build": {
+          "title": "Gradbeništvo",
+          "text": "Pametnejša dokumentacija in manj ponavljajočih se opravil v vsakdanu, od načrtovanja do predaje."
+        }
+      },
+      "instagram": "Spremljaj Realt AI Work na Instagramu"
+    }
+  },
+  "nav": {
+    "primary": "Glavna navigacija",
+    "findMyHome": "Najdi moj dom"
+  },
+  "footer": {
+    "tagline": "Realt AI ti pomaga razumeti tvoje prioritete, še preden si začneš ogledovati stanovanja.",
+    "copyright": "© {year} Realt AI. Vse pravice pridržane.",
+    "privacyLink": "Pravilnik o zasebnosti",
+    "termsLink": "Pogoji uporabe",
+    "contactHeading": "Kontaktiraj nas",
+    "contactIntro": "Obrni se na našega direktorja in glavnega razvijalca za vprašanja, sodelovanje in drugo.",
+    "followHeading": "Spremljaj nas",
+    "legalNav": "Pravne povezave"
+  },
+  "metadata": {
+    "title": "Realt AI – Sprejemaj boljše stanovanjske odločitve",
+    "description": "Realt AI je pameten pomočnik pri odločanju, ki ti pomaga razumeti tvoje prioritete, pretehtati prednosti in slabosti ter z zaupanjem izbrati pravi dom."
+  },
+  "common": {
+    "skipToContent": "Skoči na glavno vsebino"
+  },
+  "locale": {
+    "search": "Išči jezik",
+    "noResults": "Ni najdenega jezika",
+    "label": "Jezik"
+  },
+  "accountMenu": {
+    "menuLabel": "Meni računa",
+    "signIn": "Prijava",
+    "signInTitle": "Prijava",
+    "signInDescription": "Prijavi se, da shraniš iskanja in nadaljuješ tam, kjer si ostal.",
+    "profile": "Profil",
+    "settings": "Nastavitve",
+    "mySearches": "Shranjena iskanja",
+    "signOut": "Odjava"
+  },
+  "welcome": {
+    "back": "Dobrodošel nazaj, {name}",
+    "first": "Dobrodošel, {name}",
+    "backNoName": "Dobrodošel nazaj",
+    "firstNoName": "Dobrodošel"
+  },
+  "notFound": {
+    "title": "Ta stran ne obstaja",
+    "text": "Povezava je morda napačna ali pa je bila stran premaknjena.",
+    "home": "Na domačo stran",
+    "search": "Najdi moj naslednji dom"
+  },
+  "theme": {
+    "light": "svetla",
+    "dark": "temna",
+    "system": "sistemska",
+    "switchLabel": "Zamenjaj temo, trenutno {theme}"
+  }
+}

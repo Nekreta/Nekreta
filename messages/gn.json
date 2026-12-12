@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Ejuhu pe tenda nde reñandu nemba'eha",
+      "text": "Realt AI oñemopyenda pe jerovia rehe ojeheka hag̃ua óga ohasavéva oñembohasa rire peteĩ tenda reiko hag̃ua. Ha'eva'erã ojejuhúvo peteĩ tenda tekove ikatuhápe okakuaa añetehápe.",
+      "scroll": "Emongu'e yvy gotyo"
+    },
+    "hero": {
+      "heading": "Reheka piko peteĩ óga pyahu? Reime tenda porãme.",
+      "paragraph1": "Reipotárõ rejuru peteĩ departamento, rejogua ne óga peteĩha térã reheka tenda reñepyrũ jey hag̃ua, Realt AI nepytyvõ opa tape ojeheka aja óga. Ehesa'ỹijo tape pyahu, ejuhu tenda ojoajúva ne rekove reko ndive ha ehupyty pytyvõ rejuhu hag̃ua óga oĩporãva ndéve añetehápe – ndaha'éi kuatiápe añoite, avei ára ha ára tekovépe.",
+      "paragraph2": "Ha iporãvéva? Realt AI ndojehepymeʼẽi mbaʼeve umi oheka óga peg̃uarã. Ndaipóri jehepyme'ẽ kañymbyre, ndaipóri mbaʼe porãve ojehepymeʼẽva ha ndaipóri jehepyme'ẽ ijapyteguáva. Ñaimeʼẽ ko'ápe ropytyvõ hag̃ua rejuhu tenda oĩporãva – ha ndoikotevẽi rehepyme'ẽ peteĩ centavo jepe.",
+      "cta": "Ejuhu che óga oúva"
+    },
+    "showcase": {
+      "label": "Peteĩ laptop ha peteĩ pumbyry ohechaukáva peteĩchagua ñemongeta Realt AI rehegua. Peteĩ tapicha ohai moõpa oiko pota, ohupyty 87 por ciento joajurã ha oikuaa aplicación Realt AI oúta 15 jasypokõi 2027-pe.",
+      "newSearch": "Jeheka pyahu",
+      "history": "Ñemongeta ramoguáva",
+      "syncedPhone": "Oñembojoaju pumbyry ndive",
+      "syncedLaptop": "Oñembojoaju laptop ndive",
+      "placeholder": "Ehai Realt AI-pe…",
+      "bestMatch": "Ojoajuvéva",
+      "home": "Departamento hesakãva peteĩ koty ke reheguáva ha balcón reheve",
+      "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
+      "lines": {
+        "q1": "Moõpa reiko pota? Emombe'u chéve tenda ha táva.",
+        "q2": "Iporã. Rejuru pota piko térã rejogua?",
+        "a2": "Jejogua, peteĩ koty ke balcón reheve",
+        "found": "Ahecháma umi óga ha ajuhúma pe ojoajuvéva nendive.",
+        "app": "Ha avei, peteĩ mba'e kañymby: Realt AI oúta aplicación ramo iPhone ha Android peg̃uarã 15 jasypokõi 2027-pe. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Ore rehegua",
+      "statement": "Romopu'ã hína tape iarandúvéva ojejuhu hag̃ua tenda nde reñandu nemba'eha.",
+      "cols": {
+        "what": {
+          "title": "Mba'épa rojapo",
+          "text": "Realt AI oikuaa umi nde reikotevẽva, ne presupuesto ha ne rekove ára ha ára, ha ojuhu óga oĩporãva ndéve añetehápe. Opaite ñe'ẽporã oñemyesakã reikuaa hag̃ua mba'érepa."
+        },
+        "money": {
+          "title": "Mba'éicha rohupyty viru",
+          "text": "Realt AI ndojehepymeʼẽi ha upéicha opytáta umi oheka óga peg̃uarã. Rohupyty viru romba'apo rupi oñondive umi ovendéva óga ha empresa óga rehegua ndive, araka'eve ndegui."
+        },
+        "vision": {
+          "title": "Ore jehecha",
+          "text": "Roñepyrũ temimbo'e ha mitãrusukuéra ndive. Ko'ág̃a romopu'ã opa óga ñemu peg̃uarã, ñepyrũrã Suécia-pe ha upéi opa yvy ape ári."
+        }
+      },
+      "stats": {
+        "freeLabel": "Ndojehepymeʼẽi umi oheka óga peg̃uarã",
+        "launchLabel": "Ñepyrũ Suécia-pe",
+        "aiLabel": "Omyesakãva opa jeporavo"
+      }
+    },
+    "countdown": {
+      "date": "1 JPK 2027 · 10:00",
+      "eyebrow": "Ñepyrũ",
+      "heading": "Ñepyrũ 1 jasypokõi 2027-pe 10:00-pe",
+      "sweden": "Roñepyrũ Suécia-pe.",
+      "days": "ára",
+      "hours": "aravo",
+      "minutes": "aravo'i",
+      "seconds": "aravo'ive",
+      "launched": "Realt AI oñepyrũma.",
+      "waitlist": {
+        "heading": "Eike lista ñeha'arõme",
+        "description": "Emoinge ne correo ha romondóta peteĩ ñe'ẽmondo añoite Realt AI oñepyrũvo.",
+        "placeholder": "Ne correo kundaharape",
+        "button": "Eike",
+        "sending": "Oike hína…",
+        "success": "Reime listape. Romondóta ndéve correo Realt AI oñepyrũvo.",
+        "invalid": "Emoinge peteĩ correo kundaharape oĩporãva.",
+        "error": "Oĩ mba'e ndoikóiva. Eha'ã jey.",
+        "consent": "Roipuru ne correo romombe'u hag̃ua ndéve ñepyrũ rehegua añoite."
+      }
+    },
+    "how": {
+      "heading": "Mba'éicha omba'apo Realt AI?",
+      "subheading": "Hetave jeheka pytyvõ ohechauka óga añoite. Realt AI oñepyrũ nde guive: oikuaa mba'épa iñimportánte, ohecha añetegua reheve ha omyesakã opa ñe'ẽporã.",
+      "steps": {
+        "describe": {
+          "title": "Nde ntende ñe'ẽ hasy'ỹvape",
+          "description": "Ehai reñe'ẽháicha. Realt AI omoñe'ẽ ne presupuesto, tape tembiapo peve, tenda, ne rekove reko ha umi mba'e araka'eve nderehupytymo'ãiva ne ñe'ẽ voi guive, ha omoambue peteĩ perfil oñemohendapyrévape."
+        },
+        "weights": {
+          "title": "Oikuaa mba'épa iñimportantevéva",
+          "description": "Opaite mba'e ojeipotáva ndohupytýi peteĩchagua pohýi. Umi remoĩva tenonde oiko pohýi ramo, pe iñimportantevéva ndéve g̃uarã odesidi hag̃ua pe opaha."
+        },
+        "conflicts": {
+          "title": "Ohecha ñorairõ nde mboyve",
+          "description": "Mokõi mba'e ojeipotáva ohekýivo tape ojoavýpe, Realt AI he'i ndéve pya'e ha nepytyvõ reiporavo hag̃ua, ojapo rangue nde ikatuha rehupyty opa mba'e."
+        },
+        "score": {
+          "title": "Ome'ẽ opa ógape papapy hesakãva",
+          "description": "Opa óga ohupyty papapy joajurã omopyendáva umi remoĩva tenonde ipohýi reheve, umi mba'érepa oñemoneĩ ha ndoñemoneĩri reheve, ndaipóri ryru hũ."
+        }
+      },
+      "visual": {
+        "message": "Mokõi ore, peteĩ óga 3 kotyguáva Stockholm-pe, 4 millón kr guýpe, tembiapo peve 30 aravo'i hetavéramo, tenda kirirĩ.",
+        "chipBudget": "Presupuesto ≤ 4 000 000 kr",
+        "chipCommute": "Tape ≤ 30 min",
+        "chipSpace": "3 koty",
+        "chipLifestyle": "Tenda kirirĩ",
+        "weightBudget": "Presupuesto",
+        "weightCommute": "Tape",
+        "weightSpace": "Tenda",
+        "conflictTitle": "Ñorairõ umi tenondeguáva",
+        "conflictA": "Tenda kirirĩ",
+        "conflictB": "Táva mbyte oikovéva",
+        "conflictHint": "Ko'ã mokõi oñorairõ jepi. Mávapa iñimportantevéva?",
+        "score": "87% joajurã",
+        "reasonBudget": "Ne presupuesto ryepýpe",
+        "reasonCommute": "Tembiapo peve 24 min",
+        "reasonTradeoff": "Tenda mba'yrumýi rehegua noĩri",
+        "caption": "Techapyrã añoite."
+      }
+    },
+    "features": {
+      "eyebrow": "Mba'e oĩva",
+      "heading": "Ohasáva jeheka jepiguávagui",
+      "caption": "Techapyrãnguéra añoite.",
+      "visual": {
+        "work": "Tembiapo",
+        "gym": "Gimnasio",
+        "friends": "Angirũnguéra",
+        "minutes": "min"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Ehesa'ỹijo tekove óga jerére",
+          "text": "Ehecha mba'e mombyrýpa oĩ tembiapo, gimnasio ha angirũnguéra, ha mba'épa oĩ ag̃uĩ: ñemuha tembi'u, parque ha mba'yrumýi opavave peg̃uarã. Opavave peteĩ mapa-pe, rehoha mboyve rehecha.",
+          "label": "Peteĩ mapa óga mbytépe ha aravo tape tembiapo peve (22 min), gimnasio peve (6 min) ha angirũnguéra peve (15 min), avei ñemuha tembi'u, parque ha mba'yrumýi opavave peg̃uarã oĩva ag̃uĩ.",
+          "filters": {
+            "groceries": "Ñemuha tembi'u",
+            "parks": "Parque",
+            "transit": "Mba'yrumýi"
+          }
+        },
+        "report": {
+          "title": "Ne marandu jeporavo rehegua",
+          "text": "Realt AI nde kuaa rire, rehupyty peteĩ marandu umi óga ojoajuvéva rehegua, mba'érepa ojoaju ha moõpa ikatu reikotevẽ reñemoĩ peteĩ ñemoĩ porãme. Eñongatu térã emboja'o pe reikótava ndive.",
+          "label": "Peteĩ marandu jeporavo rehegua ojoajuvéva ha'e peteĩ departamento hesakãva mokõi koty ke ha balcón reheve 87%-pe, umi mba'érepa oñemoneĩ ha ndoñemoneĩri reheve, ha mokõi jeporavo ambue 81% ha 74%-pe.",
+          "visual": {
+            "save": "Eñongatu",
+            "share": "Emboja'o",
+            "title": "Ne marandu jeporavo rehegua",
+            "bestMatch": "Ojoajuvéva",
+            "home": "Departamento hesakãva balcón reheve",
+            "facts": "3 koty · 74 m² · 3 950 000 kr",
+            "pro1": "Ne presupuesto ryepýpe",
+            "pro2": "Tembiapo peve 24 min",
+            "pro3": "Tape kirirĩ parque ykére",
+            "con1": "Ndaipóri ascensor",
+            "more": "Ambue jeporavo porã",
+            "alt1": "Óga ojoajúva tenda kirirĩme",
+            "alt2": "Departamento balcón tuicha reheve"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Upéicharõ mba'épa reha'arõ? Ejuhu ne óga rekesaguáva.",
+      "text": "Oikotevẽ aravo'i mbovymi añoite remombe'u hag̃ua Realt AI-pe mba'épa iñimportánte ndéve. Ndojehepymeʼẽi mba'eve, ndaipóri ñembotavy.",
+      "steps": {
+        "tell": "Emombe'u oréve mba'épa reipota",
+        "report": "Ehupyty ne marandu jeporavo rehegua",
+        "home": "Ejuhu ne óga"
+      },
+      "button": "Eñepyrũ"
+    },
+    "work": {
+      "heading": "Remba'apo piko óga ha yvy rehegua? Ehecha Realt AI Work.",
+      "text": "AI opytyvõva empresa óga ha mopu'ã rehegua tembiapo ára ha árape, ojejapo ijehegui guive tembiporu iarandúvéva peve. Ne rembiapo hasy'ive ha pya'eve hag̃ua.",
+      "text2": "Hetave tembiapo ko tembiapo apytépe oho peteĩchagua tembiapópe jey jey: ombyaty marandu, ombosako'i kuatia ha ombohovái porandu peteĩchagua. Realt AI Work ojagarra umi pehẽngue, ikatu hag̃uáicha reipuru ne aravo umi mba'e oikotevẽvape ndéve añetehápe.",
+      "status": "Ko'ág̃a oñemopu'ã hína: Realt AI Work umi ovendéva óga peg̃uarã",
+      "tablet": {
+        "label": "Peteĩ tableta Realt AI Work reheve aty jogualeha ndive: ovendéva ohai mba'épa oheka jogualeha, Work oiporavo mbohapy mba'e oficina mba'éva ojoajuvéva ha marandu oñemondo jogualehápe.",
+        "office": "Ne agencia",
+        "nav": {
+          "meeting": "Aty jogualeha ndive",
+          "listings": "Ore mba'ekuéra",
+          "reports": "Marandukuéra"
+        },
+        "onlyOurs": "Oficina mba'ekuéra añoite",
+        "placeholder": "Emyesakã mba'épa oheka jogualeha …",
+        "request": "Ogaygua peteĩ mitã reheve. Óga térã óga ojoajúva, 3,2 millón hetavéramo, mbo'ehao ha tekoha ag̃uĩ.",
+        "found": "Mbohapy oficina mba'e ojoaju ko jogualeha ndive. Ko'ápe oĩ, iporãvéva tenondete.",
+        "listings": {
+          "one": {
+            "title": "Óga yvotyty reheve",
+            "facts": "5 koty · 142 m² · 2 950 000 kr"
+          },
+          "two": {
+            "title": "Óga ojoajúva mbo'ehao ag̃uĩ",
+            "facts": "4 koty · 104 m² · 2 450 000 kr"
+          },
+          "three": {
+            "title": "Óga mokõiháicha hesakãva",
+            "facts": "4 koty · 118 m² · 3 150 000 kr"
+          }
+        },
+        "send": "Emondo marandu jogualehápe",
+        "sent": "Marandu oñemondóma jogualehápe"
+      },
+      "industries": {
+        "heading": "Peteĩ plataforma opa tembiapo peg̃uarã",
+        "now": "Ko'ág̃a",
+        "soon": "Ag̃aite",
+        "agents": {
+          "title": "Ovendéva óga",
+          "text": "Pytyvõ AI aty jogualeha ndive omoĩva jogualehakuérape oficina mba'e voi ndive ha ombosako'i peteĩ marandu ojegueraha hag̃ua ógape."
+        },
+        "property": {
+          "title": "Empresa mba'e rehegua ha sãmbyhyhára",
+          "text": "Pytyvõ jejuru, porandu ojurúva rehegua ha kuatia rehegua, oĩve hag̃ua aravo sãmbyhy añetegua peg̃uarã."
+        },
+        "build": {
+          "title": "Mopu'ã",
+          "text": "Kuatia iarandúvéva ha tembiapo jey ojejapóva sa'ive ára ha ára, ñemohenda guive ñeme'ẽ peve."
+        }
+      },
+      "instagram": "Emoirũ Realt AI Work Instagram-pe"
+    }
+  },
+  "nav": {
+    "primary": "Tape guasu",
+    "findMyHome": "Ejuhu che óga"
+  },
+  "footer": {
+    "tagline": "Realt AI nepytyvõ reikuaa hag̃ua umi remoĩva tenonde rehecha mboyve óga.",
+    "copyright": "© {year} Realt AI. Opaite derécho oñeñangareko.",
+    "privacyLink": "Mba'e kañymby rehegua",
+    "termsLink": "Mba'éichapa ojeipuru",
+    "contactHeading": "Eñomongeta orendive",
+    "contactIntro": "Eñomongeta ore sãmbyhyhára guasu ha ore apohára tenondegua ndive porandu, tembiapo oñondive ha ambue mba'e rehe.",
+    "followHeading": "Ore moirũ",
+    "legalNav": "Joaju léi rehegua"
+  },
+  "metadata": {
+    "title": "Realt AI – Ejapo jeporavo porãve óga rehegua",
+    "description": "Realt AI ha'e peteĩ pytyvõhára iarandúva jeporavo rehegua nepytyvõva reikuaa hag̃ua umi remoĩva tenonde, rehecha hag̃ua iporãva ha ivaíva ha reiporavo hag̃ua óga oĩporãva jerovia reheve."
+  },
+  "common": {
+    "skipToContent": "Eho pe mba'e guasúpe"
+  },
+  "locale": {
+    "search": "Eheka ñe'ẽ",
+    "noResults": "Ndojejuhúi ñe'ẽ",
+    "label": "Ñe'ẽ"
+  },
+  "accountMenu": {
+    "menuLabel": "Menu cuenta rehegua",
+    "signIn": "Eike",
+    "signInTitle": "Eike",
+    "signInDescription": "Eike reñongatu hag̃ua umi jeheka ha resegi hag̃ua repytahágui.",
+    "profile": "Perfil",
+    "settings": "Ñemboheko",
+    "mySearches": "Jeheka oñeñongatúva",
+    "signOut": "Esẽ"
+  },
+  "welcome": {
+    "back": "Eg̃uahẽporã jey, {name}",
+    "first": "Eg̃uahẽporã, {name}",
+    "backNoName": "Eg̃uahẽporã jey",
+    "firstNoName": "Eg̃uahẽporã"
+  },
+  "notFound": {
+    "title": "Ko kuatiarogue ndaipóri",
+    "text": "Joaju ikatu ndoiporãi, térã kuatiarogue oñemomýima.",
+    "home": "Eho kuatiarogue ñepyrũháme",
+    "search": "Ejuhu che óga oúva"
+  },
+  "theme": {
+    "light": "hesakã",
+    "dark": "pytũ",
+    "system": "sistema",
+    "switchLabel": "Emoambue téma, ko'ág̃a {theme}"
+  }
+}

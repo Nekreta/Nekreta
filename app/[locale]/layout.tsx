@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Hanken_Grotesk, JetBrains_Mono } from "next/font/google";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
@@ -10,6 +10,7 @@ import { HideInApp } from "@/components/hide-in-app";
 import { WelcomeEffect } from "@/components/welcome-effect";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
+import { TRANSLATED_LOCALES } from "@/i18n/languages";
 import { routing } from "@/i18n/routing";
 import { SITE_URL } from "@/lib/site";
 import "../globals.css";
@@ -27,8 +28,16 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 
+/** viewport-fit=cover lets the chat keep its box above the iPhone home indicator (safe-area insets). */
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
+};
+
 export function generateStaticParams() {
-  return routing.locales.map((locale) => ({ locale }));
+  // Only fully translated languages are built ahead of time; the rest are rendered on request.
+  return TRANSLATED_LOCALES.map((locale) => ({ locale }));
 }
 
 export async function generateMetadata({
@@ -65,7 +74,7 @@ export async function generateMetadata({
     },
     alternates: {
       languages: Object.fromEntries(
-        routing.locales.map((l) => [l, l === routing.defaultLocale ? "/" : `/${l}`]),
+        TRANSLATED_LOCALES.map((l) => [l, l === routing.defaultLocale ? "/" : `/${l}`]),
       ),
     },
   };
@@ -89,6 +98,9 @@ export default async function RootLayout({
   return (
     <html
       lang={locale}
+      // Every language uses the same left-to-right layout. Arabic, Persian, Hebrew and
+      // the other right-to-left scripts still read right to left inside each line.
+      dir="ltr"
       className={`${hankenGrotesk.variable} ${jetbrainsMono.variable} h-full antialiased`}
       suppressHydrationWarning
     >

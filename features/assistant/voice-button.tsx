@@ -93,7 +93,7 @@ export function VoiceButton({ lang, draft, onDraft, disabled, labelStart, labelS
       aria-label={listening ? labelStop : labelStart}
       title={listening ? labelStop : labelStart}
       className={cn(
-        "flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-border text-foreground transition-colors hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:opacity-50",
+        "flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-muted-foreground hover:text-foreground transition-colors hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:opacity-50",
         listening && "border-transparent bg-red-600 text-white hover:bg-red-600",
       )}
     >

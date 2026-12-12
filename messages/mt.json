@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Sib il-post fejn tħossok id-dar",
+      "text": "Realt AI twaqqaf fuq it-twemmin li t-tfittxija għal dar għandha tkun aktar milli sempliċement issib post fejn tgħix. Għandha tkun dwar li tiskopri post fejn il-ħajja tista' tiffjorixxi tassew.",
+      "scroll": "Skrollja 'l isfel"
+    },
+    "hero": {
+      "heading": "Qed tfittex dar ġdida? Int fil-post it-tajjeb.",
+      "paragraph1": "Kemm jekk trid tikri appartament, tixtri l-ewwel dar tiegħek jew issib post biex tibda mill-ġdid, Realt AI jgħinek matul it-tfittxija kollha għal akkomodazzjoni. Esplora possibbiltajiet ġodda, skopri lokalitajiet li jaqblu mal-istil ta' ħajtek u ikseb għajnuna biex issib dar li tassew taqbel miegħek – mhux biss fuq il-karta, iżda wkoll fil-ħajja ta' kuljum.",
+      "paragraph2": "U l-aqwa parti? Realt AI huwa kompletament b'xejn għal min ifittex dar. L-ebda tariffi moħbija, l-ebda aġġornamenti bi ħlas u l-ebda spejjeż żejda. Aħna hawn biex ngħinuk issib il-post it-tajjeb – u m'għandux jiswik ċenteżmu.",
+      "cta": "Sib id-dar li jmiss tiegħi"
+    },
+    "showcase": {
+      "label": "Laptop u mowbajl li juru l-istess chat ta' Realt AI. Xi ħadd jikteb fejn irid jgħix, jieħu taqbil ta' 87 fil-mija u jsir jaf li l-app ta' Realt AI se toħroġ fil-15 ta' Frar 2027.",
+      "newSearch": "Tfittxija ġdida",
+      "history": "Chats riċenti",
+      "syncedPhone": "Sinkronizzat mal-mowbajl",
+      "syncedLaptop": "Sinkronizzat mal-laptop",
+      "placeholder": "Ikteb lil Realt AI…",
+      "bestMatch": "L-aħjar taqbil",
+      "home": "Appartament b'kamra tas-sodda waħda, mixgħul, b'gallarija",
+      "homeFacts": "Södermalm · 54 m² · 3,950,000 kr",
+      "lines": {
+        "q1": "Fejn tixtieq tgħix? Għidli l-lokalità u l-belt.",
+        "q2": "Tajjeb ħafna. Trid tikri jew tixtri?",
+        "a2": "Nixtri, kamra tas-sodda waħda b'gallarija",
+        "found": "Għaddejt mid-djar u sibt dik li l-aktar taqbel miegħek.",
+        "app": "Mill-mod, sigriet: Realt AI se joħroġ bħala app għal iPhone u Android fil-15 ta' Frar 2027. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Dwarna",
+      "statement": "Qed nibnu l-iktar mod intelliġenti biex issib il-post fejn tħossok id-dar.",
+      "cols": {
+        "what": {
+          "title": "X'nagħmlu",
+          "text": "Realt AI jifhem il-bżonnijiet, il-baġit u l-ħajja ta' kuljum tiegħek, u jsib djar li tassew jaqblu miegħek. Kull rakkomandazzjoni hija spjegata biex tkun taf għaliex."
+        },
+        "money": {
+          "title": "Kif naqilgħu l-flus",
+          "text": "Realt AI huwa b'xejn u se jibqa' b'xejn għal min ifittex dar. Naqilgħu l-flus permezz ta' sħubijiet ma' aġenti tal-proprjetà u kumpaniji tad-djar, qatt minnek."
+        },
+        "vision": {
+          "title": "Il-viżjoni tagħna",
+          "text": "Bdejna mal-istudenti u ż-żgħażagħ. Issa qed nibnu għas-suq kollu tad-djar, l-ewwel fl-Iżvezja u mbagħad fil-bqija tad-dinja."
+        }
+      },
+      "stats": {
+        "freeLabel": "B'xejn għal min ifittex dar",
+        "launchLabel": "Tnedija fl-Iżvezja",
+        "aiLabel": "Li jispjega kull għażla"
+      }
+    },
+    "countdown": {
+      "date": "1 FRA 2027 · 10:00",
+      "eyebrow": "Tnedija",
+      "heading": "Tnedija fl-1 ta' Frar 2027 fl-10:00",
+      "sweden": "Qed nibdew fl-Iżvezja.",
+      "days": "jiem",
+      "hours": "siegħat",
+      "minutes": "minuti",
+      "seconds": "sekondi",
+      "launched": "Realt AI tnieda.",
+      "waitlist": {
+        "heading": "Ingħaqad mal-lista ta' stennija",
+        "description": "Daħħal l-email tiegħek u nibagħtulek messaġġ wieħed meta jitnieda Realt AI.",
+        "placeholder": "L-indirizz tal-email tiegħek",
+        "button": "Ingħaqad",
+        "sending": "Qed tingħaqad…",
+        "success": "Int fil-lista. Nibagħtulek email meta jitnieda Realt AI.",
+        "invalid": "Daħħal indirizz tal-email validu.",
+        "error": "Xi ħaġa marret ħażin. Erġa' pprova.",
+        "consent": "Nużaw l-email tiegħek biss biex ngħarrfuk dwar it-tnedija."
+      }
+    },
+    "how": {
+      "heading": "Kif jaħdem Realt AI?",
+      "subheading": "Ħafna servizzi ta' tfittxija juruk djar biss. Realt AI jibda minnek: jitgħallem x'inhu importanti, jiżnu b'onestà u jispjega kull rakkomandazzjoni.",
+      "steps": {
+        "describe": {
+          "title": "Jifhmek b'lingwaġġ sempliċi",
+          "description": "Ikteb bħalma titkellem. Realt AI jaqra l-baġit, il-vjaġġ għax-xogħol, l-ispazju, l-istil ta' ħajja u l-affarijiet li assolutament ma taċċettax minn kliemek stess, u jibdilhom fi profil strutturat."
+        },
+        "weights": {
+          "title": "Jitgħallem x'inhu l-iktar importanti",
+          "description": "Mhux ix-xewqat kollha għandhom l-istess piż. Il-prijoritajiet tiegħek isiru piżijiet, biex dak li l-iktar jimpurtak minnu jiddeċiedi r-riżultat."
+        },
+        "conflicts": {
+          "title": "Jinduna bil-kunflitti qablek",
+          "description": "Meta żewġ xewqat jiġbdu f'direzzjonijiet opposti, Realt AI jgħidlek mill-ewwel u jgħinek tagħżel, minflok jippretendi li tista' jkollok kollox."
+        },
+        "score": {
+          "title": "Jagħti punteġġ trasparenti lil kull dar",
+          "description": "Kull dar tieħu punteġġ ta' taqbil ibbażat fuq il-prijoritajiet ippiżati tiegħek, b'raġunijiet favur u kontra, l-ebda kaxxa sewda."
+        }
+      },
+      "visual": {
+        "message": "Aħna tnejn, dar ta' 3 kmamar fi Stokkolma, taħt l-4 miljun kr, massimu 30 minuta għax-xogħol, lokalità kwieta.",
+        "chipBudget": "Baġit ≤ 4,000,000 kr",
+        "chipCommute": "Vjaġġ ≤ 30 min",
+        "chipSpace": "3 kmamar",
+        "chipLifestyle": "Lokalità kwieta",
+        "weightBudget": "Baġit",
+        "weightCommute": "Vjaġġ",
+        "weightSpace": "Spazju",
+        "conflictTitle": "Kunflitt ta' prijoritajiet",
+        "conflictA": "Lokalità kwieta",
+        "conflictB": "Ċentru tal-belt ħaj",
+        "conflictHint": "Dawn it-tnejn spiss jikkunflittaw. Liema hu iktar importanti?",
+        "score": "87% taqbil",
+        "reasonBudget": "Fil-baġit tiegħek",
+        "reasonCommute": "24 min għax-xogħol",
+        "reasonTradeoff": "Parkeġġ mhux inkluż",
+        "caption": "Eżempju illustrattiv."
+      }
+    },
+    "features": {
+      "eyebrow": "Karatteristiċi",
+      "heading": "Aktar minn tfittxija normali",
+      "caption": "Eżempji illustrattivi.",
+      "visual": {
+        "work": "Xogħol",
+        "gym": "Ġinnasju",
+        "friends": "Ħbieb",
+        "minutes": "min"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Esplora l-ħajja madwar id-dar",
+          "text": "Ara kemm huma 'l bogħod ix-xogħol, il-ġinnasju u l-ħbieb, u x'hemm fil-qrib: ħwienet tal-ikel, ġonna u trasport pubbliku. Kollox fuq mappa waħda, qabel ma tmur tara d-dar.",
+          "label": "Mappa bid-dar fiċ-ċentru u l-ħinijiet tal-vjaġġ għax-xogħol (22 min), il-ġinnasju (6 min) u l-ħbieb (15 min), flimkien ma' ħwienet tal-ikel, ġonna u trasport pubbliku fil-qrib.",
+          "filters": {
+            "groceries": "Ħwienet tal-ikel",
+            "parks": "Ġnien",
+            "transit": "Trasport"
+          }
+        },
+        "report": {
+          "title": "Ir-rapport tad-deċiżjoni tiegħek",
+          "text": "Meta Realt AI isir jafek, tieħu rapport bid-djar li l-aktar jaqblu miegħek, għaliex jaqblu u fejn forsi jkollok iċċedi. Issejvjah jew aqsmu mal-persuna li se tgħix magħha.",
+          "label": "Rapport tad-deċiżjoni fejn l-aħjar taqbil huwa appartament mixgħul b'żewġ kmamar tas-sodda b'gallarija b'87%, b'raġunijiet favur u kontra, u żewġ għażliet oħra b'81% u 74%.",
+          "visual": {
+            "save": "Issejvja",
+            "share": "Aqsam",
+            "title": "Ir-rapport tad-deċiżjoni tiegħek",
+            "bestMatch": "L-aħjar taqbil",
+            "home": "Appartament mixgħul b'gallarija",
+            "facts": "3 kmamar · 74 m² · 3,950,000 kr",
+            "pro1": "Fil-baġit tiegħek",
+            "pro2": "24 min għax-xogħol",
+            "pro3": "Triq kwieta ħdejn ġnien",
+            "con1": "L-ebda lift",
+            "more": "Għażliet tajba oħra",
+            "alt1": "Dar fil-fila f'lokalità kwieta",
+            "alt2": "Appartament b'gallarija kbira"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Allura x'qed tistenna? Sib id-dar tal-ħolm tiegħek.",
+      "text": "Jieħu biss ftit minuti biex tgħid lil Realt AI x'inhu importanti għalik. Kompletament b'xejn, l-ebda nassa.",
+      "steps": {
+        "tell": "Għidilna x'trid",
+        "report": "Ikseb ir-rapport tad-deċiżjoni tiegħek",
+        "home": "Sib id-dar tiegħek"
+      },
+      "button": "Ibda"
+    },
+    "work": {
+      "heading": "Taħdem fil-proprjetà? Ara Realt AI Work.",
+      "text": "Intelliġenza artifiċjali li tgħin lill-kumpaniji tal-proprjetà u tal-kostruzzjoni fix-xogħol ta' kuljum, mill-awtomazzjoni sa għodod aktar intelliġenti. Biex ix-xogħol tiegħek isir eħfef u aktar mgħaġġel.",
+      "text2": "Ħafna mix-xogħol fl-industrija jmur fuq l-istess kompiti għal darba wara l-oħra: tiġbor informazzjoni, tħejji dokumenti u twieġeb l-istess mistoqsijiet. Realt AI Work jieħu f'idejh dawk il-partijiet, biex tkun tista' tqatta' l-ħin tiegħek fuq dak li tassew jeħtieġek.",
+      "status": "Issa qed jiġi żviluppat: Realt AI Work għall-aġenti tal-proprjetà",
+      "tablet": {
+        "label": "Tablet b'Realt AI Work f'laqgħa ma' klijent: l-aġent jikteb x'qed ifittex il-klijent, Work jagħżel it-tliet proprjetajiet tal-uffiċċju li l-aktar jaqblu u r-rapport jintbagħat lill-klijent.",
+        "office": "L-aġenzija tiegħek",
+        "nav": {
+          "meeting": "Laqgħa mal-klijent",
+          "listings": "Il-proprjetajiet tagħna",
+          "reports": "Rapporti"
+        },
+        "onlyOurs": "Proprjetajiet tal-uffiċċju biss",
+        "placeholder": "Iddeskrivi x'qed ifittex il-klijent …",
+        "request": "Familja b'tifel wieħed. Dar jew dar fil-fila, massimu 3.2 miljun, qrib l-iskejjel u n-natura.",
+        "found": "Tliet proprjetajiet tal-uffiċċju jaqblu ma' dan il-klijent. Hawn huma, l-aħjar l-ewwel.",
+        "listings": {
+          "one": {
+            "title": "Dar b'ġnien",
+            "facts": "5 kmamar · 142 m² · 2,950,000 kr"
+          },
+          "two": {
+            "title": "Dar fil-fila qrib l-iskejjel",
+            "facts": "4 kmamar · 104 m² · 2,450,000 kr"
+          },
+          "three": {
+            "title": "Dar semi-detached mixgħula",
+            "facts": "4 kmamar · 118 m² · 3,150,000 kr"
+          }
+        },
+        "send": "Ibgħat ir-rapport lill-klijent",
+        "sent": "Ir-rapport intbagħat lill-klijent"
+      },
+      "industries": {
+        "heading": "Pjattaforma waħda għall-industrija kollha",
+        "now": "Issa",
+        "soon": "Dalwaqt",
+        "agents": {
+          "title": "Aġenti tal-proprjetà",
+          "text": "Appoġġ tal-intelliġenza artifiċjali fil-laqgħa mal-klijent li jqabbel lill-klijenti mal-proprjetajiet tal-uffiċċju stess u jħejji rapport biex jeħduh id-dar."
+        },
+        "property": {
+          "title": "Kumpaniji tal-proprjetà u maniġers",
+          "text": "Għajnuna bil-kiri, il-mistoqsijiet tal-kerrejja u l-karti, biex ikun hemm aktar ħin għall-immaniġġjar innifsu."
+        },
+        "build": {
+          "title": "Kostruzzjoni",
+          "text": "Dokumentazzjoni aktar intelliġenti u inqas kompiti ripetittivi kuljum, mill-ippjanar sal-għoti."
+        }
+      },
+      "instagram": "Segwi lil Realt AI Work fuq Instagram"
+    }
+  },
+  "nav": {
+    "primary": "Navigazzjoni ewlenija",
+    "findMyHome": "Sib id-dar tiegħi"
+  },
+  "footer": {
+    "tagline": "Realt AI jgħinek tifhem il-prijoritajiet tiegħek qabel ma tħares lejn id-djar.",
+    "copyright": "© {year} Realt AI. Id-drittijiet kollha riżervati.",
+    "privacyLink": "Politika tal-privatezza",
+    "termsLink": "Termini tal-użu",
+    "contactHeading": "Ikkuntattjana",
+    "contactIntro": "Ikkuntattja lill-Kap Eżekuttiv u l-iżviluppatur ewlieni tagħna għal mistoqsijiet, sħubijiet u aktar.",
+    "followHeading": "Segwina",
+    "legalNav": "Links legali"
+  },
+  "metadata": {
+    "title": "Realt AI – Ħu deċiżjonijiet aħjar dwar id-dar",
+    "description": "Realt AI huwa assistent intelliġenti għad-deċiżjonijiet li jgħinek tifhem il-prijoritajiet tiegħek, tiżen il-vantaġġi u l-iżvantaġġi u tagħżel id-dar it-tajba b'kunfidenza."
+  },
+  "common": {
+    "skipToContent": "Aqbeż għall-kontenut ewlieni"
+  },
+  "locale": {
+    "search": "Fittex lingwa",
+    "noResults": "Ma nstabet l-ebda lingwa",
+    "label": "Lingwa"
+  },
+  "accountMenu": {
+    "menuLabel": "Menu tal-kont",
+    "signIn": "Idħol",
+    "signInTitle": "Idħol",
+    "signInDescription": "Idħol biex tissejvja t-tfittxijiet u tkompli minn fejn waqaft.",
+    "profile": "Profil",
+    "settings": "Settings",
+    "mySearches": "Tfittxijiet issejvjati",
+    "signOut": "Oħroġ"
+  },
+  "welcome": {
+    "back": "Merħba lura, {name}",
+    "first": "Merħba, {name}",
+    "backNoName": "Merħba lura",
+    "firstNoName": "Merħba"
+  },
+  "notFound": {
+    "title": "Din il-paġna ma teżistix",
+    "text": "Il-link jista' jkun ħażin, jew il-paġna ġiet imċaqalqa.",
+    "home": "Mur fil-paġna ewlenija",
+    "search": "Sib id-dar li jmiss tiegħi"
+  },
+  "theme": {
+    "light": "ċar",
+    "dark": "skur",
+    "system": "sistema",
+    "switchLabel": "Ibdel it-tema, bħalissa {theme}"
+  }
+}

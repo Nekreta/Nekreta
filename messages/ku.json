@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Cihê ku tu lê aîdî bibîne",
+      "text": "Realt AI li ser wê baweriyê hate damezrandin ku dîtina malekê divê ji dîtina cihekî ji bo jiyînê zêdetir be. Divê dîtina cihekî be ku jiyan bi rastî lê geş bibe.",
+      "scroll": "Ber bi jêr ve bikişîne"
+    },
+    "hero": {
+      "heading": "Li maleke nû digerî? Tu li cihê rast î.",
+      "paragraph1": "Tu dixwazî apartmanekê bi kirê bigirî, mala xwe ya yekem bikirî an jî cihekî ji bo destpêkeke nû bibînî, Realt AI di tevahiya rêwîtiya xaniyan de alîkariya te dike. Derfetên nû keşf bike, taxên ku li gorî şêwaza jiyana te ne bibîne û alîkariyê bistîne da ku malekê bibînî ku bi rastî ji te re rast tê – ne tenê li ser kaxezê, lê di jiyana rojane de jî.",
+      "paragraph2": "Û ya herî baş? Realt AI ji bo kesên li malê digerin bi tevahî belaş e. Ne lêçûnên veşartî, ne nûvekirinên bi pere û ne lêçûnên zêde hene. Em li vir in ku alîkariya te bikin da ku cihê rast bibînî – û divê ev ji te re tiştekî nebe lêçûn.",
+      "cta": "Mala min a din bibîne"
+    },
+    "showcase": {
+      "label": "Laptopek û telefonek ku heman sohbeta Realt AI nîşan didin. Kesek dinivîse ku dixwaze li ku bijî, 87 ji sedî lihevhatin distîne û hîn dibe ku sepana Realt AI di 15ê Sibata 2027an de tê.",
+      "newSearch": "Lêgerîna nû",
+      "history": "Sohbetên dawî",
+      "syncedPhone": "Bi telefonê re hevdemkirî",
+      "syncedLaptop": "Bi laptopê re hevdemkirî",
+      "placeholder": "Ji Realt AI re binivîse…",
+      "bestMatch": "Lihevhatina herî baş",
+      "home": "Apartmana yek-odeyî ya ronî bi balkon",
+      "homeFacts": "Södermalm · 54 m² · 3.950.000 kr",
+      "lines": {
+        "q1": "Tu dixwazî li ku bijî? Tax û bajêr ji min re bêje.",
+        "q2": "Baş e. Tu dixwazî bi kirê bigirî an bikirî?",
+        "a2": "Bikirim, yek-odeyî bi balkon",
+        "found": "Min li xaniyan nihêrî û ya ku herî baş li te tê min dît.",
+        "app": "Bi rê ve, sirrek: Realt AI di 15ê Sibata 2027an de wekî sepan ji bo iPhone û Android tê. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Derbarê me de",
+      "statement": "Em rêya herî jîr ava dikin da ku cihê ku tu lê aîdî bibînî.",
+      "cols": {
+        "what": {
+          "title": "Em çi dikin",
+          "text": "Realt AI hewcedariyên te, budçeya te û jiyana te ya rojane fêm dike û xaniyên ku bi rastî li te tên dibîne. Her pêşniyar tê ravekirin, da ku tu bizanî çima."
+        },
+        "money": {
+          "title": "Em çawa pere qezenc dikin",
+          "text": "Realt AI ji bo kesên li malê digerin belaş e û dê belaş bimîne. Em ji hevkariyên bi şîrketên xaniyan û emlakvanan pere qezenc dikin, qet ji te na."
+        },
+        "vision": {
+          "title": "Dîtina me",
+          "text": "Me bi xwendekar û ciwanan dest pê kir. Niha em ji bo tevahiya bazara xaniyan ava dikin, pêşî li Swêdê, paşê li seranserê cîhanê."
+        }
+      },
+      "stats": {
+        "freeLabel": "Belaş ji bo kesên li malê digerin",
+        "launchLabel": "Destpêk li Swêdê",
+        "aiLabel": "Ku her bijartinê rave dike"
+      }
+    },
+    "countdown": {
+      "date": "1 SIB 2027 · 10:00",
+      "eyebrow": "Destpêk",
+      "heading": "Destpêk di 1ê Sibata 2027an de saet 10:00",
+      "sweden": "Em li Swêdê dest pê dikin.",
+      "days": "roj",
+      "hours": "saet",
+      "minutes": "deqîqe",
+      "seconds": "çirke",
+      "launched": "Realt AI dest pê kir.",
+      "waitlist": {
+        "heading": "Tevlî lîsteya bendemayînê bibe",
+        "description": "E-nameya xwe binivîse û dema Realt AI dest pê bike em ê yek peyamê ji te re bişînin.",
+        "placeholder": "Navnîşana e-nameya te",
+        "button": "Tevlî bibe",
+        "sending": "Tê tevlîkirin…",
+        "success": "Tu di lîsteyê de yî. Dema Realt AI dest pê bike em ê e-nameyekê ji te re bişînin.",
+        "invalid": "Ji kerema xwe e-nameyeke derbasdar binivîse.",
+        "error": "Tiştek xelet çû. Ji kerema xwe dîsa biceribîne.",
+        "consent": "Em e-nameya te tenê ji bo agahdarkirina derbarê destpêkê bikar tînin."
+      }
+    },
+    "how": {
+      "heading": "Realt AI çawa dixebite?",
+      "subheading": "Piraniya amûrên lêgerînê xaniyan nîşanî te didin. Realt AI bi te dest pê dike: fêr dibe ka çi girîng e, bi dilsozî dinirxîne û her pêşniyarê rave dike.",
+      "steps": {
+        "describe": {
+          "title": "Te bi peyvên hêsan fêm dike",
+          "description": "Wekî ku tu diaxivî binivîse. Realt AI ji gotinên te budçe, rêya kar, cih, şêwaza jiyanê û tiştên qet qebûl nakî derdixe û wan dike profîleke rêkûpêk."
+        },
+        "weights": {
+          "title": "Fêr dibe ka çi herî girîng e",
+          "description": "Hemû daxwaz ne bi heman giraniyê ne. Pêşengiyên te dibin giranî, da ku tiştên ku ji bo te herî girîng in encamê rêve bibin."
+        },
+        "conflicts": {
+          "title": "Nakokiyan berî te dibîne",
+          "description": "Dema du daxwaz berevajî hev dikişînin, Realt AI yekser ji te re dibêje û alîkariya te dike ku hilbijêrî, li şûna ku xwe wisa nîşan bide ku tu dikarî her tiştî bistînî."
+        },
+        "score": {
+          "title": "Her xaniyî bi zelalî dinirxîne",
+          "description": "Her xanî xaleke lihevhatinê distîne ku li ser pêşengiyên te yên giranîkirî hatiye avakirin, bi sedemên alîgir û dijber, bê sindoqên reş."
+        }
+      },
+      "visual": {
+        "message": "Em du kes in, xaniyekî 3-odeyî li Stockholmê, ji 4 mîlyon kr kêmtir, herî zêde 30 deqîqe heta kar, taxeke aram.",
+        "chipBudget": "Budçe ≤ 4.000.000 kr",
+        "chipCommute": "Rêya kar ≤ 30 deq",
+        "chipSpace": "3 ode",
+        "chipLifestyle": "Taxeke aram",
+        "weightBudget": "Budçe",
+        "weightCommute": "Rêya kar",
+        "weightSpace": "Cih",
+        "conflictTitle": "Nakokiya pêşengiyan",
+        "conflictA": "Taxeke aram",
+        "conflictB": "Navenda bajêr a zindî",
+        "conflictHint": "Ev pir caran berevajî hev dikişînin. Kîjan girîngtir e?",
+        "score": "Lihevhatin 87%",
+        "reasonBudget": "Li gorî budçeya te",
+        "reasonCommute": "24 deq heta kar",
+        "reasonTradeoff": "Parkkirin tê de nîne",
+        "caption": "Mînaka ravekirinê."
+      }
+    },
+    "features": {
+      "eyebrow": "Taybetmendî",
+      "heading": "Ji lêgerîneke asayî zêdetir",
+      "caption": "Mînakên ravekirinê.",
+      "visual": {
+        "work": "Kar",
+        "gym": "Salona werzîşê",
+        "friends": "Heval",
+        "minutes": "deq"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Jiyana li dora malê keşf bike",
+          "text": "Bibîne ka kar, salona werzîşê û hevalên te çiqas dûr in û li quncikê çi heye: firoşgeh, park û veguhastina giştî. Hemû li ser yek nexşeyê, berî ku tu biçî serdanê.",
+          "label": "Nexşeyek ku xaniyek di navendê de ye û demên rêwîtiyê heta kar (22 deq), salona werzîşê (6 deq) û hevalan (15 deq), herwiha firoşgeh, park û veguhastina giştî ya nêzîk.",
+          "filters": {
+            "groceries": "Firoşgeh",
+            "parks": "Park",
+            "transit": "Veguhastin"
+          }
+        },
+        "report": {
+          "title": "Rapora te ya biryarê",
+          "text": "Dema Realt AI te nas dike, tu raporekê distînî ku tê de xaniyên herî li te tên, çima li te tên û dibe ku tu li ser çi lihevkirinê bikî hene. Wê tomar bike an jî bi kesê ku tu yê pê re bijî re parve bike.",
+          "label": "Raporeke biryarê ku tê de lihevhatina herî baş apartmaneke ronî ya du-odeyên-razanê bi balkon e bi 87%, bi sedemên alîgir û dijber, û du vebijarkên din bi 81% û 74%.",
+          "visual": {
+            "save": "Tomar bike",
+            "share": "Parve bike",
+            "title": "Rapora te ya biryarê",
+            "bestMatch": "Lihevhatina herî baş",
+            "home": "Apartmana ronî bi balkon",
+            "facts": "3 ode · 74 m² · 3.950.000 kr",
+            "pro1": "Di nav budçeya te de",
+            "pro2": "24 deq heta kar",
+            "pro3": "Kolaneke aram nêzîkî parkê",
+            "con1": "Asansor tune",
+            "more": "Vebijarkên din ên baş",
+            "alt1": "Xaniyê rêzî li taxeke aram",
+            "alt2": "Apartman bi balkoneke mezin"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Îcar tu li benda çi yî? Mala xewnên xwe bibîne.",
+      "text": "Çend deqîqe ne ku tu ji Realt AI re bibêjî çi ji bo te girîng e. Bi tevahî belaş, bê fêl.",
+      "steps": {
+        "tell": "Ji me re bêje tu çi dixwazî",
+        "report": "Rapora xwe ya biryarê bistîne",
+        "home": "Mala xwe bibîne"
+      },
+      "button": "Dest pê bike"
+    },
+    "work": {
+      "heading": "Tu di warê xaniyan de dixebitî? Li Realt AI Work binêre.",
+      "text": "AI ku alîkariya şîrketên warê xanî û avahîsaziyê di karê wan ê rojane de dike, ji otomasyonê heta amûrên jîrtir. Da ku karê te hêsantir û zûtir bibe.",
+      "text2": "Beşeke mezin a karê di vî warî de ji bo heman karan dîsa û dîsa diçe: berhevkirina agahiyan, amadekirina belgeyan û bersivdana heman pirsan. Realt AI Work van beşan digire ser xwe, da ku tu dema xwe bidî tiştên ku bi rastî hewceyî te ne.",
+      "status": "Niha di amadekirinê de: Realt AI Work ji bo emlakvanan",
+      "tablet": {
+        "label": "Tabletek bi Realt AI Work di civîneke bi xerîdar re: emlakvan dinivîse ka xerîdar li çi digere, Work sê xaniyên ofîsê yên herî guncav hildibijêre û rapor ji xerîdar re tê şandin.",
+        "office": "Ofîsa te ya emlakê",
+        "nav": {
+          "meeting": "Civîna xerîdar",
+          "listings": "Xaniyên me",
+          "reports": "Rapor"
+        },
+        "onlyOurs": "Tenê xaniyên ofîsê",
+        "placeholder": "Binivîse ka xerîdar li çi digere …",
+        "request": "Malbatek bi zarokekî. Xanî an xaniyê rêzî, herî zêde 3,2 mîlyon, nêzîkî dibistan û xwezayê.",
+        "found": "Sê xaniyên ofîsê li vî xerîdarî tên. Va ne, ya herî baş pêşî.",
+        "listings": {
+          "one": {
+            "title": "Xanî bi baxçe",
+            "facts": "5 ode · 142 m² · 2.950.000 kr"
+          },
+          "two": {
+            "title": "Xaniyê rêzî nêzîkî dibistanê",
+            "facts": "4 ode · 104 m² · 2.450.000 kr"
+          },
+          "three": {
+            "title": "Xaniyê cot ê ronî",
+            "facts": "4 ode · 118 m² · 3.150.000 kr"
+          }
+        },
+        "send": "Raporê ji xerîdar re bişîne",
+        "sent": "Rapor ji xerîdar re hate şandin"
+      },
+      "industries": {
+        "heading": "Platformek ji bo tevahiya sektorê",
+        "now": "Niha",
+        "soon": "Di nêzîk de",
+        "agents": {
+          "title": "Emlakvan",
+          "text": "Piştgiriya AI di civîna xerîdar de ku xerîdar bi xaniyên ofîsê re li hev tîne û raporekê ji bo birina malê amade dike."
+        },
+        "property": {
+          "title": "Şîrketên xaniyan û rêvebir",
+          "text": "Alîkarî di kirêdanê, pirsên kirêdaran û kaxezan de, da ku bêtir dem ji bo rêvebirinê bimîne."
+        },
+        "build": {
+          "title": "Avahîsazî",
+          "text": "Belgeyên jîrtir û karên dubarekirî kêmtir di karê rojane de, ji plansaziyê heta radestkirinê."
+        }
+      },
+      "instagram": "Realt AI Work li ser Instagramê bişopîne"
+    }
+  },
+  "nav": {
+    "primary": "Navîgasyona sereke",
+    "findMyHome": "Mala min bibîne"
+  },
+  "footer": {
+    "tagline": "Realt AI alîkariya te dike ku berî ku li xaniyan binêrî pêşengiyên xwe fêm bikî.",
+    "copyright": "© {year} Realt AI. Hemû maf parastî ne.",
+    "privacyLink": "Siyaseta nihêniyê",
+    "termsLink": "Mercên bikaranînê",
+    "contactHeading": "Têkilî bi me re",
+    "contactIntro": "Ji bo pirs, hevkarî û tiştên din bi rêveberê me yê giştî û pêşdebirê sereke re têkilî dayne.",
+    "followHeading": "Me bişopîne",
+    "legalNav": "Girêdanên qanûnî"
+  },
+  "metadata": {
+    "title": "Realt AI – Biryarên xaniyan ên çêtir bide",
+    "description": "Realt AI alîkarekî biryarê yê jîr e ku alîkariya te dike pêşengiyên xwe fêm bikî, avantaj û dezavantajan bipîvî û bi ewlehî xaniyê rast hilbijêrî."
+  },
+  "common": {
+    "skipToContent": "Here naveroka sereke"
+  },
+  "locale": {
+    "search": "Li zimanekî bigere",
+    "noResults": "Tu ziman nehat dîtin",
+    "label": "Ziman"
+  },
+  "accountMenu": {
+    "menuLabel": "Menuya hesabê",
+    "signIn": "Têkeve",
+    "signInTitle": "Têkeve",
+    "signInDescription": "Têkeve da ku lêgerînan tomar bikî û ji cihê ku lê mayî berdewam bikî.",
+    "profile": "Profîl",
+    "settings": "Mîheng",
+    "mySearches": "Lêgerînên tomarkirî",
+    "signOut": "Derkeve"
+  },
+  "welcome": {
+    "back": "Bi xêr hatî dîsa, {name}",
+    "first": "Bi xêr hatî, {name}",
+    "backNoName": "Bi xêr hatî dîsa",
+    "firstNoName": "Bi xêr hatî"
+  },
+  "notFound": {
+    "title": "Ev rûpel tune ye",
+    "text": "Dibe ku girêdan xelet be, an jî rûpel hatibe guhestin.",
+    "home": "Ber bi rûpela sereke",
+    "search": "Mala min a din bibîne"
+  },
+  "theme": {
+    "light": "ronî",
+    "dark": "tarî",
+    "system": "pergal",
+    "switchLabel": "Rûkarê biguherîne, niha {theme}"
+  }
+}

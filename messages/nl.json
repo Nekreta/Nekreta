@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Vind de plek waar je thuishoort",
+      "text": "Realt AI is opgericht vanuit de overtuiging dat een huis vinden over meer moet gaan dan een plek om te wonen. Het moet gaan over het ontdekken van een plek waar het leven echt tot bloei kan komen.",
+      "scroll": "Scroll naar beneden"
+    },
+    "hero": {
+      "heading": "Op zoek naar een nieuw thuis? Dan ben je hier aan het juiste adres.",
+      "paragraph1": "Of je nu een appartement wilt huren, je eerste huis wilt kopen of een plek zoekt om opnieuw te beginnen, Realt AI helpt je tijdens de hele woonreis. Ontdek nieuwe mogelijkheden, vind buurten die bij je levensstijl passen en krijg hulp bij het vinden van een thuis dat echt goed voelt – niet alleen op papier, maar ook in het dagelijks leven.",
+      "paragraph2": "En het mooiste? Realt AI is helemaal gratis voor woningzoekenden. Geen verborgen kosten, geen betaalde upgrades en geen extra kosten. We zijn er om je te helpen de juiste plek te vinden – en dat hoort je niets te kosten.",
+      "cta": "Vind mijn volgende thuis"
+    },
+    "showcase": {
+      "label": "Een laptop en een telefoon met dezelfde Realt AI-chat. Iemand typt waar hij wil wonen, krijgt een match van 87 procent en hoort dat de Realt AI-app op 15 februari 2027 verschijnt.",
+      "newSearch": "Nieuwe zoekopdracht",
+      "history": "Recente chats",
+      "syncedPhone": "Gesynchroniseerd met telefoon",
+      "syncedLaptop": "Gesynchroniseerd met laptop",
+      "placeholder": "Stuur Realt AI een bericht…",
+      "bestMatch": "Beste match",
+      "home": "Licht tweekamerappartement met balkon",
+      "homeFacts": "Södermalm · 54 m² · 3.950.000 kr",
+      "lines": {
+        "q1": "Waar wil je wonen? Noem de buurt en de stad.",
+        "q2": "Top. Wil je huren of kopen?",
+        "a2": "Kopen, een tweekamerappartement met balkon",
+        "found": "Ik heb de woningen doorgenomen en de woning gevonden die het best bij je past.",
+        "app": "Trouwens, een geheimpje: Realt AI komt op 15 februari 2027 als app voor iPhone en Android. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Over ons",
+      "statement": "We bouwen de slimste manier om de plek te vinden waar je thuishoort.",
+      "cols": {
+        "what": {
+          "title": "Wat we doen",
+          "text": "Realt AI begrijpt je wensen, je budget en je dagelijks leven, en vindt de woningen die echt bij je passen. Elke aanbeveling wordt uitgelegd, zodat je weet waarom."
+        },
+        "money": {
+          "title": "Hoe we geld verdienen",
+          "text": "Realt AI is en blijft gratis voor woningzoekenden. We verdienen aan samenwerkingen met makelaars en woningbedrijven, nooit aan jou."
+        },
+        "vision": {
+          "title": "Onze visie",
+          "text": "We begonnen met studenten en jongvolwassenen. Nu bouwen we voor de hele woningmarkt, eerst in Zweden en daarna in de rest van de wereld."
+        }
+      },
+      "stats": {
+        "freeLabel": "Gratis voor woningzoekenden",
+        "launchLabel": "Lancering in Zweden",
+        "aiLabel": "Die elke keuze uitlegt"
+      }
+    },
+    "countdown": {
+      "date": "1 FEB 2027 · 10:00",
+      "eyebrow": "Lancering",
+      "heading": "Lancering op 1 februari 2027 om 10:00",
+      "sweden": "We beginnen in Zweden.",
+      "days": "dagen",
+      "hours": "uur",
+      "minutes": "minuten",
+      "seconds": "seconden",
+      "launched": "Realt AI is gelanceerd.",
+      "waitlist": {
+        "heading": "Schrijf je in voor de wachtlijst",
+        "description": "Vul je e-mailadres in en we sturen je één bericht wanneer Realt AI live gaat.",
+        "placeholder": "Je e-mailadres",
+        "button": "Inschrijven",
+        "sending": "Bezig met inschrijven…",
+        "success": "Je staat op de lijst. We mailen je wanneer Realt AI live gaat.",
+        "invalid": "Vul een geldig e-mailadres in.",
+        "error": "Er ging iets mis. Probeer het opnieuw.",
+        "consent": "We gebruiken je e-mailadres alleen om je over de lancering te informeren."
+      }
+    },
+    "how": {
+      "heading": "Hoe werkt Realt AI?",
+      "subheading": "De meeste zoekdiensten laten je woningen zien. Realt AI begint bij jou: het leert wat belangrijk is, weegt dat eerlijk af en legt elke aanbeveling uit.",
+      "steps": {
+        "describe": {
+          "title": "Begrijpt je in gewone taal",
+          "description": "Schrijf zoals je praat. Realt AI haalt budget, reistijd, ruimte, levensstijl en harde eisen uit je eigen woorden en maakt er een gestructureerd profiel van."
+        },
+        "weights": {
+          "title": "Leert wat het zwaarst weegt",
+          "description": "Niet elke wens weegt even zwaar. Je prioriteiten worden gewichten, zodat wat jij het belangrijkst vindt de uitkomst bepaalt."
+        },
+        "conflicts": {
+          "title": "Ziet conflicten eerder dan jij",
+          "description": "Als twee wensen tegen elkaar in gaan, zegt Realt AI dat meteen en helpt het je kiezen, in plaats van te doen alsof je alles kunt krijgen."
+        },
+        "score": {
+          "title": "Beoordeelt elke woning, transparant",
+          "description": "Elke woning krijgt een matchscore op basis van je gewogen prioriteiten, met de redenen voor en tegen, zonder black boxes."
+        }
+      },
+      "visual": {
+        "message": "We zijn met z'n tweeën, een driekamerwoning in Stockholm, onder 4 miljoen kr, maximaal 30 minuten naar het werk, rustige buurt.",
+        "chipBudget": "Budget ≤ 4.000.000 kr",
+        "chipCommute": "Reistijd ≤ 30 min",
+        "chipSpace": "3 kamers",
+        "chipLifestyle": "Rustige buurt",
+        "weightBudget": "Budget",
+        "weightCommute": "Reistijd",
+        "weightSpace": "Ruimte",
+        "conflictTitle": "Prioriteitsconflict",
+        "conflictA": "Rustige buurt",
+        "conflictB": "Levendig centrum",
+        "conflictHint": "Deze gaan vaak tegen elkaar in. Wat is belangrijker?",
+        "score": "Matchscore 87%",
+        "reasonBudget": "Past in je budget",
+        "reasonCommute": "24 min naar het werk",
+        "reasonTradeoff": "Geen parkeerplaats inbegrepen",
+        "caption": "Illustratief voorbeeld."
+      }
+    },
+    "features": {
+      "eyebrow": "Functies",
+      "heading": "Meer dan een gewone zoekopdracht",
+      "caption": "Illustratieve voorbeelden.",
+      "visual": {
+        "work": "Werk",
+        "gym": "Sportschool",
+        "friends": "Vrienden",
+        "minutes": "min"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Ontdek het leven rond de woning",
+          "text": "Zie hoe ver het is naar je werk, de sportschool en je vrienden, en wat er om de hoek ligt: supermarkten, parken en openbaar vervoer. Alles op één kaart, nog voor je gaat bezichtigen.",
+          "label": "Een kaart met een woning in het midden en reistijden naar het werk (22 min), de sportschool (6 min) en vrienden (15 min), plus supermarkten, parken en openbaar vervoer in de buurt.",
+          "filters": {
+            "groceries": "Supermarkten",
+            "parks": "Parken",
+            "transit": "OV"
+          }
+        },
+        "report": {
+          "title": "Je beslisrapport",
+          "text": "Zodra Realt AI je kent, krijg je een rapport met de woningen die het best bij je passen, waarom ze passen en waar je misschien moet inleveren. Sla het op of deel het met degene met wie je gaat samenwonen.",
+          "label": "Een beslisrapport waarin de beste match een licht driekamerappartement met balkon is van 87%, met de redenen voor en tegen, en nog twee opties van 81% en 74%.",
+          "visual": {
+            "save": "Opslaan",
+            "share": "Delen",
+            "title": "Je beslisrapport",
+            "bestMatch": "Beste match",
+            "home": "Licht appartement met balkon",
+            "facts": "3 kamers · 74 m² · 3.950.000 kr",
+            "pro1": "Binnen je budget",
+            "pro2": "24 min naar het werk",
+            "pro3": "Rustige straat bij het park",
+            "con1": "Geen lift",
+            "more": "Meer goede opties",
+            "alt1": "Rijtjeshuis in een rustige buurt",
+            "alt2": "Appartement met groot balkon"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Waar wacht je nog op? Vind je droomhuis.",
+      "text": "In een paar minuten vertel je Realt AI wat voor jou belangrijk is. Helemaal gratis, zonder addertje onder het gras.",
+      "steps": {
+        "tell": "Vertel wat je wilt",
+        "report": "Ontvang je beslisrapport",
+        "home": "Vind je thuis"
+      },
+      "button": "Aan de slag"
+    },
+    "work": {
+      "heading": "Werk je in de vastgoedsector? Bekijk Realt AI Work.",
+      "text": "AI die bedrijven in vastgoed en bouw helpt bij hun dagelijkse werk, van automatisering tot slimmere tools. Zodat je werk makkelijker en sneller gaat.",
+      "text2": "Een groot deel van het werk in de sector gaat op aan steeds dezelfde taken: informatie verzamelen, documenten samenstellen en dezelfde vragen beantwoorden. Realt AI Work neemt die delen over, zodat jij je tijd kunt besteden aan wat echt jou nodig heeft.",
+      "status": "Nu in ontwikkeling: Realt AI Work voor makelaars",
+      "tablet": {
+        "label": "Een tablet met Realt AI Work tijdens een klantgesprek: de makelaar typt wat de klant zoekt, Work kiest de drie best passende woningen van het kantoor en het rapport gaat naar de klant.",
+        "office": "Je makelaarskantoor",
+        "nav": {
+          "meeting": "Klantgesprek",
+          "listings": "Onze woningen",
+          "reports": "Rapporten"
+        },
+        "onlyOurs": "Alleen woningen van het kantoor",
+        "placeholder": "Beschrijf wat de klant zoekt …",
+        "request": "Gezin met één kind. Vrijstaand huis of rijtjeshuis, maximaal 3,2 miljoen, dicht bij school en natuur.",
+        "found": "Drie woningen van het kantoor passen bij deze klant. Hier zijn ze, de beste eerst.",
+        "listings": {
+          "one": {
+            "title": "Vrijstaand huis met tuin",
+            "facts": "5 kamers · 142 m² · 2.950.000 kr"
+          },
+          "two": {
+            "title": "Rijtjeshuis bij de school",
+            "facts": "4 kamers · 104 m² · 2.450.000 kr"
+          },
+          "three": {
+            "title": "Lichte twee-onder-een-kapwoning",
+            "facts": "4 kamers · 118 m² · 3.150.000 kr"
+          }
+        },
+        "send": "Stuur het rapport naar de klant",
+        "sent": "Het rapport is naar de klant verstuurd"
+      },
+      "industries": {
+        "heading": "Eén platform voor de hele sector",
+        "now": "Nu",
+        "soon": "Binnenkort",
+        "agents": {
+          "title": "Makelaars",
+          "text": "AI-ondersteuning tijdens het klantgesprek die de klant koppelt aan de eigen woningen van het kantoor en een rapport maakt om mee naar huis te nemen."
+        },
+        "property": {
+          "title": "Vastgoedbedrijven en beheerders",
+          "text": "Hulp bij verhuur, vragen van huurders en papierwerk, zodat er meer tijd overblijft voor het beheer zelf."
+        },
+        "build": {
+          "title": "Bouw",
+          "text": "Slimmere documenten en minder herhaalde taken in het dagelijks werk, van planning tot oplevering."
+        }
+      },
+      "instagram": "Volg Realt AI Work op Instagram"
+    }
+  },
+  "nav": {
+    "primary": "Hoofdnavigatie",
+    "findMyHome": "Vind mijn thuis"
+  },
+  "footer": {
+    "tagline": "Realt AI helpt je je prioriteiten te begrijpen voordat je naar woningen kijkt.",
+    "copyright": "© {year} Realt AI. Alle rechten voorbehouden.",
+    "privacyLink": "Privacybeleid",
+    "termsLink": "Gebruiksvoorwaarden",
+    "contactHeading": "Contact",
+    "contactIntro": "Neem contact op met onze CEO en hoofdontwikkelaar voor vragen, samenwerkingen en meer.",
+    "followHeading": "Volg ons",
+    "legalNav": "Juridische links"
+  },
+  "metadata": {
+    "title": "Realt AI – Neem betere woonbeslissingen",
+    "description": "Realt AI is een slimme beslisassistent die je helpt je prioriteiten te begrijpen, voor- en nadelen af te wegen en met vertrouwen de juiste woning te kiezen."
+  },
+  "common": {
+    "skipToContent": "Naar de hoofdinhoud"
+  },
+  "locale": {
+    "search": "Taal zoeken",
+    "noResults": "Geen taal gevonden",
+    "label": "Taal"
+  },
+  "accountMenu": {
+    "menuLabel": "Accountmenu",
+    "signIn": "Inloggen",
+    "signInTitle": "Inloggen",
+    "signInDescription": "Log in om zoekopdrachten op te slaan en verder te gaan waar je gebleven was.",
+    "profile": "Profiel",
+    "settings": "Instellingen",
+    "mySearches": "Opgeslagen zoekopdrachten",
+    "signOut": "Uitloggen"
+  },
+  "welcome": {
+    "back": "Welkom terug, {name}",
+    "first": "Welkom, {name}",
+    "backNoName": "Welkom terug",
+    "firstNoName": "Welkom"
+  },
+  "notFound": {
+    "title": "Deze pagina bestaat niet",
+    "text": "De link is misschien onjuist, of de pagina is verplaatst.",
+    "home": "Naar de startpagina",
+    "search": "Vind mijn volgende thuis"
+  },
+  "theme": {
+    "light": "licht",
+    "dark": "donker",
+    "system": "systeem",
+    "switchLabel": "Thema wijzigen, nu {theme}"
+  }
+}

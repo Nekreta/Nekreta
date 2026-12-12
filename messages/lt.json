@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Rask vietą, kuriai priklausai",
+      "text": "Realt AI įkurta tikint, kad namų paieška turi būti daugiau nei vietos gyventi paieška. Tai turi būti atradimas vietos, kurioje gyvenimas iš tiesų gali skleistis.",
+      "scroll": "Slink žemyn"
+    },
+    "hero": {
+      "heading": "Ieškai naujų namų? Esi tinkamoje vietoje.",
+      "paragraph1": "Nesvarbu, ar nori išsinuomoti butą, nusipirkti pirmąjį namą, ar rasti vietą naujai pradžiai, Realt AI padės visame kelyje. Atrask naujas galimybes, rask rajonus, tinkančius tavo gyvenimo būdui, ir gauk pagalbos ieškant namų, kurie tau iš tiesų tinka – ne tik popieriuje, bet ir kasdienybėje.",
+      "paragraph2": "O geriausia? Realt AI būsto ieškantiems yra visiškai nemokama. Jokių paslėptų mokesčių, mokamų patobulinimų ar papildomų išlaidų. Esame čia, kad padėtume tau rasti tinkamą vietą – ir tai neturėtų tau nieko kainuoti.",
+      "cta": "Rask mano kitus namus"
+    },
+    "showcase": {
+      "label": "Nešiojamasis kompiuteris ir telefonas su tuo pačiu Realt AI pokalbiu. Kažkas parašo, kur nori gyventi, gauna 87 procentų atitikimą ir sužino, kad Realt AI programėlė pasirodys 2027 m. vasario 15 d.",
+      "newSearch": "Nauja paieška",
+      "history": "Naujausi pokalbiai",
+      "syncedPhone": "Sinchronizuota su telefonu",
+      "syncedLaptop": "Sinchronizuota su kompiuteriu",
+      "placeholder": "Rašyk Realt AI…",
+      "bestMatch": "Geriausias atitikimas",
+      "home": "Šviesus vieno kambario butas su balkonu",
+      "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
+      "lines": {
+        "q1": "Kur nori gyventi? Pasakyk rajoną ir miestą.",
+        "q2": "Puiku. Nori nuomotis ar pirkti?",
+        "a2": "Pirkti, vieno kambario butą su balkonu",
+        "found": "Peržiūrėjau būstus ir radau tą, kuris tau tinka geriausiai.",
+        "app": "Beje, paslaptis: Realt AI pasirodys kaip programėlė iPhone ir Android įrenginiams 2027 m. vasario 15 d. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Apie mus",
+      "statement": "Kuriame protingiausią būdą rasti vietą, kuriai priklausai.",
+      "cols": {
+        "what": {
+          "title": "Ką darome",
+          "text": "Realt AI supranta tavo poreikius, biudžetą ir kasdienybę ir randa būstus, kurie tau iš tiesų tinka. Kiekviena rekomendacija paaiškinama, kad žinotum kodėl."
+        },
+        "money": {
+          "title": "Kaip uždirbame",
+          "text": "Realt AI yra ir liks nemokama būsto ieškantiems. Uždirbame iš partnerystės su nekilnojamojo turto agentais ir būsto bendrovėmis, niekada iš tavęs."
+        },
+        "vision": {
+          "title": "Mūsų vizija",
+          "text": "Pradėjome nuo studentų ir jaunų žmonių. Dabar kuriame visai būsto rinkai – pirmiausia Švedijoje, paskui likusiame pasaulyje."
+        }
+      },
+      "stats": {
+        "freeLabel": "Nemokamai būsto ieškantiems",
+        "launchLabel": "Startas Švedijoje",
+        "aiLabel": "Kuris paaiškina kiekvieną pasirinkimą"
+      }
+    },
+    "countdown": {
+      "date": "2027 VAS 1 · 10:00",
+      "eyebrow": "Startas",
+      "heading": "Startas 2027 m. vasario 1 d. 10:00",
+      "sweden": "Pradedame Švedijoje.",
+      "days": "d.",
+      "hours": "val.",
+      "minutes": "min.",
+      "seconds": "sek.",
+      "launched": "Realt AI startavo.",
+      "waitlist": {
+        "heading": "Prisijunk prie laukiančiųjų sąrašo",
+        "description": "Įvesk savo el. paštą ir atsiųsime vieną žinutę, kai Realt AI startuos.",
+        "placeholder": "Tavo el. pašto adresas",
+        "button": "Prisijungti",
+        "sending": "Prijungiama…",
+        "success": "Esi sąraše. Parašysime, kai Realt AI startuos.",
+        "invalid": "Įvesk galiojantį el. pašto adresą.",
+        "error": "Kažkas nepavyko. Bandyk dar kartą.",
+        "consent": "Tavo el. paštą naudojame tik tam, kad praneštume apie startą."
+      }
+    },
+    "how": {
+      "heading": "Kaip veikia Realt AI?",
+      "subheading": "Dauguma paieškos paslaugų tiesiog rodo būstus. Realt AI pradeda nuo tavęs: sužino, kas svarbu, sąžiningai įvertina ir paaiškina kiekvieną rekomendaciją.",
+      "steps": {
+        "describe": {
+          "title": "Supranta tave paprastais žodžiais",
+          "description": "Rašyk taip, kaip kalbi. Realt AI iš tavo žodžių atpažįsta biudžetą, kelionę į darbą, erdvę, gyvenimo būdą ir tai, kas visiškai netinka, ir paverčia tai tvarkingu profiliu."
+        },
+        "weights": {
+          "title": "Sužino, kas svarbiausia",
+          "description": "Ne visi norai sveria vienodai. Tavo prioritetai tampa svoriais, todėl rezultatą lemia tai, kas tau svarbiausia."
+        },
+        "conflicts": {
+          "title": "Pastebi prieštaravimus anksčiau už tave",
+          "description": "Kai du norai traukia priešingomis kryptimis, Realt AI tuoj pat tai pasako ir padeda pasirinkti, užuot apsimetusi, kad gali turėti viską."
+        },
+        "score": {
+          "title": "Skaidriai įvertina kiekvieną būstą",
+          "description": "Kiekvienas būstas gauna atitikimo balą pagal tavo pasvertus prioritetus, su priežastimis už ir prieš, be juodųjų dėžių."
+        }
+      },
+      "visual": {
+        "message": "Esame dviese, trijų kambarių butas Stokholme, iki 4 milijonų kr, ne daugiau 30 minučių iki darbo, rami vietovė.",
+        "chipBudget": "Biudžetas ≤ 4 000 000 kr",
+        "chipCommute": "Kelionė ≤ 30 min.",
+        "chipSpace": "3 kambariai",
+        "chipLifestyle": "Rami vietovė",
+        "weightBudget": "Biudžetas",
+        "weightCommute": "Kelionė",
+        "weightSpace": "Erdvė",
+        "conflictTitle": "Prioritetų konfliktas",
+        "conflictA": "Rami vietovė",
+        "conflictB": "Gyvas miesto centras",
+        "conflictHint": "Šie dalykai dažnai prieštarauja vienas kitam. Kas svarbiau?",
+        "score": "Atitikimas 87 %",
+        "reasonBudget": "Telpa į biudžetą",
+        "reasonCommute": "24 min. iki darbo",
+        "reasonTradeoff": "Be parkavimo vietos",
+        "caption": "Iliustracinis pavyzdys."
+      }
+    },
+    "features": {
+      "eyebrow": "Funkcijos",
+      "heading": "Daugiau nei įprasta paieška",
+      "caption": "Iliustraciniai pavyzdžiai.",
+      "visual": {
+        "work": "Darbas",
+        "gym": "Sporto klubas",
+        "friends": "Draugai",
+        "minutes": "min."
+      },
+      "spotlight": {
+        "area": {
+          "title": "Atrask gyvenimą aplink būstą",
+          "text": "Pažiūrėk, kaip toli darbas, sporto klubas ir draugai, ir kas yra visai šalia: parduotuvės, parkai ir viešasis transportas. Viskas viename žemėlapyje, dar prieš apžiūrą.",
+          "label": "Žemėlapis su būstu centre ir kelionės laiku iki darbo (22 min.), sporto klubo (6 min.) ir draugų (15 min.), taip pat netoliese esančiomis parduotuvėmis, parkais ir viešuoju transportu.",
+          "filters": {
+            "groceries": "Parduotuvės",
+            "parks": "Parkai",
+            "transit": "Transportas"
+          }
+        },
+        "report": {
+          "title": "Tavo sprendimo ataskaita",
+          "text": "Kai Realt AI tave pažins, gausi ataskaitą su būstais, kurie tau tinka geriausiai, kodėl jie tinka ir kur gali tekti nusileisti. Išsaugok ją arba pasidalyk su žmogumi, su kuriuo gyvensi.",
+          "label": "Sprendimo ataskaita, kurioje geriausias atitikimas yra šviesus dviejų miegamųjų butas su balkonu 87 %, su priežastimis už ir prieš, ir dar du variantai po 81 % ir 74 %.",
+          "visual": {
+            "save": "Išsaugoti",
+            "share": "Dalintis",
+            "title": "Tavo sprendimo ataskaita",
+            "bestMatch": "Geriausias atitikimas",
+            "home": "Šviesus butas su balkonu",
+            "facts": "3 kambariai · 74 m² · 3 950 000 kr",
+            "pro1": "Telpa į biudžetą",
+            "pro2": "24 min. iki darbo",
+            "pro3": "Rami gatvė prie parko",
+            "con1": "Nėra lifto",
+            "more": "Daugiau gerų variantų",
+            "alt1": "Sublokuotas namas ramioje vietovėje",
+            "alt2": "Butas su dideliu balkonu"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Tai ko lauki? Rask savo svajonių namus.",
+      "text": "Užtrunka vos kelias minutes papasakoti Realt AI, kas tau svarbu. Visiškai nemokamai, be jokių gudrybių.",
+      "steps": {
+        "tell": "Papasakok, ko nori",
+        "report": "Gauk sprendimo ataskaitą",
+        "home": "Rask savo namus"
+      },
+      "button": "Pradėti"
+    },
+    "work": {
+      "heading": "Dirbi nekilnojamojo turto srityje? Susipažink su Realt AI Work.",
+      "text": "DI, padedantis nekilnojamojo turto ir statybos įmonėms kasdieniame darbe – nuo automatizavimo iki išmanesnių įrankių. Kad tavo darbas būtų lengvesnis ir greitesnis.",
+      "text2": "Didelė darbo dalis šioje srityje tenka tiems patiems pasikartojantiems darbams: informacijos rinkimui, dokumentų rengimui ir atsakymams į tuos pačius klausimus. Realt AI Work perima šias dalis, kad galėtum skirti laiką tam, kam iš tiesų reikia tavęs.",
+      "status": "Šiuo metu kuriama: Realt AI Work nekilnojamojo turto agentams",
+      "tablet": {
+        "label": "Planšetė su Realt AI Work susitikime su klientu: agentas įveda, ko ieško klientas, Work atrenka tris labiausiai tinkančius agentūros būstus, o ataskaita išsiunčiama klientui.",
+        "office": "Tavo agentūra",
+        "nav": {
+          "meeting": "Susitikimas su klientu",
+          "listings": "Mūsų būstai",
+          "reports": "Ataskaitos"
+        },
+        "onlyOurs": "Tik agentūros būstai",
+        "placeholder": "Aprašyk, ko ieško klientas …",
+        "request": "Šeima su vienu vaiku. Namas ar sublokuotas namas, iki 3,2 milijono, arti mokyklos ir gamtos.",
+        "found": "Šiam klientui tinka trys agentūros būstai. Štai jie, geriausias pirmas.",
+        "listings": {
+          "one": {
+            "title": "Namas su sodu",
+            "facts": "5 kambariai · 142 m² · 2 950 000 kr"
+          },
+          "two": {
+            "title": "Sublokuotas namas prie mokyklos",
+            "facts": "4 kambariai · 104 m² · 2 450 000 kr"
+          },
+          "three": {
+            "title": "Šviesus dvibutis namas",
+            "facts": "4 kambariai · 118 m² · 3 150 000 kr"
+          }
+        },
+        "send": "Siųsti ataskaitą klientui",
+        "sent": "Ataskaita išsiųsta klientui"
+      },
+      "industries": {
+        "heading": "Viena platforma visai sričiai",
+        "now": "Dabar",
+        "soon": "Netrukus",
+        "agents": {
+          "title": "Nekilnojamojo turto agentai",
+          "text": "DI pagalba susitikime su klientu: suderina klientą su agentūros būstais ir parengia ataskaitą, kurią galima pasiimti namo."
+        },
+        "property": {
+          "title": "Nekilnojamojo turto bendrovės ir administratoriai",
+          "text": "Pagalba nuomojant, atsakant į nuomininkų klausimus ir tvarkant dokumentus, kad daugiau laiko liktų pačiam administravimui."
+        },
+        "build": {
+          "title": "Statyba",
+          "text": "Išmanesni dokumentai ir mažiau pasikartojančių užduočių kasdien – nuo planavimo iki perdavimo."
+        }
+      },
+      "instagram": "Sek Realt AI Work Instagram"
+    }
+  },
+  "nav": {
+    "primary": "Pagrindinė navigacija",
+    "findMyHome": "Rask mano namus"
+  },
+  "footer": {
+    "tagline": "Realt AI padeda suprasti tavo prioritetus dar prieš pradedant žiūrėti būstus.",
+    "copyright": "© {year} Realt AI. Visos teisės saugomos.",
+    "privacyLink": "Privatumo politika",
+    "termsLink": "Naudojimo sąlygos",
+    "contactHeading": "Susisiek su mumis",
+    "contactIntro": "Kreipkis į mūsų generalinį direktorių ir pagrindinį kūrėją klausimais, dėl partnerystės ir kitais reikalais.",
+    "followHeading": "Sek mus",
+    "legalNav": "Teisinės nuorodos"
+  },
+  "metadata": {
+    "title": "Realt AI – Priimk geresnius sprendimus dėl būsto",
+    "description": "Realt AI yra išmanus sprendimų asistentas, padedantis suprasti tavo prioritetus, pasverti privalumus ir trūkumus bei užtikrintai pasirinkti tinkamą būstą."
+  },
+  "common": {
+    "skipToContent": "Pereiti prie pagrindinio turinio"
+  },
+  "locale": {
+    "search": "Ieškoti kalbos",
+    "noResults": "Kalbos nerasta",
+    "label": "Kalba"
+  },
+  "accountMenu": {
+    "menuLabel": "Paskyros meniu",
+    "signIn": "Prisijungti",
+    "signInTitle": "Prisijungti",
+    "signInDescription": "Prisijunk, kad galėtum išsaugoti paieškas ir tęsti nuo ten, kur baigei.",
+    "profile": "Profilis",
+    "settings": "Nustatymai",
+    "mySearches": "Išsaugotos paieškos",
+    "signOut": "Atsijungti"
+  },
+  "welcome": {
+    "back": "Sveikas sugrįžęs, {name}",
+    "first": "Sveikas, {name}",
+    "backNoName": "Sveikas sugrįžęs",
+    "firstNoName": "Sveikas"
+  },
+  "notFound": {
+    "title": "Šio puslapio nėra",
+    "text": "Nuoroda gali būti klaidinga arba puslapis perkeltas.",
+    "home": "Į pagrindinį puslapį",
+    "search": "Rask mano kitus namus"
+  },
+  "theme": {
+    "light": "šviesi",
+    "dark": "tamsi",
+    "system": "sistemos",
+    "switchLabel": "Keisti temą, dabar {theme}"
+  }
+}

@@ -1,144 +1,357 @@
 "use client";
 
 import { useEffect, useRef, useState, type ReactNode } from "react";
-import { ChevronDown, ChevronUp } from "lucide-react";
+import { Bookmark, Briefcase, Bus, Dumbbell, House, Share2, ShoppingBasket, Trees, Users } from "lucide-react";
 import { useTranslations } from "next-intl";
 
-import { ChatVisual, MapVisual, MatchVisual } from "@/features/home/feature-visuals";
+import { introFont } from "@/features/home/intro-font";
+import { cn } from "@/lib/utils";
 
-const FEATURES = [
-  { key: "analysis", paragraphs: ["p1", "p2"], visual: <ChatVisual /> },
-  { key: "area", paragraphs: ["p1", "p2", "p3"], visual: <MapVisual /> },
-  { key: "matching", paragraphs: ["p1", "p2", "p3"], visual: <MatchVisual /> },
-] as const satisfies readonly { key: string; paragraphs: readonly string[]; visual: ReactNode }[];
-
-/** Height in px of the title row (also the whole card while collapsed). */
-const TITLE_BLOCK = 92;
-/** Height in px reserved for the picture above the title when open. */
-const IMAGE_ZONE = 250;
 /**
- * Overshooting curve: the card stretches slightly past its final height and
- * settles back, which gives the elastic "stretch" feel.
+ * Two things the rest of the page doesn't show: exploring the area around a
+ * home on a map, and the decision report you end up with. Each one is a large
+ * always-open spotlight that plays a short animation when scrolled into view.
  */
-const STRETCH = "cubic-bezier(0.34, 1.45, 0.5, 1)";
-const GROW = `800ms ${STRETCH}`;
 
-function FeatureCard({
-  featureKey,
-  paragraphs,
-  visual,
-}: {
-  featureKey: string;
-  paragraphs: readonly string[];
-  visual: ReactNode;
-}) {
-  const t = useTranslations("home.features");
-  // Keys are built at runtime from FEATURES; they all exist in en.json and sv.json.
-  const k = (key: string) => key as Parameters<typeof t>[0];
-  const [open, setOpen] = useState(false);
-  const [width, setWidth] = useState(0);
-  const [textHeight, setTextHeight] = useState(0);
-  const cardRef = useRef<HTMLElement>(null);
-  const textRef = useRef<HTMLDivElement>(null);
-  const panelId = `feature-${featureKey}`;
-
+/** Becomes true once the element has been scrolled into view (or at once with reduced motion). */
+function useSeen<T extends HTMLElement>() {
+  const ref = useRef<T>(null);
+  const [seen, setSeen] = useState(false);
   useEffect(() => {
-    const card = cardRef.current;
-    const text = textRef.current;
-    if (!card || !text) return;
-    const update = () => {
-      setWidth(card.getBoundingClientRect().width);
-      setTextHeight(text.offsetHeight);
-    };
-    update();
-    const observer = new ResizeObserver(update);
-    observer.observe(card);
-    observer.observe(text);
-    return () => observer.disconnect();
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      setSeen(true);
+      return;
+    }
+    const el = ref.current;
+    if (!el) return;
+    const view = new IntersectionObserver(
+      ([entry]) => {
+        if (entry?.isIntersecting) {
+          setSeen(true);
+          view.disconnect();
+        }
+      },
+      { threshold: 0.35 },
+    );
+    view.observe(el);
+    return () => view.disconnect();
   }, []);
+  return [ref, seen] as const;
+}
 
-  // Phone format (9:16), but never shorter than the text needs.
-  const phoneHeight = Math.round((width * 16) / 9);
-  const needed = TITLE_BLOCK + IMAGE_ZONE + textHeight;
-  const openHeight = Math.max(phoneHeight, needed);
-  const textZone = openHeight - TITLE_BLOCK - IMAGE_ZONE;
-  // Picture and text zones differ in height; shifting the card by half the
-  // difference keeps the title on exactly the same spot while it grows.
-  const shift = (textZone - IMAGE_ZONE) / 2;
-  const ready = width > 0;
+function appear(on: boolean, delay = 0) {
+  return {
+    className: cn(
+      "transition-all duration-500 ease-out motion-reduce:transition-none",
+      on ? "translate-y-0 opacity-100" : "translate-y-2 opacity-0",
+    ),
+    style: { transitionDelay: on ? `${delay}ms` : "0ms" },
+  };
+}
+
+/** The same light screen in a dark frame as elsewhere on the page. */
+function Screen({ children, label, tall }: { children: ReactNode; label: string; tall?: boolean }) {
+  return (
+    <div
+      role="img"
+      aria-label={label}
+      className="overflow-hidden rounded-[28px] bg-neutral-900 p-2.5 shadow-2xl ring-1 ring-neutral-700"
+    >
+      <div aria-hidden="true" className={cn(
+          "relative overflow-hidden rounded-[20px] bg-white text-neutral-900",
+          tall ? "aspect-square sm:aspect-[6/5]" : "aspect-[4/3]",
+        )}>
+        {children}
+      </div>
+    </div>
+  );
+}
+
+/* ------------------------------------------------------------------ */
+/* Area map                                                            */
+/* ------------------------------------------------------------------ */
+
+const HOME = { x: 50, y: 55 };
+const PLACES = [
+  { key: "work", icon: Briefcase, x: 18, y: 24, minutes: 22, path: "M50 55 C 42 44, 30 38, 18 24" },
+  { key: "gym", icon: Dumbbell, x: 82, y: 30, minutes: 6, path: "M50 55 C 60 48, 72 40, 82 30" },
+  { key: "friends", icon: Users, x: 70, y: 84, minutes: 15, path: "M50 55 C 56 66, 62 76, 70 84" },
+] as const;
+const SPOTS = [
+  { icon: ShoppingBasket, x: 36, y: 64 },
+  { icon: Trees, x: 28, y: 78 },
+  { icon: Bus, x: 60, y: 42 },
+  { icon: ShoppingBasket, x: 88, y: 60 },
+] as const;
+
+function AreaMap({ on }: { on: boolean }) {
+  const t = useTranslations("home.features");
+  const min = t("visual.minutes");
+  return (
+    <>
+      {/* Map: soft land, a park, water and streets, in the calm style of the app's map. */}
+      <svg viewBox="0 0 100 75" preserveAspectRatio="xMidYMid slice" className="absolute inset-0 h-full w-full">
+        <rect width="100" height="75" fill="#f3f1ec" />
+        <path d="M-5 58 C 15 52, 25 66, 40 62 S 60 70, 70 75 L -5 75 Z" fill="#d6ead2" />
+        <path d="M78 -5 C 74 20, 92 30, 88 50 S 96 70, 105 75 L 105 -5 Z" fill="#cfe3f1" />
+        <g stroke="#ffffff" strokeLinecap="round" fill="none">
+          <path d="M-5 30 L 105 22" strokeWidth="3.2" />
+          <path d="M30 -5 L 38 80" strokeWidth="3.2" />
+          <path d="M-5 48 C 30 44, 60 50, 105 40" strokeWidth="2.2" />
+          <path d="M58 -5 L 62 80" strokeWidth="2.2" />
+          <path d="M10 -5 L 22 80" strokeWidth="1.4" />
+          <path d="M-5 66 L 105 60" strokeWidth="1.4" />
+          <path d="M45 -5 L 47 80" strokeWidth="1.2" />
+          <path d="M-5 12 L 105 8" strokeWidth="1.2" />
+        </g>
+      </svg>
+
+      {/* Routes from the home to each place, drawn in when the spotlight comes into view. */}
+      <svg viewBox="0 0 100 100" preserveAspectRatio="none" className="absolute inset-0 h-full w-full">
+        {PLACES.map(({ key, path }, i) => (
+          <path
+            key={key}
+            d={path}
+            fill="none"
+            stroke="#111"
+            strokeWidth="0.8"
+            strokeLinecap="round"
+            pathLength={1}
+            strokeDasharray="1"
+            strokeDashoffset={on ? 0 : 1}
+            className="transition-[stroke-dashoffset] duration-1000 ease-out motion-reduce:transition-none"
+            style={{ transitionDelay: on ? `${300 + i * 250}ms` : "0ms" }}
+          />
+        ))}
+      </svg>
+
+      {/* Things around the corner. */}
+      {SPOTS.map(({ icon: Icon, x, y }, i) => {
+        const a = appear(on, 900 + i * 120);
+        return (
+          <span
+            key={`${x}-${y}`}
+            className={cn(
+              "absolute flex h-6 w-6 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-white text-neutral-600 shadow ring-1 ring-black/5",
+              a.className,
+            )}
+            style={{ left: `${x}%`, top: `${y}%`, ...a.style }}
+          >
+            <Icon className="h-3.5 w-3.5" />
+          </span>
+        );
+      })}
+
+      {/* Places with travel times. */}
+      {PLACES.map(({ key, icon: Icon, x, y, minutes }, i) => {
+        const a = appear(on, 900 + i * 250);
+        return (
+          <span
+            key={key}
+            className={cn(
+              "absolute flex -translate-x-1/2 -translate-y-1/2 items-center gap-1.5 whitespace-nowrap rounded-full bg-white py-1 pr-3 pl-1 text-[12px] shadow-lg ring-1 ring-black/5",
+              a.className,
+            )}
+            style={{ left: `${x}%`, top: `${y}%`, ...a.style }}
+          >
+            <span className="flex h-6 w-6 items-center justify-center rounded-full bg-neutral-900 text-white">
+              <Icon className="h-3.5 w-3.5" />
+            </span>
+            <b className="font-semibold">{t(`visual.${key}`)}</b>
+            <span className="text-neutral-500">
+              {minutes} {min}
+            </span>
+          </span>
+        );
+      })}
+
+      {/* The home, with a soft pulse. */}
+      <span
+        className="absolute flex h-14 w-14 -translate-x-1/2 -translate-y-1/2 items-center justify-center"
+        style={{ left: `${HOME.x}%`, top: `${HOME.y}%` }}
+      >
+        <span className="absolute inset-0 rounded-full bg-neutral-900/15 motion-safe:animate-ping" />
+        <span className="relative flex h-10 w-10 items-center justify-center rounded-full bg-neutral-900 text-white shadow-lg ring-4 ring-white">
+          <House className="h-5 w-5" />
+        </span>
+      </span>
+
+      {/* Filters, as in the app. */}
+      <div className="absolute top-3 left-3 flex flex-wrap gap-1.5">
+        {[
+          t("spotlight.area.filters.groceries"),
+          t("spotlight.area.filters.parks"),
+          t("spotlight.area.filters.transit"),
+          t("visual.gym"),
+        ].map((label, i) => (
+          <span
+            key={label}
+            className={cn(
+              "rounded-full px-2.5 py-1 text-[11px] font-medium shadow-sm ring-1 ring-black/5",
+              i < 3 ? "bg-neutral-900 text-white" : "bg-white text-neutral-700",
+            )}
+          >
+            {label}
+          </span>
+        ))}
+      </div>
+    </>
+  );
+}
+
+/* ------------------------------------------------------------------ */
+/* Decision report                                                     */
+/* ------------------------------------------------------------------ */
+
+function Ring({ score, size, on }: { score: number; size: number; on: boolean }) {
+  const stroke = size > 50 ? 7 : 4;
+  const radius = size / 2 - stroke;
+  const circumference = 2 * Math.PI * radius;
+  return (
+    <svg width={size} height={size} viewBox={`0 0 ${size} ${size}`} className="shrink-0">
+      <circle cx={size / 2} cy={size / 2} r={radius} fill="none" stroke="#eee" strokeWidth={stroke} />
+      <circle
+        cx={size / 2}
+        cy={size / 2}
+        r={radius}
+        fill="none"
+        stroke="#111"
+        strokeWidth={stroke}
+        strokeLinecap="round"
+        strokeDasharray={circumference}
+        strokeDashoffset={on ? circumference * (1 - score / 100) : circumference}
+        transform={`rotate(-90 ${size / 2} ${size / 2})`}
+        className="transition-[stroke-dashoffset] duration-1000 ease-out motion-reduce:transition-none"
+      />
+      <text
+        x="50%"
+        y="53%"
+        textAnchor="middle"
+        dominantBaseline="middle"
+        fontSize={size > 50 ? 17 : 10}
+        fontWeight="700"
+        fill="#111"
+      >
+        {score}%
+      </text>
+    </svg>
+  );
+}
+
+function Report({ on }: { on: boolean }) {
+  const t = useTranslations("home.features.spotlight.report.visual");
+  const reasons = [
+    { key: "pro1", plus: true },
+    { key: "pro2", plus: true },
+    { key: "pro3", plus: true },
+    { key: "con1", plus: false },
+  ] as const;
+  const top = appear(on, 100);
+  const alts = [
+    { key: "alt1", image: "/images/hero/row-houses.jpg", score: 81 },
+    { key: "alt2", image: "/images/hero/balcony-apartment.jpg", score: 74 },
+  ] as const;
 
   return (
-    <article
-      ref={cardRef}
-      className="hover-pop motion-ok relative flex flex-col overflow-hidden rounded-3xl border border-border bg-secondary px-6 shadow-sm hover:z-10"
-      style={{
-        height: open && ready ? openHeight : TITLE_BLOCK,
-        translate: open && ready ? `0 ${shift}px` : "0 0",
-        transition: `height ${GROW}, translate ${GROW}, transform 450ms cubic-bezier(0.34, 1.56, 0.64, 1)`,
-      }}
-    >
-      {/* Picture zone: zero height while collapsed. */}
-      <div
-        className="shrink-0 overflow-hidden"
-        style={{ height: open && ready ? IMAGE_ZONE : 0, transition: `height ${GROW}` }}
-        aria-hidden={!open}
-      >
-        <div
-          className="motion-ok h-full pb-4 pt-5"
-          style={{ opacity: open ? 1 : 0, transition: `opacity ${open ? "500ms 250ms" : "150ms"} ease` }}
-        >
-          <div className="h-full overflow-hidden rounded-2xl border border-border bg-background">{visual}</div>
-        </div>
-      </div>
-
-      {/* Title row: stays put. */}
-      <button
-        type="button"
-        aria-expanded={open}
-        aria-controls={panelId}
-        onClick={() => setOpen((value) => !value)}
-        className="flex w-full shrink-0 items-center justify-between gap-4 rounded-xl py-5 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-        style={{ height: TITLE_BLOCK }}
-      >
-        <span>
-          <span className="block text-xl font-bold leading-7 tracking-tight">{t(k(`${featureKey}.title`))}</span>
-          <span
-            className="motion-ok mt-1 block text-sm leading-5 text-muted-foreground"
-            style={{ opacity: open ? 0 : 1, transition: "opacity 200ms ease" }}
-          >
-            {t("more")}
+    <div className="flex h-full flex-col">
+      {/* Top row as in the real report: wordmark left, save and share right. */}
+      <div className="flex items-center justify-between border-b border-neutral-100 px-3 py-3 sm:px-5">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/images/logo-black.png" alt="" className="h-3.5 w-auto" />
+        <div className="flex gap-1.5">
+          <span className="inline-flex items-center gap-1 rounded-full border border-neutral-200 px-2.5 py-1 text-[11px] font-medium">
+            <Bookmark className="h-3 w-3" />
+            {t("save")}
           </span>
-        </span>
-        <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-border bg-background">
-          {open ? (
-            <ChevronUp className="h-4 w-4" aria-label={t("less")} />
-          ) : (
-            <ChevronDown className="h-4 w-4" aria-hidden="true" />
-          )}
-        </span>
-      </button>
-
-      {/* Text zone. */}
-      <div
-        id={panelId}
-        className="shrink-0 overflow-hidden"
-        style={{ height: open && ready ? textZone : 0, transition: `height ${GROW}` }}
-        aria-hidden={!open}
-      >
-        <div
-          ref={textRef}
-          className="motion-ok space-y-3 pb-5 pt-1"
-          style={{ opacity: open ? 1 : 0, transition: `opacity ${open ? "500ms 350ms" : "150ms"} ease` }}
-        >
-          <p className="text-[15px] font-semibold leading-snug">{t(k(`${featureKey}.subtitle`))}</p>
-          {paragraphs.map((p) => (
-            <p key={p} className="text-[13px] leading-relaxed text-muted-foreground">
-              {t(k(`${featureKey}.${p}`))}
-            </p>
-          ))}
+          <span className="inline-flex items-center gap-1 rounded-full bg-neutral-900 px-2.5 py-1 text-[11px] font-medium text-white">
+            <Share2 className="h-3 w-3" />
+            {t("share")}
+          </span>
         </div>
       </div>
-    </article>
+
+      <div className="flex min-h-0 flex-1 flex-col gap-3 overflow-hidden px-3 py-3 sm:px-5 sm:py-4">
+        <p className={`${introFont.className} text-[15px] tracking-[0.08em] uppercase`}>{t("title")}</p>
+
+        {/* Best match */}
+        <div className={cn("flex gap-3 rounded-2xl border border-neutral-200 p-3 sm:gap-4", top.className)} style={top.style}>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/images/hero/modern-apartment.jpg" alt="" className="h-16 w-16 shrink-0 rounded-xl object-cover sm:h-24 sm:w-28" />
+          <div className="min-w-0 flex-1">
+            <p className="text-[10px] font-semibold tracking-wide text-neutral-500 uppercase">{t("bestMatch")}</p>
+            <p className="truncate text-[14px] font-semibold">{t("home")}</p>
+            <p className="truncate text-[11px] text-neutral-500">{t("facts")}</p>
+            <ul className="mt-1.5 space-y-0.5 text-[11px]">
+              {reasons.map(({ key, plus }, i) => {
+                const a = appear(on, 500 + i * 130);
+                return (
+                  <li key={key} className={cn(plus ? "" : "text-neutral-500", a.className)} style={a.style}>
+                    <span className={cn("mr-1.5 font-semibold", plus ? "text-emerald-600" : "text-neutral-400")}>
+                      {plus ? "+" : "−"}
+                    </span>
+                    {t(key)}
+                  </li>
+                );
+              })}
+            </ul>
+          </div>
+          <Ring score={87} size={62} on={on} />
+        </div>
+
+        {/* More good options */}
+        <p className="mt-1 text-[10px] font-semibold tracking-wide text-neutral-500 uppercase">{t("more")}</p>
+        <div className="grid grid-cols-2 gap-2.5">
+          {alts.map(({ key, image, score }, i) => {
+            const a = appear(on, 1100 + i * 150);
+            return (
+              <div
+                key={key}
+                className={cn("flex items-center gap-2.5 rounded-xl border border-neutral-200 p-2", a.className)}
+                style={a.style}
+              >
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={image} alt="" className="h-10 w-12 shrink-0 rounded-lg object-cover" />
+                <p className="min-w-0 flex-1 truncate text-[12px] font-semibold">{t(key)}</p>
+                <Ring score={score} size={34} on={on} />
+              </div>
+            );
+          })}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+/* ------------------------------------------------------------------ */
+
+function Spotlight({
+  title,
+  text,
+  label,
+  flip,
+  tall,
+  children,
+}: {
+  title: string;
+  text: string;
+  label: string;
+  flip?: boolean;
+  tall?: boolean;
+  children: (on: boolean) => ReactNode;
+}) {
+  const [ref, seen] = useSeen<HTMLDivElement>();
+  return (
+    <div ref={ref} className="grid grid-cols-[minmax(0,1fr)] items-center gap-10 lg:grid-cols-2 lg:gap-20">
+      <div className={cn("min-w-0", flip && "lg:order-2")}>
+        <h3 className="text-2xl font-semibold tracking-tight sm:text-3xl">{title}</h3>
+        <p className="mt-4 max-w-md text-lg leading-relaxed text-muted-foreground">{text}</p>
+      </div>
+      <div className={cn("min-w-0", flip && "lg:order-1")}>
+        <Screen label={label} tall={tall}>
+          {children(seen)}
+        </Screen>
+      </div>
+    </div>
   );
 }
 
@@ -147,20 +360,32 @@ export function KeyFeatures() {
 
   return (
     <section aria-labelledby="features-heading">
-      <div className="mx-auto max-w-7xl px-4 py-20 sm:px-6">
+      <div className="mx-auto max-w-6xl px-4 py-24 sm:px-6">
         <div className="mx-auto max-w-2xl text-center">
-          <h2 id="features-heading" className="text-3xl font-bold tracking-tight sm:text-4xl">
+          <p className="text-xs font-medium tracking-[0.35em] text-muted-foreground uppercase">{t("eyebrow")}</p>
+          <h2
+            id="features-heading"
+            className={`${introFont.className} mt-4 text-2xl font-normal leading-[1.2] tracking-[0.06em] text-balance sm:text-4xl`}
+          >
             {t("heading")}
           </h2>
         </div>
 
-        {/* items-center keeps each title on the same spot when its card grows */}
-        <div className="mx-auto mb-16 mt-12 grid max-w-md items-center gap-6 lg:max-w-none lg:grid-cols-3">
-          {FEATURES.map(({ key, paragraphs, visual }) => (
-            <FeatureCard key={key} featureKey={key} paragraphs={paragraphs} visual={visual} />
-          ))}
+        <div className="mt-16 space-y-24 sm:space-y-32">
+          <Spotlight title={t("spotlight.area.title")} text={t("spotlight.area.text")} label={t("spotlight.area.label")}>
+            {(on) => <AreaMap on={on} />}
+          </Spotlight>
+          <Spotlight
+            title={t("spotlight.report.title")}
+            text={t("spotlight.report.text")}
+            label={t("spotlight.report.label")}
+            flip
+            tall
+          >
+            {(on) => <Report on={on} />}
+          </Spotlight>
         </div>
-        <p className="text-center text-xs text-muted-foreground">{t("caption")}</p>
+        <p className="mt-12 text-center text-xs text-muted-foreground">{t("caption")}</p>
       </div>
     </section>
   );

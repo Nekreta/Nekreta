@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Temukan tempat di mana kamu merasa memiliki",
+      "text": "Realt AI didirikan dengan keyakinan bahwa mencari rumah seharusnya lebih dari sekadar menemukan tempat tinggal. Seharusnya itu tentang menemukan tempat di mana hidup benar-benar bisa berkembang.",
+      "scroll": "Gulir ke bawah"
+    },
+    "hero": {
+      "heading": "Sedang mencari rumah baru? Kamu berada di tempat yang tepat.",
+      "paragraph1": "Entah kamu ingin menyewa apartemen, membeli rumah pertamamu, atau mencari tempat untuk memulai dari awal, Realt AI membantumu sepanjang perjalanan mencari hunian. Jelajahi kemungkinan baru, temukan kawasan yang cocok dengan gaya hidupmu, dan dapatkan bantuan menemukan rumah yang benar-benar terasa pas – bukan hanya di atas kertas, tetapi juga dalam kehidupan sehari-hari.",
+      "paragraph2": "Dan bagian terbaiknya? Realt AI sepenuhnya gratis bagi pencari hunian. Tanpa biaya tersembunyi, tanpa peningkatan berbayar, dan tanpa biaya tambahan. Kami ada untuk membantumu menemukan tempat yang tepat – dan itu tidak seharusnya membebanimu sepeser pun.",
+      "cta": "Temukan rumah berikutnya"
+    },
+    "showcase": {
+      "label": "Laptop dan ponsel yang menampilkan percakapan Realt AI yang sama. Seseorang mengetik di mana ia ingin tinggal, mendapat kecocokan 87 persen, dan tahu bahwa aplikasi Realt AI hadir pada 15 Februari 2027.",
+      "newSearch": "Pencarian baru",
+      "history": "Obrolan terbaru",
+      "syncedPhone": "Tersinkron dengan ponsel",
+      "syncedLaptop": "Tersinkron dengan laptop",
+      "placeholder": "Kirim pesan ke Realt AI…",
+      "bestMatch": "Paling cocok",
+      "home": "Apartemen satu kamar terang dengan balkon",
+      "homeFacts": "Södermalm · 54 m² · 3.950.000 kr",
+      "lines": {
+        "q1": "Di mana kamu ingin tinggal? Sebutkan kawasan dan kotanya.",
+        "q2": "Bagus. Kamu ingin menyewa atau membeli?",
+        "a2": "Membeli, satu kamar tidur dengan balkon",
+        "found": "Saya sudah menelusuri hunian dan menemukan yang paling cocok untukmu.",
+        "app": "Omong-omong, satu rahasia: Realt AI hadir sebagai aplikasi untuk iPhone dan Android pada 15 Februari 2027. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Tentang kami",
+      "statement": "Kami membangun cara paling cerdas untuk menemukan tempat di mana kamu merasa memiliki.",
+      "cols": {
+        "what": {
+          "title": "Apa yang kami lakukan",
+          "text": "Realt AI memahami kebutuhan, anggaran, dan keseharianmu, lalu menemukan hunian yang benar-benar cocok untukmu. Setiap rekomendasi dijelaskan, jadi kamu tahu alasannya."
+        },
+        "money": {
+          "title": "Cara kami menghasilkan uang",
+          "text": "Realt AI gratis dan akan tetap gratis bagi pencari hunian. Kami mendapat penghasilan dari kemitraan dengan agen properti dan perusahaan perumahan, bukan darimu."
+        },
+        "vision": {
+          "title": "Visi kami",
+          "text": "Kami memulai dengan mahasiswa dan anak muda. Kini kami membangun untuk seluruh pasar perumahan, pertama di Swedia, lalu di seluruh dunia."
+        }
+      },
+      "stats": {
+        "freeLabel": "Gratis bagi pencari hunian",
+        "launchLabel": "Peluncuran di Swedia",
+        "aiLabel": "Yang menjelaskan setiap pilihan"
+      }
+    },
+    "countdown": {
+      "date": "1 FEB 2027 · 10.00",
+      "eyebrow": "Peluncuran",
+      "heading": "Peluncuran 1 Februari 2027 pukul 10.00",
+      "sweden": "Kami mulai di Swedia.",
+      "days": "hari",
+      "hours": "jam",
+      "minutes": "menit",
+      "seconds": "detik",
+      "launched": "Realt AI telah diluncurkan.",
+      "waitlist": {
+        "heading": "Gabung ke daftar tunggu",
+        "description": "Masukkan email-mu dan kami akan mengirim satu pesan saat Realt AI diluncurkan.",
+        "placeholder": "Alamat email-mu",
+        "button": "Gabung",
+        "sending": "Sedang bergabung…",
+        "success": "Kamu sudah masuk daftar. Kami akan mengirim email saat Realt AI diluncurkan.",
+        "invalid": "Masukkan alamat email yang valid.",
+        "error": "Terjadi kesalahan. Silakan coba lagi.",
+        "consent": "Kami hanya menggunakan email-mu untuk mengabarkan peluncuran."
+      }
+    },
+    "how": {
+      "heading": "Bagaimana Realt AI bekerja?",
+      "subheading": "Sebagian besar layanan pencarian hanya menampilkan hunian. Realt AI dimulai dari kamu: mempelajari apa yang penting, menimbangnya dengan jujur, dan menjelaskan setiap rekomendasi.",
+      "steps": {
+        "describe": {
+          "title": "Memahamimu dengan bahasa sehari-hari",
+          "description": "Tulis seperti kamu berbicara. Realt AI membaca anggaran, perjalanan ke kantor, luas, gaya hidup, dan hal yang sama sekali tidak bisa kamu terima dari kata-katamu sendiri, lalu mengubahnya menjadi profil yang terstruktur."
+        },
+        "weights": {
+          "title": "Mempelajari apa yang paling penting",
+          "description": "Tidak semua keinginan sama bobotnya. Prioritasmu menjadi bobot, sehingga hal yang paling kamu pedulikan menentukan hasilnya."
+        },
+        "conflicts": {
+          "title": "Menemukan konflik sebelum kamu",
+          "description": "Saat dua keinginan saling bertentangan, Realt AI langsung memberitahumu dan membantumu memilih, alih-alih berpura-pura kamu bisa mendapatkan semuanya."
+        },
+        "score": {
+          "title": "Menilai setiap hunian secara transparan",
+          "description": "Setiap hunian mendapat skor kecocokan berdasarkan prioritasmu yang berbobot, lengkap dengan alasan pro dan kontra, tanpa kotak hitam."
+        }
+      },
+      "visual": {
+        "message": "Kami berdua, hunian 3 kamar di Stockholm, di bawah 4 juta kr, maksimal 30 menit ke kantor, kawasan tenang.",
+        "chipBudget": "Anggaran ≤ 4.000.000 kr",
+        "chipCommute": "Perjalanan ≤ 30 mnt",
+        "chipSpace": "3 kamar",
+        "chipLifestyle": "Kawasan tenang",
+        "weightBudget": "Anggaran",
+        "weightCommute": "Perjalanan",
+        "weightSpace": "Luas",
+        "conflictTitle": "Konflik prioritas",
+        "conflictA": "Kawasan tenang",
+        "conflictB": "Pusat kota yang ramai",
+        "conflictHint": "Keduanya sering bertentangan. Mana yang lebih penting?",
+        "score": "Kecocokan 87%",
+        "reasonBudget": "Sesuai anggaranmu",
+        "reasonCommute": "24 mnt ke kantor",
+        "reasonTradeoff": "Tidak termasuk parkir",
+        "caption": "Contoh ilustrasi."
+      }
+    },
+    "features": {
+      "eyebrow": "Fitur",
+      "heading": "Lebih dari sekadar pencarian biasa",
+      "caption": "Contoh ilustrasi.",
+      "visual": {
+        "work": "Kantor",
+        "gym": "Gym",
+        "friends": "Teman",
+        "minutes": "mnt"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Jelajahi kehidupan di sekitar hunian",
+          "text": "Lihat seberapa jauh kantor, gym, dan teman-temanmu, serta apa yang ada di dekatmu: supermarket, taman, dan transportasi umum. Semua dalam satu peta, sebelum kamu berangkat melihat rumah.",
+          "label": "Peta dengan hunian di tengah dan waktu tempuh ke kantor (22 mnt), gym (6 mnt), dan rumah teman (15 mnt), ditambah supermarket, taman, dan transportasi umum di sekitarnya.",
+          "filters": {
+            "groceries": "Supermarket",
+            "parks": "Taman",
+            "transit": "Transportasi"
+          }
+        },
+        "report": {
+          "title": "Laporan keputusanmu",
+          "text": "Setelah Realt AI mengenalmu, kamu mendapat laporan berisi hunian yang paling cocok, alasan kecocokannya, dan hal yang mungkin perlu kamu kompromikan. Simpan, atau bagikan kepada orang yang akan tinggal bersamamu.",
+          "label": "Laporan keputusan dengan kecocokan terbaik berupa apartemen dua kamar tidur yang terang dengan balkon sebesar 87%, lengkap dengan alasan pro dan kontra, serta dua pilihan lain sebesar 81% dan 74%.",
+          "visual": {
+            "save": "Simpan",
+            "share": "Bagikan",
+            "title": "Laporan keputusanmu",
+            "bestMatch": "Paling cocok",
+            "home": "Apartemen terang dengan balkon",
+            "facts": "3 kamar · 74 m² · 3.950.000 kr",
+            "pro1": "Sesuai anggaranmu",
+            "pro2": "24 mnt ke kantor",
+            "pro3": "Jalan tenang dekat taman",
+            "con1": "Tanpa lift",
+            "more": "Pilihan bagus lainnya",
+            "alt1": "Rumah deret di kawasan tenang",
+            "alt2": "Apartemen dengan balkon besar"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Jadi, tunggu apa lagi? Temukan rumah impianmu.",
+      "text": "Hanya butuh beberapa menit untuk memberi tahu Realt AI apa yang penting bagimu. Sepenuhnya gratis, tanpa jebakan.",
+      "steps": {
+        "tell": "Beri tahu kami keinginanmu",
+        "report": "Dapatkan laporan keputusanmu",
+        "home": "Temukan rumahmu"
+      },
+      "button": "Mulai"
+    },
+    "work": {
+      "heading": "Bekerja di bidang properti? Lihat Realt AI Work.",
+      "text": "AI yang membantu perusahaan properti dan konstruksi dalam pekerjaan sehari-hari, dari otomatisasi hingga alat yang lebih cerdas. Agar pekerjaanmu lebih mudah dan cepat.",
+      "text2": "Sebagian besar pekerjaan di industri ini habis untuk tugas yang sama berulang kali: mengumpulkan informasi, menyusun dokumen, dan menjawab pertanyaan yang sama. Realt AI Work mengambil alih bagian itu, agar kamu bisa memakai waktumu untuk hal yang benar-benar membutuhkanmu.",
+      "status": "Sedang dikembangkan: Realt AI Work untuk agen properti",
+      "tablet": {
+        "label": "Tablet dengan Realt AI Work dalam pertemuan klien: agen mengetik apa yang dicari klien, Work memilih tiga properti kantor yang paling cocok, dan laporan dikirim ke klien.",
+        "office": "Kantor agensimu",
+        "nav": {
+          "meeting": "Pertemuan klien",
+          "listings": "Properti kami",
+          "reports": "Laporan"
+        },
+        "onlyOurs": "Hanya properti kantor",
+        "placeholder": "Jelaskan apa yang dicari klien …",
+        "request": "Keluarga dengan satu anak. Rumah atau rumah deret, maksimal 3,2 juta, dekat sekolah dan alam.",
+        "found": "Tiga properti kantor cocok untuk klien ini. Ini dia, yang terbaik lebih dulu.",
+        "listings": {
+          "one": {
+            "title": "Rumah dengan taman",
+            "facts": "5 kamar · 142 m² · 2.950.000 kr"
+          },
+          "two": {
+            "title": "Rumah deret dekat sekolah",
+            "facts": "4 kamar · 104 m² · 2.450.000 kr"
+          },
+          "three": {
+            "title": "Rumah kopel yang terang",
+            "facts": "4 kamar · 118 m² · 3.150.000 kr"
+          }
+        },
+        "send": "Kirim laporan ke klien",
+        "sent": "Laporan telah dikirim ke klien"
+      },
+      "industries": {
+        "heading": "Satu platform untuk seluruh industri",
+        "now": "Sekarang",
+        "soon": "Segera hadir",
+        "agents": {
+          "title": "Agen properti",
+          "text": "Dukungan AI dalam pertemuan klien yang mencocokkan klien dengan properti milik kantor dan menyiapkan laporan untuk dibawa pulang."
+        },
+        "property": {
+          "title": "Perusahaan properti dan pengelola",
+          "text": "Bantuan untuk penyewaan, pertanyaan penyewa, dan urusan dokumen, agar lebih banyak waktu untuk pengelolaan itu sendiri."
+        },
+        "build": {
+          "title": "Konstruksi",
+          "text": "Dokumen yang lebih cerdas dan lebih sedikit tugas berulang setiap hari, dari perencanaan hingga serah terima."
+        }
+      },
+      "instagram": "Ikuti Realt AI Work di Instagram"
+    }
+  },
+  "nav": {
+    "primary": "Navigasi utama",
+    "findMyHome": "Temukan rumahku"
+  },
+  "footer": {
+    "tagline": "Realt AI membantumu memahami prioritasmu sebelum melihat hunian.",
+    "copyright": "© {year} Realt AI. Hak cipta dilindungi.",
+    "privacyLink": "Kebijakan privasi",
+    "termsLink": "Ketentuan penggunaan",
+    "contactHeading": "Hubungi kami",
+    "contactIntro": "Hubungi CEO sekaligus pengembang utama kami untuk pertanyaan, kemitraan, dan lainnya.",
+    "followHeading": "Ikuti kami",
+    "legalNav": "Tautan hukum"
+  },
+  "metadata": {
+    "title": "Realt AI – Ambil keputusan hunian yang lebih baik",
+    "description": "Realt AI adalah asisten keputusan cerdas yang membantumu memahami prioritas, menimbang kelebihan dan kekurangan, serta memilih hunian yang tepat dengan yakin."
+  },
+  "common": {
+    "skipToContent": "Lewati ke konten utama"
+  },
+  "locale": {
+    "search": "Cari bahasa",
+    "noResults": "Bahasa tidak ditemukan",
+    "label": "Bahasa"
+  },
+  "accountMenu": {
+    "menuLabel": "Menu akun",
+    "signIn": "Masuk",
+    "signInTitle": "Masuk",
+    "signInDescription": "Masuk untuk menyimpan pencarian dan melanjutkan dari terakhir kali.",
+    "profile": "Profil",
+    "settings": "Pengaturan",
+    "mySearches": "Pencarian tersimpan",
+    "signOut": "Keluar"
+  },
+  "welcome": {
+    "back": "Selamat datang kembali, {name}",
+    "first": "Selamat datang, {name}",
+    "backNoName": "Selamat datang kembali",
+    "firstNoName": "Selamat datang"
+  },
+  "notFound": {
+    "title": "Halaman ini tidak ada",
+    "text": "Tautan mungkin salah, atau halaman telah dipindahkan.",
+    "home": "Ke beranda",
+    "search": "Temukan rumah berikutnya"
+  },
+  "theme": {
+    "light": "terang",
+    "dark": "gelap",
+    "system": "sistem",
+    "switchLabel": "Ganti tema, saat ini {theme}"
+  }
+}

@@ -1,12 +1,12 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { useLocale, useTranslations } from "next-intl";
+import { useTranslations } from "next-intl";
 import { useTheme } from "next-themes";
 import { Monitor, Moon, Sun } from "lucide-react";
 
+import { LanguageList } from "@/components/language-list";
 import { usePathname, useRouter } from "@/i18n/navigation";
-import { routing, type AppLocale } from "@/i18n/routing";
 import { CHATS_STORAGE_KEY } from "@/features/assistant/assistant-chat";
 import { SettingsRow, SettingsSection, SettingsShell } from "@/features/settings/settings-shell";
 
@@ -18,8 +18,6 @@ function segmentClass(active: boolean) {
 
 export function SettingsPage() {
   const t = useTranslations("settings");
-  const tl = useTranslations("locale");
-  const locale = useLocale();
   const router = useRouter();
   const pathname = usePathname();
   const { theme, setTheme } = useTheme();
@@ -69,19 +67,11 @@ export function SettingsPage() {
         </SettingsRow>
 
         <SettingsRow title={t("language")} description={t("languageDescription")}>
-          <div className="flex flex-wrap gap-2" role="group" aria-label={t("language")}>
-            {routing.locales.map((value) => (
-              <button
-                key={value}
-                type="button"
-                aria-pressed={locale === value}
-                onClick={() => router.replace(pathname, { locale: value as AppLocale })}
-                className={segmentClass(locale === value)}
-              >
-                {tl(value)}
-              </button>
-            ))}
-          </div>
+          <LanguageList
+            className="w-full max-w-sm rounded-xl border border-border p-2"
+            listClassName="max-h-72"
+            onSelect={(code) => router.replace(pathname, { locale: code })}
+          />
         </SettingsRow>
       </SettingsSection>
 

@@ -31,11 +31,37 @@
     "switchLabel": "Byt tema, just nu {theme}"
   },
   "locale": {
+    "search": "Sök språk",
+    "noResults": "Inget språk hittades",
     "label": "Språk",
     "sv": "Svenska",
     "en": "English"
   },
   "home": {
+    "showcase": {
+      "label": "En dator och en mobil som visar samma Realt AI-chatt. Någon skriver var de vill bo, får en matchning på 87 procent och får veta att Realt AI-appen kommer den 15 februari 2027.",
+      "newSearch": "Ny sökning",
+      "history": "Tidigare chattar",
+      "syncedPhone": "Synkad med mobilen",
+      "syncedLaptop": "Synkad med datorn",
+      "placeholder": "Skriv till Realt AI…",
+      "bestMatch": "Bästa matchningen",
+      "home": "Ljus tvåa med balkong",
+      "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
+      "lines": {
+        "q1": "Var vill du bo? Berätta område och stad.",
+        "a1": "Södermalm, Stockholm",
+        "q2": "Bra. Vill du hyra eller köpa?",
+        "a2": "Köpa, en tvåa med balkong",
+        "found": "Jag har gått igenom bostäderna och hittat det som passar dig bäst.",
+        "app": "Förresten, en hemlighet: Realt AI kommer som app till iPhone och Android den 15 februari 2027. 📱"
+      }
+    },
+    "intro": {
+      "heading": "Hitta dit du hör hemma",
+      "text": "Realt AI grundades i tron att det att hitta ett hem ska handla om mer än att hitta någonstans att bo. Det ska handla om att upptäcka en plats där livet verkligen kan ta form.",
+      "scroll": "Scrolla ner"
+    },
     "badge": "En AI-first beslutsassistent",
     "hero": {
       "heading": "Letar du efter ett nytt hem? Du har hittat rätt.",
@@ -52,6 +78,30 @@
       }
     },
     "about": {
+      "stats": {
+        "freeValue": "100%",
+        "freeLabel": "Gratis för bostadssökare",
+        "launchValue": "2027",
+        "launchLabel": "Lansering i Sverige",
+        "aiValue": "AI",
+        "aiLabel": "Som förklarar varje val"
+      },
+      "cols": {
+        "what": {
+          "title": "Vad vi gör",
+          "text": "Realt AI förstår dina behov, din ekonomi och din vardag, och hittar bostäderna som verkligen passar dig. Varje rekommendation förklaras, så att du vet varför."
+        },
+        "money": {
+          "title": "Hur vi tjänar pengar",
+          "text": "Realt AI är och förblir gratis för dig som söker bostad. Vi tjänar pengar på samarbeten med mäklare och bostadsföretag, aldrig på dig."
+        },
+        "vision": {
+          "title": "Vår vision",
+          "text": "Vi började med studenter och unga vuxna. Nu bygger vi för hela bostadsmarknaden, först i Sverige och sedan i resten av världen."
+        }
+      },
+      "statement": "Vi bygger det smartaste sättet att hitta dit du hör hemma.",
+      "eyebrow": "Om oss",
       "heading": "Om oss",
       "p1": "Realt AI är ett AI-drivet bostadsintelligensbolag som skapats för att förändra hur människor upptäcker, utvärderar och väljer sitt nästa hem.",
       "p2": "Realt AI skapades först för att hjälpa studenter och unga vuxna att hitta bostäder som passar deras ekonomi, utbildning och livsstil. Sedan insåg vi att samma utmaningar finns på hela bostadsmarknaden.",
@@ -61,6 +111,7 @@
       "tagline": "Realt AI — Ett smartare sätt att hitta dit du hör hemma."
     },
     "countdown": {
+      "date": "1 FEB 2027 · KL. 10:00",
       "eyebrow": "Lansering",
       "heading": "Lansering 1 februari 2027 kl. 10:00",
       "sweden": "Vi börjar i Sverige.",
@@ -136,7 +187,40 @@
       }
     },
     "features": {
-      "heading": "Våra viktigaste funktioner",
+      "heading": "Mer än en vanlig sökning",
+      "eyebrow": "Funktioner",
+      "spotlight": {
+        "area": {
+          "title": "Utforska livet runt bostaden",
+          "text": "Se hur långt det är till jobbet, gymmet och vännerna, och vad som finns runt hörnet: mataffärer, parker och kollektivtrafik. Allt på en karta, innan du går på visning.",
+          "label": "En karta med en bostad i mitten och restider till jobbet (22 min), gymmet (6 min) och vänner (15 min), plus mataffärer, parker och kollektivtrafik i närheten.",
+          "filters": {
+            "groceries": "Mataffärer",
+            "parks": "Parker",
+            "transit": "Kollektivtrafik"
+          }
+        },
+        "report": {
+          "title": "Din beslutsrapport",
+          "text": "När Realt AI har lärt känna dig får du en rapport med de bostäder som passar dig bäst, varför de passar och vad du kanske får kompromissa med. Spara den eller dela den med den du ska bo med.",
+          "label": "En beslutsrapport där bästa matchningen är en ljus trea med balkong på 87 %, med skälen för och emot, och två fler alternativ på 81 % och 74 %.",
+          "visual": {
+            "save": "Spara",
+            "share": "Dela",
+            "title": "Din beslutsrapport",
+            "bestMatch": "Bästa matchning",
+            "home": "Ljus trea med balkong",
+            "facts": "3 rok · 74 m² · 3 950 000 kr",
+            "pro1": "Inom din budget",
+            "pro2": "24 min till jobbet",
+            "pro3": "Lugn gata nära parken",
+            "con1": "Ingen hiss",
+            "more": "Fler bra alternativ",
+            "alt1": "Radhus i lugnt område",
+            "alt2": "Tvåa med stor balkong"
+          }
+        }
+      },
       "more": "Klicka för att se mer",
       "less": "Visa mindre",
       "caption": "Illustrativa exempel.",
@@ -219,6 +303,12 @@
       "heading": "Så vad väntar du på? Hitta ditt drömboende.",
       "paragraph1": "Det tar bara några minuter att berätta för Realt AI vad som är viktigt för dig. Skriv med egna ord, svara på ett par snabba frågor och se hur dina prioriteringar formar de bostäder som passar dig bäst.",
       "paragraph2": "Och återigen: Realt AI är helt gratis för dig som söker bostad. Inga dolda avgifter, inga betalda uppgraderingar, ingen hake. Det finns ingen bra anledning att låta bli att prova. Det värsta som kan hända är att du förstår dina egna prioriteringar lite bättre, och det bästa är att du hittar platsen där du hör hemma.",
+      "text": "Det tar några minuter att berätta vad som är viktigt för dig. Helt gratis, ingen hake.",
+      "steps": {
+        "tell": "Berätta vad du vill ha",
+        "report": "Få din beslutsrapport",
+        "home": "Hitta hem"
+      },
       "button": "Kom igång"
     },
     "contact": {
@@ -229,7 +319,8 @@
       "business": "Är du mäklare, hyresvärd eller företag och vill veta mer? Skriv till oss, så berättar vi hur ett samarbete kan se ut."
     },
     "work": {
-      "heading": "Inom fastighetsbranschen? Kika in på Realt AI Work.",
+      "heading": "Inom fastighetsbranschen? Kika in på Realt AI Work."
+,
       "text": "AI som hjälper företag inom fastighets- och byggbranschen med det dagliga arbetet, från automatisering till smartare verktyg. Så att ert jobb blir enklare och går snabbare.",
       "text2": "Mycket av arbetet i branschen går åt till samma moment om och om igen: att samla in information, sammanställa underlag och svara på samma frågor. Realt AI Work tar hand om de delarna, så att ni kan lägga tiden på det som faktiskt kräver er.",
       "images": {
@@ -240,6 +331,54 @@
         "keys": "Nycklarna till ett nytt hem lämnas över i dörren"
       },
       "status": "Just nu i arbete: Realt AI Work för mäklare",
+      "eyebrow": "Realt AI Work",
+      "tablet": {
+        "label": "En surfplatta med Realt AI Work i ett kundmöte: mäklaren skriver vad kunden söker, Work väljer ut de tre kontorsbostäder som passar bäst och rapporten skickas till kunden.",
+        "office": "Ditt mäklarkontor",
+        "nav": {
+          "meeting": "Kundmöte",
+          "listings": "Våra bostäder",
+          "reports": "Rapporter"
+        },
+        "onlyOurs": "Bara kontorets bostäder",
+        "placeholder": "Beskriv vad kunden söker …",
+        "request": "Familj med ett barn. Villa eller radhus, max 3,2 miljoner, nära skola och natur.",
+        "found": "Tre av kontorets bostäder passar kunden. Här är de, bäst först.",
+        "listings": {
+          "one": {
+            "title": "Villa med trädgård",
+            "facts": "5 rok · 142 m² · 2 950 000 kr"
+          },
+          "two": {
+            "title": "Radhus nära skolan",
+            "facts": "4 rok · 104 m² · 2 450 000 kr"
+          },
+          "three": {
+            "title": "Ljust parhus",
+            "facts": "4 rok · 118 m² · 3 150 000 kr"
+          }
+        },
+        "send": "Skicka rapporten till kunden",
+        "sent": "Rapporten är skickad till kunden"
+      },
+      "industries": {
+        "heading": "En plattform för hela branschen",
+        "now": "Nu",
+        "soon": "Kommer snart",
+        "agents": {
+          "title": "Mäklare",
+          "text": "Ett AI-stöd i kundmötet som matchar kunden mot kontorets egna bostäder och tar fram en rapport att skicka hem."
+        },
+        "property": {
+          "title": "Fastighetsbolag och förvaltare",
+          "text": "Hjälp med uthyrning, hyresgästers frågor och underlag, så att mer tid går till själva förvaltningen."
+        },
+        "build": {
+          "title": "Bygg",
+          "text": "Smartare underlag och färre upprepade moment i vardagen, från planering till överlämning."
+        }
+      },
+      "instagram": "Följ Realt AI Work på Instagram",
       "card": {
         "title": "Så hjälper vi mäklare",
         "more": "Läs mer",
@@ -1217,6 +1356,25 @@
     "backToSite": "Tillbaka till sidan",
     "situationTitle": "Din situation",
     "conflictsTitle": "Prioritetskonflikt",
+    "conflictHeadsUp": "Obs",
+    "conflictQuestion": "Vad är viktigast för dig?",
+    "conflictChosen": "Uppfattat. Jag tar med det när jag jämför bostäder.",
+    "conflictShort": {
+      "inverted-budget-range": "Din lägsta budget är högre än din högsta, så ingen bostad kan matcha.",
+      "budget-vs-location": "Kort pendling och snäv budget går sällan ihop. Centrala bostäder kostar mer.",
+      "space-vs-budget-scale": "Många sovrum med snäv budget ger väldigt få bostäder att välja mellan.",
+      "commute-vs-lifestyle-nature": "Lugna och gröna områden ligger oftast längre ut, så pendlingen blir längre.",
+      "family-growth-vs-space": "Du planerar för en större familj, men storleken du angav passar dig i dag.",
+      "safety-vs-affordability": "De tryggaste områdena är ofta de dyraste.",
+      "nature-vs-city-center": "Att bo mitt i stan och nära naturen är svårt att få samtidigt.",
+      "nightlife-vs-noise-sensitivity": "Nattliv och lugna kvällar finns sällan på samma gata.",
+      "wfh-vs-layout": "Du jobbar hemifrån, men storleken du angav har inget rum för kontor.",
+      "pets-vs-rental-restrictions": "Alla bostäder tillåter inte husdjur, så urvalet blir mindre.",
+      "future-plans-vs-budget": "Dina planer framåt kan kräva mer än dagens budget räcker till.",
+      "ownership-vs-flexibility": "Du vill både bo kvar länge och kunna flytta lätt.",
+      "parking-vs-central-location": "Centrala bostäder har sällan parkering.",
+      "accessibility-vs-older-buildings": "Äldre hus saknar ofta hiss och trappfri entré."
+    },
     "gate": {
       "title": "Logga in för att fortsätta",
       "subtitle": "Logga in eller skapa ett gratis konto för att prata med assistenten.",
@@ -1602,6 +1760,7 @@
       "back": "Till Realt AI för bostadssökare"
     },
     "broker": {
+      "conflictQuestion": "Vad är viktigast för kunden?",
       "ask_hobbyAddress": "Vill ni skriva adressen till ställena kunden brukar gå till på fritiden, till exempel gymmet eller klubben? Då visar jag vägen dit från varje bostad, och sökningen blir säkrare. Skriv till exempel ”Gym: Storgatan 5, Hultsfred”. Flera adresser skiljer ni med semikolon. Är kunden ny på orten? Tryck på knappen, så hittar jag nya ställen nära varje bostad.",
       "why_hobbyAddress": "Därför frågar jag: med adressen ser kunden exakt hur långt det blir till sina egna ställen, inte bara till de närmaste.",
       "hobbyFindForMe": "Hitta nya ställen åt kunden",

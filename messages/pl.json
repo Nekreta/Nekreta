@@ -1,0 +1,1540 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Znajdź miejsce, do którego należysz",
+      "text": "Realt AI powstało z przekonania, że szukanie domu powinno oznaczać coś więcej niż znalezienie miejsca do zamieszkania. Powinno oznaczać odkrycie miejsca, w którym życie naprawdę może się rozwinąć.",
+      "scroll": "Przewiń w dół"
+    },
+    "hero": {
+      "heading": "Szukasz nowego domu? Trafiłeś we właściwe miejsce.",
+      "paragraph1": "Niezależnie od tego, czy chcesz wynająć mieszkanie, kupić swój pierwszy dom, czy znaleźć miejsce na nowy początek, Realt AI pomoże Ci na każdym etapie. Odkrywaj nowe możliwości, poznawaj okolice pasujące do Twojego stylu życia i znajdź dom, który naprawdę Ci odpowiada – nie tylko na papierze, ale i na co dzień.",
+      "paragraph2": "A co najlepsze? Realt AI jest całkowicie bezpłatne dla osób szukających mieszkania. Bez ukrytych opłat, płatnych ulepszeń i dodatkowych kosztów. Jesteśmy tu, aby pomóc Ci znaleźć właściwe miejsce – i nie powinno Cię to nic kosztować.",
+      "cta": "Znajdź mój następny dom"
+    },
+    "showcase": {
+      "label": "Laptop i telefon z tym samym czatem Realt AI. Ktoś wpisuje, gdzie chce mieszkać, otrzymuje dopasowanie na poziomie 87 procent i dowiaduje się, że aplikacja Realt AI pojawi się 15 lutego 2027.",
+      "newSearch": "Nowe wyszukiwanie",
+      "history": "Ostatnie czaty",
+      "syncedPhone": "Zsynchronizowano z telefonem",
+      "syncedLaptop": "Zsynchronizowano z laptopem",
+      "placeholder": "Napisz do Realt AI…",
+      "bestMatch": "Najlepsze dopasowanie",
+      "home": "Jasne dwupokojowe mieszkanie z balkonem",
+      "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
+      "lines": {
+        "q1": "Gdzie chcesz mieszkać? Podaj dzielnicę i miasto.",
+        "q2": "Świetnie. Chcesz wynająć czy kupić?",
+        "a2": "Kupić, dwa pokoje z balkonem",
+        "found": "Przejrzałem oferty i znalazłem tę, która pasuje do Ciebie najlepiej.",
+        "app": "A przy okazji, sekret: Realt AI pojawi się jako aplikacja na iPhone'a i Androida 15 lutego 2027. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "O nas",
+      "statement": "Tworzymy najmądrzejszy sposób na znalezienie miejsca, do którego należysz.",
+      "cols": {
+        "what": {
+          "title": "Co robimy",
+          "text": "Realt AI rozumie Twoje potrzeby, budżet i codzienność, a następnie znajduje mieszkania, które naprawdę do Ciebie pasują. Każda rekomendacja jest wyjaśniona, więc wiesz dlaczego."
+        },
+        "money": {
+          "title": "Jak zarabiamy",
+          "text": "Realt AI jest i pozostanie bezpłatne dla osób szukających mieszkania. Zarabiamy na współpracy z pośrednikami nieruchomości i firmami mieszkaniowymi, nigdy na Tobie."
+        },
+        "vision": {
+          "title": "Nasza wizja",
+          "text": "Zaczęliśmy od studentów i młodych dorosłych. Teraz budujemy dla całego rynku mieszkaniowego, najpierw w Szwecji, a potem na całym świecie."
+        }
+      },
+      "stats": {
+        "freeLabel": "Bezpłatnie dla szukających mieszkania",
+        "launchLabel": "Start w Szwecji",
+        "aiLabel": "Która wyjaśnia każdy wybór"
+      }
+    },
+    "countdown": {
+      "date": "1 LUT 2027 · 10:00",
+      "eyebrow": "Start",
+      "heading": "Start 1 lutego 2027 o 10:00",
+      "sweden": "Zaczynamy w Szwecji.",
+      "days": "dni",
+      "hours": "godz.",
+      "minutes": "min",
+      "seconds": "sek.",
+      "launched": "Realt AI wystartowało.",
+      "waitlist": {
+        "heading": "Dołącz do listy oczekujących",
+        "description": "Podaj swój adres e-mail, a wyślemy Ci jedną wiadomość, gdy Realt AI wystartuje.",
+        "placeholder": "Twój adres e-mail",
+        "button": "Dołącz",
+        "sending": "Dołączanie…",
+        "success": "Jesteś na liście. Napiszemy do Ciebie, gdy Realt AI wystartuje.",
+        "invalid": "Podaj prawidłowy adres e-mail.",
+        "error": "Coś poszło nie tak. Spróbuj ponownie.",
+        "consent": "Używamy Twojego adresu e-mail tylko po to, by poinformować Cię o starcie."
+      }
+    },
+    "how": {
+      "heading": "Jak działa Realt AI?",
+      "subheading": "Większość wyszukiwarek pokazuje Ci mieszkania. Realt AI zaczyna od Ciebie: poznaje to, co ważne, uczciwie to waży i wyjaśnia każdą rekomendację.",
+      "steps": {
+        "describe": {
+          "title": "Rozumie Cię zwykłymi słowami",
+          "description": "Pisz tak, jak mówisz. Realt AI odczytuje z Twoich słów budżet, dojazd, metraż, styl życia i rzeczy nie do przyjęcia, a następnie tworzy z nich uporządkowany profil."
+        },
+        "weights": {
+          "title": "Uczy się, co jest najważniejsze",
+          "description": "Nie każde życzenie waży tyle samo. Twoje priorytety stają się wagami, więc to, na czym zależy Ci najbardziej, decyduje o wyniku."
+        },
+        "conflicts": {
+          "title": "Wychwytuje konflikty przed Tobą",
+          "description": "Gdy dwa życzenia ciągną w przeciwne strony, Realt AI od razu Ci to mówi i pomaga wybrać, zamiast udawać, że możesz mieć wszystko."
+        },
+        "score": {
+          "title": "Ocenia każde mieszkanie, przejrzyście",
+          "description": "Każde mieszkanie otrzymuje wynik dopasowania oparty na Twoich ważonych priorytetach, z powodami za i przeciw, bez czarnych skrzynek."
+        }
+      },
+      "visual": {
+        "message": "Jest nas dwoje, trzy pokoje w Sztokholmie, poniżej 4 mln kr, maks. 30 minut do pracy, spokojna okolica.",
+        "chipBudget": "Budżet ≤ 4 000 000 kr",
+        "chipCommute": "Dojazd ≤ 30 min",
+        "chipSpace": "3 pokoje",
+        "chipLifestyle": "Spokojna okolica",
+        "weightBudget": "Budżet",
+        "weightCommute": "Dojazd",
+        "weightSpace": "Metraż",
+        "conflictTitle": "Konflikt priorytetów",
+        "conflictA": "Spokojna okolica",
+        "conflictB": "Tętniące życiem centrum",
+        "conflictHint": "Te dwie rzeczy często się wykluczają. Co jest ważniejsze?",
+        "score": "Dopasowanie 87%",
+        "reasonBudget": "Mieści się w budżecie",
+        "reasonCommute": "24 min do pracy",
+        "reasonTradeoff": "Brak miejsca parkingowego",
+        "caption": "Przykład poglądowy."
+      }
+    },
+    "features": {
+      "eyebrow": "Funkcje",
+      "heading": "Więcej niż zwykłe wyszukiwanie",
+      "caption": "Przykłady poglądowe.",
+      "visual": {
+        "work": "Praca",
+        "gym": "Siłownia",
+        "friends": "Przyjaciele",
+        "minutes": "min"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Poznaj życie wokół mieszkania",
+          "text": "Sprawdź, jak daleko jest do pracy, na siłownię i do przyjaciół oraz co jest tuż za rogiem: sklepy, parki i komunikacja miejska. Wszystko na jednej mapie, zanim pójdziesz na oglądanie.",
+          "label": "Mapa z mieszkaniem w środku i czasem dojazdu do pracy (22 min), na siłownię (6 min) i do przyjaciół (15 min), a także pobliskimi sklepami, parkami i komunikacją miejską.",
+          "filters": {
+            "groceries": "Sklepy",
+            "parks": "Parki",
+            "transit": "Komunikacja"
+          }
+        },
+        "report": {
+          "title": "Twój raport decyzyjny",
+          "text": "Gdy Realt AI Cię pozna, otrzymasz raport z mieszkaniami, które pasują do Ciebie najlepiej, z wyjaśnieniem dlaczego i gdzie być może trzeba pójść na kompromis. Zapisz go lub udostępnij osobie, z którą zamieszkasz.",
+          "label": "Raport decyzyjny, w którym najlepsze dopasowanie to jasne trzypokojowe mieszkanie z balkonem na poziomie 87%, z powodami za i przeciw, oraz dwie kolejne opcje na poziomie 81% i 74%.",
+          "visual": {
+            "save": "Zapisz",
+            "share": "Udostępnij",
+            "title": "Twój raport decyzyjny",
+            "bestMatch": "Najlepsze dopasowanie",
+            "home": "Jasne mieszkanie z balkonem",
+            "facts": "3 pokoje · 74 m² · 3 950 000 kr",
+            "pro1": "W ramach budżetu",
+            "pro2": "24 min do pracy",
+            "pro3": "Cicha ulica przy parku",
+            "con1": "Brak windy",
+            "more": "Więcej dobrych opcji",
+            "alt1": "Szeregowiec w spokojnej okolicy",
+            "alt2": "Mieszkanie z dużym balkonem"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Na co więc czekasz? Znajdź dom swoich marzeń.",
+      "text": "Wystarczy kilka minut, by powiedzieć Realt AI, co jest dla Ciebie ważne. Całkowicie za darmo, bez haczyków.",
+      "steps": {
+        "tell": "Powiedz, czego szukasz",
+        "report": "Otrzymaj raport decyzyjny",
+        "home": "Znajdź swój dom"
+      },
+      "button": "Zacznij"
+    },
+    "work": {
+      "heading": "Działasz w branży nieruchomości? Poznaj Realt AI Work.",
+      "text": "AI, która pomaga firmom z branży nieruchomości i budownictwa w codziennej pracy – od automatyzacji po inteligentniejsze narzędzia. Żeby Twoja praca była łatwiejsza i szybsza.",
+      "text2": "Duża część pracy w branży to wciąż te same zadania: zbieranie informacji, kompletowanie dokumentów i odpowiadanie na te same pytania. Realt AI Work zajmuje się tymi elementami, abyś mógł poświęcić czas temu, co naprawdę wymaga Twojej uwagi.",
+      "status": "Teraz w przygotowaniu: Realt AI Work dla pośredników nieruchomości",
+      "tablet": {
+        "label": "Tablet z Realt AI Work podczas spotkania z klientem: pośrednik wpisuje, czego szuka klient, Work wybiera trzy najlepiej pasujące oferty biura, a raport trafia do klienta.",
+        "office": "Twoje biuro",
+        "nav": {
+          "meeting": "Spotkanie z klientem",
+          "listings": "Nasze oferty",
+          "reports": "Raporty"
+        },
+        "onlyOurs": "Tylko oferty biura",
+        "placeholder": "Opisz, czego szuka klient …",
+        "request": "Rodzina z jednym dzieckiem. Dom lub szeregowiec, maks. 3,2 mln, blisko szkoły i natury.",
+        "found": "Trzy oferty biura pasują do tego klienta. Oto one, od najlepszej.",
+        "listings": {
+          "one": {
+            "title": "Dom z ogrodem",
+            "facts": "5 pokoi · 142 m² · 2 950 000 kr"
+          },
+          "two": {
+            "title": "Szeregowiec blisko szkoły",
+            "facts": "4 pokoje · 104 m² · 2 450 000 kr"
+          },
+          "three": {
+            "title": "Jasny bliźniak",
+            "facts": "4 pokoje · 118 m² · 3 150 000 kr"
+          }
+        },
+        "send": "Wyślij raport do klienta",
+        "sent": "Raport został wysłany do klienta"
+      },
+      "industries": {
+        "heading": "Jedna platforma dla całej branży",
+        "now": "Teraz",
+        "soon": "Wkrótce",
+        "agents": {
+          "title": "Pośrednicy nieruchomości",
+          "text": "Wsparcie AI podczas spotkania z klientem, które dopasowuje klienta do ofert biura i przygotowuje raport do zabrania do domu."
+        },
+        "property": {
+          "title": "Firmy nieruchomościowe i zarządcy",
+          "text": "Pomoc przy wynajmie, pytaniach najemców i dokumentach, aby więcej czasu zostawało na samo zarządzanie."
+        },
+        "build": {
+          "title": "Budownictwo",
+          "text": "Mądrzejsza dokumentacja i mniej powtarzalnych zadań na co dzień, od planowania po odbiór."
+        }
+      },
+      "instagram": "Obserwuj Realt AI Work na Instagramie"
+    }
+  },
+  "nav": {
+    "primary": "Główna nawigacja",
+    "findMyHome": "Znajdź mój dom"
+  },
+  "footer": {
+    "tagline": "Realt AI pomaga zrozumieć Twoje priorytety, zanim zaczniesz oglądać mieszkania.",
+    "copyright": "© {year} Realt AI. Wszelkie prawa zastrzeżone.",
+    "privacyLink": "Polityka prywatności",
+    "termsLink": "Warunki korzystania",
+    "contactHeading": "Kontakt",
+    "contactIntro": "Skontaktuj się z naszym prezesem i głównym programistą w sprawie pytań, współpracy i nie tylko.",
+    "followHeading": "Obserwuj nas",
+    "legalNav": "Linki prawne"
+  },
+  "metadata": {
+    "title": "Realt AI – Podejmuj lepsze decyzje mieszkaniowe",
+    "description": "Realt AI to inteligentny asystent decyzyjny, który pomaga zrozumieć Twoje priorytety, rozważyć za i przeciw oraz pewnie wybrać właściwy dom."
+  },
+  "common": {
+    "skipToContent": "Przejdź do treści głównej"
+  },
+  "locale": {
+    "search": "Szukaj języka",
+    "noResults": "Nie znaleziono języka",
+    "label": "Język"
+  },
+  "accountMenu": {
+    "menuLabel": "Menu konta",
+    "signIn": "Zaloguj się",
+    "signInTitle": "Zaloguj się",
+    "signInDescription": "Zaloguj się, aby zapisywać wyszukiwania i kontynuować tam, gdzie skończyłeś.",
+    "profile": "Profil",
+    "settings": "Ustawienia",
+    "mySearches": "Zapisane wyszukiwania",
+    "signOut": "Wyloguj się"
+  },
+  "welcome": {
+    "back": "Witaj ponownie, {name}",
+    "first": "Witaj, {name}",
+    "backNoName": "Witaj ponownie",
+    "firstNoName": "Witaj"
+  },
+  "notFound": {
+    "title": "Ta strona nie istnieje",
+    "text": "Link może być błędny albo strona została przeniesiona.",
+    "home": "Na stronę główną",
+    "search": "Znajdź mój następny dom"
+  },
+  "theme": {
+    "light": "jasny",
+    "dark": "ciemny",
+    "system": "systemowy",
+    "switchLabel": "Zmień motyw, obecnie {theme}"
+  },
+  "onboarding": {
+    "metaTitle": "Powiedz nam, czego szukasz",
+    "metaDescription": "Opisz swoje priorytety, aby Realt AI zrozumiało, co jest dla Ciebie ważne.",
+    "progressLabel": "Postęp wprowadzenia",
+    "describe": {
+      "heading": "Powiedz nam, czego szukasz",
+      "description": "Opisz swój idealny dom własnymi słowami. Uwzględnij to, co najważniejsze — budżet, dojazdy, przestrzeń, bezpieczeństwo, szkoły lub styl życia.",
+      "label": "Twoje priorytety",
+      "placeholder": "Jesteśmy czteroosobową rodziną i szukamy domu z 3–4 sypialniami poniżej 6 000 000 kr, najlepiej maksymalnie 30 minut samochodem do centrum, w spokojnej, rodzinnej okolicy z dobrymi szkołami. Ogród byłby miły, a wszystko bez miejsca parkingowego odpada.",
+      "hint": "Realt AI korzysta tylko z tego, co tu napiszesz — nie wymyśla szczegółów, których nie podałeś.",
+      "submit": "Dalej",
+      "submitting": "Analizujemy Twoje priorytety…"
+    },
+    "review": {
+      "heading": "Sprawdź swoje priorytety",
+      "description": "Oto, co zrozumiało Realt AI. Zmień cokolwiek, zanim zaczniemy szukać dopasowań.",
+      "offlineTitle": "Działa w trybie offline",
+      "offlineDescription": "Nie skonfigurowano modelu AI, więc priorytety zostały odczytane prostszym czytnikiem opartym na regułach. Dokładnie sprawdź poniższe pola.",
+      "back": "Wstecz",
+      "confirm": "Pokaż moje dopasowania"
+    },
+    "clarify": {
+      "heading": "Kilka szybkich pytań",
+      "intro": "Tylko szczegóły potrzebne do znalezienia dobrych dopasowań — nic więcej.",
+      "skip": "Nie wiem — pomiń",
+      "continue": "Dalej",
+      "budget": {
+        "question": "Jaki jest Twój zakres budżetu?",
+        "hint": "Przybliżony zakres wystarczy — możesz go później doprecyzować.",
+        "min": "Minimum",
+        "max": "Maksimum"
+      },
+      "commute": {
+        "question": "Jak chcesz się przemieszczać i jaki najdłuższy dojazd zaakceptujesz?",
+        "questionTime": "Jaki najdłuższy dojazd do pracy lub szkoły zaakceptujesz?",
+        "mode": "Środek transportu",
+        "maxMinutes": "Maksymalny dojazd (minuty)"
+      },
+      "space": {
+        "question": "Ile minimum sypialni i łazienek potrzebujesz i ile mniej więcej metrów kwadratowych?",
+        "bedrooms": "Sypialnie",
+        "bathrooms": "Łazienki"
+      },
+      "weights": {
+        "question": "Co z tego jest dla Ciebie najważniejsze? Wybierz maksymalnie dwa.",
+        "hint": "Przy ocenie nieruchomości nadamy im większą wagę.",
+        "balanced": "Nic się nie wyróżnia — zachowaj równowagę"
+      }
+    },
+    "summary": {
+      "heading": "Oto, co zrozumieliśmy",
+      "description": "Tego Realt AI użyje, aby znaleźć i ocenić Twoje dopasowania.",
+      "budget": "Budżet",
+      "commute": "Dojazd",
+      "commuteValue": "{mode}, do {minutes} min",
+      "space": "Przestrzeń",
+      "spaceValue": "Sypialnie: min. {bedrooms}, łazienki: min. {bathrooms}",
+      "topPriorities": "Co jest najważniejsze",
+      "topPrioritiesBalanced": "Równa waga wszystkich czynników",
+      "mustHaves": "Konieczne",
+      "dealBreakers": "Wykluczające",
+      "lifestyle": "Styl życia",
+      "assumedNote": "Użyliśmy wartości domyślnej dla: {fields} — zmień ją w dowolnej chwili w „Edytuj szczegóły”.",
+      "edit": "Edytuj szczegóły",
+      "confirm": "Pokaż moje dopasowania",
+      "fieldLabels": {
+        "budget": "budżet",
+        "commute": "dojazd",
+        "space": "przestrzeń",
+        "weights": "kolejność priorytetów"
+      }
+    },
+    "errors": {
+      "generic": "Coś poszło nie tak."
+    },
+    "fields": {
+      "budget": {
+        "legend": "Budżet",
+        "min": "Minimum",
+        "max": "Maksimum"
+      },
+      "commute": {
+        "legend": "Dojazd",
+        "maxMinutes": "Maksymalny dojazd (minuty)",
+        "mode": "Środek transportu",
+        "modes": {
+          "drive": "Samochód",
+          "transit": "Komunikacja miejska",
+          "walk": "Pieszo",
+          "bike": "Rower"
+        }
+      },
+      "space": {
+        "legend": "Przestrzeń",
+        "bedrooms": "Minimalna liczba sypialni",
+        "bathrooms": "Minimalna liczba łazienek"
+      },
+      "mustHaves": {
+        "label": "Konieczne",
+        "description": "Udogodnienia, których dom bezwzględnie potrzebuje.",
+        "placeholder": "np. parking"
+      },
+      "dealBreakers": {
+        "label": "Wykluczające",
+        "description": "Wszystko, co wyklucza nieruchomość.",
+        "placeholder": "np. brak windy"
+      },
+      "lifestyle": {
+        "label": "Styl życia",
+        "description": "Jaki ma być klimat okolicy.",
+        "placeholder": "np. dobra do spacerów"
+      },
+      "importance": {
+        "legend": "Jak ważny jest każdy czynnik?",
+        "levelLabel": "{level} z 5"
+      },
+      "categories": {
+        "budget": "Budżet",
+        "commute": "Dojazd",
+        "space": "Przestrzeń",
+        "safety": "Bezpieczeństwo",
+        "schools": "Szkoły",
+        "lifestyle": "Styl życia"
+      }
+    },
+    "tags": {
+      "remove": "Usuń {tag}",
+      "selected": "Wybrano: {label}"
+    }
+  },
+  "recommendations": {
+    "metaTitle": "Twój raport decyzyjny Realt",
+    "metaDescription": "Pełna, zrozumiała analiza Twoich priorytetów, kompromisów i najlepiej dopasowanych nieruchomości.",
+    "loading": "Przygotowujemy Twój raport decyzyjny…",
+    "missing": {
+      "heading": "Zacznijmy najpierw od Twoich priorytetów",
+      "description": "Nie mamy jeszcze Twoich priorytetów w tej sesji.",
+      "cta": "Powiedz nam, czego szukasz"
+    },
+    "error": {
+      "generic": "Nie udało się wczytać raportu decyzyjnego. Spróbuj ponownie.",
+      "retry": "Spróbuj ponownie"
+    },
+    "conflict": {
+      "severity": {
+        "low": "Warto wiedzieć",
+        "medium": "Istotny kompromis",
+        "high": "Bezpośredni konflikt"
+      },
+      "optionsToggle": "Zobacz realistyczne kompromisy",
+      "consequenceLabel": "Kompromis długoterminowy:"
+    }
+  },
+  "report": {
+    "v2": {
+      "title": "Raport decyzyjny",
+      "upTo": "Do {max}",
+      "back": "Wróć do wszystkich domów",
+      "analysisHeading": "Pełna analiza",
+      "weight": "waga {weight}/5",
+      "headlineBest": "{title} pasuje do Ciebie najlepiej.",
+      "basis1": "Na podstawie Twoich odpowiedzi.",
+      "basis2": "Wygenerowano {date}.",
+      "basis3": "Realt AI nie wybiera za Ciebie, pokazuje, co przemawia za, a co przeciw.",
+      "nextStep": "Następny krok",
+      "agent": {
+        "shownBy": "Prezentuje {name}.",
+        "brokerText": "Ten dom jest sprzedawany przez pośrednika.",
+        "landlordText": "Ten dom wynajmuje właściciel.",
+        "rentalSiteText": "Ten dom jest wystawiony na portalu z wynajmem.",
+        "brokerCta": "Do ogłoszenia pośrednika",
+        "landlordCta": "Do ogłoszenia właściciela",
+        "rentalSiteCta": "Do ogłoszenia na portalu z wynajmem",
+        "comingSoon": "Link pojawi się, gdy podłączone zostaną prawdziwe ogłoszenia.",
+        "toNamed": "Do ogłoszenia: {name}",
+        "openListing": "Przejdź do ogłoszenia",
+        "opensNewTab": "otwiera się w nowej karcie",
+        "yourListing": "Twoje ogłoszenie"
+      },
+      "map": "Mapa",
+      "mapLabel": "Mapa: {place}",
+      "mapOpen": "Otwórz mapę {place} na pełnym ekranie",
+      "mapExpand": "Otwórz mapę",
+      "mapClose": "Zamknij",
+      "mapView": "Widok mapy",
+      "mapViewMap": "Mapa",
+      "mapViewSatellite": "Satelita",
+      "mapNoLocation": "Mapa pojawi się, gdy dom będzie miał lokalizację.",
+      "nearby": {
+        "title": "W pobliżu tego domu",
+        "subtitle": "Najbliższe najpierw",
+        "loading": "Szukamy najbliższych miejsc…",
+        "error": "Nie udało się teraz wczytać miejsc w pobliżu.",
+        "noneWithin": "Brak w promieniu {km} km",
+        "km": "{km} km",
+        "meters": "{meters} m",
+        "minutes": "{minutes} min",
+        "unnamed": "Miejsce bez nazwy",
+        "searching": "Szukanie…",
+        "unavailable": "Wyszukiwanie teraz nie odpowiada. Dodaj adres w czacie, aby na pewno znaleźć miejsce.",
+        "notFound": "Nie znaleziono adresu",
+        "approx": "≈ {value}",
+        "hours": "{hours} godz.",
+        "hoursMinutes": "{hours} godz. {minutes} min",
+        "emptyMine": "Dodaj w czacie pracę, szkołę, rodzinę, znajomych i hobby, a pojawią się tutaj z trasą i czasem dojazdu.",
+        "tabs": {
+          "mine": "Twoje wybory",
+          "essential": "Podstawy"
+        },
+        "modeLabel": "Sposób podróży",
+        "modeButtons": {
+          "foot": "Pieszo",
+          "bike": "Rower",
+          "car": "Samochód"
+        },
+        "categories": {
+          "gym": "Siłownia",
+          "padel": "Padel",
+          "tennis": "Tenis",
+          "golf": "Pole golfowe",
+          "swimming": "Basen",
+          "climbing": "Wspinaczka",
+          "football": "Boisko piłkarskie",
+          "grocery": "Sklep spożywczy",
+          "pharmacy": "Apteka",
+          "mall": "Centrum handlowe",
+          "fuel": "Stacja benzynowa",
+          "parking": "Parking",
+          "charging": "Ładowanie aut elektrycznych",
+          "healthcare": "Przychodnia",
+          "hospital": "Szpital",
+          "transit": "Przystanek autobusowy lub kolejowy",
+          "work": "Praca lub szkoła",
+          "people": "Rodzina i znajomi",
+          "hobby": "Czas wolny"
+        }
+      },
+      "f": {
+        "budgetOk": "Cena {price}, w Twoim budżecie",
+        "budgetOver": "Cena {price} – powyżej Twojego maksimum {max}",
+        "budgetUnder": "Cena {price}, poniżej Twojego budżetu",
+        "commuteOk": "{minutes} min {mode}, w ramach Twojego limitu {max} min",
+        "commuteOver": "{minutes} min {mode} – powyżej Twojego limitu {max} min",
+        "commuteUnknown": "Czas dojazdu jeszcze nieznany",
+        "spaceOk": "{bedrooms, plural, one {# sypialnia} few {# sypialnie} many {# sypialni} other {# sypialni}} i {bathrooms, plural, one {# łazienka} few {# łazienki} many {# łazienek} other {# łazienki}} – miejsce dla wszystkich",
+        "spaceBedrooms": "Mniejszy, niż potrzebujesz: {bedrooms, plural, one {# sypialnia} few {# sypialnie} many {# sypialni} other {# sypialni}} zamiast {min}",
+        "spaceBathrooms": "Mniej łazienek, niż potrzebujesz: {bathrooms} zamiast {min}",
+        "safetyOk": "Bezpieczna okolica: {score}/100",
+        "safetyLow": "Niższa ocena bezpieczeństwa: {score}/100",
+        "schoolsOk": "Dobre szkoły w pobliżu: {rating}/10",
+        "schoolsLow": "Szkoły w pobliżu oceniane na {rating}/10",
+        "lifestyleOk": "Pasuje do Twoich oczekiwań co do stylu życia",
+        "lifestyleLow": "Nie pasuje do Twoich oczekiwań co do stylu życia",
+        "lifestyleSome": "Spełnia {matched} z {total} oczekiwań co do stylu życia",
+        "missingMustHave": "Brak: {item}, co oznaczyłeś jako konieczne"
+      },
+      "contextBuy": "Kupno: {place}",
+      "contextRent": "Wynajem: {place}",
+      "contextAny": "{place}",
+      "share": "Udostępnij",
+      "settings": "Ustawienia",
+      "settingsLanguage": "Język",
+      "settingsTheme": "Motyw",
+      "themeLight": "Jasny",
+      "themeDark": "Ciemny",
+      "themeSystem": "Jak w urządzeniu",
+      "allSettings": "Wszystkie ustawienia",
+      "linkCopied": "Link skopiowany",
+      "pdf": "Pobierz PDF",
+      "oneMinute": "Twoja decyzja w minutę",
+      "headlineWithChecks": "{title} pasuje do Ciebie najlepiej – ale najpierw sprawdź {count, plural, one {jedną rzecz} few {# rzeczy} many {# rzeczy} other {# rzeczy}}.",
+      "headlineClean": "{title} pasuje do Ciebie najlepiej i nic dużego nie stoi na przeszkodzie.",
+      "headlineNone": "Nic dostępnego jeszcze dobrze nie pasuje – oto, co mogłoby to zmienić.",
+      "basis": "Na podstawie Twoich odpowiedzi. Wygenerowano {date}. Realt AI nie wybiera za Ciebie, pokazuje, co przemawia za, a co przeciw.",
+      "bestMatch": "NAJLEPSZE DOPASOWANIE",
+      "ofCount": "1 z {count} domów",
+      "compareLink": "Zobacz dlaczego i porównaj z pozostałymi →",
+      "scoreAria": "Realt Score {score} na 100",
+      "score": {
+        "strong": "Mocne dopasowanie do tego, co nam powiedziałeś.",
+        "partial": "Rozsądne dopasowanie, z realnymi kompromisami do przemyślenia.",
+        "weak": "Nic jeszcze nie pasuje mocno. Rozważ poszerzenie wyszukiwania.",
+        "none": "Nie ma jeszcze domu do oceny."
+      },
+      "confidence": "Jak pewny jest raport",
+      "confidenceText": {
+        "high": "Wysoka – oparty na odpowiedziach, które podałeś sam.",
+        "medium": "Średnia – część opiera się na wartościach domyślnych.",
+        "low": "Niska – odpowiedź na kilka kolejnych pytań go uściśli."
+      },
+      "doFirst": "Najpierw sprawdź to",
+      "homesEyebrow": "Twoje najlepsze dopasowania",
+      "homesHeading": "{count, plural, one {# dom} few {# domy} many {# domów} other {# domu}}, posortowane według dopasowania",
+      "homesEmpty": "Żaden dostępny dom nie przechodzi jeszcze Twoich warunków wykluczających. Spróbuj zmienić coś koniecznego.",
+      "tier": {
+        "strong": "Mocne",
+        "partial": "Dobre",
+        "weak": "Słabe"
+      },
+      "met": "Spełnia Twoje oczekiwanie",
+      "notMet": "Nie spełnia",
+      "fullAnalysis": "Pełna analiza",
+      "compareHeading": "Obok siebie",
+      "youAskedFor": "O co prosiłeś",
+      "rowBudget": "Cena, maks. {max}",
+      "rowBedrooms": "Co najmniej {min, plural, one {# sypialnia} few {# sypialnie} many {# sypialni} other {# sypialni}}",
+      "rowCommute": "Dojazd, maks. {max} min",
+      "rowSafety": "Bezpieczeństwo okolicy",
+      "rowSchools": "Szkoły w pobliżu",
+      "minutes": "{minutes} min",
+      "cat": {
+        "budget": "Budżet",
+        "commute": "Dojazd",
+        "space": "Przestrzeń",
+        "safety": "Bezpieczeństwo",
+        "schools": "Szkoły",
+        "lifestyle": "Styl życia"
+      },
+      "youEyebrow": "Co o Tobie wiemy",
+      "youHeading": "Raport opiera się na tym",
+      "changeAnswers": "Zmień odpowiedzi w czacie",
+      "commuteValue": "Do {minutes} min, {mode}",
+      "spaceValue": "Co najmniej {bedrooms, plural, one {# sypialnia} few {# sypialnie} many {# sypialni} other {# sypialni}}, {bathrooms, plural, one {# łazienka} few {# łazienki} many {# łazienek} other {# łazienki}}",
+      "weightsEyebrow": "Co waży najwięcej",
+      "tradeoffsEyebrow": "Kompromisy",
+      "tradeoffsHeading": "Gdzie Twoje oczekiwania ciągną w różne strony",
+      "severity": {
+        "high": "Duży kompromis",
+        "medium": "Warto rozważyć",
+        "low": "Mały"
+      },
+      "appreciate": "Za 12 miesięcy prawdopodobnie docenisz",
+      "appreciateEmpty": "Nic się jeszcze nie wyróżnia.",
+      "regret": "Ryzyko żalu",
+      "regretEmpty": "Brak istotnych ryzyk dla Twojego najlepszego dopasowania.",
+      "checkEyebrow": "Zanim zdecydujesz",
+      "checkHeading": "Twoja lista kontrolna",
+      "checkHeadingFor": "Lista kontrolna dla {title}",
+      "checkProgress": "Gotowe {done} z {total} · zaznaczenia są zapisywane na tym urządzeniu",
+      "openQuestions": "Pytania, na które tylko Ty możesz odpowiedzieć",
+      "askHeading": "Zapytaj Realt AI o raport",
+      "askHint": "Na przykład: „Co się stanie, jeśli trochę podniesiemy budżet?”",
+      "askCta": "Otwórz czat",
+      "disclaimer": "Realt AI to pomoc w podejmowaniu decyzji, a nie porada finansowa ani prawna. Pokazane ogłoszenia są przykładami do czasu podłączenia prawdziwych ogłoszeń. Sprawdź ważne szczegóły przed decyzją.",
+      "photos": {
+        "gallery": "pokaz zdjęć",
+        "alt": "{title}, zdjęcie {number} z {total}",
+        "previous": "Poprzednie zdjęcie",
+        "next": "Następne zdjęcie",
+        "show": "Pokaż zdjęcie {number} z {total}"
+      },
+      "agentWords": {
+        "broker": "Słowa pośrednika",
+        "landlord": "Słowa właściciela",
+        "rentalSite": "Słowa portalu z wynajmem",
+        "quote": "„{text}”"
+      },
+      "shareClient": {
+        "button": "Udostępnij klientowi",
+        "title": "Udostępnij raport swojemu klientowi",
+        "description": "Utwórz prywatny link, który klient otworzy na telefonie lub komputerze.",
+        "working": "Tworzenie linku…",
+        "error": "Nie udało się teraz utworzyć linku. Spróbuj ponownie.",
+        "retry": "Spróbuj ponownie",
+        "linkLabel": "Link do raportu Twojego klienta",
+        "expires": "Link działa do {date}.",
+        "copy": "Kopiuj link",
+        "copied": "Skopiowano",
+        "send": "Wyślij",
+        "open": "Otwórz",
+        "privacy": "Każdy, kto ma link, może zobaczyć raport, w tym odpowiedzi klienta dotyczące gospodarstwa domowego i finansów. Wyślij go tylko swojemu klientowi.",
+        "shareTitle": "Raport o Twoim domu"
+      },
+      "sharedFrom": "Raport od {office}. Link działa do {date}.",
+      "sharedPrivacy": {
+        "title": "O Twoich danych",
+        "text": "Ten raport przygotowało {office} z pomocą Realt AI na podstawie tego, co powiedziałeś pośrednikowi. {office} odpowiada za Twoje dane, a Realt AI przetwarza je wyłącznie po to, by pokazać Ci ten raport. Można go otworzyć tylko przez ten link i zostanie usunięty po 30 dniach. Jeśli chcesz, by usunięto go wcześniej, lub masz pytania o swoje dane, skontaktuj się ze swoim pośrednikiem."
+      },
+      "disclaimerBroker": "Realt AI to wsparcie w podejmowaniu decyzji, a nie porada finansowa ani prawna. Sprawdź ważne szczegóły z pośrednikiem przed decyzją.",
+      "perMonth": "{price} miesięcznie",
+      "commuteNoWorkplace": "Nie podano miejsca pracy ani szkoły, więc dojazd nie jest liczony",
+      "question": {
+        "budget": "Jaki zakres cen naprawdę obowiązuje? Raport na razie używa wartości domyślnej.",
+        "commute": "Jak długi dojazd naprawdę zniesiesz i czym podróżujesz?",
+        "space": "Ilu sypialni i łazienek naprawdę potrzebujesz?",
+        "weights": "Co jest najważniejsze: budżet, dojazd, przestrzeń, bezpieczeństwo, szkoły czy styl życia? Nic nie zostało jeszcze wskazane.",
+        "conflict": "{title}: co jest dla Ciebie ważniejsze?"
+      },
+      "frame": {
+        "appreciate": {
+          "budget": "Finansowy oddech z czasem zwykle zyskuje na znaczeniu, a nie traci.",
+          "commute": "Krótki dojazd się sumuje: zaoszczędzony czas to w ciągu roku wiele godzin.",
+          "space": "Wystarczająca przestrzeń po kilku miesiącach rzadko wydaje się luksusem. Staje się normą, z której nie chcesz rezygnować.",
+          "safety": "Bezpieczną okolicę łatwo uznać za oczywistość, a to pierwsza rzecz, której by Ci brakowało po przeprowadzce.",
+          "schools": "Dobre szkoły to decyzja, której wartość widać po latach, a nie tygodniach.",
+          "lifestyle": "Okolicę pasującą do Twojego stylu życia odczuwasz każdego dnia, nie tylko w dniu przeprowadzki."
+        },
+        "regret": {
+          "budget": "Napięty budżet na początku może wydawać się w porządku, ale zostawia mało miejsca, gdy życie się zmieni.",
+          "commute": "Długi dojazd rzadko staje się lepszy niż pierwszego dnia, a przez lata się sumuje.",
+          "space": "Brak miejsca z czasem coraz bardziej daje się we znaki, zwłaszcza gdy gospodarstwo się powiększa.",
+          "safety": "Poczucie braku bezpieczeństwa łatwo zaakceptować w ekscytacji przeprowadzką, a trudniej z nim żyć, gdy ona minie.",
+          "schools": "Jakość szkoły trudno zmienić po przeprowadzce, więc upewnij się teraz.",
+          "lifestyle": "Okolica, która nie do końca pasuje do Twojego życia, to drobny codzienny zgrzyt, który rośnie bardziej, niż myślisz."
+        }
+      },
+      "empty": {
+        "noneInArea": "W Realt AI nie ma jeszcze domów w {place}. Spróbuj szerszego obszaru lub innej miejscowości.",
+        "noneForRent": "W Realt AI nie ma jeszcze pasujących mieszkań na wynajem. Spróbuj wyszukać kupno albo wróć, gdy dołączy więcej właścicieli.",
+        "noneForSale": "Nie ma jeszcze pasujących domów na sprzedaż. Spróbuj wyszukać wynajem.",
+        "allExcluded": "Obecnie żaden dom nie spełnia Twoich wymagań, zwykle z powodu budżetu lub warunku wykluczającego. Spróbuj zmienić jeden z nich w czacie.",
+        "brokerNoListings": "Biuro nie ma jeszcze domów w Realt AI.",
+        "cta": "Zmień wyszukiwanie w czacie"
+      },
+      "conflict": {
+        "inverted-budget-range": {
+          "title": "Wpisany zakres budżetu się nie zgadza",
+          "description": "Minimalny budżet jest wyższy niż maksymalny. To najpewniej literówka, a nie prawdziwa preferencja.",
+          "o1": {
+            "label": "Popraw liczby",
+            "description": "Zamień lub popraw minimum i maksimum, aby zakres pokazywał, ile naprawdę możesz wydać.",
+            "consequence": "Dopóki tego nie poprawisz, każdy wynik jest mierzony względem zakresu, który nie może istnieć, więc rankingowi nie można ufać."
+          }
+        },
+        "budget-vs-location": {
+          "title": "Budżet a lokalizacja",
+          "description": "Chcesz zarówno krótkiego dojazdu, jak i ścisłego budżetu, a oba są dla Ciebie bardzo ważne. Domy blisko pracy i komunikacji prawie zawsze kosztują więcej niż podobna przestrzeń dalej. To jeden z najwyraźniejszych wzorców na szwedzkim rynku mieszkaniowym.",
+          "o1": {
+            "label": "Postaw na lokalizację",
+            "description": "Zachowaj krótki dojazd i pozwól budżetowi się rozciągnąć dla właściwego domu.",
+            "consequence": "Codziennie odzyskujesz czas, dopóki tam mieszkasz, ale płacisz więcej lub masz mniejszą rezerwę."
+          },
+          "o2": {
+            "label": "Postaw na budżet",
+            "description": "Trzymaj się budżetu i zaakceptuj dłuższy dojazd lub mniej centralną okolicę.",
+            "consequence": "Zachowujesz swobodę finansową, ale dojazd się sumuje. Przez kilka lat to tygodnie Twojego życia spędzone w podróży."
+          },
+          "o3": {
+            "label": "Spotkajcie się pośrodku",
+            "description": "Lekko poluzuj limit dojazdu, np. z 15 do 30 minut, zamiast blokować którąkolwiek opcję.",
+            "consequence": "Pojawia się więcej domów bez całkowitej rezygnacji z czegokolwiek, ale zdecyduj, co na co dzień jest ważniejsze."
+          }
+        },
+        "space-vs-budget-scale": {
+          "title": "Dużo przestrzeni a budżet",
+          "description": "Cztery sypialnie lub więcej to duży skok zarówno w cenie, jak i w wielkości, a przestrzeń i budżet oceniłeś jako równie ważne. Duże domy, które mieszczą się też w ciasnym budżecie, są rzadkie w większości szwedzkich miast.",
+          "o1": {
+            "label": "Zachowaj sypialnie, poluzuj budżet",
+            "description": "Utrzymaj wymaganie co do przestrzeni i traktuj górną granicę budżetu jako punkt wyjścia, który można przesunąć.",
+            "consequence": "Dostajesz potrzebną przestrzeń teraz, ale wyższy koszt to długie zobowiązanie, które może przetrwać samą potrzebę."
+          },
+          "o2": {
+            "label": "Zachowaj budżet, poluzuj sypialnie",
+            "description": "Zastanów się, czy trzy sypialnie z elastycznym układem, np. z gabinetem, mogłyby zastąpić cztery.",
+            "consequence": "Dziś mieścisz się w budżecie, ale gdy zabraknie miejsca, możesz musieć się wyprowadzić wcześniej, a przeprowadzka kosztuje."
+          }
+        },
+        "commute-vs-lifestyle-nature": {
+          "title": "Spokój i natura zwykle oznaczają dłuższy dojazd",
+          "description": "Chcesz mieszkać blisko natury i zieleni, ale też mieć krótki dojazd. Domy z prawdziwą zielenią i ciszą zwykle leżą dalej od dużych miejsc pracy, więc te dwie rzeczy ciągną w przeciwne strony.",
+          "o1": {
+            "label": "Zaakceptuj dłuższy dojazd",
+            "description": "Daj sobie 10–15 minut więcej dojazdu, aby dotrzeć do okolic z prawdziwą naturą.",
+            "consequence": "Nieco dłuższy codzienny dojazd to mały, przewidywalny koszt otoczenia, w którym żyjesz każdego dnia."
+          },
+          "o2": {
+            "label": "Szukaj zieleni w mieście",
+            "description": "Postaw na domy blisko parków lub wody w mieście zamiast natury na wsi.",
+            "consequence": "Dojazd pozostaje krótki, ale poczucie spokoju i przestrzeni jest mniejsze niż na przedmieściach czy na wsi."
+          }
+        },
+        "family-growth-vs-space": {
+          "title": "Plany rodzinne a dzisiejsze potrzeby przestrzeni",
+          "description": "Planujesz powiększenie rodziny, ale liczba sypialni opiera się na dzisiejszym gospodarstwie domowym. Dom, który teraz wystarcza, za kilka lat może okazać się ciasny.",
+          "o1": {
+            "label": "Kupuj z myślą o przyszłości",
+            "description": "Już teraz podnieś minimalną liczbę sypialni o jedną, nawet jeśli jeszcze jej nie potrzebujesz.",
+            "consequence": "Wyższy koszt dziś, ale unikasz kolejnej przeprowadzki za kilka lat."
+          },
+          "o2": {
+            "label": "Kupuj na dziś i przeprowadź się później",
+            "description": "Zachowaj obecne wymaganie i traktuj ten dom jako dom na pewien czas.",
+            "consequence": "Niższy koszt teraz, ale kolejna przeprowadzka też kosztuje: prowizja pośrednika, przeprowadzka i zamieszanie, i to z dziećmi."
+          }
+        },
+        "safety-vs-affordability": {
+          "title": "Bezpieczeństwo a budżet",
+          "description": "Oceniłeś zarówno bezpieczeństwo, jak i budżet jako kluczowe, ale napięty budżet często prowadzi do okolic o niższym bezpieczeństwie. Te dwie rzeczy są często powiązane.",
+          "o1": {
+            "label": "Chroń bezpieczeństwo",
+            "description": "Uczyń bezpieczeństwo wymogiem i pozwól budżetowi wchłonąć różnicę.",
+            "consequence": "Przez wiele lat płacisz za spokój ducha, a na inne rzeczy zostaje mniej."
+          },
+          "o2": {
+            "label": "Szukaj na większym obszarze",
+            "description": "Szukaj dalej od centrum, gdzie za te same pieniądze bezpieczeństwo i cena są często lepsze niż bliżej.",
+            "consequence": "Możesz wymienić trochę czasu dojazdu na okolicę, która spełnia oba warunki. Sprawdź to, zanim uznasz, że się nie da."
+          }
+        },
+        "nature-vs-city-center": {
+          "title": "Natura i życie w centrum trudno pogodzić",
+          "description": "Wspomniałeś zarówno o naturze i zieleni, jak i o mieszkaniu w centrum. To różne środowiska i jeden dom rzadko w pełni zapewnia oba. Zdecyduj, co jest ważniejsze.",
+          "o1": {
+            "label": "Wybierz naturę",
+            "description": "Postaw na zieleń i ciszę i zaakceptuj mieszkanie dalej od centrum.",
+            "consequence": "Masz spokojniejszą codzienność, ale dalej do sklepów, restauracji i życia nocnego w mieście."
+          },
+          "o2": {
+            "label": "Wybierz centrum miasta",
+            "description": "Postaw na możliwość chodzenia pieszo i miejskie życie i zaakceptuj mniej zieleni.",
+            "consequence": "Na co dzień masz wygodę i energię, ale natura wymaga celowego wysiłku, zamiast być za rogiem."
+          },
+          "o3": {
+            "label": "Szukaj złotego środka",
+            "description": "Rozważ okolice znane z parków lub wody, które wciąż są centralne.",
+            "consequence": "Mniej domów się kwalifikuje, bo takie połączenie jest rzadsze i często droższe."
+          }
+        },
+        "nightlife-vs-noise-sensitivity": {
+          "title": "Życie nocne i cisza ciągną w przeciwne strony",
+          "description": "Chcesz mieszkać blisko życia nocnego, ale powiedziałeś też, że cisza jest ważna. Okolice z prawdziwym życiem nocnym są prawie zawsze głośniejsze, zwłaszcza wieczorami i w weekendy, gdy prawdopodobnie jesteś w domu.",
+          "o1": {
+            "label": "Postaw na życie nocne",
+            "description": "Zaakceptuj trochę hałasu jako cenę za bary i restauracje w pobliżu.",
+            "consequence": "Ma to mniejsze znaczenie, jeśli często wychodzisz, ale może zacząć męczyć, gdy zmienią się Twoje nawyki."
+          },
+          "o2": {
+            "label": "Postaw na ciszę",
+            "description": "Mieszkaj w niewielkiej odległości od życia nocnego zamiast w jego środku: na tyle blisko, by dojść pieszo, na tyle daleko, by spać.",
+            "consequence": "Rezygnujesz z odrobiny spontaniczności, ale zwykle to najtrwalszy kompromis."
+          }
+        },
+        "wfh-vs-layout": {
+          "title": "Praca zdalna a potrzeby przestrzeni",
+          "description": "Pracujesz z domu, ale liczba sypialni nie zostawia oczywistego miejsca na stanowisko pracy. Długotrwała praca w sypialni lub salonie to częsta przyczyna żalu.",
+          "o1": {
+            "label": "Dodaj na to pokój",
+            "description": "Podnieś minimalną liczbę sypialni o jedną, aby mieć osobny gabinet, nawet mały.",
+            "consequence": "Wyższy koszt teraz, ale prawdziwa granica między pracą a domem. Po kilku miesiącach ma to większe znaczenie niż w trakcie poszukiwań."
+          },
+          "o2": {
+            "label": "Zaplanuj elastyczną przestrzeń",
+            "description": "Szukaj większego salonu lub kącika, w którym zmieści się biurko.",
+            "consequence": "Niższy koszt, ale bądź szczery, czy w tym samym pokoju potrafisz się skupić i odpocząć."
+          }
+        },
+        "pets-vs-rental-restrictions": {
+          "title": "Zwierzęta mogą zawęzić Twoje opcje",
+          "description": "Masz zwierzęta. Wiele budynków ogranicza lub zakazuje zwierząt, zwłaszcza na wynajem, ale też niektóre spółdzielnie. Nie zawsze widać to w ogłoszeniu, więc pytaj, zamiast zakładać.",
+          "o1": {
+            "label": "Wcześnie sprawdź zasady dotyczące zwierząt",
+            "description": "Zapytaj wprost o zasady dotyczące zwierząt, w statucie spółdzielni lub u właściciela, zanim przywiążesz się do domu.",
+            "consequence": "Odrobina sprawdzenia oszczędza znacznie większego rozczarowania, jeśli później dostaniesz odmowę."
+          },
+          "o2": {
+            "label": "Uczyń akceptację zwierząt koniecznością",
+            "description": "Dodaj to do rzeczy koniecznych, jeśli jeszcze tego nie zrobiłeś.",
+            "consequence": "Staje się to widoczną częścią dopasowania, a nie czymś, o czym dowiesz się późno."
+          }
+        },
+        "future-plans-vs-budget": {
+          "title": "Plany na przyszłość a dzisiejszy budżet",
+          "description": "Twoje plany, np. więcej dzieci lub długie mieszkanie w jednym miejscu, zwykle oznaczają większe potrzeby później, a budżet jest dziś napięty. Kupno na samej granicy budżetu zostawia mało miejsca, gdy te plany się spełnią.",
+          "o1": {
+            "label": "Zostaw rezerwę",
+            "description": "Zostaw odstęp między maksymalnym budżetem a tym, ile możesz pożyczyć lub chcesz wydać.",
+            "consequence": "Dziś mniej domów do wyboru, ale nie jesteś pod presją, jeśli życie zmieni się zgodnie z planem."
+          },
+          "o2": {
+            "label": "Licz się z kolejną przeprowadzką",
+            "description": "Optymalizuj pod dzisiejszy budżet i traktuj dom jako etap na drodze.",
+            "consequence": "Mniejsze ryzyko teraz, ale kolejna przeprowadzka ma realne koszty. Dobry wybór tylko wtedy, gdy zakładasz to od początku."
+          }
+        },
+        "ownership-vs-flexibility": {
+          "title": "Chcesz zarówno długoterminowej stabilności, jak i elastyczności",
+          "description": "Wspomniałeś zarówno o domu na długie lata, jak i o elastyczności lub krótszym pobycie. Zwykle wskazują one na bardzo różne domy, kupno lub wynajem, długą lub krótką umowę, i warto je najpierw rozstrzygnąć.",
+          "o1": {
+            "label": "Określ rzeczywisty horyzont czasowy",
+            "description": "Szczerze zdecyduj, czy następna przeprowadzka jest za 1–2 lata, czy całkowicie otwarta. Odpowiedź zmienia to, pod co warto optymalizować.",
+            "consequence": "Kupno na krótko grozi tym, że koszty zjedzą zysk, a długi wynajem po zadomowieniu oznacza płacenie za elastyczność, z której nie korzystasz."
+          },
+          "o2": {
+            "label": "Wynajmij teraz, kup później",
+            "description": "Traktuj to jako dwie kolejne decyzje zamiast jednego domu, który ma spełnić oba cele.",
+            "consequence": "Zachowujesz elastyczność, gdy plany się klarują, ale w tym czasie nie budujesz kapitału."
+          }
+        },
+        "parking-vs-central-location": {
+          "title": "Parking a centralna lokalizacja",
+          "description": "Chcesz miejsca parkingowego i krótkiego, centralnego dojazdu. Prywatny parking w centrum jest rzadki i często drogi, więc te dwie rzeczy konkurują o te same nieliczne miejsca.",
+          "o1": {
+            "label": "Zachowaj parking, poluzuj dojazd",
+            "description": "Zaakceptuj nieco dłuższy dojazd w zamian za bezpieczny, tańszy parking.",
+            "consequence": "Bardziej przewidywalne koszty auta za kilka dodatkowych minut dziennie."
+          },
+          "o2": {
+            "label": "Zachowaj lokalizację, korzystaj z komunikacji",
+            "description": "Zastanów się, czy przy tak centralnym mieszkaniu potrzebujesz samochodu. Komunikacja miejska może pokryć większość potrzeb.",
+            "consequence": "Możesz sporo zaoszczędzić na parkingu, ubezpieczeniu, a może i samym aucie, ale tylko jeśli Twoje podróże naprawdę do tego pasują."
+          }
+        },
+        "accessibility-vs-older-buildings": {
+          "title": "Dostępność a stare budynki z charakterem",
+          "description": "Potrzebujesz dostępności, a lubisz też stare budynki z charakterem. Starsze budynki, zwłaszcza w centrach miast, częściej nie mają windy, wejścia bez schodów i innych udogodnień obowiązkowych w nowym budownictwie.",
+          "o1": {
+            "label": "Postaw na dostępność",
+            "description": "Uczyń dostępność wymogiem i rozglądaj się za dobrze zbudowanymi, nowszymi budynkami.",
+            "consequence": "Tracisz trochę charakteru, ale codzienne życie działa każdego dnia, a urok z czasem zauważa się coraz mniej."
+          },
+          "o2": {
+            "label": "Szukaj odnowionych wyjątków",
+            "description": "Niektóre starsze budynki mają dobudowaną windę lub wejście bez schodów. Istnieją, ale są rzadsze, więc pytaj konkretnie.",
+            "consequence": "Jeśli taki znajdziesz, oba życzenia mogą się spełnić, ale wybór staje się znacznie mniejszy."
+          }
+        }
+      }
+    },
+    "header": {
+      "eyebrow": "Raport decyzyjny Realt",
+      "heading": "Twoja decyzja, wyjaśniona",
+      "subheading": "Nie strona z ogłoszeniami — pełna, uczciwa analiza tego, czego szukasz, gdzie to się wzajemnie wyklucza i co to oznacza na dłuższą metę.",
+      "generatedOn": "Wygenerowano {date}",
+      "print": "Drukuj / Zapisz jako PDF",
+      "realtScoreLabel": "Realt Score",
+      "realtScoreExplain": {
+        "strong": "Twoje najlepsze dostępne dopasowanie mocno odpowiada temu, co nam powiedziałeś.",
+        "partial": "Twoje najlepsze dostępne dopasowanie jest rozsądne, z realnymi kompromisami wartymi przemyślenia.",
+        "weak": "Nic dostępnego obecnie nie pasuje mocno — warto przemyśleć priorytety lub poszerzyć wyszukiwanie."
+      },
+      "confidenceScoreLabel": "Wskaźnik pewności",
+      "confidenceScoreExplain": {
+        "high": "Ten raport opiera się na priorytetach, które sam potwierdziłeś, a nie na wartościach domyślnych.",
+        "medium": "Część tego raportu wciąż opiera się na wartościach domyślnych — zobacz otwarte pytania poniżej.",
+        "low": "Większość tego raportu opiera się na wartościach domyślnych. Odpowiedź na kilka kolejnych pytań znacznie by go uściśliła."
+      }
+    },
+    "profile": {
+      "heading": "Twój profil, Twoimi słowami"
+    },
+    "priorityRanking": {
+      "heading": "Co jest najważniejsze, po kolei",
+      "description": "Uporządkowane według ważności nadanej każdemu czynnikowi — to właśnie według tego ważony jest wynik powyżej."
+    },
+    "conflicts": {
+      "heading": "Wykryte konflikty",
+      "description": "Napięcia w tym, o co prosisz, a nie problemy konkretnego ogłoszenia. Ich zrozumienie to zwykle różnica między dobrą a pochopną decyzją.",
+      "empty": "W tym, co nam powiedziałeś, nie wykryto istotnych konfliktów."
+    },
+    "compromises": {
+      "heading": "Analiza kompromisów",
+      "description": "Z czego Twoje najlepsze dostępne dopasowanie każe Ci zrezygnować, jeśli z czegokolwiek.",
+      "empty": "Twoje najlepsze dopasowanie nie wymaga rezygnacji z niczego, co oznaczyłeś jako konieczne."
+    },
+    "longTermConsequences": {
+      "heading": "Skutki długoterminowe",
+      "description": "Jak powyższe konflikty zwykle rozwijają się z czasem, w zależności od tego, w którą stronę się skłonisz.",
+      "empty": "Na podstawie tego, co nam powiedziałeś, nie zidentyfikowano istotnych kompromisów długoterminowych."
+    },
+    "appreciate": {
+      "heading": "Prawdopodobnie docenisz po 12 miesiącach",
+      "description": "Oparte na prawdziwych mocnych stronach Twojego najlepszego dopasowania — takich, które z czasem zyskują na znaczeniu, a nie tracą.",
+      "empty": "Nic w Twoim najlepszym dopasowaniu nie wyróżniło się jeszcze jako mocna, trwała zaleta."
+    },
+    "regret": {
+      "heading": "Możliwy żal po 12 miesiącach",
+      "description": "Oparte na prawdziwych czynnikach ryzyka Twojego najlepszego dopasowania — warto je przemyśleć przed decyzją.",
+      "empty": "Nie zidentyfikowano istotnych długoterminowych czynników ryzyka dla Twojego najlepszego dopasowania."
+    },
+    "openQuestions": {
+      "heading": "Ważne pytania bez odpowiedzi",
+      "description": "Realt AI nie wybiera za Ciebie — to luki, które warto samodzielnie wyjaśnić, zanim w pełni zaufasz temu raportowi.",
+      "empty": "Nic ważnego nie pozostaje nierozstrzygnięte — ten raport opiera się na pełnym obrazie."
+    },
+    "matches": {
+      "heading": "Proponowane nieruchomości",
+      "description": "Wyselekcjonowane, nie wyczerpujące — nieruchomości najlepiej pasujące do wszystkiego powyżej, od najlepszej do najsłabszej.",
+      "empty": "Obecnie żadna dostępna nieruchomość nie przechodzi Twoich warunków wykluczających. Rozważ przemyślenie rzeczy koniecznych lub wykluczających."
+    }
+  },
+  "matchScore": {
+    "strong": "Mocne dopasowanie",
+    "partial": "Częściowe dopasowanie",
+    "weak": "Słabe dopasowanie",
+    "ariaLabel": "Wynik dopasowania {score} na 100, {tier}"
+  },
+  "propertyCard": {
+    "whyItFits": "Dlaczego pasuje",
+    "risks": "Ryzyka",
+    "criticalConcern": "Poważne zastrzeżenie",
+    "compromises": "Kompromisy",
+    "viewOriginalListing": "Zobacz oryginalne ogłoszenie",
+    "originalListingTooltip": "Ogłoszenia na żywo (Hemnet, Booli, pośrednicy, właściciele) pojawią się wkrótce — jeszcze niepodłączone.",
+    "seeFullAnalysis": "Zobacz pełną analizę stojącą za tym wynikiem",
+    "breakdown": {
+      "toggle": "Zobacz pełne zestawienie dopasowania",
+      "importance": "Ważność: {level}/5"
+    }
+  },
+  "account": {
+    "signIn": "Zaloguj się",
+    "signOut": "Wyloguj się",
+    "mySearches": "Zapisane wyszukiwania",
+    "signedInAs": "Zalogowano jako {email}",
+    "dialog": {
+      "title": "Zaloguj się",
+      "description": "Zaloguj się, aby zapisywać wyszukiwania i wracać tam, gdzie skończyłeś.",
+      "providerUnavailable": "Ta metoda logowania nie jest jeszcze dostępna. Na razie użyj e-maila.",
+      "notConfigured": "Logowanie nie jest jeszcze skonfigurowane.",
+      "emailLabel": "E-mail",
+      "emailPlaceholder": "you@example.com",
+      "passwordLabel": "Hasło",
+      "passwordPlaceholder": "••••••••",
+      "continueWith": {
+        "google": "Kontynuuj z Google",
+        "microsoft": "Kontynuuj z Microsoft",
+        "apple": "Kontynuuj z Apple"
+      },
+      "orDivider": "lub",
+      "signIn": "Zaloguj się",
+      "createAccount": "Utwórz konto",
+      "signingIn": "Logowanie…",
+      "creatingAccount": "Tworzenie konta…",
+      "toggleToSignUp": "Nie masz konta? Utwórz je",
+      "toggleToSignIn": "Masz już konto? Zaloguj się",
+      "forgotPassword": "Nie pamiętasz hasła?",
+      "sendResetLink": "Wyślij link do resetu",
+      "sendingReset": "Wysyłanie…",
+      "resetSent": "Jeśli istnieje konto dla {email}, wysłaliśmy link do zresetowania hasła.",
+      "backToSignIn": "Wróć do logowania",
+      "passwordTooShort": "Hasło musi mieć co najmniej {min} znaków.",
+      "error": "Coś poszło nie tak. Spróbuj ponownie.",
+      "firstNameLabel": "Imię",
+      "lastNameLabel": "Nazwisko",
+      "displayNameLabel": "Jak Realt AI ma się do Ciebie zwracać?",
+      "displayNamePlaceholder": "Twój pseudonim",
+      "ageConfirm": "Potwierdzam, że mam co najmniej 13 lat.",
+      "namesRequired": "Wpisz imię i nazwisko.",
+      "ageRequired": "Musisz potwierdzić, że masz co najmniej 13 lat."
+    }
+  },
+  "resetPassword": {
+    "metaTitle": "Zresetuj hasło",
+    "metaDescription": "Ustaw nowe hasło do konta Realt AI.",
+    "heading": "Ustaw nowe hasło",
+    "subheading": "Wybierz nowe hasło do swojego konta.",
+    "notConfigured": "Reset hasła nie jest jeszcze skonfigurowany.",
+    "newPasswordLabel": "Nowe hasło",
+    "confirmPasswordLabel": "Potwierdź nowe hasło",
+    "submit": "Zmień hasło",
+    "submitting": "Aktualizowanie…",
+    "successHeading": "Hasło zmienione",
+    "successDescription": "Twoje hasło zostało zmienione. Jesteś zalogowany nowym hasłem.",
+    "backHome": "Wróć na stronę główną",
+    "passwordTooShort": "Hasło musi mieć co najmniej {min} znaków.",
+    "passwordsDontMatch": "Hasła nie są zgodne."
+  },
+  "saveSearch": {
+    "save": "Zapisz to wyszukiwanie",
+    "saving": "Zapisywanie…",
+    "saved": "Zapisano",
+    "signInPrompt": "Zaloguj się, aby zapisać to wyszukiwanie",
+    "error": "Nie udało się zapisać wyszukiwania. Spróbuj ponownie."
+  },
+  "mySearches": {
+    "metaTitle": "Zapisane wyszukiwania",
+    "metaDescription": "Zapisane wyszukiwania, do których możesz wrócić w każdej chwili.",
+    "heading": "Zapisane wyszukiwania",
+    "subheading": "Wyszukiwania zapisane z raportu decyzyjnego. Otwórz jedno, aby znów zobaczyć dopasowania.",
+    "savedOn": "Zapisano {date}",
+    "viewMatches": "Zobacz dopasowania",
+    "delete": "Usuń",
+    "loading": "Wczytywanie zapisanych wyszukiwań…",
+    "error": "Nie udało się wczytać zapisanych wyszukiwań. Spróbuj ponownie.",
+    "empty": {
+      "heading": "Brak zapisanych wyszukiwań",
+      "description": "Zapisz wyszukiwanie z raportu decyzyjnego, aby zobaczyć je tutaj.",
+      "cta": "Rozpocznij nowe wyszukiwanie"
+    },
+    "signInRequired": {
+      "heading": "Zaloguj się, aby zobaczyć zapisane wyszukiwania",
+      "description": "Zapisane wyszukiwania są powiązane z Twoim kontem testowym.",
+      "cta": "Zaloguj się"
+    },
+    "intent": {
+      "buy": "Kupno domu",
+      "rent": "Wynajem mieszkania",
+      "any": "Szukanie domu"
+    },
+    "itemDetails": "{budget} · co najmniej {bedrooms, plural, one {# sypialnia} few {# sypialnie} many {# sypialni} other {# sypialni}}",
+    "upTo": "do {max}"
+  },
+  "assistant": {
+    "name": "Asystent Realt AI",
+    "metaTitle": "Asystent Realt AI",
+    "metaDescription": "Porozmawiaj z Asystentem Realt AI o domu, którego szukasz.",
+    "greeting": "Cześć! Jestem Asystentem Realt AI. Opowiedz mi własnymi słowami o domu, którego szukasz — budżet, dojazd, przestrzeń, bezpieczeństwo, szkoły lub styl życia.",
+    "placeholder": "Opisz swój idealny dom…",
+    "inputLabel": "Twoja wiadomość",
+    "send": "Wyślij",
+    "voiceStart": "Powiedz odpowiedź",
+    "voiceStop": "Przestań słuchać",
+    "suggestPlace1": "Södermalm, Sztokholm",
+    "suggestPlace2": "Centrum Göteborga",
+    "suggestPlace3": "Västra Hamnen, Malmö",
+    "thinking": "Myślę…",
+    "summaryIntro": "Dzięki! Oto, co zrozumiałem. Sprawdź i zmień cokolwiek, zanim znajdę dopasowania.",
+    "emptyHeading": "Jakiego domu szukasz?",
+    "newChat": "Nowe wyszukiwanie",
+    "newChatTitle": "Nowe wyszukiwanie",
+    "history": "Poprzednie czaty",
+    "noHistory": "Tutaj pojawią się Twoje wyszukiwania.",
+    "deleteChat": "Usuń",
+    "showMenu": "Otwórz panel boczny",
+    "hideMenu": "Zamknij panel boczny",
+    "backToSite": "Wróć do strony",
+    "situationTitle": "Twoja sytuacja",
+    "conflictsTitle": "Konflikt priorytetów",
+    "gate": {
+      "title": "Zaloguj się, aby kontynuować",
+      "subtitle": "Zaloguj się lub utwórz darmowe konto, aby porozmawiać z asystentem.",
+      "back": "Wróć na stronę główną"
+    },
+    "pinned": "Przypięte",
+    "pin": "Przypnij",
+    "unpin": "Odepnij",
+    "rename": "Zmień nazwę",
+    "moreOptions": "Więcej opcji",
+    "composerMenu": "Więcej opcji",
+    "forBrokers": "Dla pośredników",
+    "workTagline": "Dla pośredników",
+    "forBrokersText": "Otwórz Realt AI dla pośredników w osobnym czacie.",
+    "forSeekers": "Dla szukających domu",
+    "forSeekersText": "Wróć do czatu dla osób szukających domu.",
+    "metaTitleBroker": "Realt AI dla pośredników",
+    "metaDescriptionBroker": "Rozmawiaj z Realt AI o swoich ogłoszeniach i kupujących.",
+    "tenureAckRentArea": "Rozumiem, chcesz wynająć w okolicy {area} w {city}. Ustawiam tam wyszukiwanie.",
+    "tenureAckBuyArea": "Rozumiem, chcesz kupić w okolicy {area} w {city}. Ustawiam tam wyszukiwanie.",
+    "firstQuestion": "Gdzie chcesz mieszkać? Podaj miejsce i miasto.",
+    "placeholderLocation": "np. Södermalm, Sztokholm",
+    "placeholderTenure": "Wynajem czy kupno?",
+    "askTenure": "Świetnie. Chcesz wynająć czy kupić?",
+    "askTenureAgain": "Wybierz wynajem lub kupno.",
+    "rent": "Wynajem",
+    "buy": "Kupno",
+    "rentNext": "Rozumiem, wynajem w {city}. Pokażę Ci tamtejsze mieszkania na wynajem. (Strona wynajmu pojawi się wkrótce.)",
+    "buyNext": "Rozumiem, kupno w {city}. Połączę Cię z tamtejszym pośrednikiem. (Kontakt z pośrednikami pojawi się wkrótce.)",
+    "continuePrompt": "W międzyczasie opowiedz mi własnymi słowami o domu, którego szukasz — budżet, dojazd, przestrzeń, bezpieczeństwo, szkoły lub styl życia.",
+    "startLate": "Znajdźmy Twój następny dom, {name}.",
+    "startLateNoName": "Znajdźmy Twój następny dom.",
+    "you": "Ty",
+    "disclaimer": "Realt AI może się mylić. Sprawdź ważne szczegóły, zanim podejmiesz decyzję mieszkaniową.",
+    "tenureAckRent": "Rozumiem, chcesz wynająć w {place}. Ustawiam wyszukiwanie na {place}.",
+    "tenureAckBuy": "Rozumiem, chcesz kupić w {place}. Ustawiam wyszukiwanie na {place}.",
+    "scopeAsk": "Mam szukać tylko w {area}, czy też w sąsiednich okolicach, a może trochę szerzej? Ty decydujesz i możesz to później zmienić.",
+    "scopeOnly": "Tylko {area}",
+    "scopeNearby": "{area} i okolice",
+    "scopeWider": "Także szerszy obszar",
+    "scopeOnlyReply": "Dobrze, skupię się tylko na {area}.",
+    "scopeNearbyReply": "Dobry pomysł. Dodam też sąsiednie okolice, żebyś zobaczył więcej opcji blisko {area}.",
+    "scopeWiderReply": "Rozumiem, poszukam też szerzej i pokażę, jak daleko każdy dom jest od {area}.",
+    "scopeAgain": "Wybierz: tylko {area}, także okolice lub szerszy obszar.",
+    "householdAsk": "Teraz: kto będzie tam mieszkał i ile Was jest?",
+    "householdAgain": "Nie do końca zrozumiałem. Kto będzie tam mieszkał? Na przykład „ja i moja dziewczyna” albo „dwoje znajomych”.",
+    "householdCountAsk": "Ile Was jest w sumie? Na przykład „dwoje dorosłych i dwoje dzieci”.",
+    "greetMorning1": "Dzień dobry, {name}",
+    "greetMorning2": "Dzień dobry, {name}",
+    "greetMorning3": "Pobudka!",
+    "greetMorning4": "Najpierw kawa, potem szukanie domu?",
+    "greetMorning5": "Wczesny start dziś?",
+    "greetMorning6": "Świeży start Twoich poszukiwań",
+    "greetMorning7": "Dzień dobry. Gotowy, żeby się rozejrzeć?",
+    "greetMorning8": "Dzień dobry! Gdzie dziś szukamy?",
+    "greetMorning9": "Wcześnie wstałeś, {name}?",
+    "greetMorning10": "Zacznijmy dzień od Twojego następnego domu",
+    "greetDay1": "Cześć, {name}",
+    "greetDay2": "Dzień dobry, {name}",
+    "greetDay3": "Cześć",
+    "greetDay4": "Witaj z powrotem, {name}",
+    "greetDay5": "Miło Cię widzieć, {name}",
+    "greetDay6": "Szukanie domu w przerwie?",
+    "greetDay7": "Znajdźmy Twoje miejsce",
+    "greetDay8": "Czego dziś szukamy?",
+    "greetDay9": "Gotowy, kiedy Ty",
+    "greetDay10": "Hej {name}, gdzie dalej?",
+    "greetEvening1": "Dobry wieczór, {name}",
+    "greetEvening2": "Piękny wieczór, {name}",
+    "greetEvening3": "Odpoczywasz?",
+    "greetEvening4": "Przytulny wieczór na szukanie domu",
+    "greetEvening5": "Cześć ponownie, {name}",
+    "greetEvening6": "Czas trochę pomarzyć?",
+    "greetEvening7": "Znajdźmy dom, do którego będziesz lubił wracać",
+    "greetEvening8": "Plany na wieczór: nowy dom?",
+    "greetEvening9": "Rozsiądź się, ja poszukam",
+    "greetEvening10": "Miło Cię widzieć tego wieczoru, {name}",
+    "greetLate1": "Pracujesz do późna, {name}?",
+    "greetLate2": "Jeszcze nie śpisz, {name}?",
+    "greetLate3": "Tryb nocnego marka?",
+    "greetLate4": "Nie możesz spać? Pooglądajmy domy",
+    "greetLate5": "Późna noc, wielkie plany",
+    "greetLate6": "Marzysz o nowym domu, {name}?",
+    "greetLate7": "Ciche godziny są świetne do planowania",
+    "greetLate8": "Do późna na nogach, {name}?",
+    "greetLate9": "Nocne poszukiwania, tylko my dwoje",
+    "greetLate10": "Jeszcze jedno spojrzenie przed snem?",
+    "startLine1": "Zacznijmy szukać Twojego następnego domu.",
+    "startLine2": "Znajdźmy miejsce, które pasuje do Twojego życia.",
+    "startLine3": "Powiedz mi, czym jest dla Ciebie dom.",
+    "startLine4": "Twój następny dom zaczyna się od kilku pytań.",
+    "startLine5": "Powiedz mi, gdzie chciałbyś mieszkać, a my zajmiemy się resztą.",
+    "startLine6": "Do Twojego następnego domu dzieli Cię tylko kilka pytań.",
+    "startLine7": "Uczyńmy tę decyzję trochę łatwiejszą.",
+    "startLine8": "Będziemy działać krok po kroku.",
+    "ask_reason": "Najpierw: dlaczego chcesz się przeprowadzić? To mówi mi, co musi być lepsze w następnym domu.",
+    "placeholder_reason": "np. od kiedy urodziło się dziecko, nasze mieszkanie jest za małe",
+    "why_reason": "Dlaczego pytam: powód przeprowadzki to często najważniejsza rzecz, którą trzeba dobrze uwzględnić.",
+    "reasonSmall": "Potrzebuję więcej miejsca",
+    "reasonCost": "Teraz jest za drogo",
+    "reasonWork": "Nowa praca lub studia",
+    "reasonLife": "Zmiana w życiu (partner, dzieci, rozstanie)",
+    "reasonArea": "Chcę innej okolicy",
+    "reasonFirst": "Wyprowadzam się po raz pierwszy",
+    "profile_reason": "Dlaczego się przeprowadzasz",
+    "ask_current": "Jak mieszkasz obecnie?",
+    "placeholder_current": "np. wynajmuję mieszkanie z jedną sypialnią w Lund",
+    "why_current": "Dlaczego pytam: jeśli dziś jesteś właścicielem, być może najpierw musisz sprzedać, a to pokazuje też, do czego jesteś przyzwyczajony.",
+    "currentParents": "U rodziców",
+    "currentRent": "Wynajmuję",
+    "currentSublet": "Podnajem lub wynajem z drugiej ręki",
+    "currentOwn": "Mam własne mieszkanie",
+    "currentStudent": "Akademik",
+    "profile_current": "Obecne mieszkanie",
+    "ask_hobbyAddress": "Chcesz dodać adresy miejsc, w których spędzasz czas wolny, np. siłowni lub klubu? Wtedy pokażę drogę tam z każdego domu, a wyszukiwanie będzie dokładniejsze. Napisz na przykład „Siłownia: Storgatan 5, Hultsfred”. Kilka adresów oddziel średnikami. Jesteś nowy w mieście? Kliknij przycisk, a znajdę nowe miejsca w pobliżu każdego domu.",
+    "why_hobbyAddress": "Dlaczego pytam: dzięki adresowi widzisz dokładnie, jak daleko jest do Twoich miejsc, a nie tylko do najbliższych.",
+    "placeholder_hobbyAddress": "np. Siłownia: Storgatan 5, Hultsfred; Padel: Industrigatan 3, Hultsfred",
+    "profile_hobbyAddress": "Adresy miejsc czasu wolnego",
+    "hobbyFindForMe": "Znajdź mi nowe miejsca",
+    "ask_networkAddress": "Chcesz dodać adres rodziny lub znajomych? Wtedy pokażę na mapie, jak daleko to jest i którędy pojechałbyś z każdego domu. Napisz na przykład „Mama: Storgatan 5, Lund”. Kilka adresów oddziel średnikiem.",
+    "placeholder_networkAddress": "np. Mama: Storgatan 5, Lund; Alex: Möllevångsgatan 12, Malmö",
+    "why_networkAddress": "Dlaczego pytam: mogę pokazać czas dojazdu do osób, z którymi widujesz się najczęściej. Adresy służą tylko Twojej mapie.",
+    "profile_networkAddress": "Adresy rodziny i znajomych",
+    "ask_workAddress": "Jaki jest adres Twojej pracy lub szkoły? Wtedy pokażę trasę i czas dojazdu tam z każdego domu.",
+    "placeholder_workAddress": "np. Stortorget 1, Malmö",
+    "why_workAddress": "Dlaczego pytam: długi dojazd do pracy lub szkoły to coś, czego wielu ludzi żałuje po przeprowadzce.",
+    "profile_workAddress": "Adres pracy lub szkoły",
+    "parkEv": "Tak, z ładowarką do auta elektrycznego",
+    "ask_rentalTerms": "Chcesz mieszkanie umeblowane czy nieumeblowane i na jak długo?",
+    "placeholder_rentalTerms": "np. nieumeblowane, co najmniej dwa lata",
+    "why_rentalTerms": "Dlaczego pytam: wynajem krótkoterminowy i umeblowany to inny rynek z innymi cenami.",
+    "termUnfurnishedLong": "Nieumeblowane, długoterminowo",
+    "termFurnishedLong": "Umeblowane, długoterminowo",
+    "termShort": "Krótkoterminowo też może być",
+    "termAny": "Bez znaczenia",
+    "profile_rentalTerms": "Warunki najmu",
+    "mhSmokeFree": "Budynek dla niepalących",
+    "mhAllergy": "Przyjazne alergikom",
+    "mhLaundry": "Pralka w mieszkaniu",
+    "mhStorage": "Dużo miejsca do przechowywania",
+    "moveAsap": "Jak najszybciej",
+    "ask_financing": "Jak sfinansujesz zakup?",
+    "placeholder_financing": "np. promesa kredytowa z mojego banku, 15% wkładu własnego",
+    "why_financing": "Dlaczego pytam: promesa kredytowa pokazuje, ile możesz zaoferować, a ja mogę przypomnieć, co załatwić przed oglądaniem.",
+    "finPromise": "Mam promesę kredytową",
+    "finApplying": "Właśnie o nią wnioskuję",
+    "finCash": "Płacę gotówką",
+    "finNotYet": "Jeszcze nie zacząłem",
+    "profile_financing": "Finansowanie",
+    "ask_moneyPriority": "A jeśli chodzi o pieniądze, co jest dla Ciebie najważniejsze?",
+    "placeholder_moneyPriority": "np. co miesiąc mieć rezerwę",
+    "why_moneyPriority": "Dlaczego pytam: od tego zależy, czy skłaniam się ku najtańszej opcji, najlepszemu domowi, czy najbezpieczniejszemu wyborowi.",
+    "moneyLowest": "Jak najniższy koszt",
+    "moneyBest": "Najlepszy dom w moim budżecie",
+    "moneySafe": "Niskie ryzyko i rezerwa",
+    "moneyInvest": "Dobra inwestycja długoterminowa",
+    "profile_moneyPriority": "Priorytet finansowy",
+    "ackBudgetMax": "Zanotowano: do {max} kr.",
+    "ackRentMax": "Zanotowano: do {max} kr miesięcznie.",
+    "budgetUpTo": "Do {max}",
+    "budgetUpToMonth": "Do {max} miesięcznie",
+    "placeholder_budgetRent": "np. maks. 12 000 kr miesięcznie",
+    "sectionIntroNumbers": "Ostatnia część. Tylko kilka szczegółów, żebym mógł dobrze ocenić dla Ciebie domy.",
+    "placeholder_budget": "np. 3–4 miliony, 15% wkładu własnego",
+    "ask_parking": "Potrzebujesz własnego miejsca parkingowego?",
+    "placeholder_parking": "np. tak, najlepiej garaż",
+    "parkYes": "Tak, potrzebuję miejsca parkingowego",
+    "parkMaybe": "Byłoby miło",
+    "parkNo": "Nie potrzebuję",
+    "vibeSafe": "Bezpiecznie i spokojnie",
+    "profile_parking": "Parking",
+    "profileHint": "Kliknij odpowiedź, aby ją zmienić.",
+    "profileSave": "Zapisz",
+    "profileEdit": "Zmień: {field}",
+    "why_budget": "Dlaczego pytam: budżet decyduje, które okolice i domy są realne, więc pytam o niego wcześnie.",
+    "why_pets": "Dlaczego pytam: niektóre budynki i właściciele ograniczają zwierzęta, a psy potrzebują zieleni w pobliżu.",
+    "why_hobbies": "Dlaczego pytam: to mówi mi, co chcesz mieć blisko, np. szlaki, siłownie, wodę lub restauracje.",
+    "why_network": "Dlaczego pytam: bliskość osób, które są dla Ciebie ważne, często liczy się bardziej niż sam dom.",
+    "why_work": "Dlaczego pytam: to określa Twój dojazd i czy potrzebujesz miejsca na domowe biuro.",
+    "why_transport": "Dlaczego pytam: to decyduje, czy najważniejsza jest komunikacja, ścieżki rowerowe czy parking.",
+    "why_parking": "Dlaczego pytam: w niektórych okolicach parking jest rzadki i drogi.",
+    "why_vibe": "Dlaczego pytam: dwa domy mogą być identyczne, a przez okolicę sprawiać zupełnie inne wrażenie.",
+    "why_schools": "Dlaczego pytam: rejony szkolne mogą zmienić zarówno wybór, jak i cenę.",
+    "why_future": "Dlaczego pytam: planowanie na kilka najbliższych lat może oszczędzić Ci przeprowadzki.",
+    "why_housing": "Dlaczego pytam: to zawęża wyszukiwanie do właściwego rodzaju domu.",
+    "why_outdoor": "Dlaczego pytam: przestrzeń na zewnątrz mocno zmienia cenę i trudno ją dodać później.",
+    "why_environment": "Dlaczego pytam: światło i hałas wpływają na to, jak dom odczuwa się każdego dnia.",
+    "why_accessibility": "Dlaczego pytam: żebym nigdy nie proponował domów, które Ci nie pasują.",
+    "why_condition": "Dlaczego pytam: domy wymagające remontu mogą być tańsze, ale kosztują czas i pieniądze.",
+    "why_contract": "Dlaczego pytam: rodzaj umowy decyduje, jak pewne jest Twoje mieszkanie.",
+    "why_mustHaves": "Dlaczego pytam: rzeczy konieczne filtrują, a wykluczające całkowicie odrzucają domy.",
+    "why_moveIn": "Dlaczego pytam: to mówi mi, jak bardzo Ci się spieszy i które ogłoszenia obserwować.",
+    "why_stayLength": "Dlaczego pytam: to wpływa na to, czy bardziej opłaca się wynajem, czy kupno.",
+    "why_monthly": "Dlaczego pytam: miesięczny koszt to często to, co naprawdę decyduje, czy dom się sprawdzi.",
+    "progressLabel": "Część {n} z {total}",
+    "sectionBasics": "Podstawy",
+    "sectionLife": "Twoja codzienność",
+    "sectionHome": "Sam dom",
+    "sectionTiming": "Termin i koszty",
+    "sectionNumbers": "Ostatnie szczegóły",
+    "sectionIntroLife": "Teraz chciałbym trochę poznać Twoją codzienność. Pomaga mi to znaleźć okolicę, która naprawdę do Ciebie pasuje, a nie tylko dom. Możesz pominąć każde pytanie.",
+    "sectionIntroHome": "Świetnie. Teraz kilka pytań o sam dom.",
+    "sectionIntroTiming": "Prawie gotowe. Kilka szybkich pytań o termin i koszty.",
+    "skipQuestion": "Pomiń",
+    "ask_pets": "Masz zwierzęta albo planujesz je mieć? To wpływa na to, które domy i budynki wchodzą w grę.",
+    "ask_hobbies": "Co lubisz robić w wolnym czasie? Trening, natura, wyjścia czy spokojne wieczory w domu — wszystko to pomaga mi wybrać właściwą okolicę.",
+    "ask_network": "Gdzie mieszkają Twoja rodzina i znajomi? Czy w tym samym mieście i czy ważne jest, by być blisko nich?",
+    "ask_work": "Gdzie pracujesz lub studiujesz i czy niektóre dni pracujesz z domu? Jeśli tak, możesz chcieć miejsca na domowe biuro.",
+    "ask_transport": "Jak zwykle przemieszczasz się na co dzień?",
+    "ask_vibe": "Jaka ma być okolica?",
+    "ask_schools": "Jak ważne są dobre szkoły i przedszkola w pobliżu? Jeśli chcesz, powiedz, ile lat mają dzieci.",
+    "ask_future": "Czy widzisz zmiany w swoim życiu w ciągu kilku najbliższych lat? Na przykład dzieci, ktoś się wprowadza albo więcej pracy z domu.",
+    "ask_housing": "Jaki dom sobie wyobrażasz: mieszkanie, dom wolnostojący, szeregowiec, czy jesteś otwarty na wszystko?",
+    "ask_outdoor": "Chcesz mieć własną przestrzeń na zewnątrz?",
+    "ask_environment": "Co jest dla Ciebie ważne, jeśli chodzi o światło, hałas i piętro, na którym mieszkasz?",
+    "ask_environment_house": "Co jest dla Ciebie ważne, jeśli chodzi o światło i hałas?",
+    "ask_accessibility_house": "Czy Ty lub ktoś w gospodarstwie domowym macie szczególne potrzeby, np. brak schodów lub bliskość opieki zdrowotnej?",
+    "ask_accessibility": "Czy Ty lub ktoś, z kim mieszkasz, macie potrzeby dotyczące dostępności, np. windę, brak schodów lub bliskość opieki zdrowotnej?",
+    "ask_condition": "Czy rozważasz dom do remontu, czy chcesz, żeby był gotowy do zamieszkania?",
+    "ask_contract": "Potrzebujesz umowy z pierwszej ręki, czy umowa z drugiej ręki (podnajem) też wchodzi w grę?",
+    "ask_mustHaves": "Czy jest coś, co dom musi mieć, i coś, co by go wykluczało?",
+    "ask_moveIn": "Kiedy chciałbyś się wprowadzić?",
+    "ask_stayLength": "Jak długo myślisz, że będziesz tam mieszkać?",
+    "ask_monthly": "Ile najwyżej czułbyś się komfortowo płacąc co miesiąc, z wszystkim wliczonym (czynsz lub opłaty, prąd, ogrzewanie, ubezpieczenie)?",
+    "placeholder_pets": "np. pies albo brak zwierząt",
+    "placeholder_hobbies": "np. bieganie, kawiarnie, natura",
+    "placeholder_network": "np. rodzina w Lund, znajomi w Malmö",
+    "placeholder_work": "np. Malmö Central, hybrydowo dwa dni",
+    "placeholder_transport": "np. latem rower, zimą autobus",
+    "placeholder_vibe": "np. spokojnie, ale blisko kawiarni",
+    "placeholder_schools": "np. bardzo ważne, dzieci mają 3 i 7 lat",
+    "placeholder_future": "np. planujemy dzieci za 2–3 lata",
+    "placeholder_housing": "np. mieszkanie z balkonem",
+    "placeholder_outdoor": "np. balkon od południa",
+    "placeholder_environment": "np. dużo światła, nie parter",
+    "placeholder_accessibility": "np. potrzebuję windy",
+    "placeholder_condition": "np. malowanie jest OK, generalny remont nie",
+    "placeholder_contract": "np. tylko z pierwszej ręki",
+    "placeholder_mustHaves": "np. balkon; nie parter",
+    "placeholder_moveIn": "np. do lata",
+    "placeholder_stayLength": "np. co najmniej pięć lat",
+    "placeholder_monthly": "np. maks. 9 000 kr miesięcznie łącznie",
+    "petsNone": "Brak zwierząt",
+    "petsDog": "Pies",
+    "petsCat": "Kot",
+    "petsMore": "Więcej niż jedno zwierzę",
+    "trCar": "Samochód",
+    "trTransit": "Komunikacja miejska",
+    "trBike": "Rower",
+    "trWalk": "Głównie pieszo",
+    "vibeQuiet": "Spokojnie i zielono",
+    "vibeLively": "Tętniąco, blisko centrum",
+    "vibeFamily": "Przyjazna rodzinom",
+    "vibeNature": "Blisko natury i morza",
+    "schoolsImportant": "Dobre szkoły są bardzo ważne",
+    "schoolsSome": "Raczej ważne",
+    "schoolsNo": "Teraz nieważne",
+    "futureKids": "Planuję rodzinę",
+    "futurePartner": "Ktoś może się wprowadzić",
+    "futureRemote": "Więcej pracy z domu",
+    "futureSame": "Pewnie tak jak teraz",
+    "housingApartment": "Mieszkanie",
+    "housingHouse": "Dom wolnostojący",
+    "housingTownhouse": "Szeregowiec",
+    "housingAny": "Jestem otwarty na wszystko",
+    "outBalcony": "Balkon",
+    "outGarden": "Ogród",
+    "outTerrace": "Taras lub patio",
+    "outNone": "Bez znaczenia",
+    "envQuiet": "Cicha ulica",
+    "envLight": "Dużo światła dziennego",
+    "envHigh": "Wysokie piętro",
+    "envNone": "Brak wyraźnych preferencji",
+    "accElevator": "Potrzebuję windy",
+    "accStepFree": "Wejście bez schodów",
+    "accCare": "Blisko opieki zdrowotnej",
+    "accNone": "Brak szczególnych potrzeb",
+    "condReady": "Gotowe do zamieszkania",
+    "condSmall": "Drobne poprawki są OK",
+    "condRenovate": "Chętnie wyremontuję",
+    "contractFirst": "Tylko z pierwszej ręki",
+    "contractSecond": "Z drugiej ręki też może być",
+    "contractEither": "Obie opcje są OK",
+    "moveSoon": "W ciągu 3 miesięcy",
+    "move3to6": "Za 3–6 miesięcy",
+    "move6to12": "Za 6–12 miesięcy",
+    "moveLooking": "Na razie tylko się rozglądam",
+    "stay1to2": "1–2 lata",
+    "stay3to5": "3–5 lat",
+    "stay5plus": "5 lat lub dłużej",
+    "stayUnsure": "Jeszcze nie wiem",
+    "extraAck1": "Dzięki, to przydatne.",
+    "extraAck2": "Rozumiem, będę o tym pamiętać.",
+    "extraAck3": "Dobrze wiedzieć.",
+    "extraAck4": "Zanotowano.",
+    "extraAck5": "To pomaga, dziękuję.",
+    "extraAck6": "Świetnie, wezmę to pod uwagę.",
+    "extraAckSkip": "Nie ma sprawy, idźmy dalej.",
+    "profileTitle": "Twoje życie i oczekiwania",
+    "profile_pets": "Zwierzęta",
+    "profile_hobbies": "Czas wolny",
+    "profile_network": "Rodzina i znajomi",
+    "profile_work": "Praca lub studia",
+    "profile_transport": "Przemieszczanie się",
+    "profile_vibe": "Okolica",
+    "profile_schools": "Szkoły",
+    "profile_future": "Najbliższe lata",
+    "profile_housing": "Rodzaj domu",
+    "profile_outdoor": "Przestrzeń na zewnątrz",
+    "profile_environment": "Światło i hałas",
+    "profile_accessibility": "Potrzeby dostępności",
+    "profile_condition": "Stan",
+    "profile_contract": "Umowa",
+    "profile_mustHaves": "Konieczne",
+    "profile_moveIn": "Wprowadzenie",
+    "profile_stayLength": "Długość pobytu",
+    "profile_monthly": "Koszty miesięczne",
+    "checklistTitle": "Zanim zdecydujesz",
+    "checklistIntro": "Rzeczy warte sprawdzenia przy każdym domu, który poważnie rozważasz. Pomogę Ci z nimi przy każdym dopasowaniu.",
+    "checkBuy1": "Przy bostadsrätt (mieszkanie spółdzielcze): przeczytaj raport roczny stowarzyszenia i sprawdź zadłużenie na metr kwadratowy.",
+    "checkBuy2": "Zapytaj o planowane podwyżki opłat, plan konserwacji i kiedy ostatnio wymieniano rury.",
+    "checkBuy3": "Przy domu: zleć niezależną inspekcję (wilgoć, dach, kanalizacja, elektryka).",
+    "checkBuy4": "Sprawdź świadectwo energetyczne i rzeczywiste koszty utrzymania, a nie tylko cenę.",
+    "checkBuy5": "Zdobądź promesę kredytową przed licytacją i policz, jak wpłynęłaby na Ciebie wyższa stopa procentowa.",
+    "checkBuy6": "Sprawdź tytuł własności, hipoteki i ewentualne spory, a jeśli coś jest niejasne, zasięgnij porady prawnej.",
+    "checkRent1": "Upewnij się, że właściciel jest prawdziwy i jest właścicielem mieszkania. Nigdy nie płać, zanim nie obejrzysz i nie podpiszesz.",
+    "checkRent2": "Przy podnajmie: sprawdź, czy właściciel lub stowarzyszenie go zatwierdzili i jak długo może trwać.",
+    "checkRent3": "Przeczytaj umowę: wysokość czynszu, co jest wliczone, okres wypowiedzenia i kaucja.",
+    "checkRent4": "Porównaj czynsz z podobnymi mieszkaniami w okolicy.",
+    "checkRent5": "Zrób zdjęcia stanu mieszkania przy wprowadzeniu.",
+    "checkAll1": "Odwiedź o różnych porach dnia, aby usłyszeć hałas i zobaczyć światło.",
+    "checkAll2": "Wypróbuj dojazd o porze, o której naprawdę byś jeździł.",
+    "checkAll3": "Sprawdź planowane budowy, drogi i ryzyko powodzi w okolicy.",
+    "titleRent": "Wynajem: {place}",
+    "titleBuy": "Kupno: {place}",
+    "ackBudget": "Zanotowano: budżet od {min} do {max} kr.",
+    "ackCommute": "Zanotowano: do {minutes} minut, {mode}.",
+    "mode_drive": "samochodem",
+    "mode_transit": "komunikacją miejską",
+    "mode_walk": "pieszo",
+    "mode_bike": "rowerem",
+    "hhAlone": "Tylko ja",
+    "hhCouple": "Ja i mój partner",
+    "hhFamily": "Rodzina z dziećmi",
+    "hhFriends": "Ja i znajomy",
+    "hhSiblings": "Ja i moje rodzeństwo",
+    "roomsCouple": "Będziecie dzielić sypialnię, czy chcecie osobne pokoje?",
+    "roomsFriends": "Zakładam, że chcecie osobne sypialnie. Zgadza się?",
+    "roomsOther": "Czy każdy ma mieć własny pokój, czy niektórzy mogą dzielić?",
+    "roomsShare": "Wspólna sypialnia",
+    "roomsSeparate": "Osobne pokoje",
+    "roomsYesSeparate": "Tak, osobne pokoje",
+    "roomsNoShare": "Nie, możemy dzielić",
+    "roomsOwn": "Każdy dostaje własny pokój",
+    "roomsSome": "Niektórzy z nas mogą dzielić",
+    "roomsAgain": "Wybierz jedną z opcji.",
+    "budgetRent": "Porozmawiajmy wcześnie o budżecie, bo decyduje o najwięcej. Jaki najwyższy miesięczny czynsz Ci odpowiada?",
+    "budgetBuy": "Porozmawiajmy wcześnie o budżecie, bo decyduje o najwięcej. Jaki przedział cenowy rozważasz i czy zapłacisz kredytem hipotecznym, gotówką czy łącznie?",
+    "stepReading": "Czytam Twoje odpowiedzi…",
+    "stepPlace": "Ustawiam wyszukiwanie na {place}…",
+    "stepAreas": "Sprawdzam, które okolice sąsiadują z {area}…",
+    "placeholderScope": "Tylko ta okolica, czy też pobliskie?",
+    "placeholderHousehold": "np. ja i moja dziewczyna",
+    "placeholderRooms": "Wspólne czy osobne pokoje?",
+    "tags": {
+      "dishwasher": "Zmywarka",
+      "washing-machine": "Pralka",
+      "storage-unit": "Komórka lokatorska",
+      "fireplace": "Kominek",
+      "garage": "Garaż",
+      "pet-friendly": "Przyjazne zwierzętom",
+      "quiet": "Cicho",
+      "walkable": "Dobre do spacerów",
+      "family-friendly": "Przyjazne rodzinom",
+      "urban": "Życie miejskie",
+      "suburban": "Przedmieście",
+      "nightlife": "Życie nocne",
+      "near-parks": "Blisko parków",
+      "city-center": "Centralnie",
+      "nature": "Blisko natury",
+      "pets": "Zwierzęta",
+      "home-office": "Domowe biuro",
+      "accessible": "Dostępne",
+      "historic-character": "Stary budynek z charakterem",
+      "flexible-tenure": "Elastyczny pobyt",
+      "long-term-ownership": "Dom na długie lata",
+      "family-growth-planned": "Planowanie rodziny",
+      "parking": "Parking",
+      "balcony": "Balkon",
+      "elevator": "Winda",
+      "garden": "Ogród"
+    }
+  },
+  "settings": {
+    "metaTitle": "Ustawienia",
+    "metaDescription": "Zmień wygląd i język Realt AI.",
+    "title": "Ustawienia",
+    "back": "Wróć do czatu",
+    "appearance": "Wygląd",
+    "appearanceDescription": "Wybierz, jak wygląda Realt AI. „System” podąża za Twoim urządzeniem.",
+    "language": "Język",
+    "languageDescription": "Wybierz język, w którym wyświetla się aplikacja.",
+    "moreSoon": "Więcej ustawień wkrótce.",
+    "appearanceSystem": "Wygląd (jasny lub ciemny) automatycznie podąża za ustawieniem urządzenia.",
+    "subtitle": "Zarządzaj wyglądem, językiem i swoimi danymi.",
+    "sectionGeneral": "Ogólne",
+    "sectionData": "Dane",
+    "themeSystem": "System",
+    "themeLight": "Jasny",
+    "themeDark": "Ciemny",
+    "clearTitle": "Wyczyść historię wyszukiwania",
+    "clearDescription": "Usuwa zapisane wyszukiwania z tej przeglądarki.",
+    "clearButton": "Wyczyść",
+    "clearConfirm": "Kliknij ponownie, aby potwierdzić",
+    "clearDone": "Wyczyszczono",
+    "nav": {
+      "account": "Konto",
+      "app": "Aplikacja",
+      "profile": "Profil",
+      "general": "Ogólne",
+      "backToApp": "Wróć do aplikacji"
+    }
+  },
+  "profile": {
+    "metaTitle": "Profil",
+    "metaDescription": "Twoje konto Realt AI.",
+    "title": "Profil",
+    "back": "Wróć do czatu",
+    "email": "E-mail",
+    "nameSoon": "Twoje imię i inicjały pojawią się tutaj, gdy będzie można je podać przy rejestracji.",
+    "signedOut": "Nie jesteś zalogowany.",
+    "signOut": "Wyloguj się",
+    "subtitle": "Sprawdź dane swojego konta.",
+    "sectionDetails": "Szczegóły",
+    "name": "Imię i nazwisko",
+    "nameDescription": "Imię i nazwisko powiązane z kontem",
+    "displayName": "Pseudonim",
+    "displayNameDescription": "Jak zwraca się do Ciebie Realt AI",
+    "emailDescription": "Adres e-mail powiązany z kontem",
+    "plan": "Plan",
+    "planDescription": "Realt AI jest darmowe dla wszystkich szukających domu",
+    "planValue": "Darmowy"
+  }
+}

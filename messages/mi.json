@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Kimihia te wāhi e rongo ai koe he wāhi nōu",
+      "text": "I whakatūria a Realt AI i runga i te whakapono me nui ake te kimi kāinga i te kimi noa i tētahi wāhi noho. Me mātua kitea he wāhi e tino puāwai ai te ora.",
+      "scroll": "Panuku whakararo"
+    },
+    "hero": {
+      "heading": "E kimi ana koe i tētahi kāinga hou? Kei te wāhi tika koe.",
+      "paragraph1": "Ahakoa e hiahia ana koe ki te rēti whare, ki te hoko i tō kāinga tuatahi, ki te kimi wāhi rānei hei tīmatanga hou, ka āwhina a Realt AI i a koe puta noa i te haerenga kimi kāinga. Torohia ngā whai wāhitanga hou, kimihia ngā takiwā e hāngai ana ki tō āhua noho, ā, whiwhi āwhina ki te kimi kāinga e tino tika ana mōu – ehara i runga pepa anake, engari i te ao o ia rā hoki.",
+      "paragraph2": "Ā, te mea pai rawa? He kore utu katoa a Realt AI mō te hunga kimi kāinga. Kāore he utu huna, kāore he whakapainga utu, kāore hoki he utu tāpiri. Kei konei mātou hei āwhina i a koe ki te kimi i te wāhi tika – ā, kāore e tika kia utu koe ahakoa he hēneti kotahi.",
+      "cta": "Kimihia taku kāinga e whai ake nei"
+    },
+    "showcase": {
+      "label": "He rorohiko pōnaho me tētahi waea e whakaatu ana i te kōrerorero Realt AI kotahi. Ka patopato tētahi tangata i te wāhi e hiahia ana ia ki te noho, ka whiwhi i te hāngaitanga 87 ōrau, ā, ka mōhio ka puta mai te taupānga Realt AI hei te 15 o Hui-tanguru 2027.",
+      "newSearch": "Rapunga hou",
+      "history": "Ngā kōrerorero o nā tata nei",
+      "syncedPhone": "Kua tukutahitia ki te waea",
+      "syncedLaptop": "Kua tukutahitia ki te rorohiko",
+      "placeholder": "Tuhia ki a Realt AI…",
+      "bestMatch": "Tino hāngai",
+      "home": "Whare rama he rūma moe kotahi me te mahau",
+      "homeFacts": "Södermalm · 54 m² · 3,950,000 kr",
+      "lines": {
+        "q1": "Kei hea koe e hiahia ana ki te noho? Kōrero mai i te takiwā me te tāone.",
+        "q2": "Ka pai. E hiahia ana koe ki te rēti, ki te hoko rānei?",
+        "a2": "Ki te hoko, kotahi te rūma moe me te mahau",
+        "found": "Kua tirohia e au ngā kāinga, ā, kua kitea te mea tino hāngai ki a koe.",
+        "app": "Āe rā, he mea muna: ka puta mai a Realt AI hei taupānga mō iPhone me Android hei te 15 o Hui-tanguru 2027. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Mō mātou",
+      "statement": "Kei te hanga mātou i te huarahi mōhio rawa ki te kimi i te wāhi e rongo ai koe he wāhi nōu.",
+      "cols": {
+        "what": {
+          "title": "Ā mātou mahi",
+          "text": "E mārama ana a Realt AI ki ō hiahia, ki tō tahua me tō oranga o ia rā, ā, ka kimi i ngā kāinga e tino hāngai ana ki a koe. Ka whakamāramatia ia tūtohu kia mōhio ai koe he aha ai."
+        },
+        "money": {
+          "title": "Ko tā mātou huarahi whiwhi moni",
+          "text": "He kore utu a Realt AI, ā, ka noho kore utu tonu mō te hunga kimi kāinga. Ka whiwhi moni mātou mā te mahi tahi me ngā kaihoko whare me ngā kamupene whare, kaua rawa i a koe."
+        },
+        "vision": {
+          "title": "Tā mātou tirohanga",
+          "text": "I tīmata mātou ki ngā tauira me ngā rangatahi. Ināianei kei te hanga mātou mō te mākete whare katoa, i Hweden tuatahi, kātahi ki te ao katoa."
+        }
+      },
+      "stats": {
+        "freeLabel": "Kore utu mō te hunga kimi kāinga",
+        "launchLabel": "Whakarewatanga i Hweden",
+        "aiLabel": "E whakamārama ana i ia kōwhiringa"
+      }
+    },
+    "countdown": {
+      "date": "1 HUI 2027 · 10:00",
+      "eyebrow": "Whakarewatanga",
+      "heading": "Whakarewatanga hei te 1 o Hui-tanguru 2027 i te 10:00",
+      "sweden": "Ka tīmata mātou i Hweden.",
+      "days": "rā",
+      "hours": "hāora",
+      "minutes": "meneti",
+      "seconds": "hēkona",
+      "launched": "Kua whakarewaina a Realt AI.",
+      "waitlist": {
+        "heading": "Hono atu ki te rārangi tatari",
+        "description": "Tāurua tō īmēra, ā, ka tukuna e mātou he karere kotahi anake ina whakarewaina a Realt AI.",
+        "placeholder": "Tō wāhitau īmēra",
+        "button": "Hono",
+        "sending": "E hono ana…",
+        "success": "Kei te rārangi koe. Ka īmēra atu mātou ina whakarewaina a Realt AI.",
+        "invalid": "Tāurua koa he wāhitau īmēra tika.",
+        "error": "I hē tētahi mea. Whakamātau anō.",
+        "consent": "Ka whakamahia e mātou tō īmēra hei whakamōhio noa i a koe mō te whakarewatanga."
+      }
+    },
+    "how": {
+      "heading": "Me pēhea te mahi a Realt AI?",
+      "subheading": "Ko te nuinga o ngā ratonga rapu ka whakaatu kāinga noa. Ka tīmata a Realt AI i a koe: ka ako he aha ngā mea nui, ka whakatau pono, ā, ka whakamārama i ia tūtohu.",
+      "steps": {
+        "describe": {
+          "title": "Ka mārama ki a koe i te reo māmā",
+          "description": "Tuhia kia rite ki tō kōrero. Ka pānui a Realt AI i tō tahua, tō haerenga ki te mahi, te wāhi, tō āhua noho me ngā mea kāore rawa koe e whakaae mai i ō ake kupu, ā, ka huri hei kōtaha whakaraupapa."
+        },
+        "weights": {
+          "title": "Ka ako i te mea nui rawa",
+          "description": "Kāore i te ōrite te taumaha o ngā hiahia katoa. Ka huri ō kaupapa matua hei taumaha, kia ko te mea nui rawa ki a koe hei whakatau i te otinga."
+        },
+        "conflicts": {
+          "title": "Ka kite i ngā tautohetohe i mua i a koe",
+          "description": "Ina tō ngā hiahia e rua ki ngā ahunga rerekē, ka kōrero tonu a Realt AI ki a koe, ā, ka āwhina i a koe ki te kōwhiri, kaua e whakapōhehe ka taea e koe te whiwhi i ngā mea katoa."
+        },
+        "score": {
+          "title": "Ka hoatu he kaute mārama ki ia kāinga",
+          "description": "Ka whiwhi ia kāinga i tētahi kaute hāngaitanga i runga i ō kaupapa matua kua whakataumahatia, me ngā take tautoko me ngā take whakahē, kāore he pouaka pango."
+        }
+      },
+      "visual": {
+        "message": "Tokorua mātou, he kāinga 3 rūma i Stockholm, i raro i te 4 miriona kr, 30 meneti te roa rawa ki te mahi, he takiwā mārie.",
+        "chipBudget": "Tahua ≤ 4,000,000 kr",
+        "chipCommute": "Haerenga ≤ 30 men",
+        "chipSpace": "3 rūma",
+        "chipLifestyle": "Takiwā mārie",
+        "weightBudget": "Tahua",
+        "weightCommute": "Haerenga",
+        "weightSpace": "Wāhi",
+        "conflictTitle": "Tautohetohe kaupapa matua",
+        "conflictA": "Takiwā mārie",
+        "conflictB": "Pokapū tāone hihiri",
+        "conflictHint": "He maha ngā wā ka tukituki ēnei e rua. Ko tēhea te mea nui ake?",
+        "score": "87% hāngai",
+        "reasonBudget": "I roto i tō tahua",
+        "reasonCommute": "24 men ki te mahi",
+        "reasonTradeoff": "Kāore i whakaurua te wāhi waka",
+        "caption": "He tauira noa."
+      }
+    },
+    "features": {
+      "eyebrow": "Ngā āhuatanga",
+      "heading": "Nui ake i te rapunga noa",
+      "caption": "He tauira noa.",
+      "visual": {
+        "work": "Mahi",
+        "gym": "Whare korikori",
+        "friends": "Hoa",
+        "minutes": "men"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Torohia te ora e karapoti ana i te kāinga",
+          "text": "Tirohia te tawhiti o te mahi, o te whare korikori me ō hoa, me ngā mea e tata ana: ngā toa kai, ngā papa rēhia me ngā waka tūmatanui. Kei te mahere kotahi te katoa, i mua i tō haere ki te mātakitaki.",
+          "label": "He mahere kei waenganui te kāinga me ngā wā haere ki te mahi (22 men), ki te whare korikori (6 men) me ki ngā hoa (15 men), me ngā toa kai, ngā papa rēhia me ngā waka tūmatanui e tata ana.",
+          "filters": {
+            "groceries": "Toa kai",
+            "parks": "Papa rēhia",
+            "transit": "Waka"
+          }
+        },
+        "report": {
+          "title": "Tō pūrongo whakatau",
+          "text": "Ina mōhio a Realt AI ki a koe, ka whiwhi koe i tētahi pūrongo mō ngā kāinga tino hāngai, he aha i hāngai ai me te wāhi e tika ai pea kia tuku koe. Tiakina, tohaina rānei ki te tangata ka noho tahi koe.",
+          "label": "He pūrongo whakatau ko te tino hāngai he whare rama e rua ngā rūma moe me te mahau i te 87%, me ngā take tautoko me ngā take whakahē, me ētahi atu kōwhiringa e rua i te 81% me te 74%.",
+          "visual": {
+            "save": "Tiaki",
+            "share": "Tohatoha",
+            "title": "Tō pūrongo whakatau",
+            "bestMatch": "Tino hāngai",
+            "home": "Whare rama me te mahau",
+            "facts": "3 rūma · 74 m² · 3,950,000 kr",
+            "pro1": "I roto i tō tahua",
+            "pro2": "24 men ki te mahi",
+            "pro3": "He tiriti mārie e tata ana ki tētahi papa rēhia",
+            "con1": "Kāore he ararewa",
+            "more": "Ētahi atu kōwhiringa pai",
+            "alt1": "Whare piri i tētahi takiwā mārie",
+            "alt2": "Whare me te mahau nui"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Nā, he aha tāu e tatari nei? Kimihia te kāinga o ō moemoeā.",
+      "text": "He meneti torutoru noa hei kōrero ki a Realt AI he aha ngā mea nui ki a koe. Kore utu katoa, kāore he mahanga.",
+      "steps": {
+        "tell": "Kōrero mai he aha tō hiahia",
+        "report": "Whiwhi i tō pūrongo whakatau",
+        "home": "Kimihia tō kāinga"
+      },
+      "button": "Tīmata"
+    },
+    "work": {
+      "heading": "E mahi ana koe i te ao whare? Tirohia a Realt AI Work.",
+      "text": "He AI e āwhina ana i ngā kamupene whare me ngā kamupene hanga i te mahi o ia rā, mai i te aunoatanga ki ngā taputapu mōhio ake. Kia māmā ake, kia tere ake ai tō mahi.",
+      "text2": "Ko te nuinga o te mahi i tēnei ahumahi ka pau ki ngā mahi ōrite i ia wā: te kohikohi mōhiohio, te whakarite tuhinga me te whakautu i ngā pātai ōrite. Ka mau a Realt AI Work i aua wāhanga, kia taea ai e koe te whakapau i tō wā ki ngā mea e tino hiahia ana ki a koe.",
+      "status": "Kei te whakawhanakehia ināianei: Realt AI Work mō ngā kaihoko whare",
+      "tablet": {
+        "label": "He papa rorohiko me Realt AI Work i tētahi hui kiritaki: ka patopato te kaihoko i ngā mea e kimihia ana e te kiritaki, ka kōwhiri a Work i ngā rawa e toru o te tari tino hāngai, ā, ka tukuna te pūrongo ki te kiritaki.",
+        "office": "Tō tari kaihoko",
+        "nav": {
+          "meeting": "Hui kiritaki",
+          "listings": "Ā mātou rawa",
+          "reports": "Ngā pūrongo"
+        },
+        "onlyOurs": "Ngā rawa o te tari anake",
+        "placeholder": "Whakaahuatia ngā mea e kimihia ana e te kiritaki …",
+        "request": "He whānau kotahi te tamaiti. He whare, he whare piri rānei, 3.2 miriona te nui rawa, tata ki ngā kura me te taiao.",
+        "found": "E toru ngā rawa o te tari e hāngai ana ki tēnei kiritaki. Anei, ko te mea pai rawa i te tuatahi.",
+        "listings": {
+          "one": {
+            "title": "Whare me te māra",
+            "facts": "5 rūma · 142 m² · 2,950,000 kr"
+          },
+          "two": {
+            "title": "Whare piri tata ki ngā kura",
+            "facts": "4 rūma · 104 m² · 2,450,000 kr"
+          },
+          "three": {
+            "title": "Whare māhanga rama",
+            "facts": "4 rūma · 118 m² · 3,150,000 kr"
+          }
+        },
+        "send": "Tukuna te pūrongo ki te kiritaki",
+        "sent": "Kua tukuna te pūrongo ki te kiritaki"
+      },
+      "industries": {
+        "heading": "He pūhara kotahi mō te ahumahi katoa",
+        "now": "Ināianei",
+        "soon": "Ākuanei",
+        "agents": {
+          "title": "Ngā kaihoko whare",
+          "text": "He tautoko AI i te hui kiritaki e whakahāngai ana i ngā kiritaki ki ngā rawa ake o te tari, ā, ka whakarite i tētahi pūrongo hei kawe ki te kāinga."
+        },
+        "property": {
+          "title": "Ngā kamupene rawa me ngā kaiwhakahaere",
+          "text": "He āwhina ki te rēti, ki ngā pātai a ngā kairēti me ngā pepa, kia nui ake ai te wā mō te whakahaere tūturu."
+        },
+        "build": {
+          "title": "Hanganga",
+          "text": "He tuhinga mōhio ake me te iti iho o ngā mahi tāruarua ia rā, mai i te whakamahere ki te tuku."
+        }
+      },
+      "instagram": "Whāia a Realt AI Work i Instagram"
+    }
+  },
+  "nav": {
+    "primary": "Whakaterenga matua",
+    "findMyHome": "Kimihia taku kāinga"
+  },
+  "footer": {
+    "tagline": "Ka āwhina a Realt AI i a koe kia mārama ki ō kaupapa matua i mua i tō tirotiro kāinga.",
+    "copyright": "© {year} Realt AI. Kua rāhuitia ngā mana katoa.",
+    "privacyLink": "Kaupapahere tūmataiti",
+    "termsLink": "Ngā ture whakamahi",
+    "contactHeading": "Whakapā mai",
+    "contactIntro": "Whakapā atu ki tō mātou tumu whakarae me te kaiwhakawhanake matua mō ngā pātai, ngā mahi tahi me ētahi atu.",
+    "followHeading": "Whāia mātou",
+    "legalNav": "Ngā hononga ā-ture"
+  },
+  "metadata": {
+    "title": "Realt AI – Whakatauria ngā whakataunga whare pai ake",
+    "description": "He kaiāwhina whakatau mōhio a Realt AI e āwhina ana i a koe kia mārama ki ō kaupapa matua, ki te whakatau i ngā painga me ngā ngoikoretanga, ā, ki te kōwhiri i te kāinga tika me te māia."
+  },
+  "common": {
+    "skipToContent": "Peke ki te ihirangi matua"
+  },
+  "locale": {
+    "search": "Rapu reo",
+    "noResults": "Kāore he reo i kitea",
+    "label": "Reo"
+  },
+  "accountMenu": {
+    "menuLabel": "Tahua pūkete",
+    "signIn": "Takiuru",
+    "signInTitle": "Takiuru",
+    "signInDescription": "Takiuru kia tiakina ngā rapunga, kia haere tonu mai i te wāhi i mutu ai koe.",
+    "profile": "Kōtaha",
+    "settings": "Tautuhinga",
+    "mySearches": "Ngā rapunga kua tiakina",
+    "signOut": "Takiputa"
+  },
+  "welcome": {
+    "back": "Nau mai anō, {name}",
+    "first": "Nau mai, {name}",
+    "backNoName": "Nau mai anō",
+    "firstNoName": "Nau mai"
+  },
+  "notFound": {
+    "title": "Kāore tēnei whārangi i te tīari",
+    "text": "Kei te hē pea te hononga, kua nekehia rānei te whārangi.",
+    "home": "Haere ki te whārangi matua",
+    "search": "Kimihia taku kāinga e whai ake nei"
+  },
+  "theme": {
+    "light": "mārama",
+    "dark": "pōuri",
+    "system": "pūnaha",
+    "switchLabel": "Huri kaupapa, ināianei {theme}"
+  }
+}

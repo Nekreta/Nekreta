@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Find det sted, hvor du hører hjemme",
+      "text": "Realt AI blev grundlagt i troen på, at det at finde et hjem skal handle om mere end at finde et sted at bo. Det skal handle om at opdage et sted, hvor livet for alvor kan folde sig ud.",
+      "scroll": "Rul ned"
+    },
+    "hero": {
+      "heading": "Leder du efter et nyt hjem? Så er du kommet det rigtige sted hen.",
+      "paragraph1": "Uanset om du vil leje en lejlighed, købe dit første hus eller finde et sted at starte forfra, hjælper Realt AI dig gennem hele boligrejsen. Udforsk nye muligheder, opdag områder, der passer til din livsstil, og få hjælp til at finde et hjem, der føles rigtigt for dig – ikke kun på papiret, men i hverdagen.",
+      "paragraph2": "Og det bedste? Realt AI er helt gratis for dig, der leder efter en bolig. Ingen skjulte gebyrer, ingen betalte opgraderinger og ingen ekstra omkostninger. Vi er her for at hjælpe dig med at finde det rigtige sted – og det skal ikke koste dig noget.",
+      "cta": "Find mit næste hjem"
+    },
+    "showcase": {
+      "label": "En bærbar og en mobil, der viser den samme Realt AI-chat. En person skriver, hvor de vil bo, får et match på 87 procent og får at vide, at Realt AI-appen kommer den 15. februar 2027.",
+      "newSearch": "Ny søgning",
+      "history": "Seneste samtaler",
+      "syncedPhone": "Synkroniseret med mobilen",
+      "syncedLaptop": "Synkroniseret med computeren",
+      "placeholder": "Skriv til Realt AI …",
+      "bestMatch": "Bedste match",
+      "home": "Lys toværelses med altan",
+      "homeFacts": "Södermalm · 54 m² · 3.950.000 kr.",
+      "lines": {
+        "q1": "Hvor vil du bo? Fortæl mig området og byen.",
+        "q2": "Godt. Vil du leje eller købe?",
+        "a2": "Købe, en toværelses med altan",
+        "found": "Jeg har gennemgået boligerne og fundet den, der passer bedst til dig.",
+        "app": "Forresten, en hemmelighed: Realt AI kommer som app til iPhone og Android den 15. februar 2027. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Om os",
+      "statement": "Vi bygger den smarteste måde at finde det sted, hvor du hører hjemme.",
+      "cols": {
+        "what": {
+          "title": "Hvad vi gør",
+          "text": "Realt AI forstår dine behov, dit budget og din hverdag og finder de boliger, der virkelig passer til dig. Hver anbefaling bliver forklaret, så du ved hvorfor."
+        },
+        "money": {
+          "title": "Sådan tjener vi penge",
+          "text": "Realt AI er og forbliver gratis for dig, der leder efter en bolig. Vi tjener penge på samarbejder med ejendomsmæglere og boligselskaber, aldrig på dig."
+        },
+        "vision": {
+          "title": "Vores vision",
+          "text": "Vi startede med studerende og unge voksne. Nu bygger vi til hele boligmarkedet, først i Sverige og derefter resten af verden."
+        }
+      },
+      "stats": {
+        "freeLabel": "Gratis for boligsøgende",
+        "launchLabel": "Lancering i Sverige",
+        "aiLabel": "Der forklarer hvert valg"
+      }
+    },
+    "countdown": {
+      "date": "1. FEB 2027 · KL. 10.00",
+      "eyebrow": "Lancering",
+      "heading": "Lancering 1. februar 2027 kl. 10.00",
+      "sweden": "Vi starter i Sverige.",
+      "days": "dage",
+      "hours": "timer",
+      "minutes": "minutter",
+      "seconds": "sekunder",
+      "launched": "Realt AI er lanceret.",
+      "waitlist": {
+        "heading": "Skriv dig på ventelisten",
+        "description": "Skriv din e-mailadresse, så sender vi dig én besked, når Realt AI lanceres.",
+        "placeholder": "Din e-mailadresse",
+        "button": "Tilmeld",
+        "sending": "Tilmelder …",
+        "success": "Du er på listen. Vi sender dig en e-mail, når Realt AI lanceres.",
+        "invalid": "Skriv en gyldig e-mailadresse.",
+        "error": "Noget gik galt. Prøv igen.",
+        "consent": "Vi bruger kun din e-mailadresse til at fortælle dig om lanceringen."
+      }
+    },
+    "how": {
+      "heading": "Hvordan fungerer Realt AI?",
+      "subheading": "De fleste søgetjenester viser dig boliger. Realt AI starter med dig: den lærer, hvad der er vigtigt, vægter det ærligt og forklarer hver anbefaling.",
+      "steps": {
+        "describe": {
+          "title": "Forstår dig med almindelige ord",
+          "description": "Skriv, som du taler. Realt AI læser budget, pendling, plads, livsstil og absolutte nej'er ud fra dine egne ord og laver dem om til en struktureret profil."
+        },
+        "weights": {
+          "title": "Lærer, hvad der vejer tungest",
+          "description": "Ikke alle ønsker vejer lige meget. Dine prioriteter bliver til vægte, så det, du går mest op i, styrer resultatet."
+        },
+        "conflicts": {
+          "title": "Ser konflikter, før du gør",
+          "description": "Når to ønsker trækker i hver sin retning, siger Realt AI det med det samme og hjælper dig med at vælge i stedet for at lade, som om du kan få det hele."
+        },
+        "score": {
+          "title": "Giver hver bolig point, åbent",
+          "description": "Hver bolig får en matchscore bygget på dine vægtede prioriteter, med grundene for og imod, så der ingen sorte bokse er."
+        }
+      },
+      "visual": {
+        "message": "Vi er to, en treværelses i Stockholm, under 4 mio. kr., højst 30 minutter til arbejde, roligt område.",
+        "chipBudget": "Budget ≤ 4.000.000 kr.",
+        "chipCommute": "Pendling ≤ 30 min",
+        "chipSpace": "3 værelser",
+        "chipLifestyle": "Roligt område",
+        "weightBudget": "Budget",
+        "weightCommute": "Pendling",
+        "weightSpace": "Plads",
+        "conflictTitle": "Prioritetskonflikt",
+        "conflictA": "Roligt område",
+        "conflictB": "Livlig bymidte",
+        "conflictHint": "De trækker ofte i hver sin retning. Hvad er vigtigst?",
+        "score": "Match 87 %",
+        "reasonBudget": "Passer til dit budget",
+        "reasonCommute": "24 min til arbejde",
+        "reasonTradeoff": "Ingen parkering inkluderet",
+        "caption": "Illustrativt eksempel."
+      }
+    },
+    "features": {
+      "eyebrow": "Funktioner",
+      "heading": "Mere end en almindelig søgning",
+      "caption": "Illustrative eksempler.",
+      "visual": {
+        "work": "Arbejde",
+        "gym": "Fitness",
+        "friends": "Venner",
+        "minutes": "min"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Udforsk livet omkring boligen",
+          "text": "Se, hvor langt der er til arbejdet, fitnesscentret og dine venner, og hvad der ligger rundt om hjørnet: supermarkeder, parker og offentlig transport. Alt på ét kort, før du tager til fremvisning.",
+          "label": "Et kort med en bolig i midten og rejsetider til arbejdet (22 min), fitnesscentret (6 min) og venner (15 min) samt supermarkeder, parker og offentlig transport i nærheden.",
+          "filters": {
+            "groceries": "Supermarkeder",
+            "parks": "Parker",
+            "transit": "Offentlig transport"
+          }
+        },
+        "report": {
+          "title": "Din beslutningsrapport",
+          "text": "Når Realt AI har lært dig at kende, får du en rapport med de boliger, der passer bedst til dig, hvorfor de passer, og hvad du måske må gå på kompromis med. Gem den, eller del den med den, du skal bo sammen med.",
+          "label": "En beslutningsrapport, hvor det bedste match er en lys treværelses med altan på 87 %, med grundene for og imod, og to andre muligheder på 81 % og 74 %.",
+          "visual": {
+            "save": "Gem",
+            "share": "Del",
+            "title": "Din beslutningsrapport",
+            "bestMatch": "Bedste match",
+            "home": "Lys lejlighed med altan",
+            "facts": "3 værelser · 74 m² · 3.950.000 kr.",
+            "pro1": "Inden for dit budget",
+            "pro2": "24 min til arbejde",
+            "pro3": "Rolig gade tæt på parken",
+            "con1": "Ingen elevator",
+            "more": "Flere gode muligheder",
+            "alt1": "Rækkehus i roligt område",
+            "alt2": "Toværelses med stor altan"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Så hvad venter du på? Find dit drømmehjem.",
+      "text": "Det tager et par minutter at fortælle Realt AI, hvad der er vigtigt for dig. Helt gratis, ingen hage.",
+      "steps": {
+        "tell": "Fortæl, hvad du vil have",
+        "report": "Få din beslutningsrapport",
+        "home": "Find dit hjem"
+      },
+      "button": "Kom i gang"
+    },
+    "work": {
+      "heading": "Arbejder du i ejendomsbranchen? Tag et kig på Realt AI Work.",
+      "text": "AI, der hjælper virksomheder i ejendoms- og byggebranchen med det daglige arbejde, fra automatisering til smartere værktøjer. Så dit arbejde bliver lettere og går hurtigere.",
+      "text2": "Meget af arbejdet i branchen går med de samme opgaver igen og igen: at indsamle oplysninger, sammensætte dokumentation og svare på de samme spørgsmål. Realt AI Work tager sig af de dele, så du kan bruge tiden på det, der faktisk kræver dig.",
+      "status": "Under udvikling lige nu: Realt AI Work til ejendomsmæglere",
+      "tablet": {
+        "label": "En tablet med Realt AI Work i et kundemøde: mægleren skriver, hvad kunden søger, Work vælger de tre boliger fra kontoret, der passer bedst, og rapporten sendes til kunden.",
+        "office": "Dit mæglerkontor",
+        "nav": {
+          "meeting": "Kundemøde",
+          "listings": "Vores boliger",
+          "reports": "Rapporter"
+        },
+        "onlyOurs": "Kun kontorets boliger",
+        "placeholder": "Beskriv, hvad kunden søger …",
+        "request": "Familie med ét barn. Hus eller rækkehus, højst 3,2 mio., tæt på skole og natur.",
+        "found": "Tre af kontorets boliger passer til denne kunde. Her er de, den bedste først.",
+        "listings": {
+          "one": {
+            "title": "Hus med have",
+            "facts": "5 værelser · 142 m² · 2.950.000 kr."
+          },
+          "two": {
+            "title": "Rækkehus tæt på skolen",
+            "facts": "4 værelser · 104 m² · 2.450.000 kr."
+          },
+          "three": {
+            "title": "Lyst dobbelthus",
+            "facts": "4 værelser · 118 m² · 3.150.000 kr."
+          }
+        },
+        "send": "Send rapporten til kunden",
+        "sent": "Rapporten er sendt til kunden"
+      },
+      "industries": {
+        "heading": "Én platform til hele branchen",
+        "now": "Nu",
+        "soon": "Kommer snart",
+        "agents": {
+          "title": "Ejendomsmæglere",
+          "text": "AI-støtte i kundemødet, der matcher kunden med kontorets egne boliger og laver en rapport, kunden kan tage med hjem."
+        },
+        "property": {
+          "title": "Ejendomsselskaber og administratorer",
+          "text": "Hjælp med udlejning, lejernes spørgsmål og papirarbejde, så mere tid går til selve administrationen."
+        },
+        "build": {
+          "title": "Byggeri",
+          "text": "Smartere dokumentation og færre gentagne opgaver i hverdagen, fra planlægning til aflevering."
+        }
+      },
+      "instagram": "Følg Realt AI Work på Instagram"
+    }
+  },
+  "nav": {
+    "primary": "Hovednavigation",
+    "findMyHome": "Find mit hjem"
+  },
+  "footer": {
+    "tagline": "Realt AI hjælper dig med at forstå dine prioriteter, før du kigger på boliger.",
+    "copyright": "© {year} Realt AI. Alle rettigheder forbeholdes.",
+    "privacyLink": "Privatlivspolitik",
+    "termsLink": "Vilkår for brug",
+    "contactHeading": "Kontakt os",
+    "contactIntro": "Kontakt vores administrerende direktør og hovedudvikler med spørgsmål, samarbejder og andet.",
+    "followHeading": "Følg os",
+    "legalNav": "Juridiske links"
+  },
+  "metadata": {
+    "title": "Realt AI – Træf bedre boligvalg",
+    "description": "Realt AI er en intelligent beslutningsassistent, der hjælper dig med at forstå dine prioriteter, afveje fordele og ulemper og trygt vælge den rigtige bolig."
+  },
+  "common": {
+    "skipToContent": "Gå til hovedindholdet"
+  },
+  "locale": {
+    "search": "Søg efter sprog",
+    "noResults": "Intet sprog fundet",
+    "label": "Sprog"
+  },
+  "accountMenu": {
+    "menuLabel": "Kontomenu",
+    "signIn": "Log ind",
+    "signInTitle": "Log ind",
+    "signInDescription": "Log ind for at gemme søgninger og fortsætte, hvor du slap.",
+    "profile": "Profil",
+    "settings": "Indstillinger",
+    "mySearches": "Gemte søgninger",
+    "signOut": "Log ud"
+  },
+  "welcome": {
+    "back": "Velkommen tilbage, {name}",
+    "first": "Velkommen, {name}",
+    "backNoName": "Velkommen tilbage",
+    "firstNoName": "Velkommen"
+  },
+  "notFound": {
+    "title": "Denne side findes ikke",
+    "text": "Linket kan være forkert, eller siden er flyttet.",
+    "home": "Til forsiden",
+    "search": "Find mit næste hjem"
+  },
+  "theme": {
+    "light": "lyst",
+    "dark": "mørkt",
+    "system": "system",
+    "switchLabel": "Skift tema, i øjeblikket {theme}"
+  }
+}

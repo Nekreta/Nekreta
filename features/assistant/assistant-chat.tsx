@@ -7,6 +7,8 @@ import {
   ArrowRight,
   ArrowUp,
   House,
+  Info,
+  Menu,
   MessageSquare,
   MoreHorizontal,
   PanelLeftClose,
@@ -15,6 +17,7 @@ import {
   PinOff,
   SquarePen,
   Trash2,
+  TriangleAlert,
 } from "lucide-react";
 
 import { Link, useRouter } from "@/i18n/navigation";
@@ -447,6 +450,8 @@ type Chat = {
   intake?: "location" | "tenure" | "scope" | "household" | "rooms" | "budget" | ExtraStep | "done";
   /** Answers to the lifestyle questions, shown back in the summary. */
   profile?: Partial<Record<ExtraStep, string>>;
+  /** Which option the person picked for each priority conflict (conflict id -> option index). */
+  conflictChoices?: Record<string, number>;
   scope?: Scope;
   householdKind?: HouseholdKind;
   householdSize?: number | null;
@@ -1474,6 +1479,13 @@ export function AssistantChat({
     });
   }
 
+  function chooseConflictOption(conflictId: string, index: number) {
+    patchChat(activeChatId, (chat) => ({
+      ...chat,
+      conflictChoices: { ...chat.conflictChoices, [conflictId]: index },
+    }));
+  }
+
   function handleConfirm() {
     if (!active?.priorities || !active.confidence) return;
     savePriorities(
@@ -1519,9 +1531,8 @@ export function AssistantChat({
           {t("clarify.skip")}
         </Button>
       )}
-      <div
-        className="rounded-[28px] border border-black/10 bg-[linear-gradient(180deg,#ffffff_0%,#f4f4f4_100%)] px-4 pb-3 pt-4 shadow-[0_1px_0_rgba(255,255,255,0.9)_inset,0_24px_60px_-24px_rgba(0,0,0,0.25)] dark:border-white/10 dark:bg-[linear-gradient(180deg,#1c1c1c_0%,#121212_100%)] dark:shadow-[0_1px_0_rgba(255,255,255,0.06)_inset,0_24px_60px_-20px_rgba(0,0,0,0.6)]"
-      >
+      <div className="flex items-end gap-1 rounded-[26px] border border-border bg-background p-1.5 transition-colors focus-within:border-foreground/30 dark:bg-card">
+        <ComposerMenu audience={audience} />
         <Textarea
           ref={draftRef}
           value={draft}
@@ -1548,29 +1559,25 @@ export function AssistantChat({
           rows={1}
           maxLength={4000}
           disabled={isSending}
-          className="min-h-[3.5rem] w-full resize-none rounded-none border-0 bg-transparent px-1 py-1 text-base leading-6 shadow-none focus-visible:outline-none focus-visible:ring-0 focus-visible:ring-offset-0 md:text-lg"
+          className="field-sizing-content max-h-48 min-h-9 min-w-0 flex-1 resize-none self-center rounded-none border-0 bg-transparent px-1 py-1.5 text-base leading-6 shadow-none focus-visible:outline-none focus-visible:ring-0 focus-visible:ring-offset-0"
         />
-        <div className="mt-3 flex items-center gap-2">
-          <ComposerMenu audience={audience} />
-          <span className="flex-1" />
-          <VoiceButton
-            lang={locale === "sv" ? "sv-SE" : "en-US"}
-            draft={draft}
-            onDraft={setDraft}
-            disabled={isSending}
-            labelStart={ta("voiceStart")}
-            labelStop={ta("voiceStop")}
-          />
-          <Button
-            type="submit"
-            size="icon"
-            className="h-11 w-11 shrink-0 rounded-full"
-            disabled={isSending || draft.trim().length === 0}
-            aria-label={ta("send")}
-          >
-            <ArrowUp className="h-5 w-5" aria-hidden="true" />
-          </Button>
-        </div>
+        <VoiceButton
+          lang={locale === "sv" ? "sv-SE" : "en-US"}
+          draft={draft}
+          onDraft={setDraft}
+          disabled={isSending}
+          labelStart={ta("voiceStart")}
+          labelStop={ta("voiceStop")}
+        />
+        <Button
+          type="submit"
+          size="icon"
+          className="h-9 w-9 shrink-0 rounded-full"
+          disabled={isSending || draft.trim().length === 0}
+          aria-label={ta("send")}
+        >
+          <ArrowUp className="h-4 w-4" aria-hidden="true" />
+        </Button>
       </div>
       <p className="px-4 text-center text-xs text-muted-foreground">{ta("disclaimer")}</p>
     </form>
@@ -1815,26 +1822,27 @@ export function AssistantChat({
 
       <main className="flex min-w-0 flex-1 flex-col">
         {!sidebarOpen && (
-          <div className="flex items-center px-3 py-3 md:hidden">
+          <div className="flex items-center px-2 pt-2 pb-1 md:hidden">
             <button
               type="button"
               aria-label={ta("showMenu")}
               onClick={() => setSidebarOpen(true)}
-              className="flex h-10 w-10 items-center justify-center rounded-xl hover:bg-muted"
+              className="flex h-11 w-11 items-center justify-center rounded-xl hover:bg-muted"
             >
-              <LogoMark className="h-6 w-6" />
+              <Menu className="h-6 w-6" aria-hidden="true" />
             </button>
           </div>
         )}
 
         {active && active.messages.length === 0 ? (
-          <div className="flex flex-1 flex-col items-center justify-center px-4 pb-24">
-            <div className="w-full max-w-2xl space-y-6">
-              <div className="space-y-2 text-center">
-                <h2 className="flex items-center justify-center gap-3 text-3xl font-semibold tracking-tight">
+          // On a phone the box sits at the bottom where the thumb is; on a computer it stays in the middle.
+          <div className="flex flex-1 flex-col items-center justify-end px-4 pb-[max(1rem,env(safe-area-inset-bottom))] md:justify-center md:pb-24">
+            <div className="flex w-full max-w-2xl flex-col gap-5 md:gap-6">
+              <div className="space-y-1.5 text-left md:space-y-2 md:text-center">
+                <h2 className="flex items-center gap-3 text-2xl font-semibold tracking-tight md:justify-center md:text-3xl">
                   {/* The Realt AI mark: black in light mode, white in dark mode. */}
-                  <Image src="/images/brand/realt-mark-light-mode.png" alt="" width={40} height={40} priority className="h-9 w-9 shrink-0 dark:hidden" />
-                  <Image src="/images/brand/realt-mark-dark-mode.png" alt="" width={40} height={40} priority className="hidden h-9 w-9 shrink-0 dark:block" />
+                  <Image src="/images/brand/realt-mark-light-mode.png" alt="" width={40} height={40} priority className="hidden h-9 w-9 shrink-0 md:block md:dark:hidden" />
+                  <Image src="/images/brand/realt-mark-dark-mode.png" alt="" width={40} height={40} priority className="hidden h-9 w-9 shrink-0 md:dark:block" />
                   {/* A soft glow behind the greeting in dark mode only. */}
                   <span className="dark:[text-shadow:0_0_18px_rgba(255,255,255,0.45),0_0_42px_rgba(255,255,255,0.2)]">
                     {isBroker && office
@@ -1847,20 +1855,20 @@ export function AssistantChat({
                     {ta(`brokerStartLine${pick(6, "l")}` as Parameters<typeof ta>[0], { city: office.city })}
                   </p>
                 )}
-                <p className="text-lg font-medium">
+                <p className="text-base font-medium md:text-lg">
                   {isBroker ? ta(`brokerFirstQuestion${pick(4, "q")}` as Parameters<typeof ta>[0]) : ta("firstQuestion")}
                 </p>
               </div>
-              {composer}
+              <div className="order-last md:order-none">{composer}</div>
               {!isBroker && (
-                <div className="flex flex-wrap justify-center gap-2">
+                <div className="flex flex-col gap-2 md:flex-row md:flex-wrap md:justify-center">
                   {(["suggestPlace1", "suggestPlace2", "suggestPlace3"] as const).map((key) => (
                     <button
                       key={key}
                       type="button"
                       disabled={isSending}
                       onClick={() => void submit(ta(key))}
-                      className="h-9 rounded-full border border-border px-4 text-sm text-muted-foreground transition-colors hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:opacity-50"
+                      className="h-11 rounded-2xl border border-border px-4 text-left text-sm text-muted-foreground transition-colors md:h-9 md:rounded-full md:text-center hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:opacity-50"
                     >
                       {ta(key)}
                     </button>
@@ -1876,30 +1884,69 @@ export function AssistantChat({
           </div>
         ) : (
           <>
+            {active && sectionOf(active) !== null && (
+              <div className="border-b border-border px-4 py-3" aria-live="polite">
+                <div className="mx-auto flex max-w-2xl items-center gap-4">
+                  <span className="shrink-0 text-xs text-muted-foreground">
+                    {ta("progressLabel", {
+                      n: String((sectionOf(active) ?? 0) + 1),
+                      total: String(SECTION_KEYS.length),
+                    })}
+                    {" · "}
+                    <span className="font-medium text-foreground">{ta(SECTION_KEYS[sectionOf(active) ?? 0])}</span>
+                  </span>
+                  <div className="flex flex-1 gap-1" aria-hidden="true">
+                    {SECTION_KEYS.map((key, index) => (
+                      <span
+                        key={key}
+                        className={`h-1 flex-1 rounded-full transition-colors duration-500 ${
+                          index <= (sectionOf(active) ?? 0) ? "bg-foreground" : "bg-muted"
+                        }`}
+                      />
+                    ))}
+                  </div>
+                </div>
+              </div>
+            )}
             <div role="log" aria-live="polite" className="flex-1 overflow-y-auto px-4">
-              <div className="mx-auto max-w-3xl space-y-5 py-4">
-                {active?.messages.map((message) =>
-                  message.role === "user" ? (
-                    <div key={message.id} className="chat-message-in motion-ok flex flex-col items-end gap-1">
-                      <span className="px-1 text-xs font-medium text-muted-foreground">{userLabel}</span>
-                      <div className="max-w-[85%] whitespace-pre-wrap rounded-2xl rounded-br-md bg-foreground px-4 py-2.5 text-sm text-background">
-                        {messageText(message)}
+              <div className="mx-auto max-w-2xl space-y-5 py-6">
+                {active?.messages.map((message, index, all) => {
+                  if (message.role === "user") {
+                    return (
+                      <div key={message.id} className="chat-message-in motion-ok flex flex-col items-end gap-1">
+                        <span className="px-1 text-xs font-medium text-muted-foreground">{userLabel}</span>
+                        <div className="max-w-[85%] whitespace-pre-wrap rounded-[20px] rounded-br-md bg-foreground px-4 py-2.5 text-[15px] leading-relaxed text-background">
+                          {messageText(message)}
+                        </div>
                       </div>
+                    );
+                  }
+                  // The assistant writes plain text, no bubble. Several messages
+                  // in a row read as one block under one name, and a short
+                  // acknowledgement ("Noted.") before a question is toned down.
+                  const text = messageText(message);
+                  const next = all[index + 1];
+                  const followsAssistant = index > 0 && all[index - 1].role === "assistant";
+                  const isShortLead = next?.role === "assistant" && text.length <= 40 && !text.includes("?");
+                  return (
+                    <div
+                      key={message.id}
+                      className={`chat-message-in motion-ok whitespace-pre-wrap text-[15px] leading-relaxed ${
+                        followsAssistant ? "-mt-3" : ""
+                      } ${isShortLead ? "text-muted-foreground" : "text-foreground"}`}
+                    >
+                      {followsAssistant ? null : (
+                        <span className="mb-1 block text-xs font-medium text-muted-foreground">{ta("name")}</span>
+                      )}
+                      {text}
                     </div>
-                  ) : (
-                    <div key={message.id} className="chat-message-in motion-ok flex flex-col items-start gap-1">
-                      <span className="px-1 text-xs font-medium text-muted-foreground">{ta("name")}</span>
-                      <div className="max-w-[85%] whitespace-pre-wrap rounded-2xl rounded-bl-md bg-muted px-4 py-2.5 text-sm">
-                        {messageText(message)}
-                      </div>
-                    </div>
-                  ),
-                )}
+                  );
+                })}
 
                 {isSending && (
-                  <div className="chat-message-in motion-ok flex flex-col items-start gap-1">
-                    <span className="px-1 text-xs font-medium text-muted-foreground">{ta("name")}</span>
-                    <p className="motion-ok animate-pulse px-1 text-sm text-muted-foreground">{thinkingLine ?? ta("thinking")}</p>
+                  <div className="chat-message-in motion-ok">
+                    <span className="mb-1 block text-xs font-medium text-muted-foreground">{ta("name")}</span>
+                    <p className="motion-ok animate-pulse text-[15px] text-muted-foreground">{thinkingLine ?? ta("thinking")}</p>
                   </div>
                 )}
 
@@ -1942,8 +1989,9 @@ export function AssistantChat({
                 )}
 
                 {(isExtraStep(active?.intake) || active?.intake === "budget") && !isSending && (
-                  <p className="motion-ok chat-message-in -mt-2 px-1 text-xs text-muted-foreground">
-                    {ta(`why_${active?.intake}` as Parameters<typeof ta>[0])}
+                  <p className="motion-ok chat-message-in -mt-2 flex items-start gap-1.5 text-xs text-muted-foreground">
+                    <Info className="mt-px h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                    <span>{ta(`why_${active?.intake}` as Parameters<typeof ta>[0])}</span>
                   </p>
                 )}
 
@@ -1955,10 +2003,11 @@ export function AssistantChat({
                         (key) => !(homeTypeFromAnswer(active?.profile?.housing) === "house" && (key === "envHigh" || key === "accElevator")),
                       ),
                       SKIP_KEY,
-                    ].map((key) => (
+                    ].map((key, _index, keys) => (
                       <Button
                         key={key}
-                        variant={key === "skipQuestion" ? "ghost" : "outline"}
+                        // One real choice besides "skip" is the main action, so it is dark.
+                        variant={key === "skipQuestion" ? "ghost" : keys.length === 2 ? "default" : "outline"}
                         className={key === "skipQuestion" ? "rounded-full px-4 text-muted-foreground" : "rounded-full px-5"}
                         onClick={() => void submit(ta(key as Parameters<typeof ta>[0]))}
                       >
@@ -2168,24 +2217,51 @@ export function AssistantChat({
                       </ul>
                     </section>
 
-                    {conflicts.map((conflict) => conflictText(conflict, tConflict)).map((conflict, index) => (
-                      <section key={conflicts[index].id} className="rounded-2xl border border-border p-4">
-                        <p className="mb-2 flex items-center gap-2 text-xs font-medium uppercase tracking-wide text-muted-foreground">
-                          <span className="h-2 w-2 rounded-full bg-foreground" aria-hidden="true" />
-                          {ta("conflictsTitle")}
-                        </p>
-                        <h3 className="font-medium">{conflict.title}</h3>
-                        <p className="mt-1 text-sm text-muted-foreground">{conflict.description}</p>
-                        <ul className="mt-3 space-y-2">
-                          {conflict.options.map((option) => (
-                            <li key={option.label} className="rounded-xl bg-muted px-3 py-2 text-sm">
-                              <p className="font-medium">{option.label}</p>
-                              <p className="text-muted-foreground">{option.description}</p>
-                            </li>
-                          ))}
-                        </ul>
-                      </section>
-                    ))}
+                    {(() => {
+                      // Conflicts come one at a time, like a question in the chat:
+                      // a short heads-up, then the person picks what matters most.
+                      const choices = active?.conflictChoices ?? {};
+                      const firstOpen = conflicts.findIndex((conflict) => choices[conflict.id] === undefined);
+                      const visible = firstOpen === -1 ? conflicts : conflicts.slice(0, firstOpen + 1);
+                      return visible.map((conflict) => {
+                        const text = conflictText(conflict, tConflict);
+                        const shortKey = `conflictShort.${conflict.id}` as Parameters<typeof ta>[0];
+                        const short = taBase.has(shortKey) ? ta(shortKey) : text.title;
+                        const chosen = choices[conflict.id];
+                        return (
+                          <section key={conflict.id} className="chat-message-in motion-ok space-y-3">
+                            <span className="block text-xs font-medium text-muted-foreground">{ta("name")}</span>
+                            <div className="rounded-2xl border border-border bg-muted/40 p-4">
+                              <p className="mb-1.5 flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wide">
+                                <TriangleAlert className="h-3.5 w-3.5" aria-hidden="true" />
+                                {ta("conflictHeadsUp")}
+                              </p>
+                              <p className="text-[15px] leading-relaxed">
+                                {short} {ta("conflictQuestion")}
+                              </p>
+                            </div>
+                            <div className="flex flex-wrap gap-2" role="group" aria-label={ta("conflictQuestion")}>
+                              {text.options.map((option, index) => (
+                                <Button
+                                  key={option.label}
+                                  variant={chosen === index ? "default" : "outline"}
+                                  className="rounded-full px-5"
+                                  aria-pressed={chosen === index}
+                                  onClick={() => chooseConflictOption(conflict.id, index)}
+                                >
+                                  {option.label}
+                                </Button>
+                              ))}
+                            </div>
+                            {chosen !== undefined && text.options[chosen] && (
+                              <p className="chat-message-in motion-ok text-sm text-muted-foreground">
+                                {text.options[chosen].description} {ta("conflictChosen")}
+                              </p>
+                            )}
+                          </section>
+                        );
+                      });
+                    })()}
 
                     {active?.stage === "editing" ? (
                       <div className="space-y-4">
@@ -2229,32 +2305,8 @@ export function AssistantChat({
               </div>
             </div>
 
-            <div className="px-4 pb-4">
-              <div className="mx-auto max-w-3xl space-y-2">
-                {active && sectionOf(active) !== null && (
-                  <div className="px-1" aria-live="polite">
-                    <div className="mb-1.5 flex items-center justify-between text-xs text-muted-foreground">
-                      <span>
-                        {ta("progressLabel", {
-                          n: String((sectionOf(active) ?? 0) + 1),
-                          total: String(SECTION_KEYS.length),
-                        })}
-                        {" · "}
-                        <span className="text-foreground">{ta(SECTION_KEYS[sectionOf(active) ?? 0])}</span>
-                      </span>
-                    </div>
-                    <div className="flex gap-1" aria-hidden="true">
-                      {SECTION_KEYS.map((key, index) => (
-                        <span
-                          key={key}
-                          className={`h-1 flex-1 rounded-full transition-colors duration-500 ${
-                            index <= (sectionOf(active) ?? 0) ? "bg-foreground" : "bg-muted"
-                          }`}
-                        />
-                      ))}
-                    </div>
-                  </div>
-                )}
+            <div className="px-3 pb-[max(1rem,env(safe-area-inset-bottom))] md:px-4">
+              <div className="mx-auto max-w-2xl space-y-2">
                 {composer}
               </div>
             </div>

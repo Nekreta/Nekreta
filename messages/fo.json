@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Finn staðið, har tú hoyrir heima",
+      "text": "Realt AI varð stovnað við teirri sannføring, at at leita eftir heimi eigur at vera meira enn bara at finna eitt stað at búgva. Tað eigur at snúgva seg um at finna eitt stað, har lívið veruliga kann blóma.",
+      "scroll": "Rulla niður"
+    },
+    "hero": {
+      "heading": "Leitar tú eftir nýggjum heimi? So ert tú á røttum staði.",
+      "paragraph1": "Hvørt tú vilt leiga eina íbúð, keypa títt fyrsta hús ella finna eitt stað at byrja av nýggjum, hjálpir Realt AI tær gjøgnum alla bústaðarleitingina. Kanna nýggjar møguleikar, finn øki, sum hóska til tín lívsstíl, og fá hjálp at finna eitt heim, sum veruliga kennist rætt – ikki bara á pappíri, men eisini í gerandisdegnum.",
+      "paragraph2": "Og tað besta? Realt AI er heilt ókeypis fyri tey, sum leita eftir bústaði. Eingi fjald gjøld, eingar goldnar dagføringar og eingir eyka kostnaðir. Vit eru her fyri at hjálpa tær at finna rætta staðið – og tað eigur ikki at kosta teg eitt oyra.",
+      "cta": "Finn mítt næsta heim"
+    },
+    "showcase": {
+      "label": "Ein fartelda og ein fartelefon við sama Realt AI-kjatti. Onkur skrivar, hvar hann vil búgva, fær 87 prosent samsvar og fær at vita, at Realt AI-appin kemur 15. februar 2027.",
+      "newSearch": "Nýggj leiting",
+      "history": "Seinastu kjatt",
+      "syncedPhone": "Samstillað við fartelefon",
+      "syncedLaptop": "Samstillað við fartelduna",
+      "placeholder": "Skriva til Realt AI…",
+      "bestMatch": "Besta samsvar",
+      "home": "Ljós eins kamars íbúð við svalgongd",
+      "homeFacts": "Södermalm · 54 m² · 3.950.000 kr",
+      "lines": {
+        "q1": "Hvar vilt tú búgva? Sig mær økið og býin.",
+        "q2": "Frálíkt. Vilt tú leiga ella keypa?",
+        "a2": "Keypa, eitt svøvnkamar við svalgongd",
+        "found": "Eg havi hugt gjøgnum bústaðirnar og funnið tann, sum hóskar best til tín.",
+        "app": "Annars, eitt loyndarmál: Realt AI kemur sum app til iPhone og Android 15. februar 2027. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Um okkum",
+      "statement": "Vit byggja klókasta háttin at finna staðið, har tú hoyrir heima.",
+      "cols": {
+        "what": {
+          "title": "Hvat vit gera",
+          "text": "Realt AI skilur tíni tørv, tín fíggjarkarm og tín gerandisdag og finnur bústaðir, sum veruliga hóska til tín. Hvørt tilmæli verður greitt frá, so tú veitst hví."
+        },
+        "money": {
+          "title": "Hvussu vit forvinna pening",
+          "text": "Realt AI er og verður ókeypis fyri tey, sum leita eftir bústaði. Vit forvinna pening gjøgnum samstarv við ognarhandlarar og bústaðarfeløg, aldri frá tær."
+        },
+        "vision": {
+          "title": "Okkara sjónarmið",
+          "text": "Vit byrjaðu við lesandi og ungum. Nú byggja vit fyri allan bústaðarmarknaðin, fyrst í Svøríki og síðan í restini av heiminum."
+        }
+      },
+      "stats": {
+        "freeLabel": "Ókeypis fyri bústaðaleitarar",
+        "launchLabel": "Lansering í Svøríki",
+        "aiLabel": "Sum greiðir frá hvørjum vali"
+      }
+    },
+    "countdown": {
+      "date": "1. FEB 2027 · 10:00",
+      "eyebrow": "Lansering",
+      "heading": "Lansering 1. februar 2027 kl. 10:00",
+      "sweden": "Vit byrja í Svøríki.",
+      "days": "dagar",
+      "hours": "tímar",
+      "minutes": "minuttir",
+      "seconds": "sekund",
+      "launched": "Realt AI er lanserað.",
+      "waitlist": {
+        "heading": "Skráset teg á bíðilistan",
+        "description": "Skriva tín teldupost, og vit senda eini boð, tá ið Realt AI verður lanserað.",
+        "placeholder": "Tín teldupostadressa",
+        "button": "Ver við",
+        "sending": "Skrásetur…",
+        "success": "Tú ert á listanum. Vit senda tær teldupost, tá ið Realt AI verður lanserað.",
+        "invalid": "Skriva eina gilda teldupostadressu.",
+        "error": "Okkurt gekk galið. Royn aftur.",
+        "consent": "Vit nýta tín teldupost bert til at boða tær frá lanseringini."
+      }
+    },
+    "how": {
+      "heading": "Hvussu virkar Realt AI?",
+      "subheading": "Flestar leititænastur vísa tær bara bústaðir. Realt AI byrjar hjá tær: lærir, hvat hevur týdning, vigar tað erliga og greiðir frá hvørjum tilmæli.",
+      "steps": {
+        "describe": {
+          "title": "Skilur teg á vanligum máli",
+          "description": "Skriva, sum tú tosar. Realt AI lesur tín fíggjarkarm, ferðina til arbeiðis, pláss, lívsstíl og tað, tú als ikki góðtekur, úr tínum egnu orðum og ger tað til ein skipaðan vanga."
+        },
+        "weights": {
+          "title": "Lærir, hvat hevur mest týdning",
+          "description": "Ikki allir ynskir viga líka nógv. Tíni raðfestingar gerast til vektir, so tað, tú leggur mest í, avger úrslitið."
+        },
+        "conflicts": {
+          "title": "Sær ósamsvar áðrenn tú",
+          "description": "Tá ið tvey ynskir draga í mótsettar ættir, sigur Realt AI tær tað beinanvegin og hjálpir tær at velja, heldur enn at láta sum um tú kanst fáa alt."
+        },
+        "score": {
+          "title": "Metir hvønn bústað gjøgnumskygdur",
+          "description": "Hvør bústaður fær eitt samsvarstal grundað á tíni vigaðu raðfestingar, við grundum fyri og ímóti, eingin svartur kassi."
+        }
+      },
+      "visual": {
+        "message": "Vit eru tvey, ein 3-kamars bústaður í Stokkhólmi, undir 4 milliónum kr, í mesta lagi 30 minuttir til arbeiðis, friðarligt øki.",
+        "chipBudget": "Fíggjarkarmur ≤ 4.000.000 kr",
+        "chipCommute": "Ferð ≤ 30 min",
+        "chipSpace": "3 kømur",
+        "chipLifestyle": "Friðarligt øki",
+        "weightBudget": "Fíggjarkarmur",
+        "weightCommute": "Ferð",
+        "weightSpace": "Pláss",
+        "conflictTitle": "Raðfestingarósamsvar",
+        "conflictA": "Friðarligt øki",
+        "conflictB": "Livandi miðbýur",
+        "conflictHint": "Hesi bæði stríðast ofta. Hvat er týdningarmest?",
+        "score": "87 % samsvar",
+        "reasonBudget": "Innan fyri tín fíggjarkarm",
+        "reasonCommute": "24 min til arbeiðis",
+        "reasonTradeoff": "Parkering ikki íroknað",
+        "caption": "Dømi til lýsingar."
+      }
+    },
+    "features": {
+      "eyebrow": "Funktiónir",
+      "heading": "Meira enn ein vanlig leiting",
+      "caption": "Dømi til lýsingar.",
+      "visual": {
+        "work": "Arbeiði",
+        "gym": "Venjingarhøli",
+        "friends": "Vinir",
+        "minutes": "min"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Kanna lívið kring bústaðin",
+          "text": "Sí, hvussu langt tað er til arbeiðis, venjingarhølið og vinir, og hvat er nærindis: handlar, parkar og almenn ferðsla. Alt á einum korti, áðrenn tú fert at hyggja.",
+          "label": "Eitt kort við bústaðnum í miðjuni og ferðatíðum til arbeiðis (22 min), venjingarhølið (6 min) og vinir (15 min), umframt handlar, parkar og almenna ferðslu nærindis.",
+          "filters": {
+            "groceries": "Handlar",
+            "parks": "Parkur",
+            "transit": "Ferðsla"
+          }
+        },
+        "report": {
+          "title": "Tín avgerðarfrágreiðing",
+          "text": "Tá ið Realt AI kennir teg, fært tú eina frágreiðing við teimum bústøðunum, sum hóska best, hví tey hóska og hvar tú kanska mást gera semjur. Goym hana ella deil hana við tann, tú skalt búgva saman við.",
+          "label": "Ein avgerðarfrágreiðing, har besta samsvarið er ein ljós tveggja svøvnkamara íbúð við svalgongd við 87 %, við grundum fyri og ímóti, og tvey onnur val við 81 % og 74 %.",
+          "visual": {
+            "save": "Goym",
+            "share": "Deil",
+            "title": "Tín avgerðarfrágreiðing",
+            "bestMatch": "Besta samsvar",
+            "home": "Ljós íbúð við svalgongd",
+            "facts": "3 kømur · 74 m² · 3.950.000 kr",
+            "pro1": "Innan fyri tín fíggjarkarm",
+            "pro2": "24 min til arbeiðis",
+            "pro3": "Friðarlig gøta við ein park",
+            "con1": "Eingin lyfta",
+            "more": "Onnur góð val",
+            "alt1": "Raðhús í friðarligum øki",
+            "alt2": "Íbúð við stórari svalgongd"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "So hví bíða? Finn títt dreymahús.",
+      "text": "Tað tekur bara nakrar minuttir at siga Realt AI, hvat hevur týdning fyri teg. Heilt ókeypis, einki fjalt.",
+      "steps": {
+        "tell": "Sig okkum, hvat tú vilt",
+        "report": "Fá tína avgerðarfrágreiðing",
+        "home": "Finn títt heim"
+      },
+      "button": "Byrja"
+    },
+    "work": {
+      "heading": "Arbeiðir tú við ogn? Hygg at Realt AI Work.",
+      "text": "AI, sum hjálpir ognar- og byggifeløgum í gerandisarbeiðinum, frá sjálvvirkni til klókari amboð. So títt arbeiði verður lættari og skjótari.",
+      "text2": "Nógv av arbeiðinum í vinnuni fer til somu uppgávur aftur og aftur: at savna upplýsingar, fyrireika skjøl og svara somu spurningum. Realt AI Work tekur sær av hesum pørtunum, so tú kanst brúka tína tíð til tað, sum veruliga hevur tørv á tær.",
+      "status": "Nú í menning: Realt AI Work til ognarhandlarar",
+      "tablet": {
+        "label": "Ein teldupláta við Realt AI Work á einum kundafundi: handlarin skrivar, hvat kundin leitar eftir, Work velur tær tríggjar ognirnar hjá skrivstovuni, sum hóska best, og frágreiðingin verður send kundanum.",
+        "office": "Tín handil",
+        "nav": {
+          "meeting": "Kundafundur",
+          "listings": "Okkara ognir",
+          "reports": "Frágreiðingar"
+        },
+        "onlyOurs": "Bert ognir hjá skrivstovuni",
+        "placeholder": "Lýs, hvat kundin leitar eftir …",
+        "request": "Familja við einum barni. Hús ella raðhús, í mesta lagi 3,2 milliónir, nær skúlum og náttúru.",
+        "found": "Tríggjar ognir hjá skrivstovuni hóska til hendan kundan. Her eru tær, tann besta fyrst.",
+        "listings": {
+          "one": {
+            "title": "Hús við urtagarði",
+            "facts": "5 kømur · 142 m² · 2.950.000 kr"
+          },
+          "two": {
+            "title": "Raðhús nær skúlum",
+            "facts": "4 kømur · 104 m² · 2.450.000 kr"
+          },
+          "three": {
+            "title": "Ljóst tvíhús",
+            "facts": "4 kømur · 118 m² · 3.150.000 kr"
+          }
+        },
+        "send": "Send frágreiðing til kundan",
+        "sent": "Frágreiðingin er send til kundan"
+      },
+      "industries": {
+        "heading": "Ein pallur fyri alla vinnuna",
+        "now": "Nú",
+        "soon": "Kemur skjótt",
+        "agents": {
+          "title": "Ognarhandlarar",
+          "text": "AI-stuðul á kundafundinum, sum samsvarar kundar við skrivstovunnar egnu ognir og fyrireikar eina frágreiðing at taka við heim."
+        },
+        "property": {
+          "title": "Ognarfeløg og umsitarar",
+          "text": "Hjálp við útleigan, spurningum frá leigarum og pappírsarbeiði, so meira tíð verður til sjálva umsitingina."
+        },
+        "build": {
+          "title": "Bygging",
+          "text": "Klókari skjalfesting og færri endurtiknar uppgávur hvønn dag, frá ætlan til handan."
+        }
+      },
+      "instagram": "Fylg Realt AI Work á Instagram"
+    }
+  },
+  "nav": {
+    "primary": "Høvuðsleiðsla",
+    "findMyHome": "Finn mítt heim"
+  },
+  "footer": {
+    "tagline": "Realt AI hjálpir tær at skilja tíni raðfestingar, áðrenn tú hyggur at bústøðum.",
+    "copyright": "© {year} Realt AI. Øll rættindi tryggjað.",
+    "privacyLink": "Privatlívspolitikkur",
+    "termsLink": "Nýtslutreytir",
+    "contactHeading": "Set teg í samband við okkum",
+    "contactIntro": "Set teg í samband við okkara stjóra og leiðandi menningarfólk fyri spurningar, samstørv og annað.",
+    "followHeading": "Fylg okkum",
+    "legalNav": "Løgfrøðiligar leinkjur"
+  },
+  "metadata": {
+    "title": "Realt AI – Tak betri bústaðaravgerðir",
+    "description": "Realt AI er ein klókur avgerðarhjálpari, sum hjálpir tær at skilja tíni raðfestingar, viga fyrimunir og vansar og velja rætta bústaðin við álit."
+  },
+  "common": {
+    "skipToContent": "Leyp til høvuðsinnihaldið"
+  },
+  "locale": {
+    "search": "Leita eftir máli",
+    "noResults": "Eingi mál funnin",
+    "label": "Mál"
+  },
+  "accountMenu": {
+    "menuLabel": "Kontuskrá",
+    "signIn": "Rita inn",
+    "signInTitle": "Rita inn",
+    "signInDescription": "Rita inn fyri at goyma leitingar og halda fram, har tú slepti.",
+    "profile": "Vangi",
+    "settings": "Stillingar",
+    "mySearches": "Goymdar leitingar",
+    "signOut": "Rita út"
+  },
+  "welcome": {
+    "back": "Vælkomin aftur, {name}",
+    "first": "Vælkomin, {name}",
+    "backNoName": "Vælkomin aftur",
+    "firstNoName": "Vælkomin"
+  },
+  "notFound": {
+    "title": "Henda síðan er ikki til",
+    "text": "Leinkjan kann vera skeiv, ella er síðan flutt.",
+    "home": "Far til forsíðuna",
+    "search": "Finn mítt næsta heim"
+  },
+  "theme": {
+    "light": "ljóst",
+    "dark": "myrkt",
+    "system": "kervi",
+    "switchLabel": "Skift tema, nú {theme}"
+  }
+}

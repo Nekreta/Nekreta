@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Wá ibi tí o ti lè pè ní tìrẹ",
+      "text": "A dá Realt AI sílẹ̀ lórí ìgbàgbọ́ pé wíwá ilé yẹ kó ju wíwá ibi tí a ó máa gbé lọ. Ó yẹ kó jẹ́ nípa ṣíṣàwárí ibi tí ìgbésí ayé ti lè gbilẹ̀ lóòótọ́.",
+      "scroll": "Yí lọ sísàlẹ̀"
+    },
+    "hero": {
+      "heading": "Ṣé o ń wá ilé tuntun? O ti dé ibi tó tọ́.",
+      "paragraph1": "Bóyá o fẹ́ yá ilé gbígbé, ra ilé rẹ àkọ́kọ́ tàbí wá ibi láti bẹ̀rẹ̀ tuntun, Realt AI ń ràn ọ́ lọ́wọ́ jálẹ̀ gbogbo ìrìn àjò wíwá ilé. Ṣàwárí àwọn àǹfààní tuntun, wá àwọn àdúgbò tó bá ọ̀nà ìgbésí ayé rẹ mu, kí o sì gba ìrànlọ́wọ́ láti rí ilé tó tọ́ fún ọ lóòótọ́ – kì í ṣe lórí ìwé nìkan, ṣùgbọ́n nínú ìgbésí ayé ojoojúmọ́ pẹ̀lú.",
+      "paragraph2": "Àti ohun tó dára jù? Realt AI jẹ́ ọ̀fẹ́ pátápátá fún àwọn tó ń wá ilé. Kò sí owó tí a fi pamọ́, kò sí àfikún tí a ń sanwó fún, kò sì sí ìnáwó àfikún. A wà níbí láti ràn ọ́ lọ́wọ́ láti rí ibi tó tọ́ – kò sì yẹ kó ná ọ ní kọ́bọ̀ kan.",
+      "cta": "Wá ilé mi tó kàn"
+    },
+    "showcase": {
+      "label": "Kọ̀ǹpútà alágbèérìn àti fóònù tí ń fi ìjíròrò Realt AI kan náà hàn. Ẹnìkan tẹ ibi tí ó fẹ́ gbé, ó rí ìbámu ìdá 87 nínú ọgọ́rùn-ún, ó sì gbọ́ pé ìṣàfilọ́lẹ̀ Realt AI ń bọ̀ ní ọjọ́ 15 oṣù Èrèlè 2027.",
+      "newSearch": "Ìwádìí tuntun",
+      "history": "Àwọn ìjíròrò àìpẹ́",
+      "syncedPhone": "Ti so pọ̀ mọ́ fóònù",
+      "syncedLaptop": "Ti so pọ̀ mọ́ kọ̀ǹpútà",
+      "placeholder": "Kọ ránṣẹ́ sí Realt AI…",
+      "bestMatch": "Ìbámu tó dára jù",
+      "home": "Ilé yàrá kan tó mọ́lẹ̀ pẹ̀lú balikoni",
+      "homeFacts": "Södermalm · 54 m² · 3,950,000 kr",
+      "lines": {
+        "q1": "Níbo ni o fẹ́ gbé? Sọ àdúgbò àti ìlú fún mi.",
+        "q2": "Ó dára gan-an. Ṣé o fẹ́ yá ni tàbí rà?",
+        "a2": "Rà, yàrá ìsùn kan pẹ̀lú balikoni",
+        "found": "Mo ti wo àwọn ilé, mo sì ti rí èyí tó bá ọ mu jù.",
+        "app": "Ní ti, àṣírí kan: Realt AI ń bọ̀ gẹ́gẹ́ bí ìṣàfilọ́lẹ̀ fún iPhone àti Android ní ọjọ́ 15 oṣù Èrèlè 2027. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Nípa wa",
+      "statement": "À ń kọ́ ọ̀nà tó gbọ́n jù láti wá ibi tí o ti lè pè ní tìrẹ.",
+      "cols": {
+        "what": {
+          "title": "Ohun tí a ń ṣe",
+          "text": "Realt AI ń lóye àwọn àìní rẹ, ìnáwó rẹ àti ìgbésí ayé ojoojúmọ́ rẹ, ó sì ń wá àwọn ilé tó bá ọ mu lóòótọ́. A ń ṣàlàyé gbogbo ìmọ̀ràn kí o lè mọ ìdí."
+        },
+        "money": {
+          "title": "Bí a ṣe ń rí owó",
+          "text": "Realt AI jẹ́ ọ̀fẹ́, yóò sì máa jẹ́ ọ̀fẹ́ fún àwọn tó ń wá ilé. À ń rí owó nípasẹ̀ àjọṣepọ̀ pẹ̀lú àwọn aṣojú ilé àti àwọn ilé-iṣẹ́ ilé, kì í ṣe lọ́dọ̀ rẹ láéláé."
+        },
+        "vision": {
+          "title": "Ìran wa",
+          "text": "A bẹ̀rẹ̀ pẹ̀lú àwọn akẹ́kọ̀ọ́ àti ọ̀dọ́. Báyìí à ń kọ́ fún gbogbo ọjà ilé, ní Sweden lákọ̀ọ́kọ́, lẹ́yìn náà ní gbogbo àgbáyé."
+        }
+      },
+      "stats": {
+        "freeLabel": "Ọ̀fẹ́ fún àwọn tó ń wá ilé",
+        "launchLabel": "Ìfilọ́lẹ̀ ní Sweden",
+        "aiLabel": "Tí ń ṣàlàyé gbogbo yíyàn"
+      }
+    },
+    "countdown": {
+      "date": "1 ÈRÈ 2027 · 10:00",
+      "eyebrow": "Ìfilọ́lẹ̀",
+      "heading": "Ìfilọ́lẹ̀ ní ọjọ́ 1 oṣù Èrèlè 2027 ní agogo 10:00",
+      "sweden": "À ń bẹ̀rẹ̀ ní Sweden.",
+      "days": "ọjọ́",
+      "hours": "wákàtí",
+      "minutes": "ìṣẹ́jú",
+      "seconds": "ìṣẹ́jú-àáyá",
+      "launched": "Realt AI ti bẹ̀rẹ̀.",
+      "waitlist": {
+        "heading": "Darapọ̀ mọ́ àtòjọ ìdúró",
+        "description": "Tẹ ímeèlì rẹ, a ó sì fi ìfiránṣẹ́ kan ṣoṣo ránṣẹ́ sí ọ nígbà tí Realt AI bá bẹ̀rẹ̀.",
+        "placeholder": "Àdírẹ́sì ímeèlì rẹ",
+        "button": "Darapọ̀",
+        "sending": "Ó ń darapọ̀…",
+        "success": "O wà nínú àtòjọ. A ó fi ímeèlì ránṣẹ́ sí ọ nígbà tí Realt AI bá bẹ̀rẹ̀.",
+        "invalid": "Tẹ àdírẹ́sì ímeèlì tó tọ́.",
+        "error": "Nǹkan kan ṣẹlẹ̀. Gbìyànjú lẹ́ẹ̀kan sí i.",
+        "consent": "A ń lo ímeèlì rẹ nìkan láti sọ fún ọ nípa ìfilọ́lẹ̀."
+      }
+    },
+    "how": {
+      "heading": "Báwo ni Realt AI ṣe ń ṣiṣẹ́?",
+      "subheading": "Ọ̀pọ̀lọpọ̀ iṣẹ́ ìwádìí kàn ń fi ilé hàn ọ́. Realt AI bẹ̀rẹ̀ láti ọ̀dọ̀ rẹ: ó ń kọ́ ohun tó ṣe pàtàkì, ó ń wọ̀n ọ́n pẹ̀lú òtítọ́, ó sì ń ṣàlàyé gbogbo ìmọ̀ràn.",
+      "steps": {
+        "describe": {
+          "title": "Ó ń lóye rẹ ní èdè tó rọrùn",
+          "description": "Kọ bí o ṣe ń sọ̀rọ̀. Realt AI ń ka ìnáwó rẹ, ìrìn àjò sí ibi iṣẹ́, àyè, ọ̀nà ìgbésí ayé àti àwọn ohun tí o kò ní gbà láé láti inú ọ̀rọ̀ tìrẹ, ó sì sọ wọ́n di àkọsílẹ̀ tó wà létòlétò."
+        },
+        "weights": {
+          "title": "Ó ń kọ́ ohun tó ṣe pàtàkì jù",
+          "description": "Kì í ṣe gbogbo ìfẹ́ ló ní ìwúwo kan náà. Àwọn ohun àkọ́kọ́ rẹ di ìwúwo, kí ohun tó ṣe pàtàkì jù sí ọ lè pinnu àbájáde."
+        },
+        "conflicts": {
+          "title": "Ó ń rí ìtakora ṣáájú rẹ",
+          "description": "Nígbà tí ìfẹ́ méjì bá ń fà ní ọ̀nà òdìkejì, Realt AI ń sọ fún ọ lẹ́sẹ̀kẹsẹ̀, ó sì ń ràn ọ́ lọ́wọ́ láti yàn, dípò kí ó ṣe bí ẹni pé o lè ní gbogbo rẹ̀."
+        },
+        "score": {
+          "title": "Ó ń fún gbogbo ilé ní máàkì ní gbangba",
+          "description": "Gbogbo ilé ń gba máàkì ìbámu tó dá lórí àwọn ohun àkọ́kọ́ rẹ tí a wọ̀n, pẹ̀lú ìdí fún àti lòdì sí, kò sí àpótí dúdú."
+        }
+      },
+      "visual": {
+        "message": "Àwa méjì ni, ilé yàrá 3 ní Stockholm, ó kéré sí kr mílíọ̀nù 4, ìṣẹ́jú 30 sí ibi iṣẹ́ ní pupọ̀ jù, àdúgbò tó dákẹ́.",
+        "chipBudget": "Ìnáwó ≤ 4,000,000 kr",
+        "chipCommute": "Ìrìn àjò ≤ 30 ìṣẹ́jú",
+        "chipSpace": "Yàrá 3",
+        "chipLifestyle": "Àdúgbò tó dákẹ́",
+        "weightBudget": "Ìnáwó",
+        "weightCommute": "Ìrìn àjò",
+        "weightSpace": "Àyè",
+        "conflictTitle": "Ìtakora ohun àkọ́kọ́",
+        "conflictA": "Àdúgbò tó dákẹ́",
+        "conflictB": "Àárín ìlú tó kún fún ìgbésí ayé",
+        "conflictHint": "Àwọn méjèèjì yìí máa ń kọlu ara wọn. Èwo ló ṣe pàtàkì jù?",
+        "score": "Ìbámu 87%",
+        "reasonBudget": "Nínú ìnáwó rẹ",
+        "reasonCommute": "Ìṣẹ́jú 24 sí ibi iṣẹ́",
+        "reasonTradeoff": "Ibi ìgbọ́kọ̀sí kò sí nínú rẹ̀",
+        "caption": "Àpẹẹrẹ lásán."
+      }
+    },
+    "features": {
+      "eyebrow": "Àwọn ẹ̀yà",
+      "heading": "Ju ìwádìí lásán lọ",
+      "caption": "Àwọn àpẹẹrẹ lásán.",
+      "visual": {
+        "work": "Iṣẹ́",
+        "gym": "Ibi ìdárayá",
+        "friends": "Àwọn ọ̀rẹ́",
+        "minutes": "ìṣẹ́jú"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Ṣàwárí ìgbésí ayé ní àyíká ilé náà",
+          "text": "Wo bí iṣẹ́, ibi ìdárayá àti àwọn ọ̀rẹ́ ti jìnnà tó, àti ohun tó wà nítòsí: ilé ìtajà oúnjẹ, ọgbà ìtura àti ọkọ̀ ìrìnnà gbogbo ènìyàn. Gbogbo rẹ̀ lórí máàpù kan, kí o tó lọ wò ó.",
+          "label": "Máàpù tí ilé wà ní àárín rẹ̀ pẹ̀lú àkókò ìrìn àjò sí iṣẹ́ (ìṣẹ́jú 22), ibi ìdárayá (ìṣẹ́jú 6) àti àwọn ọ̀rẹ́ (ìṣẹ́jú 15), àti àwọn ilé ìtajà oúnjẹ, ọgbà ìtura àti ọkọ̀ ìrìnnà nítòsí.",
+          "filters": {
+            "groceries": "Ilé ìtajà oúnjẹ",
+            "parks": "Ọgbà ìtura",
+            "transit": "Ìrìnnà"
+          }
+        },
+        "report": {
+          "title": "Ìjábọ̀ ìpinnu rẹ",
+          "text": "Nígbà tí Realt AI bá mọ̀ ọ́, o ó gba ìjábọ̀ àwọn ilé tó bá ọ mu jù, ìdí tí wọ́n fi bá ọ mu àti ibi tí o lè ní láti gbà fún. Fi pamọ́ tàbí pín in pẹ̀lú ẹni tí o ó jọ gbé.",
+          "label": "Ìjábọ̀ ìpinnu níbi tí ìbámu tó dára jù jẹ́ ilé yàrá ìsùn méjì tó mọ́lẹ̀ pẹ̀lú balikoni ní 87%, pẹ̀lú ìdí fún àti lòdì sí, àti àṣàyàn méjì mìíràn ní 81% àti 74%.",
+          "visual": {
+            "save": "Fi pamọ́",
+            "share": "Pín",
+            "title": "Ìjábọ̀ ìpinnu rẹ",
+            "bestMatch": "Ìbámu tó dára jù",
+            "home": "Ilé tó mọ́lẹ̀ pẹ̀lú balikoni",
+            "facts": "Yàrá 3 · 74 m² · 3,950,000 kr",
+            "pro1": "Nínú ìnáwó rẹ",
+            "pro2": "Ìṣẹ́jú 24 sí ibi iṣẹ́",
+            "pro3": "Òpópónà tó dákẹ́ nítòsí ọgbà ìtura",
+            "con1": "Kò sí ẹ̀rọ agbéniga",
+            "more": "Àwọn àṣàyàn mìíràn tó dára",
+            "alt1": "Ilé alájọpín ní àdúgbò tó dákẹ́",
+            "alt2": "Ilé pẹ̀lú balikoni ńlá"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Kí wá ni ò ń dúró dè? Wá ilé àlá rẹ.",
+      "text": "Ìṣẹ́jú díẹ̀ péré ló gbà láti sọ fún Realt AI ohun tó ṣe pàtàkì sí ọ. Ọ̀fẹ́ pátápátá, kò sí ohun tí a fi pamọ́.",
+      "steps": {
+        "tell": "Sọ ohun tí o fẹ́ fún wa",
+        "report": "Gba ìjábọ̀ ìpinnu rẹ",
+        "home": "Wá ilé rẹ"
+      },
+      "button": "Bẹ̀rẹ̀"
+    },
+    "work": {
+      "heading": "Ṣé o ń ṣiṣẹ́ nínú iṣẹ́ ilé? Wo Realt AI Work.",
+      "text": "AI tó ń ran àwọn ilé-iṣẹ́ ilé àti ìkọ́lé lọ́wọ́ nínú iṣẹ́ ojoojúmọ́, láti iṣẹ́ aládàáṣiṣẹ́ dé àwọn irinṣẹ́ tó gbọ́n jù. Kí iṣẹ́ rẹ lè rọrùn kí ó sì yára.",
+      "text2": "Ọ̀pọ̀ iṣẹ́ nínú ẹ̀ka yìí ń lọ sí iṣẹ́ kan náà léraléra: gbígba ìsọfúnni jọ, pípèsè ìwé àti dídáhùn àwọn ìbéèrè kan náà. Realt AI Work ń gba àwọn apá yẹn, kí o lè lo àkókò rẹ lórí ohun tó nílò rẹ lóòótọ́.",
+      "status": "Ó ń dàgbà báyìí: Realt AI Work fún àwọn aṣojú ilé",
+      "tablet": {
+        "label": "Tábúlẹ́ẹ̀tì pẹ̀lú Realt AI Work nínú ìpàdé oníbàárà: aṣojú tẹ ohun tí oníbàárà ń wá, Work yan ohun ìní mẹ́ta ti ọ́fíìsì tó bá a mu jù, a sì fi ìjábọ̀ ránṣẹ́ sí oníbàárà.",
+        "office": "Àjọ rẹ",
+        "nav": {
+          "meeting": "Ìpàdé oníbàárà",
+          "listings": "Àwọn ohun ìní wa",
+          "reports": "Àwọn ìjábọ̀"
+        },
+        "onlyOurs": "Àwọn ohun ìní ọ́fíìsì nìkan",
+        "placeholder": "Ṣàpèjúwe ohun tí oníbàárà ń wá …",
+        "request": "Ìdílé pẹ̀lú ọmọ kan. Ilé tàbí ilé alájọpín, mílíọ̀nù 3.2 ní pupọ̀ jù, nítòsí ilé ìwé àti àdánidá.",
+        "found": "Ohun ìní mẹ́ta ti ọ́fíìsì bá oníbàárà yìí mu. Àwọn rèé, èyí tó dára jù lákọ̀ọ́kọ́.",
+        "listings": {
+          "one": {
+            "title": "Ilé pẹ̀lú ọgbà",
+            "facts": "Yàrá 5 · 142 m² · 2,950,000 kr"
+          },
+          "two": {
+            "title": "Ilé alájọpín nítòsí ilé ìwé",
+            "facts": "Yàrá 4 · 104 m² · 2,450,000 kr"
+          },
+          "three": {
+            "title": "Ilé ìbejì tó mọ́lẹ̀",
+            "facts": "Yàrá 4 · 118 m² · 3,150,000 kr"
+          }
+        },
+        "send": "Fi ìjábọ̀ ránṣẹ́ sí oníbàárà",
+        "sent": "A ti fi ìjábọ̀ ránṣẹ́ sí oníbàárà"
+      },
+      "industries": {
+        "heading": "Pẹpẹ kan fún gbogbo ẹ̀ka",
+        "now": "Báyìí",
+        "soon": "Láìpẹ́",
+        "agents": {
+          "title": "Àwọn aṣojú ilé",
+          "text": "Ìrànlọ́wọ́ AI nínú ìpàdé oníbàárà tó ń so àwọn oníbàárà pọ̀ mọ́ ohun ìní ọ́fíìsì fúnra rẹ̀, tó sì ń pèsè ìjábọ̀ láti mú lọ sílé."
+        },
+        "property": {
+          "title": "Àwọn ilé-iṣẹ́ ohun ìní àti àwọn alákòóso",
+          "text": "Ìrànlọ́wọ́ pẹ̀lú yíyá, ìbéèrè àwọn ayálégbé àti iṣẹ́ ìwé, kí àkókò púpọ̀ lè wà fún ìṣàkóso gan-an."
+        },
+        "build": {
+          "title": "Ìkọ́lé",
+          "text": "Ìwé àkọsílẹ̀ tó gbọ́n jù àti iṣẹ́ àtúnṣe díẹ̀ lójoojúmọ́, láti ìṣètò dé ìfilọ́wọ́."
+        }
+      },
+      "instagram": "Tẹ̀lé Realt AI Work lórí Instagram"
+    }
+  },
+  "nav": {
+    "primary": "Ìtọ́kasí àkọ́kọ́",
+    "findMyHome": "Wá ilé mi"
+  },
+  "footer": {
+    "tagline": "Realt AI ń ràn ọ́ lọ́wọ́ láti lóye àwọn ohun àkọ́kọ́ rẹ kí o tó wo ilé.",
+    "copyright": "© {year} Realt AI. Gbogbo ẹ̀tọ́ wà ní ìpamọ́.",
+    "privacyLink": "Ìlànà àṣírí",
+    "termsLink": "Àwọn òfin lílò",
+    "contactHeading": "Kàn sí wa",
+    "contactIntro": "Kàn sí olórí àgbà àti olùgbéejáde àgbà wa fún ìbéèrè, àjọṣepọ̀ àti àwọn nǹkan mìíràn.",
+    "followHeading": "Tẹ̀lé wa",
+    "legalNav": "Àwọn ìjápọ̀ òfin"
+  },
+  "metadata": {
+    "title": "Realt AI – Ṣe ìpinnu ilé tó dára jù",
+    "description": "Realt AI jẹ́ olùrànlọ́wọ́ ìpinnu tó gbọ́n tó ń ràn ọ́ lọ́wọ́ láti lóye àwọn ohun àkọ́kọ́ rẹ, wọ̀n àǹfààní àti àléébù, kí o sì yan ilé tó tọ́ pẹ̀lú ìgboyà."
+  },
+  "common": {
+    "skipToContent": "Fò sí àkóónú àkọ́kọ́"
+  },
+  "locale": {
+    "search": "Wá èdè",
+    "noResults": "A kò rí èdè kankan",
+    "label": "Èdè"
+  },
+  "accountMenu": {
+    "menuLabel": "Àkójọ àkọọ́lẹ̀",
+    "signIn": "Wọlé",
+    "signInTitle": "Wọlé",
+    "signInDescription": "Wọlé láti fi ìwádìí pamọ́ kí o sì tẹ̀síwájú láti ibi tí o dúró sí.",
+    "profile": "Àkọsílẹ̀ ara ẹni",
+    "settings": "Ètò",
+    "mySearches": "Àwọn ìwádìí tí a fi pamọ́",
+    "signOut": "Jáde"
+  },
+  "welcome": {
+    "back": "Káàbọ̀ padà, {name}",
+    "first": "Káàbọ̀, {name}",
+    "backNoName": "Káàbọ̀ padà",
+    "firstNoName": "Káàbọ̀"
+  },
+  "notFound": {
+    "title": "Ojú-ìwé yìí kò sí",
+    "text": "Ìjápọ̀ náà lè jẹ́ àṣìṣe, tàbí a ti gbé ojú-ìwé náà lọ.",
+    "home": "Lọ sí ojú-ìwé àkọ́kọ́",
+    "search": "Wá ilé mi tó kàn"
+  },
+  "theme": {
+    "light": "ìmọ́lẹ̀",
+    "dark": "òkùnkùn",
+    "system": "ẹ̀rọ",
+    "switchLabel": "Yí àkòrí padà, báyìí {theme}"
+  }
+}

@@ -2,20 +2,14 @@
 
 import { useEffect, useRef, useState } from "react";
 import { Check, LogOut, Settings } from "lucide-react";
-import { useLocale, useTranslations } from "next-intl";
+import { useTranslations } from "next-intl";
 import { useTheme } from "next-themes";
 
+import { LanguageList } from "@/components/language-list";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import { usePathname, useRouter } from "@/i18n/navigation";
-import { routing, type AppLocale } from "@/i18n/routing";
 import { cn } from "@/lib/utils";
 import type { BrokerOfficeInfo } from "@/types/broker";
-
-/** Add a language name here whenever a locale is added to i18n/routing.ts. */
-const LANGUAGE_NAMES: Record<AppLocale, string> = {
-  en: "English",
-  sv: "Svenska",
-};
 
 const THEMES = ["light", "dark", "system"] as const;
 const THEME_KEYS = { light: "themeLight", dark: "themeDark", system: "themeSystem" } as const;
@@ -133,7 +127,6 @@ function BrokerSettingsDialog({
   onOpenChange: (open: boolean) => void;
 }) {
   const t = useTranslations("assistant.brokerMenu");
-  const locale = useLocale() as AppLocale;
   const router = useRouter();
   const pathname = usePathname();
   const { theme, setTheme } = useTheme();
@@ -172,21 +165,11 @@ function BrokerSettingsDialog({
               {t("language")}
             </h3>
             <p className="text-xs text-muted-foreground">{t("languageHint")}</p>
-            <div role="radiogroup" aria-labelledby="broker-language" className="grid grid-cols-2 gap-2">
-              {routing.locales.map((value) => (
-                <button
-                  key={value}
-                  type="button"
-                  role="radio"
-                  aria-checked={value === locale}
-                  className={optionClass(value === locale)}
-                  onClick={() => router.replace(pathname, { locale: value })}
-                >
-                  {LANGUAGE_NAMES[value]}
-                  {value === locale && <Check className="h-4 w-4" aria-hidden="true" />}
-                </button>
-              ))}
-            </div>
+            <LanguageList
+              className="rounded-xl border border-border p-2"
+              listClassName="max-h-56"
+              onSelect={(code) => router.replace(pathname, { locale: code })}
+            />
           </section>
 
           <section className="space-y-2">

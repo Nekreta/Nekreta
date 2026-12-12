@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Dewch o hyd i'r lle rydych chi'n perthyn iddo",
+      "text": "Sefydlwyd Realt AI ar y gred y dylai chwilio am gartref fod yn fwy na dod o hyd i le i fyw. Dylai fod yn ymwneud â darganfod lle y gall bywyd ffynnu go iawn.",
+      "scroll": "Sgroliwch i lawr"
+    },
+    "hero": {
+      "heading": "Chwilio am gartref newydd? Rydych chi yn y lle iawn.",
+      "paragraph1": "P'un a ydych am rentu fflat, prynu eich cartref cyntaf neu ddod o hyd i le i ddechrau o'r newydd, mae Realt AI yn eich helpu drwy'r chwilio am gartref i gyd. Archwiliwch bosibiliadau newydd, darganfyddwch ardaloedd sy'n gweddu i'ch ffordd o fyw a chael help i ddod o hyd i gartref sy'n teimlo'n iawn go iawn – nid ar bapur yn unig, ond ym mywyd bob dydd hefyd.",
+      "paragraph2": "A'r rhan orau? Mae Realt AI yn hollol am ddim i bobl sy'n chwilio am gartref. Dim ffioedd cudd, dim uwchraddio taledig a dim costau ychwanegol. Rydyn ni yma i'ch helpu i ddod o hyd i'r lle iawn – ac ni ddylai gostio ceiniog i chi.",
+      "cta": "Dod o hyd i fy nghartref nesaf"
+    },
+    "showcase": {
+      "label": "Gliniadur a ffôn yn dangos yr un sgwrs Realt AI. Mae rhywun yn teipio ble mae am fyw, yn cael 87 y cant o gyfatebiaeth ac yn dysgu bod ap Realt AI yn cyrraedd ar 15 Chwefror 2027.",
+      "newSearch": "Chwiliad newydd",
+      "history": "Sgyrsiau diweddar",
+      "syncedPhone": "Wedi'i gysoni â'r ffôn",
+      "syncedLaptop": "Wedi'i gysoni â'r gliniadur",
+      "placeholder": "Anfonwch neges at Realt AI…",
+      "bestMatch": "Cyfatebiaeth orau",
+      "home": "Fflat un ystafell wely olau gyda balconi",
+      "homeFacts": "Södermalm · 54 m² · 3,950,000 kr",
+      "lines": {
+        "q1": "Ble hoffech chi fyw? Dywedwch wrtha i'r ardal a'r ddinas.",
+        "q2": "Gwych. Ydych chi am rentu neu brynu?",
+        "a2": "Prynu, un ystafell wely gyda balconi",
+        "found": "Rwyf wedi edrych drwy'r cartrefi ac wedi dod o hyd i'r un sy'n gweddu orau i chi.",
+        "app": "Gyda llaw, cyfrinach: mae Realt AI yn dod fel ap ar gyfer iPhone ac Android ar 15 Chwefror 2027. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Amdanom ni",
+      "statement": "Rydyn ni'n adeiladu'r ffordd glyfraf o ddod o hyd i'r lle rydych chi'n perthyn iddo.",
+      "cols": {
+        "what": {
+          "title": "Beth rydyn ni'n ei wneud",
+          "text": "Mae Realt AI yn deall eich anghenion, eich cyllideb a'ch bywyd bob dydd, ac yn dod o hyd i gartrefi sy'n gweddu i chi go iawn. Caiff pob argymhelliad ei esbonio, fel eich bod yn gwybod pam."
+        },
+        "money": {
+          "title": "Sut rydyn ni'n gwneud arian",
+          "text": "Mae Realt AI am ddim a bydd yn aros am ddim i bobl sy'n chwilio am gartref. Rydyn ni'n gwneud arian drwy bartneriaethau ag asiantau tai a chwmnïau tai, byth gennych chi."
+        },
+        "vision": {
+          "title": "Ein gweledigaeth",
+          "text": "Dechreuon ni gyda myfyrwyr a phobl ifanc. Nawr rydyn ni'n adeiladu ar gyfer y farchnad dai gyfan, yn Sweden yn gyntaf ac yna yng ngweddill y byd."
+        }
+      },
+      "stats": {
+        "freeLabel": "Am ddim i chwilwyr cartref",
+        "launchLabel": "Lansio yn Sweden",
+        "aiLabel": "Sy'n esbonio pob dewis"
+      }
+    },
+    "countdown": {
+      "date": "1 CHWE 2027 · 10:00",
+      "eyebrow": "Lansio",
+      "heading": "Lansio ar 1 Chwefror 2027 am 10:00",
+      "sweden": "Rydyn ni'n dechrau yn Sweden.",
+      "days": "diwrnod",
+      "hours": "awr",
+      "minutes": "munud",
+      "seconds": "eiliad",
+      "launched": "Mae Realt AI wedi lansio.",
+      "waitlist": {
+        "heading": "Ymunwch â'r rhestr aros",
+        "description": "Rhowch eich e-bost a byddwn yn anfon un neges pan fydd Realt AI yn lansio.",
+        "placeholder": "Eich cyfeiriad e-bost",
+        "button": "Ymuno",
+        "sending": "Yn ymuno…",
+        "success": "Rydych chi ar y rhestr. Byddwn yn anfon e-bost pan fydd Realt AI yn lansio.",
+        "invalid": "Rhowch gyfeiriad e-bost dilys.",
+        "error": "Aeth rhywbeth o'i le. Rhowch gynnig arall arni.",
+        "consent": "Dim ond i roi gwybod am y lansiad rydyn ni'n defnyddio eich e-bost."
+      }
+    },
+    "how": {
+      "heading": "Sut mae Realt AI yn gweithio?",
+      "subheading": "Mae'r rhan fwyaf o wasanaethau chwilio yn dangos cartrefi i chi yn unig. Mae Realt AI yn dechrau gyda chi: mae'n dysgu beth sy'n bwysig, yn ei bwyso'n onest ac yn esbonio pob argymhelliad.",
+      "steps": {
+        "describe": {
+          "title": "Yn eich deall mewn iaith bob dydd",
+          "description": "Ysgrifennwch fel rydych chi'n siarad. Mae Realt AI yn darllen eich cyllideb, eich taith i'r gwaith, y lle, eich ffordd o fyw a'r pethau na wnewch chi eu derbyn o gwbl o'ch geiriau eich hun, ac yn eu troi'n broffil strwythuredig."
+        },
+        "weights": {
+          "title": "Yn dysgu beth sydd bwysicaf",
+          "description": "Nid yw pob dymuniad yn pwyso'r un faint. Mae eich blaenoriaethau'n dod yn bwysau, fel mai'r hyn sydd bwysicaf i chi sy'n penderfynu'r canlyniad."
+        },
+        "conflicts": {
+          "title": "Yn gweld gwrthdaro cyn i chi wneud",
+          "description": "Pan fydd dau ddymuniad yn tynnu i gyfeiriadau gwahanol, mae Realt AI yn dweud wrthych ar unwaith ac yn eich helpu i ddewis, yn lle esgus y gallwch gael popeth."
+        },
+        "score": {
+          "title": "Yn sgorio pob cartref yn dryloyw",
+          "description": "Mae pob cartref yn cael sgôr cyfatebiaeth yn seiliedig ar eich blaenoriaethau wedi'u pwysoli, gyda rhesymau o blaid ac yn erbyn, dim blwch du."
+        }
+      },
+      "visual": {
+        "message": "Rydyn ni'n ddau, cartref 3 ystafell yn Stockholm, dan 4 miliwn kr, uchafswm o 30 munud i'r gwaith, ardal dawel.",
+        "chipBudget": "Cyllideb ≤ 4,000,000 kr",
+        "chipCommute": "Taith ≤ 30 mun",
+        "chipSpace": "3 ystafell",
+        "chipLifestyle": "Ardal dawel",
+        "weightBudget": "Cyllideb",
+        "weightCommute": "Taith",
+        "weightSpace": "Lle",
+        "conflictTitle": "Gwrthdaro blaenoriaethau",
+        "conflictA": "Ardal dawel",
+        "conflictB": "Canol dinas bywiog",
+        "conflictHint": "Mae'r ddau hyn yn aml yn gwrthdaro. Pa un sy'n bwysicach?",
+        "score": "87% cyfatebiaeth",
+        "reasonBudget": "O fewn eich cyllideb",
+        "reasonCommute": "24 mun i'r gwaith",
+        "reasonTradeoff": "Dim parcio wedi'i gynnwys",
+        "caption": "Enghraifft ddarluniadol."
+      }
+    },
+    "features": {
+      "eyebrow": "Nodweddion",
+      "heading": "Mwy na chwiliad cyffredin",
+      "caption": "Enghreifftiau darluniadol.",
+      "visual": {
+        "work": "Gwaith",
+        "gym": "Campfa",
+        "friends": "Ffrindiau",
+        "minutes": "mun"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Archwiliwch fywyd o gwmpas y cartref",
+          "text": "Gwelwch pa mor bell yw'r gwaith, y gampfa a ffrindiau, a beth sydd gerllaw: siopau bwyd, parciau a thrafnidiaeth gyhoeddus. Y cyfan ar un map, cyn i chi fynd i weld y lle.",
+          "label": "Map gyda'r cartref yn y canol ac amseroedd teithio i'r gwaith (22 mun), y gampfa (6 mun) a ffrindiau (15 mun), ynghyd â siopau bwyd, parciau a thrafnidiaeth gyhoeddus gerllaw.",
+          "filters": {
+            "groceries": "Siopau bwyd",
+            "parks": "Parc",
+            "transit": "Trafnidiaeth"
+          }
+        },
+        "report": {
+          "title": "Eich adroddiad penderfynu",
+          "text": "Pan fydd Realt AI yn dod i'ch adnabod, cewch adroddiad o'r cartrefi sy'n gweddu orau, pam maen nhw'n gweddu a ble efallai y bydd angen i chi gyfaddawdu. Cadwch ef neu ei rannu â'r person y byddwch yn byw gydag ef.",
+          "label": "Adroddiad penderfynu lle mai'r gyfatebiaeth orau yw fflat dwy ystafell wely olau gyda balconi ar 87%, gyda rhesymau o blaid ac yn erbyn, a dau ddewis arall ar 81% a 74%.",
+          "visual": {
+            "save": "Cadw",
+            "share": "Rhannu",
+            "title": "Eich adroddiad penderfynu",
+            "bestMatch": "Cyfatebiaeth orau",
+            "home": "Fflat golau gyda balconi",
+            "facts": "3 ystafell · 74 m² · 3,950,000 kr",
+            "pro1": "O fewn eich cyllideb",
+            "pro2": "24 mun i'r gwaith",
+            "pro3": "Stryd dawel ger parc",
+            "con1": "Dim lifft",
+            "more": "Dewisiadau da eraill",
+            "alt1": "Tŷ teras mewn ardal dawel",
+            "alt2": "Fflat gyda balconi mawr"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Felly am beth ydych chi'n aros? Dewch o hyd i gartref eich breuddwydion.",
+      "text": "Dim ond ychydig funudau mae'n ei gymryd i ddweud wrth Realt AI beth sy'n bwysig i chi. Hollol am ddim, dim dal.",
+      "steps": {
+        "tell": "Dywedwch wrthym beth rydych chi ei eisiau",
+        "report": "Cael eich adroddiad penderfynu",
+        "home": "Dod o hyd i'ch cartref"
+      },
+      "button": "Dechrau"
+    },
+    "work": {
+      "heading": "Gweithio ym maes eiddo? Edrychwch ar Realt AI Work.",
+      "text": "Deallusrwydd artiffisial sy'n helpu cwmnïau eiddo ac adeiladu yn eu gwaith bob dydd, o awtomeiddio i offer clyfrach. Fel bod eich gwaith yn haws ac yn gyflymach.",
+      "text2": "Mae llawer o'r gwaith yn y diwydiant yn mynd ar yr un tasgau dro ar ôl tro: casglu gwybodaeth, paratoi dogfennau ac ateb yr un cwestiynau. Mae Realt AI Work yn cymryd y rhannau hynny drosodd, fel y gallwch dreulio eich amser ar yr hyn sydd wir eich angen chi.",
+      "status": "Yn cael ei ddatblygu nawr: Realt AI Work ar gyfer asiantau tai",
+      "tablet": {
+        "label": "Llechen gyda Realt AI Work mewn cyfarfod cleient: mae'r asiant yn teipio beth mae'r cleient yn chwilio amdano, mae Work yn dewis y tri eiddo gan y swyddfa sy'n gweddu orau ac mae'r adroddiad yn cael ei anfon at y cleient.",
+        "office": "Eich asiantaeth",
+        "nav": {
+          "meeting": "Cyfarfod cleient",
+          "listings": "Ein heiddo",
+          "reports": "Adroddiadau"
+        },
+        "onlyOurs": "Eiddo'r swyddfa yn unig",
+        "placeholder": "Disgrifiwch beth mae'r cleient yn chwilio amdano …",
+        "request": "Teulu gydag un plentyn. Tŷ neu dŷ teras, uchafswm 3.2 miliwn, yn agos at ysgolion a natur.",
+        "found": "Mae tri eiddo gan y swyddfa yn gweddu i'r cleient hwn. Dyma nhw, y gorau yn gyntaf.",
+        "listings": {
+          "one": {
+            "title": "Tŷ gyda gardd",
+            "facts": "5 ystafell · 142 m² · 2,950,000 kr"
+          },
+          "two": {
+            "title": "Tŷ teras ger ysgolion",
+            "facts": "4 ystafell · 104 m² · 2,450,000 kr"
+          },
+          "three": {
+            "title": "Tŷ pâr golau",
+            "facts": "4 ystafell · 118 m² · 3,150,000 kr"
+          }
+        },
+        "send": "Anfon adroddiad at y cleient",
+        "sent": "Mae'r adroddiad wedi'i anfon at y cleient"
+      },
+      "industries": {
+        "heading": "Un platfform i'r diwydiant cyfan",
+        "now": "Nawr",
+        "soon": "Yn dod yn fuan",
+        "agents": {
+          "title": "Asiantau tai",
+          "text": "Cymorth deallusrwydd artiffisial yn y cyfarfod cleient sy'n paru cleientiaid ag eiddo'r swyddfa ei hun ac yn paratoi adroddiad i fynd adref."
+        },
+        "property": {
+          "title": "Cwmnïau eiddo a rheolwyr",
+          "text": "Help gyda gosod, cwestiynau tenantiaid a gwaith papur, fel bod mwy o amser ar gyfer y rheoli ei hun."
+        },
+        "build": {
+          "title": "Adeiladu",
+          "text": "Dogfennaeth glyfrach a llai o dasgau ailadroddus bob dydd, o gynllunio i drosglwyddo."
+        }
+      },
+      "instagram": "Dilynwch Realt AI Work ar Instagram"
+    }
+  },
+  "nav": {
+    "primary": "Prif lywio",
+    "findMyHome": "Dod o hyd i fy nghartref"
+  },
+  "footer": {
+    "tagline": "Mae Realt AI yn eich helpu i ddeall eich blaenoriaethau cyn i chi edrych ar gartrefi.",
+    "copyright": "© {year} Realt AI. Cedwir pob hawl.",
+    "privacyLink": "Polisi preifatrwydd",
+    "termsLink": "Telerau defnyddio",
+    "contactHeading": "Cysylltwch â ni",
+    "contactIntro": "Cysylltwch â'n Prif Weithredwr a'n prif ddatblygwr am gwestiynau, partneriaethau a mwy.",
+    "followHeading": "Dilynwch ni",
+    "legalNav": "Dolenni cyfreithiol"
+  },
+  "metadata": {
+    "title": "Realt AI – Gwnewch benderfyniadau tai gwell",
+    "description": "Mae Realt AI yn gynorthwyydd penderfynu deallus sy'n eich helpu i ddeall eich blaenoriaethau, pwyso a mesur y manteision a'r anfanteision a dewis y cartref iawn yn hyderus."
+  },
+  "common": {
+    "skipToContent": "Neidio i'r prif gynnwys"
+  },
+  "locale": {
+    "search": "Chwilio am iaith",
+    "noResults": "Dim ieithoedd wedi'u canfod",
+    "label": "Iaith"
+  },
+  "accountMenu": {
+    "menuLabel": "Dewislen cyfrif",
+    "signIn": "Mewngofnodi",
+    "signInTitle": "Mewngofnodi",
+    "signInDescription": "Mewngofnodwch i gadw chwiliadau a pharhau o'r man lle gwnaethoch adael.",
+    "profile": "Proffil",
+    "settings": "Gosodiadau",
+    "mySearches": "Chwiliadau wedi'u cadw",
+    "signOut": "Allgofnodi"
+  },
+  "welcome": {
+    "back": "Croeso'n ôl, {name}",
+    "first": "Croeso, {name}",
+    "backNoName": "Croeso'n ôl",
+    "firstNoName": "Croeso"
+  },
+  "notFound": {
+    "title": "Nid yw'r dudalen hon yn bodoli",
+    "text": "Efallai fod y ddolen yn anghywir, neu fod y dudalen wedi symud.",
+    "home": "Mynd i'r hafan",
+    "search": "Dod o hyd i fy nghartref nesaf"
+  },
+  "theme": {
+    "light": "golau",
+    "dark": "tywyll",
+    "system": "system",
+    "switchLabel": "Newid thema, ar hyn o bryd {theme}"
+  }
+}

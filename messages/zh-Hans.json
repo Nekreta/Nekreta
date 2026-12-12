@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "找到属于你的地方",
+      "text": "Realt AI 的创立源于一个信念：找房子不应只是找一个住的地方，而应该是发现一个让生活真正绽放的地方。",
+      "scroll": "向下滚动"
+    },
+    "hero": {
+      "heading": "在找新家？你来对地方了。",
+      "paragraph1": "无论你想租一套公寓、买下人生第一套房，还是找个地方重新开始，Realt AI 都会陪你走完整个找房之路。探索新的可能，发现适合你生活方式的街区，并获得帮助，找到一个真正适合你的家——不只是纸面上合适，更是在日常生活中合适。",
+      "paragraph2": "最棒的是什么？Realt AI 对找房的人完全免费。没有隐藏费用，没有付费升级，也没有额外开销。我们在这里帮助你找到合适的地方——这不应该花你一分钱。",
+      "cta": "找到我的下一个家"
+    },
+    "showcase": {
+      "label": "一台笔记本电脑和一部手机显示着同一段 Realt AI 对话。有人输入想住的地方，得到 87% 的匹配度，并得知 Realt AI 应用将于 2027 年 2 月 15 日推出。",
+      "newSearch": "新搜索",
+      "history": "最近的对话",
+      "syncedPhone": "已与手机同步",
+      "syncedLaptop": "已与电脑同步",
+      "placeholder": "给 Realt AI 发消息…",
+      "bestMatch": "最佳匹配",
+      "home": "带阳台的明亮一居室",
+      "homeFacts": "Södermalm · 54 平方米 · 3,950,000 克朗",
+      "lines": {
+        "q1": "你想住在哪里？告诉我区域和城市。",
+        "q2": "好的。你想租还是买？",
+        "a2": "买，一套带阳台的一居室",
+        "found": "我看过了所有房源，找到了最适合你的那一套。",
+        "app": "顺便透露个秘密：Realt AI 将于 2027 年 2 月 15 日推出 iPhone 和 Android 应用。📱"
+      }
+    },
+    "about": {
+      "eyebrow": "关于我们",
+      "statement": "我们正在打造找到归属之地的最聪明方式。",
+      "cols": {
+        "what": {
+          "title": "我们做什么",
+          "text": "Realt AI 了解你的需求、预算和日常生活，找到真正适合你的房子。每条推荐都有解释，让你知道为什么。"
+        },
+        "money": {
+          "title": "我们如何盈利",
+          "text": "Realt AI 对找房的人现在免费，将来也免费。我们的收入来自与房产经纪人和住房公司的合作，绝不来自你。"
+        },
+        "vision": {
+          "title": "我们的愿景",
+          "text": "我们从学生和年轻人开始。现在我们正为整个住房市场打造服务，先从瑞典开始，再走向全世界。"
+        }
+      },
+      "stats": {
+        "freeLabel": "对找房者免费",
+        "launchLabel": "在瑞典上线",
+        "aiLabel": "解释每一个选择"
+      }
+    },
+    "countdown": {
+      "date": "2027 年 2 月 1 日 · 10:00",
+      "eyebrow": "上线",
+      "heading": "2027 年 2 月 1 日 10:00 上线",
+      "sweden": "我们从瑞典开始。",
+      "days": "天",
+      "hours": "小时",
+      "minutes": "分钟",
+      "seconds": "秒",
+      "launched": "Realt AI 已上线。",
+      "waitlist": {
+        "heading": "加入候补名单",
+        "description": "输入你的邮箱，Realt AI 上线时我们会给你发一条消息。",
+        "placeholder": "你的邮箱地址",
+        "button": "加入",
+        "sending": "正在加入…",
+        "success": "你已在名单上。Realt AI 上线时我们会发邮件通知你。",
+        "invalid": "请输入有效的邮箱地址。",
+        "error": "出了点问题，请重试。",
+        "consent": "我们只会用你的邮箱通知你上线消息。"
+      }
+    },
+    "how": {
+      "heading": "Realt AI 是如何工作的？",
+      "subheading": "大多数搜索工具只是给你看房源。Realt AI 从你开始：了解什么对你重要，诚实地权衡，并解释每一条推荐。",
+      "steps": {
+        "describe": {
+          "title": "用日常语言理解你",
+          "description": "像说话一样写下来。Realt AI 会从你的话里读出预算、通勤、面积、生活方式和绝对不能接受的条件，并整理成一份结构化的档案。"
+        },
+        "weights": {
+          "title": "了解什么最重要",
+          "description": "并不是每个愿望都同样重要。你的优先级会变成权重，让你最在意的事情决定结果。"
+        },
+        "conflicts": {
+          "title": "比你更早发现冲突",
+          "description": "当两个愿望相互矛盾时，Realt AI 会立刻告诉你并帮你做出选择，而不是假装你可以全都要。"
+        },
+        "score": {
+          "title": "透明地为每套房子打分",
+          "description": "每套房子都会根据你加权后的优先级获得匹配分数，并列出利弊理由，没有黑箱。"
+        }
+      },
+      "visual": {
+        "message": "我们两个人，想在斯德哥尔摩找一套三居室，400 万克朗以内，到公司最多 30 分钟，安静的街区。",
+        "chipBudget": "预算 ≤ 4,000,000 克朗",
+        "chipCommute": "通勤 ≤ 30 分钟",
+        "chipSpace": "3 个房间",
+        "chipLifestyle": "安静街区",
+        "weightBudget": "预算",
+        "weightCommute": "通勤",
+        "weightSpace": "面积",
+        "conflictTitle": "优先级冲突",
+        "conflictA": "安静街区",
+        "conflictB": "热闹的市中心",
+        "conflictHint": "这两者常常相互矛盾。哪个更重要？",
+        "score": "匹配度 87%",
+        "reasonBudget": "符合你的预算",
+        "reasonCommute": "到公司 24 分钟",
+        "reasonTradeoff": "不含停车位",
+        "caption": "示例仅供说明。"
+      }
+    },
+    "features": {
+      "eyebrow": "功能",
+      "heading": "不只是一次普通的搜索",
+      "caption": "示例仅供说明。",
+      "visual": {
+        "work": "公司",
+        "gym": "健身房",
+        "friends": "朋友",
+        "minutes": "分钟"
+      },
+      "spotlight": {
+        "area": {
+          "title": "探索房子周围的生活",
+          "text": "看看到公司、健身房和朋友家有多远，以及附近有什么：超市、公园和公共交通。全部显示在一张地图上，看房之前就能了解。",
+          "label": "一张地图，中间是一套房子，显示到公司（22 分钟）、健身房（6 分钟）和朋友家（15 分钟）的通勤时间，以及附近的超市、公园和公共交通。",
+          "filters": {
+            "groceries": "超市",
+            "parks": "公园",
+            "transit": "公共交通"
+          }
+        },
+        "report": {
+          "title": "你的决策报告",
+          "text": "当 Realt AI 了解你之后，你会收到一份报告，列出最适合你的房子、为什么适合，以及你可能需要妥协的地方。保存下来，或分享给将要和你一起住的人。",
+          "label": "一份决策报告：最佳匹配是一套带阳台的明亮两居室，匹配度 87%，附有利弊理由，另外还有两个匹配度分别为 81% 和 74% 的选择。",
+          "visual": {
+            "save": "保存",
+            "share": "分享",
+            "title": "你的决策报告",
+            "bestMatch": "最佳匹配",
+            "home": "带阳台的明亮公寓",
+            "facts": "3 个房间 · 74 平方米 · 3,950,000 克朗",
+            "pro1": "在预算之内",
+            "pro2": "到公司 24 分钟",
+            "pro3": "公园旁的安静街道",
+            "con1": "没有电梯",
+            "more": "更多好选择",
+            "alt1": "安静街区的联排别墅",
+            "alt2": "带大阳台的公寓"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "那你还在等什么？找到你的梦想之家吧。",
+      "text": "只需几分钟，就能告诉 Realt AI 什么对你最重要。完全免费，没有套路。",
+      "steps": {
+        "tell": "告诉我们你想要什么",
+        "report": "获取你的决策报告",
+        "home": "找到你的家"
+      },
+      "button": "开始使用"
+    },
+    "work": {
+      "heading": "从事房地产行业？了解一下 Realt AI Work。",
+      "text": "帮助房地产和建筑公司处理日常工作的 AI，从自动化到更智能的工具，让你的工作更轻松、更高效。",
+      "text2": "行业里大量工作都在重复同样的任务：收集信息、整理文件、回答同样的问题。Realt AI Work 会接手这些部分，让你把时间花在真正需要你的事情上。",
+      "status": "正在开发中：面向房产经纪人的 Realt AI Work",
+      "tablet": {
+        "label": "客户会面中使用 Realt AI Work 的平板电脑：经纪人输入客户的需求，Work 挑选出公司最合适的三套房源，并把报告发送给客户。",
+        "office": "你的经纪公司",
+        "nav": {
+          "meeting": "客户会面",
+          "listings": "我们的房源",
+          "reports": "报告"
+        },
+        "onlyOurs": "仅限本公司房源",
+        "placeholder": "描述客户在找什么 …",
+        "request": "有一个孩子的家庭。独栋或联排别墅，最多 320 万，靠近学校和大自然。",
+        "found": "本公司有三套房源适合这位客户。按匹配度从高到低排列如下。",
+        "listings": {
+          "one": {
+            "title": "带花园的独栋别墅",
+            "facts": "5 个房间 · 142 平方米 · 2,950,000 克朗"
+          },
+          "two": {
+            "title": "学校附近的联排别墅",
+            "facts": "4 个房间 · 104 平方米 · 2,450,000 克朗"
+          },
+          "three": {
+            "title": "明亮的双拼别墅",
+            "facts": "4 个房间 · 118 平方米 · 3,150,000 克朗"
+          }
+        },
+        "send": "把报告发送给客户",
+        "sent": "报告已发送给客户"
+      },
+      "industries": {
+        "heading": "一个平台，服务整个行业",
+        "now": "现在",
+        "soon": "即将推出",
+        "agents": {
+          "title": "房产经纪人",
+          "text": "在客户会面中提供 AI 支持，把客户与公司自己的房源进行匹配，并生成一份可以带回家的报告。"
+        },
+        "property": {
+          "title": "房地产公司和物业管理方",
+          "text": "协助出租、回答租户问题和处理文书，让更多时间用于真正的管理工作。"
+        },
+        "build": {
+          "title": "建筑",
+          "text": "更智能的文件，更少的重复任务，从规划到交付。"
+        }
+      },
+      "instagram": "在 Instagram 上关注 Realt AI Work"
+    }
+  },
+  "nav": {
+    "primary": "主导航",
+    "findMyHome": "找到我的家"
+  },
+  "footer": {
+    "tagline": "Realt AI 帮你在看房之前先理清自己的优先级。",
+    "copyright": "© {year} Realt AI。保留所有权利。",
+    "privacyLink": "隐私政策",
+    "termsLink": "使用条款",
+    "contactHeading": "联系我们",
+    "contactIntro": "如有问题、合作或其他事宜，请联系我们的首席执行官兼首席开发者。",
+    "followHeading": "关注我们",
+    "legalNav": "法律链接"
+  },
+  "metadata": {
+    "title": "Realt AI——做出更好的住房决策",
+    "description": "Realt AI 是一个智能决策助手，帮助你了解自己的优先级、权衡利弊，并自信地选择合适的家。"
+  },
+  "common": {
+    "skipToContent": "跳到主要内容"
+  },
+  "locale": {
+    "search": "搜索语言",
+    "noResults": "未找到语言",
+    "label": "语言"
+  },
+  "accountMenu": {
+    "menuLabel": "账户菜单",
+    "signIn": "登录",
+    "signInTitle": "登录",
+    "signInDescription": "登录后即可保存搜索，并从上次离开的地方继续。",
+    "profile": "个人资料",
+    "settings": "设置",
+    "mySearches": "已保存的搜索",
+    "signOut": "退出登录"
+  },
+  "welcome": {
+    "back": "欢迎回来，{name}",
+    "first": "欢迎，{name}",
+    "backNoName": "欢迎回来",
+    "firstNoName": "欢迎"
+  },
+  "notFound": {
+    "title": "此页面不存在",
+    "text": "链接可能有误，或页面已被移动。",
+    "home": "返回首页",
+    "search": "找到我的下一个家"
+  },
+  "theme": {
+    "light": "浅色",
+    "dark": "深色",
+    "system": "跟随系统",
+    "switchLabel": "切换主题，当前为{theme}"
+  }
+}

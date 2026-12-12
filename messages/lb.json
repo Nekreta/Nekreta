@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Fann d'Plaz, wou s du doheem bass",
+      "text": "Realt AI gouf op Basis vun der Iwwerzeegung gegrënnt, datt d'Sich no engem Doheem méi soll sinn wéi just eng Plaz fir ze wunnen ze fannen. Et soll drëm goen, eng Plaz ze entdecken, wou d'Liewe wierklech opbléie kann.",
+      "scroll": "Erof scrollen"
+    },
+    "hero": {
+      "heading": "Op der Sich no engem neien Doheem? Da bass du hei richteg.",
+      "paragraph1": "Egal ob s du eng Wunneng lounen, däin éischt Haus kafen oder eng Plaz fir en Neiufank fanne wëlls, Realt AI hëlleft dir während der ganzer Wunnengssich. Entdeck nei Méiglechkeeten, fann Quartiere, déi zu dengem Liewensstil passen, a kritt Hëllef fir en Doheem ze fannen, dat wierklech passt – net nëmmen um Pabeier, mä och am Alldag.",
+      "paragraph2": "An dat Bescht? Realt AI ass fir Wunnengssichend komplett gratis. Keng verstoppte Fraisen, keng bezuelt Upgrades a keng zousätzlech Käschten. Mir sinn do, fir dir ze hëllefen, déi richteg Plaz ze fannen – an dat soll dech kee Cent kaschten.",
+      "cta": "Mäin nächst Doheem fannen"
+    },
+    "showcase": {
+      "label": "E Laptop an en Handy mat deem selwechte Realt AI-Chat. Een tippt, wou en wunne wëll, kritt 87 Prozent Iwwereneestëmmung a gewuer, datt d'Realt AI-App den 15. Februar 2027 erauskënnt.",
+      "newSearch": "Nei Sich",
+      "history": "Rezent Chats",
+      "syncedPhone": "Mam Handy synchroniséiert",
+      "syncedLaptop": "Mam Laptop synchroniséiert",
+      "placeholder": "Schreif Realt AI…",
+      "bestMatch": "Bescht Iwwereneestëmmung",
+      "home": "Hell Eenzëmmerwunneng mat Balkon",
+      "homeFacts": "Södermalm · 54 m² · 3.950.000 kr",
+      "lines": {
+        "q1": "Wou wëlls du wunnen? Sot mer de Quartier an d'Stad.",
+        "q2": "Super. Wëlls du lounen oder kafen?",
+        "a2": "Kafen, eng Schlofkummer mat Balkon",
+        "found": "Ech hunn d'Wunnenge gekuckt an déi fonnt, déi am beschte bei dech passt.",
+        "app": "Iwwregens, e Geheimnis: Realt AI kënnt den 15. Februar 2027 als App fir iPhone an Android. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Iwwer eis",
+      "statement": "Mir bauen déi schlauste Manéier, fir d'Plaz ze fannen, wou s du doheem bass.",
+      "cols": {
+        "what": {
+          "title": "Wat mir maachen",
+          "text": "Realt AI versteet deng Besoinen, däi Budget an däin Alldag a fënnt Wunnengen, déi wierklech bei dech passen. All Empfehlung gëtt erkläert, fir datt s du weess firwat."
+        },
+        "money": {
+          "title": "Wéi mir Suen verdéngen",
+          "text": "Realt AI ass a bleift gratis fir Wunnengssichend. Mir verdéngen eis Sue mat Partnerschafte mat Immobilienagenten a Wunnengsgesellschaften, ni mat dir."
+        },
+        "vision": {
+          "title": "Eis Visioun",
+          "text": "Mir hu mat Studenten a jonke Leit ugefaang. Elo baue mir fir de ganze Wunnengsmaart, fir d'éischt a Schweden an duerno am Rescht vun der Welt."
+        }
+      },
+      "stats": {
+        "freeLabel": "Gratis fir Wunnengssichend",
+        "launchLabel": "Lancement a Schweden",
+        "aiLabel": "Deen all Wiel erkläert"
+      }
+    },
+    "countdown": {
+      "date": "1. FEB 2027 · 10:00",
+      "eyebrow": "Lancement",
+      "heading": "Lancement den 1. Februar 2027 um 10:00",
+      "sweden": "Mir fänken a Schweden un.",
+      "days": "Deeg",
+      "hours": "Stonnen",
+      "minutes": "Minutten",
+      "seconds": "Sekonnen",
+      "launched": "Realt AI ass lancéiert.",
+      "waitlist": {
+        "heading": "Schreif dech op d'Waardelëscht",
+        "description": "Gëff deng E-Mail-Adress an a mir schécken dir eng eenzeg Noriicht, wann Realt AI lancéiert gëtt.",
+        "placeholder": "Deng E-Mail-Adress",
+        "button": "Matmaachen",
+        "sending": "Gëtt ageschriwwen…",
+        "success": "Du bass op der Lëscht. Mir schreiwen dir, wann Realt AI lancéiert gëtt.",
+        "invalid": "Gëff eng gëlteg E-Mail-Adress an.",
+        "error": "Eppes ass schifgaang. Probéier nach eng Kéier.",
+        "consent": "Mir benotzen deng E-Mail nëmmen, fir dech iwwer de Lancement z'informéieren."
+      }
+    },
+    "how": {
+      "heading": "Wéi funktionéiert Realt AI?",
+      "subheading": "Déi meescht Sichdéngschter weisen dir just Wunnengen. Realt AI fänkt bei dir un: et léiert, wat wichteg ass, weit et éierlech of an erkläert all Empfehlung.",
+      "steps": {
+        "describe": {
+          "title": "Versteet dech an einfacher Sprooch",
+          "description": "Schreif, wéi s du schwätz. Realt AI liest däi Budget, däi Wee op d'Aarbecht, de Raum, däi Liewensstil an dat, wat fir dech guer net a Fro kënnt, aus dengen eegene Wierder eraus a mécht e strukturéiert Profil draus."
+        },
+        "weights": {
+          "title": "Léiert, wat am wichtegsten ass",
+          "description": "Net all Wonsch weit gläich vill. Deng Prioritéite ginn zu Gewiichter, sou datt dat, wat dir am wichtegsten ass, d'Resultat bestëmmt."
+        },
+        "conflicts": {
+          "title": "Gesäit Konflikter virun dir",
+          "description": "Wann zwee Wënsch an entgéintgesate Richtunge zéien, seet Realt AI dir et direkt an hëlleft dir ze wielen, amplaz ze maachen, wéi wann s du alles kéints hunn."
+        },
+        "score": {
+          "title": "Bewäert all Wunneng transparent",
+          "description": "All Wunneng kritt e Score fir d'Iwwereneestëmmung op Basis vun denge gewiichte Prioritéiten, mat Grënn dofir an dogéint, keng Black Box."
+        }
+      },
+      "visual": {
+        "message": "Mir sinn zu zwee, eng 3-Zëmmer-Wunneng zu Stockholm, ënner 4 Milliounen kr, maximal 30 Minutten op d'Aarbecht, e roueg Quartier.",
+        "chipBudget": "Budget ≤ 4.000.000 kr",
+        "chipCommute": "Wee ≤ 30 Min.",
+        "chipSpace": "3 Zëmmer",
+        "chipLifestyle": "Roueg Quartier",
+        "weightBudget": "Budget",
+        "weightCommute": "Wee",
+        "weightSpace": "Raum",
+        "conflictTitle": "Prioritéitekonflikt",
+        "conflictA": "Roueg Quartier",
+        "conflictB": "Lieweg Stadzentrum",
+        "conflictHint": "Déi zwee stoussen dacks openeen. Wat ass méi wichteg?",
+        "score": "87 % Iwwereneestëmmung",
+        "reasonBudget": "Am Kader vun dengem Budget",
+        "reasonCommute": "24 Min. op d'Aarbecht",
+        "reasonTradeoff": "Parking net abegraff",
+        "caption": "Illustrativt Beispill."
+      }
+    },
+    "features": {
+      "eyebrow": "Funktiounen",
+      "heading": "Méi wéi eng normal Sich",
+      "caption": "Illustrativ Beispiller.",
+      "visual": {
+        "work": "Aarbecht",
+        "gym": "Fitness",
+        "friends": "Frënn",
+        "minutes": "Min."
+      },
+      "spotlight": {
+        "area": {
+          "title": "Entdeck d'Liewen ronderëm d'Wunneng",
+          "text": "Kuck, wéi wäit Aarbecht, Fitness a Frënn ewech sinn, a wat an der Géigend ass: Supermarchéen, Parken an ëffentlechen Transport. Alles op enger Kaart, éier s du op eng Visite gees.",
+          "label": "Eng Kaart mat der Wunneng an der Mëtt a Reeszäite bis op d'Aarbecht (22 Min.), an de Fitness (6 Min.) a bei d'Frënn (15 Min.), plus Supermarchéen, Parken an ëffentlechen Transport an der Géigend.",
+          "filters": {
+            "groceries": "Supermarché",
+            "parks": "Park",
+            "transit": "Transport"
+          }
+        },
+        "report": {
+          "title": "Däi Entscheedungsrapport",
+          "text": "Wann Realt AI dech kennt, kriss du e Rapport mat de Wunnengen, déi am beschte passen, firwat se passen a wou s du eventuell Kompromësser maache muss. Späicher en oder deel en mat där Persoun, mat där s du wunne wäerts.",
+          "label": "En Entscheedungsrapport, an deem déi bescht Iwwereneestëmmung eng hell Zweezëmmerwunneng mat Balkon mat 87 % ass, mat Grënn dofir an dogéint, an zwou weider Optioune mat 81 % a 74 %.",
+          "visual": {
+            "save": "Späicheren",
+            "share": "Deelen",
+            "title": "Däi Entscheedungsrapport",
+            "bestMatch": "Bescht Iwwereneestëmmung",
+            "home": "Hell Wunneng mat Balkon",
+            "facts": "3 Zëmmer · 74 m² · 3.950.000 kr",
+            "pro1": "Am Kader vun dengem Budget",
+            "pro2": "24 Min. op d'Aarbecht",
+            "pro3": "Roueg Strooss beim Park",
+            "con1": "Keen Lift",
+            "more": "Aner gutt Optiounen",
+            "alt1": "Reienhaus an engem rouege Quartier",
+            "alt2": "Wunneng mat grousse Balkon"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Also op wat waars du nach? Fann däin Dramhaus.",
+      "text": "Et dauert just e puer Minutten, fir Realt AI ze soen, wat dir wichteg ass. Komplett gratis, keen Haken.",
+      "steps": {
+        "tell": "Sot eis, wat s du wëlls",
+        "report": "Kritt däin Entscheedungsrapport",
+        "home": "Fann däin Doheem"
+      },
+      "button": "Ufänken"
+    },
+    "work": {
+      "heading": "Schaffs du an der Immobiliebranche? Kuck dir Realt AI Work un.",
+      "text": "KI, déi Immobilien- a Baufirmen an hirer deeglecher Aarbecht hëlleft, vun Automatiséierung bis zu méi schlauen Tools. Fir datt deng Aarbecht méi einfach a méi séier gëtt.",
+      "text2": "E groussen Deel vun der Aarbecht an der Branche geet ëmmer erëm op déi selwecht Aufgaben: Informatioune sammelen, Dokumenter preparéieren an déi selwecht Froen beäntweren. Realt AI Work iwwerhëlt déi Deeler, sou datt s du deng Zäit fir dat brauche kanns, wat dech wierklech brauch.",
+      "status": "Elo an der Entwécklung: Realt AI Work fir Immobilienagenten",
+      "tablet": {
+        "label": "En Tablet mat Realt AI Work bei engem Clientsgespréich: den Agent tippt, wat de Client sicht, Work wielt déi dräi Objete vum Büro, déi am beschte passen, an de Rapport gëtt dem Client geschéckt.",
+        "office": "Deng Agence",
+        "nav": {
+          "meeting": "Clientsgespréich",
+          "listings": "Eis Objeten",
+          "reports": "Rapporten"
+        },
+        "onlyOurs": "Nëmmen d'Objete vum Büro",
+        "placeholder": "Beschreif, wat de Client sicht …",
+        "request": "Famill mat engem Kand. Haus oder Reienhaus, maximal 3,2 Milliounen, no bei Schoulen an der Natur.",
+        "found": "Dräi Objete vum Büro passen zu dësem Client. Hei sinn se, dat Bescht als éischt.",
+        "listings": {
+          "one": {
+            "title": "Haus mat Gaart",
+            "facts": "5 Zëmmer · 142 m² · 2.950.000 kr"
+          },
+          "two": {
+            "title": "Reienhaus no bei Schoulen",
+            "facts": "4 Zëmmer · 104 m² · 2.450.000 kr"
+          },
+          "three": {
+            "title": "Hell Duebelhaus",
+            "facts": "4 Zëmmer · 118 m² · 3.150.000 kr"
+          }
+        },
+        "send": "Rapport un de Client schécken",
+        "sent": "De Rapport gouf un de Client geschéckt"
+      },
+      "industries": {
+        "heading": "Eng Plattform fir déi ganz Branche",
+        "now": "Elo",
+        "soon": "Geschwënn",
+        "agents": {
+          "title": "Immobilienagenten",
+          "text": "KI-Ënnerstëtzung am Clientsgespréich, déi Clienten mat den eegenen Objete vum Büro zesummebréngt an e Rapport fir mat heem virbereet."
+        },
+        "property": {
+          "title": "Immobiliefirmen a Gérancen",
+          "text": "Hëllef beim Verlounen, bei Froe vu Locatairen a beim Pabeierkram, fir datt méi Zäit fir d'eigentlech Verwaltung bleift."
+        },
+        "build": {
+          "title": "Bau",
+          "text": "Méi schlau Dokumentatioun a manner repetitiv Aufgabe jiddereen Dag, vun der Planung bis zur Iwwerga."
+        }
+      },
+      "instagram": "Follow Realt AI Work op Instagram"
+    }
+  },
+  "nav": {
+    "primary": "Haaptnavigatioun",
+    "findMyHome": "Mäin Doheem fannen"
+  },
+  "footer": {
+    "tagline": "Realt AI hëlleft dir, deng Prioritéiten ze verstoen, éier s du Wunnenge kucks.",
+    "copyright": "© {year} Realt AI. All Rechter reservéiert.",
+    "privacyLink": "Dateschutzerklärung",
+    "termsLink": "Notzungsbedéngungen",
+    "contactHeading": "Kontaktéier eis",
+    "contactIntro": "Kontaktéier eise CEO a Lead-Developer fir Froen, Partnerschaften a méi.",
+    "followHeading": "Follow eis",
+    "legalNav": "Juristesch Linken"
+  },
+  "metadata": {
+    "title": "Realt AI – Huel besser Wunnengsentscheedungen",
+    "description": "Realt AI ass en intelligenten Entscheedungsassistent, deen dir hëlleft, deng Prioritéiten ze verstoen, Vir- an Nodeeler ofzeweien an déi richteg Wunneng mat Vertrauen ze wielen."
+  },
+  "common": {
+    "skipToContent": "Bei den Haaptinhalt sprangen"
+  },
+  "locale": {
+    "search": "Sprooch sichen",
+    "noResults": "Keng Sprooch fonnt",
+    "label": "Sprooch"
+  },
+  "accountMenu": {
+    "menuLabel": "Kontomenü",
+    "signIn": "Aloggen",
+    "signInTitle": "Aloggen",
+    "signInDescription": "Logg dech an, fir Siche ze späicheren a wäiderzemaachen, wou s du opgehalen hues.",
+    "profile": "Profil",
+    "settings": "Astellungen",
+    "mySearches": "Gespäichert Sichen",
+    "signOut": "Ausloggen"
+  },
+  "welcome": {
+    "back": "Wëllkomm zréck, {name}",
+    "first": "Wëllkomm, {name}",
+    "backNoName": "Wëllkomm zréck",
+    "firstNoName": "Wëllkomm"
+  },
+  "notFound": {
+    "title": "Dës Säit gëtt et net",
+    "text": "De Link kéint falsch sinn, oder d'Säit gouf geplënnert.",
+    "home": "Op d'Haaptsäit",
+    "search": "Mäin nächst Doheem fannen"
+  },
+  "theme": {
+    "light": "hell",
+    "dark": "donkel",
+    "system": "System",
+    "switchLabel": "Theema wiesselen, momentan {theme}"
+  }
+}

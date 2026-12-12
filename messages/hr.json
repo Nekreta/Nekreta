@@ -1,0 +1,1540 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Pronađi mjesto kojem pripadaš",
+      "text": "Realt AI osnovan je iz uvjerenja da pronalazak doma treba biti više od pronalaska mjesta za život. Treba biti otkrivanje mjesta gdje se život zaista može razviti.",
+      "scroll": "Pomakni se prema dolje"
+    },
+    "hero": {
+      "heading": "Tražiš novi dom? Na pravom si mjestu.",
+      "paragraph1": "Bilo da želiš unajmiti stan, kupiti svoju prvu kuću ili pronaći mjesto za novi početak, Realt AI pomaže ti na cijelom putu do doma. Istraži nove mogućnosti, otkrij četvrti koje odgovaraju tvom načinu života i dobij pomoć da pronađeš dom koji ti zaista odgovara – ne samo na papiru, nego i u svakodnevici.",
+      "paragraph2": "A najbolje od svega? Realt AI potpuno je besplatan za one koji traže dom. Bez skrivenih naknada, bez plaćenih nadogradnji i bez dodatnih troškova. Tu smo da ti pomognemo pronaći pravo mjesto – i to te ne bi trebalo ništa stajati.",
+      "cta": "Pronađi moj sljedeći dom"
+    },
+    "showcase": {
+      "label": "Prijenosno računalo i mobitel koji prikazuju isti Realt AI chat. Netko upisuje gdje želi živjeti, dobiva podudaranje od 87 posto i saznaje da Realt AI aplikacija stiže 15. veljače 2027.",
+      "newSearch": "Nova pretraga",
+      "history": "Nedavni razgovori",
+      "syncedPhone": "Sinkronizirano s mobitelom",
+      "syncedLaptop": "Sinkronizirano s računalom",
+      "placeholder": "Piši Realt AI-ju…",
+      "bestMatch": "Najbolje podudaranje",
+      "home": "Svijetao dvosobni stan s balkonom",
+      "homeFacts": "Södermalm · 54 m² · 3.950.000 kr",
+      "lines": {
+        "q1": "Gdje želiš živjeti? Reci mi četvrt i grad.",
+        "q2": "Odlično. Želiš li unajmiti ili kupiti?",
+        "a2": "Kupiti, dvosobni stan s balkonom",
+        "found": "Pregledao sam stanove i pronašao onaj koji ti najviše odgovara.",
+        "app": "Usput, jedna tajna: Realt AI stiže kao aplikacija za iPhone i Android 15. veljače 2027. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "O nama",
+      "statement": "Gradimo najpametniji način da pronađeš mjesto kojem pripadaš.",
+      "cols": {
+        "what": {
+          "title": "Što radimo",
+          "text": "Realt AI razumije tvoje potrebe, tvoj budžet i tvoju svakodnevicu te pronalazi domove koji ti zaista odgovaraju. Svaka preporuka je objašnjena, pa znaš zašto."
+        },
+        "money": {
+          "title": "Kako zarađujemo",
+          "text": "Realt AI jest i ostat će besplatan za one koji traže dom. Zarađujemo kroz suradnju s agentima za nekretnine i stambenim tvrtkama, nikada od tebe."
+        },
+        "vision": {
+          "title": "Naša vizija",
+          "text": "Počeli smo sa studentima i mladima. Sada gradimo za cijelo tržište nekretnina, najprije u Švedskoj, a zatim i u ostatku svijeta."
+        }
+      },
+      "stats": {
+        "freeLabel": "Besplatno za one koji traže dom",
+        "launchLabel": "Pokretanje u Švedskoj",
+        "aiLabel": "Koja objašnjava svaki izbor"
+      }
+    },
+    "countdown": {
+      "date": "1. VELJ. 2027. · 10:00",
+      "eyebrow": "Pokretanje",
+      "heading": "Pokretanje 1. veljače 2027. u 10:00",
+      "sweden": "Počinjemo u Švedskoj.",
+      "days": "dana",
+      "hours": "sati",
+      "minutes": "minuta",
+      "seconds": "sekundi",
+      "launched": "Realt AI je pokrenut.",
+      "waitlist": {
+        "heading": "Prijavi se na listu čekanja",
+        "description": "Upiši svoju e-adresu i poslat ćemo ti jednu poruku kada Realt AI bude pokrenut.",
+        "placeholder": "Tvoja e-adresa",
+        "button": "Prijavi se",
+        "sending": "Prijava…",
+        "success": "Na listi si. Javit ćemo ti se e-poštom kada Realt AI bude pokrenut.",
+        "invalid": "Upiši valjanu e-adresu.",
+        "error": "Nešto je pošlo po zlu. Pokušaj ponovno.",
+        "consent": "Tvoju e-adresu koristimo samo kako bismo te obavijestili o pokretanju."
+      }
+    },
+    "how": {
+      "heading": "Kako funkcionira Realt AI?",
+      "subheading": "Većina tražilica prikazuje ti nekretnine. Realt AI počinje od tebe: uči što ti je važno, pošteno to vrednuje i objašnjava svaku preporuku.",
+      "steps": {
+        "describe": {
+          "title": "Razumije te običnim riječima",
+          "description": "Piši kako govoriš. Realt AI iz tvojih riječi izdvaja budžet, put do posla, prostor, način života i ono što ne dolazi u obzir te od toga stvara strukturirani profil."
+        },
+        "weights": {
+          "title": "Uči što je najvažnije",
+          "description": "Nisu sve želje jednako važne. Tvoji prioriteti postaju težine, pa ono do čega ti je najviše stalo usmjerava rezultat."
+        },
+        "conflicts": {
+          "title": "Uočava sukobe prije tebe",
+          "description": "Kada dvije želje vuku u suprotnim smjerovima, Realt AI ti to odmah kaže i pomaže ti odabrati, umjesto da se pretvara da možeš imati sve."
+        },
+        "score": {
+          "title": "Ocjenjuje svaki dom, transparentno",
+          "description": "Svaki dom dobiva ocjenu podudaranja temeljenu na tvojim vrednovanim prioritetima, s razlozima za i protiv, bez crnih kutija."
+        }
+      },
+      "visual": {
+        "message": "Nas dvoje, trosobni stan u Stockholmu, ispod 4 milijuna kr, najviše 30 minuta do posla, mirna četvrt.",
+        "chipBudget": "Budžet ≤ 4.000.000 kr",
+        "chipCommute": "Do posla ≤ 30 min",
+        "chipSpace": "3 sobe",
+        "chipLifestyle": "Mirna četvrt",
+        "weightBudget": "Budžet",
+        "weightCommute": "Do posla",
+        "weightSpace": "Prostor",
+        "conflictTitle": "Sukob prioriteta",
+        "conflictA": "Mirna četvrt",
+        "conflictB": "Živahno središte grada",
+        "conflictHint": "Ovo često vuče u suprotnim smjerovima. Što ti je važnije?",
+        "score": "Podudaranje 87 %",
+        "reasonBudget": "Unutar tvog budžeta",
+        "reasonCommute": "24 min do posla",
+        "reasonTradeoff": "Parkiralište nije uključeno",
+        "caption": "Ilustrativni primjer."
+      }
+    },
+    "features": {
+      "eyebrow": "Funkcije",
+      "heading": "Više od obične pretrage",
+      "caption": "Ilustrativni primjeri.",
+      "visual": {
+        "work": "Posao",
+        "gym": "Teretana",
+        "friends": "Prijatelji",
+        "minutes": "min"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Istraži život oko doma",
+          "text": "Pogledaj koliko je daleko posao, teretana i prijatelji te što se nalazi iza ugla: trgovine, parkovi i javni prijevoz. Sve na jednoj karti, prije nego što odeš na razgledavanje.",
+          "label": "Karta s domom u sredini i vremenom putovanja do posla (22 min), teretane (6 min) i prijatelja (15 min), uz trgovine, parkove i javni prijevoz u blizini.",
+          "filters": {
+            "groceries": "Trgovine",
+            "parks": "Parkovi",
+            "transit": "Prijevoz"
+          }
+        },
+        "report": {
+          "title": "Tvoje izvješće za odluku",
+          "text": "Kada te Realt AI upozna, dobivaš izvješće s domovima koji ti najviše odgovaraju, zašto odgovaraju i gdje ćeš možda morati na kompromis. Spremi ga ili ga podijeli s osobom s kojom ćeš živjeti.",
+          "label": "Izvješće za odluku u kojem je najbolje podudaranje svijetao trosobni stan s balkonom od 87 %, s razlozima za i protiv, i još dvije opcije od 81 % i 74 %.",
+          "visual": {
+            "save": "Spremi",
+            "share": "Podijeli",
+            "title": "Tvoje izvješće za odluku",
+            "bestMatch": "Najbolje podudaranje",
+            "home": "Svijetao stan s balkonom",
+            "facts": "3 sobe · 74 m² · 3.950.000 kr",
+            "pro1": "Unutar tvog budžeta",
+            "pro2": "24 min do posla",
+            "pro3": "Mirna ulica blizu parka",
+            "con1": "Nema dizala",
+            "more": "Još dobrih opcija",
+            "alt1": "Kuća u nizu u mirnoj četvrti",
+            "alt2": "Stan s velikim balkonom"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Pa što čekaš? Pronađi dom iz snova.",
+      "text": "Za nekoliko minuta reci Realt AI-ju što ti je važno. Potpuno besplatno, bez kvake.",
+      "steps": {
+        "tell": "Reci nam što želiš",
+        "report": "Dobij svoje izvješće za odluku",
+        "home": "Pronađi svoj dom"
+      },
+      "button": "Započni"
+    },
+    "work": {
+      "heading": "Radiš u području nekretnina? Pogledaj Realt AI Work.",
+      "text": "AI koji pomaže tvrtkama iz područja nekretnina i graditeljstva u svakodnevnom radu, od automatizacije do pametnijih alata. Da ti posao bude lakši i brži.",
+      "text2": "Velik dio posla u ovom području odlazi na iste zadatke iznova: prikupljanje informacija, sastavljanje dokumentacije i odgovaranje na ista pitanja. Realt AI Work preuzima te dijelove, pa vrijeme možeš posvetiti onome što zaista traži tebe.",
+      "status": "Trenutačno u izradi: Realt AI Work za agente za nekretnine",
+      "tablet": {
+        "label": "Tablet s Realt AI Work na sastanku s klijentom: agent upisuje što klijent traži, Work odabire tri nekretnine agencije koje najbolje odgovaraju i izvješće se šalje klijentu.",
+        "office": "Tvoja agencija",
+        "nav": {
+          "meeting": "Sastanak s klijentom",
+          "listings": "Naše nekretnine",
+          "reports": "Izvješća"
+        },
+        "onlyOurs": "Samo nekretnine agencije",
+        "placeholder": "Opiši što klijent traži …",
+        "request": "Obitelj s jednim djetetom. Kuća ili kuća u nizu, najviše 3,2 milijuna, blizu škole i prirode.",
+        "found": "Tri nekretnine agencije odgovaraju ovom klijentu. Evo ih, najbolja prva.",
+        "listings": {
+          "one": {
+            "title": "Kuća s vrtom",
+            "facts": "5 soba · 142 m² · 2.950.000 kr"
+          },
+          "two": {
+            "title": "Kuća u nizu blizu škole",
+            "facts": "4 sobe · 104 m² · 2.450.000 kr"
+          },
+          "three": {
+            "title": "Svijetla dvojna kuća",
+            "facts": "4 sobe · 118 m² · 3.150.000 kr"
+          }
+        },
+        "send": "Pošalji izvješće klijentu",
+        "sent": "Izvješće je poslano klijentu"
+      },
+      "industries": {
+        "heading": "Jedna platforma za cijelo područje",
+        "now": "Sada",
+        "soon": "Uskoro",
+        "agents": {
+          "title": "Agenti za nekretnine",
+          "text": "AI podrška na sastanku s klijentom koja povezuje klijenta s nekretninama agencije i izrađuje izvješće koje može ponijeti kući."
+        },
+        "property": {
+          "title": "Tvrtke za nekretnine i upravitelji",
+          "text": "Pomoć oko najma, pitanja stanara i papirologije, da više vremena ostane za samo upravljanje."
+        },
+        "build": {
+          "title": "Graditeljstvo",
+          "text": "Pametnija dokumentacija i manje ponavljajućih zadataka u svakodnevnom radu, od planiranja do primopredaje."
+        }
+      },
+      "instagram": "Prati Realt AI Work na Instagramu"
+    }
+  },
+  "nav": {
+    "primary": "Glavna navigacija",
+    "findMyHome": "Pronađi moj dom"
+  },
+  "footer": {
+    "tagline": "Realt AI pomaže ti razumjeti svoje prioritete prije nego što počneš gledati nekretnine.",
+    "copyright": "© {year} Realt AI. Sva prava pridržana.",
+    "privacyLink": "Pravila privatnosti",
+    "termsLink": "Uvjeti korištenja",
+    "contactHeading": "Kontaktiraj nas",
+    "contactIntro": "Obrati se našem direktoru i glavnom programeru za pitanja, suradnju i ostalo.",
+    "followHeading": "Prati nas",
+    "legalNav": "Pravne poveznice"
+  },
+  "metadata": {
+    "title": "Realt AI – Donosi bolje odluke o stanovanju",
+    "description": "Realt AI je pametan asistent za odlučivanje koji ti pomaže razumjeti svoje prioritete, odvagnuti prednosti i nedostatke i sigurno odabrati pravi dom."
+  },
+  "common": {
+    "skipToContent": "Prijeđi na glavni sadržaj"
+  },
+  "locale": {
+    "search": "Pretraži jezik",
+    "noResults": "Nije pronađen nijedan jezik",
+    "label": "Jezik"
+  },
+  "accountMenu": {
+    "menuLabel": "Izbornik računa",
+    "signIn": "Prijavi se",
+    "signInTitle": "Prijavi se",
+    "signInDescription": "Prijavi se da spremiš pretrage i nastaviš gdje si stao.",
+    "profile": "Profil",
+    "settings": "Postavke",
+    "mySearches": "Spremljene pretrage",
+    "signOut": "Odjavi se"
+  },
+  "welcome": {
+    "back": "Dobro došao natrag, {name}",
+    "first": "Dobro došao, {name}",
+    "backNoName": "Dobro došao natrag",
+    "firstNoName": "Dobro došao"
+  },
+  "notFound": {
+    "title": "Ova stranica ne postoji",
+    "text": "Poveznica je možda pogrešna ili je stranica premještena.",
+    "home": "Na početnu stranicu",
+    "search": "Pronađi moj sljedeći dom"
+  },
+  "theme": {
+    "light": "svijetla",
+    "dark": "tamna",
+    "system": "sustavska",
+    "switchLabel": "Promijeni temu, trenutačno {theme}"
+  },
+  "onboarding": {
+    "metaTitle": "Recite nam što tražite",
+    "metaDescription": "Opišite svoje prioritete kako bi Realt AI razumio što vam je važno.",
+    "progressLabel": "Napredak uvoda",
+    "describe": {
+      "heading": "Recite nam što tražite",
+      "description": "Opišite svoj idealan dom vlastitim riječima. Navedite ono najvažnije — budžet, putovanje na posao, prostor, sigurnost, škole ili način života.",
+      "label": "Vaši prioriteti",
+      "placeholder": "Mi smo četveročlana obitelj i tražimo kuću s 3–4 spavaće sobe ispod 6 000 000 kr, najbolje najviše 30 minuta autom do centra, u mirnom, obiteljskom kvartu s dobrim školama. Vrt bi bio lijep, a sve bez parkirnog mjesta otpada.",
+      "hint": "Realt AI koristi samo ono što ovdje napišete — ne izmišlja detalje koje niste spomenuli.",
+      "submit": "Nastavi",
+      "submitting": "Razumijemo vaše prioritete…"
+    },
+    "review": {
+      "heading": "Pregledajte svoje prioritete",
+      "description": "Ovo je Realt AI razumio. Promijenite bilo što prije nego što potražimo odgovarajuće domove.",
+      "offlineTitle": "Radi u izvanmrežnom načinu",
+      "offlineDescription": "Nije postavljen nijedan AI model pa su prioriteti izvučeni jednostavnijim čitačem temeljenim na pravilima. Pažljivo pregledajte polja ispod.",
+      "back": "Natrag",
+      "confirm": "Prikaži odgovarajuće domove"
+    },
+    "clarify": {
+      "heading": "Nekoliko brzih pitanja",
+      "intro": "Samo podaci koji nam trebaju za pronalazak dobrih domova — ništa više.",
+      "skip": "Nisam siguran — preskoči",
+      "continue": "Nastavi",
+      "budget": {
+        "question": "Koliki je vaš raspon budžeta?",
+        "hint": "Okvirni raspon je dovoljan — kasnije ga možete precizirati.",
+        "min": "Minimum",
+        "max": "Maksimum"
+      },
+      "commute": {
+        "question": "Kako se želite kretati i koliko najduže putovanje prihvaćate?",
+        "questionTime": "Koliko najduže putovanje do posla ili škole prihvaćate?",
+        "mode": "Prijevoz",
+        "maxMinutes": "Najdulje putovanje (minute)"
+      },
+      "space": {
+        "question": "Koliko vam najmanje treba spavaćih soba i kupaonica i otprilike koliko kvadratnih metara?",
+        "bedrooms": "Spavaće sobe",
+        "bathrooms": "Kupaonice"
+      },
+      "weights": {
+        "question": "Što vam je od ovoga najvažnije? Odaberite najviše dvije stavke.",
+        "hint": "Njima ćemo dati veću težinu pri ocjenjivanju nekretnina.",
+        "balanced": "Ništa se ne ističe — neka bude uravnoteženo"
+      }
+    },
+    "summary": {
+      "heading": "Ovo smo razumjeli",
+      "description": "Realt AI će ovo koristiti za pronalazak i ocjenjivanje odgovarajućih domova.",
+      "budget": "Budžet",
+      "commute": "Putovanje",
+      "commuteValue": "{mode}, do {minutes} min",
+      "space": "Prostor",
+      "spaceValue": "Spavaće sobe: najmanje {bedrooms}, kupaonice: najmanje {bathrooms}",
+      "topPriorities": "Što je najvažnije",
+      "topPrioritiesBalanced": "Jednaka težina svih čimbenika",
+      "mustHaves": "Obavezno",
+      "dealBreakers": "Isključujuće",
+      "lifestyle": "Način života",
+      "assumedNote": "Za ovo smo koristili zadanu vrijednost: {fields} — promijenite je bilo kada u „Uredi detalje”.",
+      "edit": "Uredi detalje",
+      "confirm": "Prikaži odgovarajuće domove",
+      "fieldLabels": {
+        "budget": "budžet",
+        "commute": "putovanje",
+        "space": "prostor",
+        "weights": "redoslijed prioriteta"
+      }
+    },
+    "errors": {
+      "generic": "Nešto je pošlo po zlu."
+    },
+    "fields": {
+      "budget": {
+        "legend": "Budžet",
+        "min": "Minimum",
+        "max": "Maksimum"
+      },
+      "commute": {
+        "legend": "Putovanje",
+        "maxMinutes": "Najdulje putovanje (minute)",
+        "mode": "Prijevoz",
+        "modes": {
+          "drive": "Auto",
+          "transit": "Javni prijevoz",
+          "walk": "Pješice",
+          "bike": "Bicikl"
+        }
+      },
+      "space": {
+        "legend": "Prostor",
+        "bedrooms": "Najmanje spavaćih soba",
+        "bathrooms": "Najmanje kupaonica"
+      },
+      "mustHaves": {
+        "label": "Obavezno",
+        "description": "Sadržaji koje dom nužno treba imati.",
+        "placeholder": "npr. parking"
+      },
+      "dealBreakers": {
+        "label": "Isključujuće",
+        "description": "Sve što bi isključilo nekretninu.",
+        "placeholder": "npr. bez dizala"
+      },
+      "lifestyle": {
+        "label": "Način života",
+        "description": "Kakav osjećaj želite da kvart ima.",
+        "placeholder": "npr. pogodno za šetnju"
+      },
+      "importance": {
+        "legend": "Koliko je važan svaki čimbenik?",
+        "levelLabel": "{level} od 5"
+      },
+      "categories": {
+        "budget": "Budžet",
+        "commute": "Putovanje",
+        "space": "Prostor",
+        "safety": "Sigurnost",
+        "schools": "Škole",
+        "lifestyle": "Način života"
+      }
+    },
+    "tags": {
+      "remove": "Ukloni {tag}",
+      "selected": "Odabrano: {label}"
+    }
+  },
+  "recommendations": {
+    "metaTitle": "Vaše Realt izvješće o odluci",
+    "metaDescription": "Potpuna, razumljiva analiza vaših prioriteta, kompromisa i najbolje odgovarajućih nekretnina.",
+    "loading": "Pripremamo vaše izvješće o odluci…",
+    "missing": {
+      "heading": "Krenimo najprije od vaših prioriteta",
+      "description": "U ovoj sesiji još nemamo vaše prioritete.",
+      "cta": "Recite nam što tražite"
+    },
+    "error": {
+      "generic": "Izvješće o odluci nije se moglo učitati. Pokušajte ponovno.",
+      "retry": "Pokušaj ponovno"
+    },
+    "conflict": {
+      "severity": {
+        "low": "Vrijedi znati",
+        "medium": "Značajan kompromis",
+        "high": "Izravan sukob"
+      },
+      "optionsToggle": "Pogledajte realne kompromise",
+      "consequenceLabel": "Dugoročni kompromis:"
+    }
+  },
+  "report": {
+    "v2": {
+      "title": "Izvješće o odluci",
+      "upTo": "Do {max}",
+      "back": "Natrag na sve domove",
+      "analysisHeading": "Potpuna analiza",
+      "weight": "težina {weight}/5",
+      "headlineBest": "{title} vam najbolje odgovara.",
+      "basis1": "Temeljeno na vašim odgovorima.",
+      "basis2": "Izrađeno {date}.",
+      "basis3": "Realt AI ne bira umjesto vas, pokazuje što govori za, a što protiv.",
+      "nextStep": "Sljedeći korak",
+      "agent": {
+        "shownBy": "Prikazuje {name}.",
+        "brokerText": "Ovaj dom prodaje se preko agenta za nekretnine.",
+        "landlordText": "Ovaj dom iznajmljuje stanodavac.",
+        "rentalSiteText": "Ovaj dom oglašen je na stranici za najam.",
+        "brokerCta": "Na oglas agenta",
+        "landlordCta": "Na oglas stanodavca",
+        "rentalSiteCta": "Na oglas na stranici za najam",
+        "comingSoon": "Poveznica se pojavljuje kada se povežu stvarni oglasi.",
+        "toNamed": "Na oglas: {name}",
+        "openListing": "Idi na oglas",
+        "opensNewTab": "otvara se u novoj kartici",
+        "yourListing": "Vaš oglas"
+      },
+      "map": "Karta",
+      "mapLabel": "Karta: {place}",
+      "mapOpen": "Otvori kartu mjesta {place} preko cijelog zaslona",
+      "mapExpand": "Otvori kartu",
+      "mapClose": "Zatvori",
+      "mapView": "Prikaz karte",
+      "mapViewMap": "Karta",
+      "mapViewSatellite": "Satelit",
+      "mapNoLocation": "Karta se pojavljuje kada dom ima lokaciju.",
+      "nearby": {
+        "title": "U blizini ovog doma",
+        "subtitle": "Najbliže prvo",
+        "loading": "Tražimo najbliža mjesta…",
+        "error": "Mjesta u blizini trenutačno se ne mogu učitati.",
+        "noneWithin": "Ništa unutar {km} km",
+        "km": "{km} km",
+        "meters": "{meters} m",
+        "minutes": "{minutes} min",
+        "unnamed": "Mjesto bez naziva",
+        "searching": "Pretraživanje…",
+        "unavailable": "Pretraga trenutačno ne odgovara. Dodajte adresu u razgovor kako biste sigurno pronašli mjesto.",
+        "notFound": "Adresa nije pronađena",
+        "approx": "≈ {value}",
+        "hours": "{hours} h",
+        "hoursMinutes": "{hours} h {minutes} min",
+        "emptyMine": "Dodajte posao, školu, obitelj, prijatelje i hobije u razgovor i pojavit će se ovdje s rutom i vremenom putovanja.",
+        "tabs": {
+          "mine": "Vaši odabiri",
+          "essential": "Osnovno"
+        },
+        "modeLabel": "Način putovanja",
+        "modeButtons": {
+          "foot": "Pješice",
+          "bike": "Bicikl",
+          "car": "Auto"
+        },
+        "categories": {
+          "gym": "Teretana",
+          "padel": "Padel",
+          "tennis": "Tenis",
+          "golf": "Golf igralište",
+          "swimming": "Bazen",
+          "climbing": "Penjanje",
+          "football": "Nogometno igralište",
+          "grocery": "Trgovina namirnicama",
+          "pharmacy": "Ljekarna",
+          "mall": "Trgovački centar",
+          "fuel": "Benzinska postaja",
+          "parking": "Parking",
+          "charging": "Punjenje električnih vozila",
+          "healthcare": "Dom zdravlja",
+          "hospital": "Bolnica",
+          "transit": "Autobusna ili željeznička stanica",
+          "work": "Posao ili škola",
+          "people": "Obitelj i prijatelji",
+          "hobby": "Slobodno vrijeme"
+        }
+      },
+      "f": {
+        "budgetOk": "Cijena {price}, unutar vašeg budžeta",
+        "budgetOver": "Cijena {price} – iznad vašeg maksimuma od {max}",
+        "budgetUnder": "Cijena {price}, ispod vašeg budžeta",
+        "commuteOk": "{minutes} min {mode}, unutar vašeg ograničenja od {max} min",
+        "commuteOver": "{minutes} min {mode} – iznad vašeg ograničenja od {max} min",
+        "commuteUnknown": "Vrijeme putovanja još nije poznato",
+        "spaceOk": "{bedrooms, plural, one {# spavaća soba} few {# spavaće sobe} other {# spavaćih soba}} i {bathrooms, plural, one {# kupaonica} few {# kupaonice} other {# kupaonica}} – mjesta za sve",
+        "spaceBedrooms": "Manje nego što trebate: {bedrooms, plural, one {# spavaća soba} few {# spavaće sobe} other {# spavaćih soba}} umjesto {min}",
+        "spaceBathrooms": "Manje kupaonica nego što trebate: {bathrooms} umjesto {min}",
+        "safetyOk": "Sigurno područje: {score}/100",
+        "safetyLow": "Niža ocjena sigurnosti: {score}/100",
+        "schoolsOk": "Dobre škole u blizini: {rating}/10",
+        "schoolsLow": "Škole u blizini ocijenjene s {rating}/10",
+        "lifestyleOk": "Odgovara vašim željama o načinu života",
+        "lifestyleLow": "Ne odgovara vašim željama o načinu života",
+        "lifestyleSome": "Odgovara {matched} od {total} želja o načinu života",
+        "missingMustHave": "Nema {item}, što ste naveli kao obavezno"
+      },
+      "contextBuy": "Kupnja: {place}",
+      "contextRent": "Najam: {place}",
+      "contextAny": "{place}",
+      "share": "Podijeli",
+      "settings": "Postavke",
+      "settingsLanguage": "Jezik",
+      "settingsTheme": "Tema",
+      "themeLight": "Svijetla",
+      "themeDark": "Tamna",
+      "themeSystem": "Kao na uređaju",
+      "allSettings": "Sve postavke",
+      "linkCopied": "Poveznica kopirana",
+      "pdf": "Preuzmi PDF",
+      "oneMinute": "Vaša odluka u jednoj minuti",
+      "headlineWithChecks": "{title} vam najbolje odgovara – ali najprije provjerite {count, plural, one {jednu stvar} few {# stvari} other {# stvari}}.",
+      "headlineClean": "{title} vam najbolje odgovara i ništa veliko ne stoji na putu.",
+      "headlineNone": "Još ništa dostupno dobro ne odgovara – evo što bi to moglo promijeniti.",
+      "basis": "Temeljeno na vašim odgovorima. Izrađeno {date}. Realt AI ne bira umjesto vas, pokazuje što govori za, a što protiv.",
+      "bestMatch": "NAJBOLJE PODUDARANJE",
+      "ofCount": "1 od {count} domova",
+      "compareLink": "Pogledajte zašto i usporedite s ostalima →",
+      "scoreAria": "Realt ocjena {score} od 100",
+      "score": {
+        "strong": "Snažno podudaranje s onim što ste nam rekli.",
+        "partial": "Razumno podudaranje, sa stvarnim kompromisima koje treba razmotriti.",
+        "weak": "Još ništa snažno ne odgovara. Razmislite o proširenju pretrage.",
+        "none": "Još nema doma za ocjenjivanje."
+      },
+      "confidence": "Koliko je izvješće pouzdano",
+      "confidenceText": {
+        "high": "Visoko – temeljeno na odgovorima koje ste sami dali.",
+        "medium": "Srednje – neki dijelovi oslanjaju se na zadane vrijednosti.",
+        "low": "Nisko – odgovori na još nekoliko pitanja učinili bi ga preciznijim."
+      },
+      "doFirst": "Najprije provjerite ovo",
+      "homesEyebrow": "Vaši najbolji domovi",
+      "homesHeading": "{count, plural, one {# dom} few {# doma} other {# domova}}, poredano prema podudaranju",
+      "homesEmpty": "Nijedan dostupan dom još ne prolazi vaše isključujuće uvjete. Pokušajte promijeniti nešto obavezno.",
+      "tier": {
+        "strong": "Snažno",
+        "partial": "Dobro",
+        "weak": "Slabo"
+      },
+      "met": "Ispunjava vašu želju",
+      "notMet": "Ne zadovoljava",
+      "fullAnalysis": "Potpuna analiza",
+      "compareHeading": "Jedno uz drugo",
+      "youAskedFor": "Što ste tražili",
+      "rowBudget": "Cijena, najviše {max}",
+      "rowBedrooms": "Najmanje {min, plural, one {# spavaća soba} few {# spavaće sobe} other {# spavaćih soba}}",
+      "rowCommute": "Putovanje, najviše {max} min",
+      "rowSafety": "Sigurnost kvarta",
+      "rowSchools": "Škole u blizini",
+      "minutes": "{minutes} min",
+      "cat": {
+        "budget": "Budžet",
+        "commute": "Putovanje",
+        "space": "Prostor",
+        "safety": "Sigurnost",
+        "schools": "Škole",
+        "lifestyle": "Način života"
+      },
+      "youEyebrow": "Što znamo o vama",
+      "youHeading": "Izvješće se temelji na ovome",
+      "changeAnswers": "Promijenite odgovore u razgovoru",
+      "commuteValue": "Do {minutes} min, {mode}",
+      "spaceValue": "Najmanje {bedrooms, plural, one {# spavaća soba} few {# spavaće sobe} other {# spavaćih soba}}, {bathrooms, plural, one {# kupaonica} few {# kupaonice} other {# kupaonica}}",
+      "weightsEyebrow": "Što najviše teži",
+      "tradeoffsEyebrow": "Kompromisi",
+      "tradeoffsHeading": "Gdje vaše želje vuku u različitim smjerovima",
+      "severity": {
+        "high": "Velik kompromis",
+        "medium": "Vrijedi odvagnuti",
+        "low": "Malen"
+      },
+      "appreciate": "Za 12 mjeseci vjerojatno ćete cijeniti",
+      "appreciateEmpty": "Još se ništa ne ističe.",
+      "regret": "Rizik od žaljenja",
+      "regretEmpty": "Nema značajnih rizika za vaše najbolje podudaranje.",
+      "checkEyebrow": "Prije nego što odlučite",
+      "checkHeading": "Vaš popis za provjeru",
+      "checkHeadingFor": "Popis za provjeru za {title}",
+      "checkProgress": "Gotovo {done} od {total} · oznake se spremaju na ovom uređaju",
+      "openQuestions": "Pitanja na koja samo vi možete odgovoriti",
+      "askHeading": "Pitajte Realt AI o izvješću",
+      "askHint": "Na primjer: „Što ako malo povećamo budžet?”",
+      "askCta": "Otvori razgovor",
+      "disclaimer": "Realt AI je pomoć pri odlučivanju, a ne financijski ili pravni savjet. Prikazani oglasi su primjeri dok se ne povežu stvarni oglasi. Provjerite važne pojedinosti prije odluke.",
+      "photos": {
+        "gallery": "prezentacija slika",
+        "alt": "{title}, fotografija {number} od {total}",
+        "previous": "Prethodna fotografija",
+        "next": "Sljedeća fotografija",
+        "show": "Prikaži fotografiju {number} od {total}"
+      },
+      "agentWords": {
+        "broker": "Riječi agenta",
+        "landlord": "Riječi stanodavca",
+        "rentalSite": "Riječi stranice za najam",
+        "quote": "„{text}”"
+      },
+      "shareClient": {
+        "button": "Podijeli s klijentom",
+        "title": "Podijelite izvješće sa svojim klijentom",
+        "description": "Izradite privatnu poveznicu koju klijent može otvoriti na mobitelu ili računalu.",
+        "working": "Izrađujemo poveznicu…",
+        "error": "Trenutačno nismo mogli izraditi poveznicu. Pokušajte ponovno.",
+        "retry": "Pokušaj ponovno",
+        "linkLabel": "Poveznica na izvješće vašeg klijenta",
+        "expires": "Poveznica vrijedi do {date}.",
+        "copy": "Kopiraj poveznicu",
+        "copied": "Kopirano",
+        "send": "Pošalji",
+        "open": "Otvori",
+        "privacy": "Svatko s poveznicom može vidjeti izvješće, uključujući odgovore vašeg klijenta o kućanstvu i financijama. Pošaljite ga samo svom klijentu.",
+        "shareTitle": "Izvješće o vašem domu"
+      },
+      "sharedFrom": "Izvješće od {office}. Poveznica vrijedi do {date}.",
+      "sharedPrivacy": {
+        "title": "O vašim podacima",
+        "text": "Ovo izvješće izradio je {office} uz Realt AI, na temelju onoga što ste rekli agentu. {office} je odgovoran za vaše podatke, a Realt AI ih obrađuje samo kako bi vam prikazao ovo izvješće. Može se otvoriti samo putem ove poveznice i briše se nakon 30 dana. Ako želite da se izbriše ranije ili imate pitanja o svojim podacima, obratite se svom agentu."
+      },
+      "disclaimerBroker": "Realt AI je podrška pri odlučivanju, a ne financijski ili pravni savjet. Prije odluke provjerite važne pojedinosti s agentom.",
+      "perMonth": "{price} mjesečno",
+      "commuteNoWorkplace": "Nije naveden posao ni škola pa se putovanje ne računa",
+      "question": {
+        "budget": "Koji raspon cijena zaista vrijedi? Izvješće zasad koristi zadanu vrijednost.",
+        "commute": "Koliko dugo putovanje zaista možete podnijeti i kako putujete?",
+        "space": "Koliko vam spavaćih soba i kupaonica zaista treba?",
+        "weights": "Što je najvažnije: budžet, putovanje, prostor, sigurnost, škole ili način života? Još ništa nije izdvojeno.",
+        "conflict": "{title}: što vam je važnije?"
+      },
+      "frame": {
+        "appreciate": {
+          "budget": "Financijski prostor za disanje s vremenom obično postaje važniji, a ne manje važan.",
+          "commute": "Kratko putovanje se zbraja: ušteđeno vrijeme tijekom godine postaje mnogo sati.",
+          "space": "Dovoljno prostora nakon nekoliko mjeseci rijetko djeluje kao luksuz. Postaje normalno od čega se ne želite odreći.",
+          "safety": "Sigurno područje lako je uzeti zdravo za gotovo, a to je prvo što bi vam nedostajalo nakon selidbe.",
+          "schools": "Dobre škole su odluka čija se vrijednost vidi kroz godine, a ne tjedne.",
+          "lifestyle": "Područje koje odgovara vašem načinu života osjećate svaki dan, ne samo na dan selidbe."
+        },
+        "regret": {
+          "budget": "Tijesan budžet u početku može djelovati u redu, ali ostavlja malo prostora ako se život promijeni.",
+          "commute": "Dugo putovanje rijetko postaje bolje nego prvog dana, a kroz godine se zbraja.",
+          "space": "Osjećaj manjka prostora s vremenom postaje sve uočljiviji, osobito ako se kućanstvo poveća.",
+          "safety": "Osjećaj nesigurnosti lako je prihvatiti u uzbuđenju selidbe, a teže s njim živjeti kad to prođe.",
+          "schools": "Kvalitetu škole teško je promijeniti nakon useljenja, zato se uvjerite sada.",
+          "lifestyle": "Područje koje ne odgovara sasvim vašem životu sitno je svakodnevno trenje koje raste više nego što mislite."
+        }
+      },
+      "empty": {
+        "noneInArea": "U Realt AI još nema domova u mjestu {place}. Pokušajte šire područje ili drugo mjesto.",
+        "noneForRent": "U Realt AI još nema odgovarajućih stanova za najam. Pokušajte pretražiti kupnju ili se vratite kad se pridruži više stanodavaca.",
+        "noneForSale": "Još nema odgovarajućih domova na prodaju. Pokušajte pretražiti najam.",
+        "allExcluded": "Trenutačno nijedan dom ne ispunjava vaše zahtjeve, obično zbog budžeta ili isključujućeg uvjeta. Pokušajte promijeniti jedan od njih u razgovoru.",
+        "brokerNoListings": "Agencija još nema domova u Realt AI.",
+        "cta": "Promijenite pretragu u razgovoru"
+      },
+      "conflict": {
+        "inverted-budget-range": {
+          "title": "Uneseni raspon budžeta nema smisla",
+          "description": "Minimalni budžet veći je od maksimalnog. Najvjerojatnije je riječ o tipfeleru, a ne o stvarnoj želji.",
+          "o1": {
+            "label": "Ispravite brojeve",
+            "description": "Zamijenite ili ispravite minimum i maksimum kako bi raspon pokazivao koliko zaista možete potrošiti.",
+            "consequence": "Dok se to ne ispravi, svaka se ocjena mjeri prema rasponu koji ne može postojati, pa se poretku ne može vjerovati."
+          }
+        },
+        "budget-vs-location": {
+          "title": "Budžet ili lokacija",
+          "description": "Želite i kratko putovanje i strog budžet, a oboje vam je jako važno. Domovi blizu posla i prijevoza gotovo uvijek koštaju više od sličnog prostora dalje. To je jedan od najjasnijih obrazaca na švedskom tržištu nekretnina.",
+          "o1": {
+            "label": "Prednost lokaciji",
+            "description": "Zadržite kratko putovanje i pustite da se budžet rastegne za pravi dom.",
+            "consequence": "Dok god ondje živite, svaki dan dobivate vrijeme, ali plaćate više ili imate manju rezervu."
+          },
+          "o2": {
+            "label": "Prednost budžetu",
+            "description": "Držite se budžeta i prihvatite dulje putovanje ili manje središnje područje.",
+            "consequence": "Zadržavate financijsku slobodu, ali putovanje se zbraja. Kroz nekoliko godina to su tjedni vašeg života provedeni na putu."
+          },
+          "o3": {
+            "label": "Nađite se na pola puta",
+            "description": "Malo olabavite ograničenje putovanja, npr. s 15 na 30 minuta, umjesto da zaključate jedno od toga.",
+            "consequence": "U igru ulazi više domova bez potpunog odricanja od bilo čega, ali odlučite što je u svakodnevici važnije."
+          }
+        },
+        "space-vs-budget-scale": {
+          "title": "Puno prostora ili budžet",
+          "description": "Četiri ili više spavaćih soba velik je skok i u cijeni i u veličini, a prostor i budžet ocijenili ste jednako važnima. Veliki domovi koji odgovaraju i tijesnom budžetu rijetki su u većini švedskih gradova.",
+          "o1": {
+            "label": "Zadržite sobe, olabavite budžet",
+            "description": "Zadržite zahtjev za prostorom i gornju granicu budžeta smatrajte polazištem koje se može pomaknuti.",
+            "consequence": "Sada dobivate prostor koji trebate, ali veći trošak dugoročna je obveza koja može nadživjeti samu potrebu."
+          },
+          "o2": {
+            "label": "Zadržite budžet, olabavite sobe",
+            "description": "Razmislite mogu li tri spavaće sobe s fleksibilnim rasporedom, npr. s radnom sobom, zamijeniti četiri.",
+            "consequence": "Danas ostajete u budžetu, ali ako vam ponestane prostora, možda ćete se morati preseliti ranije, a selidba košta."
+          }
+        },
+        "commute-vs-lifestyle-nature": {
+          "title": "Mir i priroda obično znače dulje putovanje",
+          "description": "Želite živjeti blizu prirode i zelenila, ali i imati kratko putovanje. Domovi s pravim zelenilom i mirom obično su dalje od velikih radnih mjesta, pa ta dva vuku u suprotnim smjerovima.",
+          "o1": {
+            "label": "Prihvatite dulje putovanje",
+            "description": "Dajte si 10–15 minuta duže putovanje kako biste stigli do područja s pravom prirodom.",
+            "consequence": "Malo dulje svakodnevno putovanje mali je, predvidljiv trošak za okruženje u kojem živite svaki dan."
+          },
+          "o2": {
+            "label": "Potražite zelenilo u gradu",
+            "description": "Dajte prednost domovima blizu parkova ili vode u gradu umjesto prirode na selu.",
+            "consequence": "Putovanje ostaje kratko, ali osjećaj mira i prostora manji je nego u predgrađu ili na selu."
+          }
+        },
+        "family-growth-vs-space": {
+          "title": "Obiteljski planovi ili današnje potrebe za prostorom",
+          "description": "Planirate obitelj koja raste, ali broj spavaćih soba temelji se na današnjem kućanstvu. Dom koji sada odgovara za nekoliko godina može djelovati tijesno.",
+          "o1": {
+            "label": "Kupite za budućnost",
+            "description": "Već sada povećajte minimalan broj spavaćih soba za jednu, čak i ako vam još ne treba.",
+            "consequence": "Viši trošak danas, ali izbjegavate novu selidbu za nekoliko godina."
+          },
+          "o2": {
+            "label": "Kupite za danas i preselite se kasnije",
+            "description": "Zadržite sadašnji zahtjev i ovaj dom shvatite kao dom za neko razdoblje.",
+            "consequence": "Niži trošak sada, ali nova selidba također košta: provizija agenta, selidba i nered, i to s djecom."
+          }
+        },
+        "safety-vs-affordability": {
+          "title": "Sigurnost ili budžet",
+          "description": "I sigurnost i budžet ocijenili ste ključnima, ali tijesan budžet često vodi u područja s nižom sigurnošću. To dvoje je često povezano.",
+          "o1": {
+            "label": "Zaštitite sigurnost",
+            "description": "Neka sigurnost bude uvjet, a razliku neka podnese budžet.",
+            "consequence": "Godinama plaćate za mir, a za druge stvari ostaje manje."
+          },
+          "o2": {
+            "label": "Pretražite šire područje",
+            "description": "Tražite dalje od centra, gdje su sigurnost i cijena za isti novac često bolje nego bliže.",
+            "consequence": "Možda ćete zamijeniti malo vremena putovanja za područje koje ispunjava oboje. Provjerite prije nego što zaključite da nije moguće."
+          }
+        },
+        "nature-vs-city-center": {
+          "title": "Prirodu i život u centru grada teško je imati istodobno",
+          "description": "Spomenuli ste i prirodu i zelenilo i život u centru. To su različita okruženja i jedan dom rijetko u potpunosti pruža oboje. Odlučite što je važnije.",
+          "o1": {
+            "label": "Odaberite prirodu",
+            "description": "Dajte prednost zelenilu i miru te prihvatite život dalje od centra.",
+            "consequence": "Dobivate mirniju svakodnevicu, ali ste dalje od trgovina, restorana i noćnog života u gradu."
+          },
+          "o2": {
+            "label": "Odaberite centar grada",
+            "description": "Dajte prednost hodanju i gradskom životu te prihvatite manje zelenila.",
+            "consequence": "Svaki dan imate udobnost i energiju, ali priroda zahtijeva namjeran trud umjesto da je odmah iza ugla."
+          },
+          "o3": {
+            "label": "Potražite sredinu",
+            "description": "Razmotrite područja poznata po parkovima ili vodi koja su i dalje središnja.",
+            "consequence": "Manje domova zadovoljava uvjete jer je ta kombinacija rjeđa i često skuplja."
+          }
+        },
+        "nightlife-vs-noise-sensitivity": {
+          "title": "Noćni život i mir vuku u suprotnim smjerovima",
+          "description": "Želite živjeti blizu noćnog života, ali ste rekli i da vam je mir važan. Područja s pravim noćnim životom gotovo su uvijek bučnija, osobito navečer i vikendom kad ste vjerojatno kod kuće.",
+          "o1": {
+            "label": "Prednost noćnom životu",
+            "description": "Prihvatite malo buke kao cijenu blizine barova i restorana.",
+            "consequence": "Manje je važno ako često izlazite, ali vam može dosaditi ako se navike promijene."
+          },
+          "o2": {
+            "label": "Prednost miru",
+            "description": "Živite malo dalje od noćnog života umjesto usred njega: dovoljno blizu za pješačenje, dovoljno daleko za san.",
+            "consequence": "Odričete se malo spontanosti, ali to je obično najtrajniji kompromis."
+          }
+        },
+        "wfh-vs-layout": {
+          "title": "Rad od kuće ili potrebe za prostorom",
+          "description": "Radite od kuće, ali broj spavaćih soba ne ostavlja očito mjesto za radni prostor. Dugotrajan rad iz spavaće sobe ili dnevnog boravka čest je razlog žaljenja.",
+          "o1": {
+            "label": "Dodajte sobu za to",
+            "description": "Povećajte minimalan broj spavaćih soba za jednu za zaseban ured, makar i malen.",
+            "consequence": "Viši trošak sada, ali stvarna granica između posla i doma. Nakon nekoliko mjeseci važnije je nego tijekom traženja."
+          },
+          "o2": {
+            "label": "Planirajte fleksibilan prostor",
+            "description": "Potražite veći dnevni boravak ili kutak u koji stane stol.",
+            "consequence": "Niži trošak, ali budite iskreni možete li se u istoj prostoriji i koncentrirati i opustiti."
+          }
+        },
+        "pets-vs-rental-restrictions": {
+          "title": "Kućni ljubimci mogu suziti izbor",
+          "description": "Imate kućne ljubimce. Mnoge zgrade ograničavaju ili zabranjuju životinje, osobito u najmu, ali i neke stambene zadruge. To se ne vidi uvijek u oglasu, pa pitajte umjesto da pretpostavljate.",
+          "o1": {
+            "label": "Rano provjerite pravila o ljubimcima",
+            "description": "Izravno pitajte o pravilima za ljubimce, u pravilima zadruge ili kod stanodavca, prije nego što se vežete za dom.",
+            "consequence": "Malo provjere štedi mnogo veće razočaranje ako vas kasnije odbiju."
+          },
+          "o2": {
+            "label": "Neka prihvaćanje ljubimaca bude obavezno",
+            "description": "Dodajte to u obavezno ako već niste.",
+            "consequence": "Postaje vidljiv dio podudaranja umjesto nečega što saznate kasno."
+          }
+        },
+        "future-plans-vs-budget": {
+          "title": "Planovi za budućnost ili današnji budžet",
+          "description": "Vaši planovi, poput više djece ili dugog ostanka, obično znače veće potrebe kasnije, dok je budžet danas tijesan. Kupnja na samom rubu budžeta ostavlja malo prostora ako se ti planovi ostvare.",
+          "o1": {
+            "label": "Ostavite rezervu",
+            "description": "Ostavite razmak između maksimalnog budžeta i onoga što možete posuditi ili želite potrošiti.",
+            "consequence": "Danas manje domova za izbor, ali niste pod pritiskom ako se život promijeni kako je planirano."
+          },
+          "o2": {
+            "label": "Računajte na novu selidbu",
+            "description": "Optimizirajte za današnji budžet i dom vidite kao korak na putu.",
+            "consequence": "Manji rizik sada, ali nova selidba ima stvarne troškove. Dobar izbor samo ako to očekujete od početka."
+          }
+        },
+        "ownership-vs-flexibility": {
+          "title": "Želite i dugoročnu stabilnost i fleksibilnost",
+          "description": "Spomenuli ste i dom za dugo i fleksibilnost ili kraći boravak. To obično upućuje na vrlo različite domove, kupnju ili najam, dug ili kratak ugovor, i vrijedi to najprije razjasniti.",
+          "o1": {
+            "label": "Odredite stvarni vremenski okvir",
+            "description": "Iskreno odlučite je li sljedeća selidba za 1–2 godine ili je potpuno otvorena. Odgovor mijenja ono što se isplati optimizirati.",
+            "consequence": "Kupnja na kratak rok riskira da troškovi pojedu svaku dobit, a dugotrajan najam nakon što se skrasite znači plaćati fleksibilnost koju ne koristite."
+          },
+          "o2": {
+            "label": "Najam sada, kupnja kasnije",
+            "description": "Shvatite to kao dvije uzastopne odluke umjesto jednog doma koji mora obaviti oboje.",
+            "consequence": "Zadržavate fleksibilnost dok se planovi oblikuju, ali u međuvremenu ne gradite imovinu."
+          }
+        },
+        "parking-vs-central-location": {
+          "title": "Parking ili središnja lokacija",
+          "description": "Želite parking i kratko, središnje putovanje. Privatni parking rijedak je i često skup u središnjim područjima, pa se ta dva natječu za ista malobrojna mjesta.",
+          "o1": {
+            "label": "Zadržite parking, olabavite putovanje",
+            "description": "Prihvatite malo dulje putovanje za siguran, jeftiniji parking.",
+            "consequence": "Predvidljiviji troškovi auta uz nekoliko dodatnih minuta dnevno."
+          },
+          "o2": {
+            "label": "Zadržite lokaciju, koristite javni prijevoz",
+            "description": "Razmislite treba li vam auto kad živite ovako središnje. Javni prijevoz možda pokriva većinu.",
+            "consequence": "Mogli biste mnogo uštedjeti na parkingu, osiguranju, a možda i samom autu, ali samo ako vaša putovanja zaista odgovaraju."
+          }
+        },
+        "accessibility-vs-older-buildings": {
+          "title": "Pristupačnost ili stare zgrade s karakterom",
+          "description": "Trebate pristupačnost, a volite i stare zgrade s karakterom. Starijim zgradama, osobito u središtima gradova, češće nedostaju dizala, ulazi bez stepenica i druge značajke koje nove zgrade moraju imati.",
+          "o1": {
+            "label": "Prednost pristupačnosti",
+            "description": "Neka pristupačnost bude uvjet i gledajte kvalitetno građene novije zgrade.",
+            "consequence": "Gubite malo karaktera, ali svakodnevica funkcionira svaki dan, a šarm s vremenom sve manje primjećujete."
+          },
+          "o2": {
+            "label": "Potražite obnovljene iznimke",
+            "description": "Neke starije zgrade dobile su dizalo ili ulaz bez stepenica. Postoje, ali su rjeđe, pa pitajte konkretno.",
+            "consequence": "Ako nađete takvu, obje se želje mogu ispuniti, ali izbor postaje mnogo manji."
+          }
+        }
+      }
+    },
+    "header": {
+      "eyebrow": "Realt izvješće o odluci",
+      "heading": "Vaša odluka, objašnjena",
+      "subheading": "Nije stranica s oglasima — nego potpuna, iskrena analiza onoga što tražite, gdje se to samo sebi proturječi i što to znači dugoročno.",
+      "generatedOn": "Izrađeno {date}",
+      "print": "Ispis / Spremi kao PDF",
+      "realtScoreLabel": "Realt ocjena",
+      "realtScoreExplain": {
+        "strong": "Vaše najbolje dostupno podudaranje snažno odgovara onome što ste nam rekli.",
+        "partial": "Vaše najbolje dostupno podudaranje razumno odgovara, sa stvarnim kompromisima koje vrijedi razmotriti.",
+        "weak": "Trenutačno ništa dostupno snažno ne odgovara — vrijedi preispitati prioritete ili proširiti pretragu."
+      },
+      "confidenceScoreLabel": "Ocjena pouzdanosti",
+      "confidenceScoreExplain": {
+        "high": "Ovo izvješće temelji se na prioritetima koje ste sami potvrdili, a ne na zadanim vrijednostima.",
+        "medium": "Dio ovog izvješća još se oslanja na zadane vrijednosti — pogledajte otvorena pitanja ispod.",
+        "low": "Većina ovog izvješća oslanja se na zadane vrijednosti. Odgovori na još nekoliko pitanja znatno bi ga izoštrili."
+      }
+    },
+    "profile": {
+      "heading": "Vaš profil, vašim riječima"
+    },
+    "priorityRanking": {
+      "heading": "Što je najvažnije, redom",
+      "description": "Poredano prema važnosti koju ste dali svakom čimbeniku — upravo se time ponderira gornja ocjena."
+    },
+    "conflicts": {
+      "heading": "Otkriveni sukobi",
+      "description": "Napetosti u onome što tražite, a ne problemi nekog oglasa. Njihovo razumijevanje obično je razlika između dobre i brzoplete odluke.",
+      "empty": "U onome što ste nam rekli nisu otkriveni značajni sukobi."
+    },
+    "compromises": {
+      "heading": "Analiza kompromisa",
+      "description": "Čega se vaše najbolje dostupno podudaranje traži da se odreknete, ako ičega.",
+      "empty": "Vaše najbolje podudaranje ne traži da se odreknete ničega što ste naveli kao obavezno."
+    },
+    "longTermConsequences": {
+      "heading": "Dugoročne posljedice",
+      "description": "Kako se gornji sukobi obično razvijaju s vremenom, ovisno o tome na koju stranu se priklonite.",
+      "empty": "Iz onoga što ste nam rekli nisu utvrđeni značajni dugoročni kompromisi."
+    },
+    "appreciate": {
+      "heading": "Vjerojatno ćete cijeniti nakon 12 mjeseci",
+      "description": "Temeljeno na stvarnim prednostima vašeg najboljeg podudaranja — onima koje s vremenom postaju važnije, a ne manje važne.",
+      "empty": "Još se ništa u vašem najboljem podudaranju nije istaknulo kao snažna, trajna prednost."
+    },
+    "regret": {
+      "heading": "Moguće žaljenje nakon 12 mjeseci",
+      "description": "Temeljeno na stvarnim čimbenicima rizika vašeg najboljeg podudaranja — vrijedi razmisliti prije odluke.",
+      "empty": "Za vaše najbolje podudaranje nisu utvrđeni značajni dugoročni čimbenici rizika."
+    },
+    "openQuestions": {
+      "heading": "Važna pitanja bez odgovora",
+      "description": "Realt AI ne bira umjesto vas — ovo su praznine koje vrijedi sami razriješiti prije nego što potpuno vjerujete ovom izvješću.",
+      "empty": "Ništa važno nije ostalo neriješeno — ovo izvješće temelji se na potpunoj slici."
+    },
+    "matches": {
+      "heading": "Predložene nekretnine",
+      "description": "Odabrano, ne iscrpno — nekretnine koje najbolje odgovaraju svemu gore navedenom, od najbolje prema najslabijoj.",
+      "empty": "Trenutačno nijedna dostupna nekretnina ne prolazi vaše isključujuće uvjete. Razmislite o preispitivanju obaveznih ili isključujućih stavki."
+    }
+  },
+  "matchScore": {
+    "strong": "Snažno podudaranje",
+    "partial": "Djelomično podudaranje",
+    "weak": "Slabo podudaranje",
+    "ariaLabel": "Ocjena podudaranja {score} od 100, {tier}"
+  },
+  "propertyCard": {
+    "whyItFits": "Zašto odgovara",
+    "risks": "Rizici",
+    "criticalConcern": "Ozbiljna zabrinutost",
+    "compromises": "Kompromisi",
+    "viewOriginalListing": "Pogledaj izvorni oglas",
+    "originalListingTooltip": "Oglasi uživo (Hemnet, Booli, agenti, stanodavci) stižu uskoro — još nisu povezani.",
+    "seeFullAnalysis": "Pogledajte potpunu analizu iza ove ocjene",
+    "breakdown": {
+      "toggle": "Pogledajte potpunu razradu podudaranja",
+      "importance": "Važnost: {level}/5"
+    }
+  },
+  "account": {
+    "signIn": "Prijava",
+    "signOut": "Odjava",
+    "mySearches": "Spremljene pretrage",
+    "signedInAs": "Prijavljeni kao {email}",
+    "dialog": {
+      "title": "Prijava",
+      "description": "Prijavite se kako biste spremali pretrage i nastavili gdje ste stali.",
+      "providerUnavailable": "Ovaj način prijave još nije dostupan. Zasad koristite e-poštu.",
+      "notConfigured": "Prijava još nije postavljena.",
+      "emailLabel": "E-pošta",
+      "emailPlaceholder": "you@example.com",
+      "passwordLabel": "Lozinka",
+      "passwordPlaceholder": "••••••••",
+      "continueWith": {
+        "google": "Nastavi s Googleom",
+        "microsoft": "Nastavi s Microsoftom",
+        "apple": "Nastavi s Appleom"
+      },
+      "orDivider": "ili",
+      "signIn": "Prijava",
+      "createAccount": "Izradi račun",
+      "signingIn": "Prijava u tijeku…",
+      "creatingAccount": "Izrada računa…",
+      "toggleToSignUp": "Nemate račun? Izradite ga",
+      "toggleToSignIn": "Već imate račun? Prijavite se",
+      "forgotPassword": "Zaboravili ste lozinku?",
+      "sendResetLink": "Pošalji poveznicu za ponovno postavljanje",
+      "sendingReset": "Slanje…",
+      "resetSent": "Ako postoji račun za {email}, poslali smo poveznicu za ponovno postavljanje lozinke.",
+      "backToSignIn": "Natrag na prijavu",
+      "passwordTooShort": "Lozinka mora imati najmanje {min} znakova.",
+      "error": "Nešto je pošlo po zlu. Pokušajte ponovno.",
+      "firstNameLabel": "Ime",
+      "lastNameLabel": "Prezime",
+      "displayNameLabel": "Kako da vas Realt AI zove?",
+      "displayNamePlaceholder": "Vaš nadimak",
+      "ageConfirm": "Potvrđujem da imam 13 ili više godina.",
+      "namesRequired": "Unesite ime i prezime.",
+      "ageRequired": "Morate potvrditi da imate 13 ili više godina."
+    }
+  },
+  "resetPassword": {
+    "metaTitle": "Ponovno postavite lozinku",
+    "metaDescription": "Postavite novu lozinku za svoj Realt AI račun.",
+    "heading": "Postavite novu lozinku",
+    "subheading": "Odaberite novu lozinku za svoj račun.",
+    "notConfigured": "Ponovno postavljanje lozinke još nije postavljeno.",
+    "newPasswordLabel": "Nova lozinka",
+    "confirmPasswordLabel": "Potvrdite novu lozinku",
+    "submit": "Ažuriraj lozinku",
+    "submitting": "Ažuriranje…",
+    "successHeading": "Lozinka ažurirana",
+    "successDescription": "Vaša lozinka je promijenjena. Prijavljeni ste novom lozinkom.",
+    "backHome": "Natrag na početnu",
+    "passwordTooShort": "Lozinka mora imati najmanje {min} znakova.",
+    "passwordsDontMatch": "Lozinke se ne podudaraju."
+  },
+  "saveSearch": {
+    "save": "Spremi ovu pretragu",
+    "saving": "Spremanje…",
+    "saved": "Spremljeno",
+    "signInPrompt": "Prijavite se kako biste spremili ovu pretragu",
+    "error": "Pretraga se nije mogla spremiti. Pokušajte ponovno."
+  },
+  "mySearches": {
+    "metaTitle": "Spremljene pretrage",
+    "metaDescription": "Spremljene pretrage kojima se možete vratiti bilo kada.",
+    "heading": "Spremljene pretrage",
+    "subheading": "Pretrage koje ste spremili iz izvješća o odluci. Otvorite jednu kako biste ponovno vidjeli podudaranja.",
+    "savedOn": "Spremljeno {date}",
+    "viewMatches": "Pogledaj podudaranja",
+    "delete": "Izbriši",
+    "loading": "Učitavanje spremljenih pretraga…",
+    "error": "Spremljene pretrage nisu se mogle učitati. Pokušajte ponovno.",
+    "empty": {
+      "heading": "Još nema spremljenih pretraga",
+      "description": "Spremite pretragu iz izvješća o odluci da biste je vidjeli ovdje.",
+      "cta": "Započni novu pretragu"
+    },
+    "signInRequired": {
+      "heading": "Prijavite se kako biste vidjeli spremljene pretrage",
+      "description": "Spremljene pretrage vezane su uz vaš testni račun.",
+      "cta": "Prijava"
+    },
+    "intent": {
+      "buy": "Kupnja doma",
+      "rent": "Najam doma",
+      "any": "Traženje doma"
+    },
+    "itemDetails": "{budget} · najmanje {bedrooms, plural, one {# spavaća soba} few {# spavaće sobe} other {# spavaćih soba}}",
+    "upTo": "do {max}"
+  },
+  "assistant": {
+    "name": "Realt AI asistent",
+    "metaTitle": "Realt AI asistent",
+    "metaDescription": "Razgovarajte s Realt AI asistentom o domu koji tražite.",
+    "greeting": "Bok! Ja sam Realt AI asistent. Recite mi vlastitim riječima o domu koji tražite — budžet, putovanje, prostor, sigurnost, škole ili način života.",
+    "placeholder": "Opišite svoj idealan dom…",
+    "inputLabel": "Vaša poruka",
+    "send": "Pošalji",
+    "voiceStart": "Izgovorite odgovor",
+    "voiceStop": "Zaustavi slušanje",
+    "suggestPlace1": "Södermalm, Stockholm",
+    "suggestPlace2": "Središte Göteborga",
+    "suggestPlace3": "Västra Hamnen, Malmö",
+    "thinking": "Razmišljam…",
+    "summaryIntro": "Hvala! Evo što sam razumio. Provjerite i promijenite bilo što prije nego što pronađem odgovarajuće domove.",
+    "emptyHeading": "Kakav dom tražite?",
+    "newChat": "Nova pretraga",
+    "newChatTitle": "Nova pretraga",
+    "history": "Prethodni razgovori",
+    "noHistory": "Ovdje će se pojaviti vaše pretrage.",
+    "deleteChat": "Izbriši",
+    "showMenu": "Otvori bočnu traku",
+    "hideMenu": "Zatvori bočnu traku",
+    "backToSite": "Natrag na stranicu",
+    "situationTitle": "Vaša situacija",
+    "conflictsTitle": "Sukob prioriteta",
+    "gate": {
+      "title": "Prijavite se za nastavak",
+      "subtitle": "Prijavite se ili izradite besplatan račun kako biste razgovarali s asistentom.",
+      "back": "Natrag na početnu stranicu"
+    },
+    "pinned": "Prikvačeno",
+    "pin": "Prikvači",
+    "unpin": "Otkvači",
+    "rename": "Preimenuj",
+    "moreOptions": "Više opcija",
+    "composerMenu": "Više opcija",
+    "forBrokers": "Za agente za nekretnine",
+    "workTagline": "Za agente za nekretnine",
+    "forBrokersText": "Otvorite Realt AI za agente u zasebnom razgovoru.",
+    "forSeekers": "Za one koji traže dom",
+    "forSeekersText": "Natrag na razgovor za ljude koji traže dom.",
+    "metaTitleBroker": "Realt AI za agente za nekretnine",
+    "metaDescriptionBroker": "Razgovarajte s Realt AI o svojim oglasima i kupcima.",
+    "tenureAckRentArea": "Razumijem, želite unajmiti u području {area} u gradu {city}. Postavljam pretragu ondje.",
+    "tenureAckBuyArea": "Razumijem, želite kupiti u području {area} u gradu {city}. Postavljam pretragu ondje.",
+    "firstQuestion": "Gdje želite živjeti? Recite mi mjesto i grad.",
+    "placeholderLocation": "npr. Södermalm, Stockholm",
+    "placeholderTenure": "Najam ili kupnja?",
+    "askTenure": "Odlično. Želite li unajmiti ili kupiti?",
+    "askTenureAgain": "Odaberite najam ili kupnju.",
+    "rent": "Najam",
+    "buy": "Kupnja",
+    "rentNext": "Razumijem, najam u gradu {city}. Uputit ću vas na stanove za najam ondje. (Stranica za najam stiže uskoro.)",
+    "buyNext": "Razumijem, kupnja u gradu {city}. Povezat ću vas s agentom ondje. (Povezivanje s agentima stiže uskoro.)",
+    "continuePrompt": "U međuvremenu mi recite vlastitim riječima o domu koji tražite — budžet, putovanje, prostor, sigurnost, škole ili način života.",
+    "startLate": "Pronađimo vaš sljedeći dom, {name}.",
+    "startLateNoName": "Pronađimo vaš sljedeći dom.",
+    "you": "Vi",
+    "disclaimer": "Realt AI može griješiti. Provjerite važne pojedinosti prije stambene odluke.",
+    "tenureAckRent": "Razumijem, želite unajmiti u mjestu {place}. Postavljam pretragu na {place}.",
+    "tenureAckBuy": "Razumijem, želite kupiti u mjestu {place}. Postavljam pretragu na {place}.",
+    "scopeAsk": "Da tražim samo u području {area} ili i u susjednim područjima, a možda i malo šire? Vi odlučujete, a kasnije to možete promijeniti.",
+    "scopeOnly": "Samo {area}",
+    "scopeNearby": "{area} i obližnja područja",
+    "scopeWider": "I šire područje",
+    "scopeOnlyReply": "U redu, usredotočit ću se samo na {area}.",
+    "scopeNearbyReply": "Dobra ideja. Uključit ću i susjedna područja kako biste vidjeli više opcija blizu {area}.",
+    "scopeWiderReply": "Razumijem, tražit ću i šire i pokazati koliko je svaki dom udaljen od {area}.",
+    "scopeAgain": "Odaberite: samo {area}, i obližnja područja ili šire područje.",
+    "householdAsk": "Sljedeće: tko će ondje živjeti i koliko vas je?",
+    "householdAgain": "Nisam baš razumio. Tko će ondje živjeti? Na primjer „ja i moja djevojka” ili „dvoje prijatelja”.",
+    "householdCountAsk": "Koliko vas je ukupno? Na primjer „dvoje odraslih i dvoje djece”.",
+    "greetMorning1": "Dobro jutro, {name}",
+    "greetMorning2": "Jutro, {name}",
+    "greetMorning3": "Ustaj, novi je dan",
+    "greetMorning4": "Prvo kava, pa traženje doma?",
+    "greetMorning5": "Rano počinjete danas?",
+    "greetMorning6": "Svjež početak vaše potrage",
+    "greetMorning7": "Dobro jutro. Spremni za razgledavanje?",
+    "greetMorning8": "Jutro! Gdje danas tražimo?",
+    "greetMorning9": "Rano ste se probudili, {name}?",
+    "greetMorning10": "Započnimo dan vašim sljedećim domom",
+    "greetDay1": "Bok, {name}",
+    "greetDay2": "Dobar dan, {name}",
+    "greetDay3": "Bok",
+    "greetDay4": "Dobro došli natrag, {name}",
+    "greetDay5": "Drago mi je što vas vidim, {name}",
+    "greetDay6": "Traženje doma u pauzi?",
+    "greetDay7": "Pronađimo vaše mjesto",
+    "greetDay8": "Što danas tražimo?",
+    "greetDay9": "Spreman kad ste i vi",
+    "greetDay10": "Hej {name}, kamo dalje?",
+    "greetEvening1": "Dobra večer, {name}",
+    "greetEvening2": "Lijepa večer, {name}",
+    "greetEvening3": "Opuštate se?",
+    "greetEvening4": "Ugodna večer za traženje doma",
+    "greetEvening5": "Opet bok, {name}",
+    "greetEvening6": "Vrijeme za malo sanjarenja?",
+    "greetEvening7": "Pronađimo dom kojem ćete se rado vraćati",
+    "greetEvening8": "Planovi za večer: novi dom?",
+    "greetEvening9": "Opustite se, ja ću tražiti",
+    "greetEvening10": "Drago mi je što vas vidim ove večeri, {name}",
+    "greetLate1": "Radite do kasno, {name}?",
+    "greetLate2": "Još ste budni, {name}?",
+    "greetLate3": "Način noćne ptice?",
+    "greetLate4": "Ne možete spavati? Pogledajmo domove",
+    "greetLate5": "Kasna noć, veliki planovi",
+    "greetLate6": "Sanjate o novom domu, {name}?",
+    "greetLate7": "Tihi sati odlični su za planiranje",
+    "greetLate8": "Budni do kasno, {name}?",
+    "greetLate9": "Noćna potraga, samo nas dvoje",
+    "greetLate10": "Još jedan pogled prije spavanja?",
+    "startLine1": "Počnimo tražiti vaš sljedeći dom.",
+    "startLine2": "Pronađimo mjesto koje odgovara vašem životu.",
+    "startLine3": "Recite mi što vam znači dom.",
+    "startLine4": "Vaš sljedeći dom počinje s nekoliko pitanja.",
+    "startLine5": "Recite mi gdje biste željeli živjeti, a mi ćemo nastaviti odatle.",
+    "startLine6": "Vaš sljedeći dom udaljen je samo nekoliko pitanja.",
+    "startLine7": "Učinimo ovu odluku malo lakšom.",
+    "startLine8": "Ići ćemo korak po korak.",
+    "ask_reason": "Prvo, zašto se želite preseliti? To mi govori što mora biti bolje u sljedećem domu.",
+    "placeholder_reason": "npr. stan nam je premalen otkad se rodila beba",
+    "why_reason": "Zašto pitam: razlog selidbe često je najvažnije što treba pogoditi.",
+    "reasonSmall": "Treba mi više prostora",
+    "reasonCost": "Sada je preskupo",
+    "reasonWork": "Novi posao ili studij",
+    "reasonLife": "Životna promjena (partner, djeca, rastava)",
+    "reasonArea": "Želim drugo područje",
+    "reasonFirst": "Prvi put se iseljavam",
+    "profile_reason": "Zašto se selite",
+    "ask_current": "Kako sada živite?",
+    "placeholder_current": "npr. unajmljujem jednosobni stan u Lundu",
+    "why_current": "Zašto pitam: ako ste danas vlasnik, možda ćete najprije morati prodati, a to pokazuje i na što ste navikli.",
+    "currentParents": "S roditeljima",
+    "currentRent": "Unajmljujem",
+    "currentSublet": "Podnajam ili najam iz druge ruke",
+    "currentOwn": "Vlasnik sam doma",
+    "currentStudent": "Studentski dom",
+    "profile_current": "Trenutačno stanovanje",
+    "ask_hobbyAddress": "Želite li dodati adrese mjesta na koja idete u slobodno vrijeme, poput teretane ili kluba? Tada ću pokazati put do njih iz svakog doma, a pretraga postaje preciznija. Napišite na primjer „Teretana: Storgatan 5, Hultsfred”. Više adresa odvojite točkom sa zarezom. Novi ste u gradu? Dodirnite gumb i pronaći ću nova mjesta blizu svakog doma.",
+    "why_hobbyAddress": "Zašto pitam: s adresom točno vidite koliko je daleko do vaših mjesta, a ne samo do najbližih.",
+    "placeholder_hobbyAddress": "npr. Teretana: Storgatan 5, Hultsfred; Padel: Industrigatan 3, Hultsfred",
+    "profile_hobbyAddress": "Adrese mjesta za slobodno vrijeme",
+    "hobbyFindForMe": "Pronađi mi nova mjesta",
+    "ask_networkAddress": "Želite li dodati adresu obitelji ili prijatelja? Tada ću na karti pokazati koliko je daleko i kojim biste putem išli iz svakog doma. Napišite na primjer „Mama: Storgatan 5, Lund”. Više adresa odvojite točkom sa zarezom.",
+    "placeholder_networkAddress": "npr. Mama: Storgatan 5, Lund; Alex: Möllevångsgatan 12, Malmö",
+    "why_networkAddress": "Zašto pitam: mogu pokazati vrijeme putovanja do ljudi koje najčešće viđate. Adrese se koriste samo za vašu kartu.",
+    "profile_networkAddress": "Adrese obitelji i prijatelja",
+    "ask_workAddress": "Koja je adresa vašeg posla ili škole? Tada ću pokazati rutu i vrijeme putovanja do nje iz svakog doma.",
+    "placeholder_workAddress": "npr. Stortorget 1, Malmö",
+    "why_workAddress": "Zašto pitam: dugo putovanje do posla ili škole nešto je zbog čega mnogi požale nakon selidbe.",
+    "profile_workAddress": "Adresa posla ili škole",
+    "parkEv": "Da, s punjačem za električni auto",
+    "ask_rentalTerms": "Želite li namješten ili nenamješten stan i na koliko dugo?",
+    "placeholder_rentalTerms": "npr. nenamješten, najmanje dvije godine",
+    "why_rentalTerms": "Zašto pitam: kratkoročni i namješteni najam drugo je tržište s drugim cijenama.",
+    "termUnfurnishedLong": "Nenamješten, dugoročno",
+    "termFurnishedLong": "Namješten, dugoročno",
+    "termShort": "Kratkoročno je u redu",
+    "termAny": "Svejedno",
+    "profile_rentalTerms": "Uvjeti najma",
+    "mhSmokeFree": "Zgrada bez pušenja",
+    "mhAllergy": "Prikladno za alergičare",
+    "mhLaundry": "Perilica rublja u stanu",
+    "mhStorage": "Puno prostora za pohranu",
+    "moveAsap": "Što prije",
+    "ask_financing": "Kako ćete financirati kupnju?",
+    "placeholder_financing": "npr. odobrenje kredita od moje banke, 15 % učešća",
+    "why_financing": "Zašto pitam: odobrenje kredita pokazuje koliko možete ponuditi, a mogu vas podsjetiti što srediti prije razgledavanja.",
+    "finPromise": "Imam odobrenje kredita",
+    "finApplying": "Upravo podnosim zahtjev",
+    "finCash": "Plaćam gotovinom",
+    "finNotYet": "Još nisam počeo",
+    "profile_financing": "Financiranje",
+    "ask_moneyPriority": "A kad je riječ o novcu, što vam je najvažnije?",
+    "placeholder_moneyPriority": "npr. svaki mjesec imati rezervu",
+    "why_moneyPriority": "Zašto pitam: o tome ovisi naginjem li najjeftinijoj opciji, najboljem domu ili najsigurnijem izboru.",
+    "moneyLowest": "Najniži mogući trošak",
+    "moneyBest": "Najbolji dom unutar mog budžeta",
+    "moneySafe": "Nizak rizik i rezerva",
+    "moneyInvest": "Dobro dugoročno ulaganje",
+    "profile_moneyPriority": "Financijski prioritet",
+    "ackBudgetMax": "Zabilježeno: do {max} kr.",
+    "ackRentMax": "Zabilježeno: do {max} kr mjesečno.",
+    "budgetUpTo": "Do {max}",
+    "budgetUpToMonth": "Do {max} mjesečno",
+    "placeholder_budgetRent": "npr. najviše 12 000 kr mjesečno",
+    "sectionIntroNumbers": "Zadnji dio. Samo nekoliko pojedinosti kako bih domove ispravno ocijenio za vas.",
+    "placeholder_budget": "npr. 3–4 milijuna, 15 % učešća",
+    "ask_parking": "Trebate li vlastito parkirno mjesto?",
+    "placeholder_parking": "npr. da, najbolje garaža",
+    "parkYes": "Da, trebam parkirno mjesto",
+    "parkMaybe": "Bilo bi lijepo",
+    "parkNo": "Ne treba",
+    "vibeSafe": "Sigurno i mirno",
+    "profile_parking": "Parking",
+    "profileHint": "Kliknite odgovor da ga promijenite.",
+    "profileSave": "Spremi",
+    "profileEdit": "Promijeni: {field}",
+    "why_budget": "Zašto pitam: budžet odlučuje koja su područja i domovi realni, pa pitam rano.",
+    "why_pets": "Zašto pitam: neke zgrade i stanodavci ograničavaju ljubimce, a psima treba zelenilo u blizini.",
+    "why_hobbies": "Zašto pitam: govori mi što želite imati blizu, poput staza, teretana, vode ili restorana.",
+    "why_network": "Zašto pitam: blizina ljudi koji vam znače često je važnija od samog doma.",
+    "why_work": "Zašto pitam: određuje vaše putovanje i trebate li prostor za kućni ured.",
+    "why_transport": "Zašto pitam: odlučuje je li najvažniji javni prijevoz, biciklističke staze ili parking.",
+    "why_parking": "Zašto pitam: parking u nekim područjima može biti rijedak i skup.",
+    "why_vibe": "Zašto pitam: dva doma mogu biti ista, a zbog područja djelovati potpuno drukčije.",
+    "why_schools": "Zašto pitam: školska područja mogu promijeniti i izbor i cijenu.",
+    "why_future": "Zašto pitam: planiranje za sljedećih nekoliko godina može vam uštedjeti selidbu.",
+    "why_housing": "Zašto pitam: sužava pretragu na pravu vrstu doma.",
+    "why_outdoor": "Zašto pitam: vanjski prostor jako mijenja cijenu i teško ga je kasnije dodati.",
+    "why_environment": "Zašto pitam: svjetlo i buka utječu na to kako se dom osjeća svaki dan.",
+    "why_accessibility": "Zašto pitam: da vam nikad ne predložim domove koji vam ne odgovaraju.",
+    "why_condition": "Zašto pitam: domovi kojima treba obnova mogu biti jeftiniji, ali koštaju vrijeme i novac.",
+    "why_contract": "Zašto pitam: vrsta ugovora određuje koliko je vaše stanovanje sigurno.",
+    "why_mustHaves": "Zašto pitam: obavezno filtrira, a isključujuće potpuno uklanja domove.",
+    "why_moveIn": "Zašto pitam: govori mi koliko je hitno i koje oglase pratiti.",
+    "why_stayLength": "Zašto pitam: utječe na to ima li više smisla najam ili kupnja.",
+    "why_monthly": "Zašto pitam: mjesečni trošak često je ono što zaista odlučuje funkcionira li dom.",
+    "progressLabel": "Dio {n} od {total}",
+    "sectionBasics": "Osnove",
+    "sectionLife": "Vaša svakodnevica",
+    "sectionHome": "Sam dom",
+    "sectionTiming": "Vrijeme i troškovi",
+    "sectionNumbers": "Završne pojedinosti",
+    "sectionIntroLife": "Sada bih želio malo upoznati vašu svakodnevicu. To mi pomaže pronaći područje koje vam zaista odgovara, a ne samo dom. Svako pitanje možete preskočiti.",
+    "sectionIntroHome": "Odlično. Sada nekoliko pitanja o samom domu.",
+    "sectionIntroTiming": "Skoro smo gotovi. Nekoliko brzih pitanja o vremenu i troškovima.",
+    "skipQuestion": "Preskoči",
+    "ask_pets": "Imate li kućne ljubimce ili ih planirate nabaviti? To utječe na to koji domovi i zgrade dolaze u obzir.",
+    "ask_hobbies": "Što volite raditi u slobodno vrijeme? Trening, priroda, izlasci ili mirne večeri kod kuće — sve mi to pomaže odabrati pravo područje.",
+    "ask_network": "Gdje žive vaša obitelj i prijatelji? Jesu li u istom gradu i je li vam važno biti blizu njih?",
+    "ask_work": "Gdje radite ili studirate i radite li neke dane od kuće? Ako da, možda želite prostor za kućni ured.",
+    "ask_transport": "Kako se uglavnom krećete svakodnevno?",
+    "ask_vibe": "Kakav bi kvart trebao biti?",
+    "ask_schools": "Koliko su vam važne dobre škole i vrtići u blizini? Ako želite, recite mi koliko djeca imaju godina.",
+    "ask_future": "Vidite li da će se vaš život promijeniti u sljedećih nekoliko godina? Na primjer djeca, netko se useljava ili više rada od kuće.",
+    "ask_housing": "Kakav dom zamišljate: stan, kuću, kuću u nizu ili ste otvoreni za sve?",
+    "ask_outdoor": "Želite li vlastiti vanjski prostor?",
+    "ask_environment": "Što vam je važno kad je riječ o svjetlu, buci i katu na kojem živite?",
+    "ask_environment_house": "Što vam je važno kad je riječ o svjetlu i buci?",
+    "ask_accessibility_house": "Imate li vi ili netko u kućanstvu posebne potrebe, poput bez stepenica ili blizine zdravstvene skrbi?",
+    "ask_accessibility": "Imate li vi ili netko s kim živite potrebe za pristupačnošću, poput dizala, bez stepenica ili blizine zdravstvene skrbi?",
+    "ask_condition": "Biste li razmotrili dom kojem treba obnova ili želite da bude spreman za useljenje?",
+    "ask_contract": "Trebate li ugovor iz prve ruke ili je i ugovor iz druge ruke (podnajam) u redu?",
+    "ask_mustHaves": "Postoji li nešto što dom mora imati i nešto što bi ga isključilo?",
+    "ask_moveIn": "Kada biste se željeli useliti?",
+    "ask_stayLength": "Koliko dugo mislite da ćete ondje živjeti?",
+    "ask_monthly": "Koliko biste najviše bili spremni plaćati mjesečno, sa svime uključenim (najam ili naknade, struja, grijanje, osiguranje)?",
+    "placeholder_pets": "npr. pas ili bez ljubimaca",
+    "placeholder_hobbies": "npr. trčanje, kafići, priroda",
+    "placeholder_network": "npr. obitelj u Lundu, prijatelji u Malmöu",
+    "placeholder_work": "npr. Malmö Central, hibridno dva dana",
+    "placeholder_transport": "npr. ljeti bicikl, zimi autobus",
+    "placeholder_vibe": "npr. mirno, ali blizu kafića",
+    "placeholder_schools": "npr. jako važno, djeca imaju 3 i 7 godina",
+    "placeholder_future": "npr. planiramo djecu za 2–3 godine",
+    "placeholder_housing": "npr. stan s balkonom",
+    "placeholder_outdoor": "npr. balkon okrenut prema jugu",
+    "placeholder_environment": "npr. puno svjetla, ne prizemlje",
+    "placeholder_accessibility": "npr. trebam dizalo",
+    "placeholder_condition": "npr. bojanje je u redu, potpuna obnova nije",
+    "placeholder_contract": "npr. samo iz prve ruke",
+    "placeholder_mustHaves": "npr. balkon; ne prizemlje",
+    "placeholder_moveIn": "npr. do ljeta",
+    "placeholder_stayLength": "npr. najmanje pet godina",
+    "placeholder_monthly": "npr. najviše 9 000 kr mjesečno ukupno",
+    "petsNone": "Bez ljubimaca",
+    "petsDog": "Pas",
+    "petsCat": "Mačka",
+    "petsMore": "Više od jednog ljubimca",
+    "trCar": "Auto",
+    "trTransit": "Javni prijevoz",
+    "trBike": "Bicikl",
+    "trWalk": "Uglavnom pješice",
+    "vibeQuiet": "Mirno i zeleno",
+    "vibeLively": "Živahno, blizu centra",
+    "vibeFamily": "Prikladno za obitelji",
+    "vibeNature": "Blizu prirode i mora",
+    "schoolsImportant": "Dobre škole su vrlo važne",
+    "schoolsSome": "Donekle važno",
+    "schoolsNo": "Trenutačno nije važno",
+    "futureKids": "Planiram obitelj",
+    "futurePartner": "Netko bi se mogao useliti",
+    "futureRemote": "Više rada od kuće",
+    "futureSame": "Vjerojatno isto kao sada",
+    "housingApartment": "Stan",
+    "housingHouse": "Kuća",
+    "housingTownhouse": "Kuća u nizu",
+    "housingAny": "Otvoren za sve",
+    "outBalcony": "Balkon",
+    "outGarden": "Vrt",
+    "outTerrace": "Terasa ili dvorište",
+    "outNone": "Svejedno",
+    "envQuiet": "Mirna ulica",
+    "envLight": "Puno dnevnog svjetla",
+    "envHigh": "Visoki kat",
+    "envNone": "Nemam jaku preferenciju",
+    "accElevator": "Trebam dizalo",
+    "accStepFree": "Ulaz bez stepenica",
+    "accCare": "Blizu zdravstvene skrbi",
+    "accNone": "Nemam posebnih potreba",
+    "condReady": "Spremno za useljenje",
+    "condSmall": "Sitni popravci su u redu",
+    "condRenovate": "Rado ću obnoviti",
+    "contractFirst": "Samo iz prve ruke",
+    "contractSecond": "Iz druge ruke je u redu",
+    "contractEither": "Oboje odgovara",
+    "moveSoon": "Unutar 3 mjeseca",
+    "move3to6": "Za 3–6 mjeseci",
+    "move6to12": "Za 6–12 mjeseci",
+    "moveLooking": "Zasad samo gledam",
+    "stay1to2": "1–2 godine",
+    "stay3to5": "3–5 godina",
+    "stay5plus": "5 godina ili više",
+    "stayUnsure": "Još nisam siguran",
+    "extraAck1": "Hvala, to je korisno.",
+    "extraAck2": "Razumijem, imat ću to na umu.",
+    "extraAck3": "Dobro je znati.",
+    "extraAck4": "Zabilježeno.",
+    "extraAck5": "To pomaže, hvala.",
+    "extraAck6": "Savršeno, uzet ću to u obzir.",
+    "extraAckSkip": "Nema problema, idemo dalje.",
+    "profileTitle": "Vaš život i želje",
+    "profile_pets": "Ljubimci",
+    "profile_hobbies": "Slobodno vrijeme",
+    "profile_network": "Obitelj i prijatelji",
+    "profile_work": "Posao ili studij",
+    "profile_transport": "Kretanje",
+    "profile_vibe": "Kvart",
+    "profile_schools": "Škole",
+    "profile_future": "Sljedeće godine",
+    "profile_housing": "Vrsta doma",
+    "profile_outdoor": "Vanjski prostor",
+    "profile_environment": "Svjetlo i buka",
+    "profile_accessibility": "Potrebe pristupačnosti",
+    "profile_condition": "Stanje",
+    "profile_contract": "Ugovor",
+    "profile_mustHaves": "Obavezno",
+    "profile_moveIn": "Useljenje",
+    "profile_stayLength": "Ostanak",
+    "profile_monthly": "Mjesečni troškovi",
+    "checklistTitle": "Prije nego što odlučite",
+    "checklistIntro": "Stvari koje vrijedi provjeriti za svaki dom koji ozbiljno razmatrate. Pomoći ću vam s njima za svako podudaranje.",
+    "checkBuy1": "Za bostadsrätt (zadružni stan): pročitajte godišnje izvješće udruge i provjerite dug po kvadratnom metru.",
+    "checkBuy2": "Pitajte o planiranim povećanjima naknade, planu održavanja i kada su cijevi zadnji put mijenjane.",
+    "checkBuy3": "Za kuću: naručite neovisan pregled (vlaga, krov, odvodnja, struja).",
+    "checkBuy4": "Pogledajte energetski certifikat i stvarne troškove održavanja, ne samo cijenu.",
+    "checkBuy5": "Prije licitiranja dobijte odobrenje kredita i izračunajte kako bi vas pogodila viša kamatna stopa.",
+    "checkBuy6": "Provjerite vlasništvo, hipoteke i eventualne sporove te potražite pravni savjet ako nešto nije jasno.",
+    "checkRent1": "Provjerite je li stanodavac stvaran i je li vlasnik doma. Nikad ne plaćajte prije nego što ste vidjeli i potpisali.",
+    "checkRent2": "Za podnajam: provjerite je li vlasnik ili udruga to odobrio i koliko dugo može trajati.",
+    "checkRent3": "Pročitajte ugovor: visinu najamnine, što je uključeno, otkazni rok i polog.",
+    "checkRent4": "Usporedite najamninu sa sličnim domovima u području.",
+    "checkRent5": "Fotografirajte stanje pri useljenju.",
+    "checkAll1": "Posjetite u različito doba dana kako biste čuli buku i vidjeli svjetlo.",
+    "checkAll2": "Isprobajte putovanje u vrijeme kad biste zaista putovali.",
+    "checkAll3": "Provjerite planiranu gradnju, ceste i rizik od poplava u području.",
+    "titleRent": "Najam: {place}",
+    "titleBuy": "Kupnja: {place}",
+    "ackBudget": "Zabilježeno: budžet od {min} do {max} kr.",
+    "ackCommute": "Zabilježeno: do {minutes} minuta, {mode}.",
+    "mode_drive": "autom",
+    "mode_transit": "javnim prijevozom",
+    "mode_walk": "pješice",
+    "mode_bike": "biciklom",
+    "hhAlone": "Samo ja",
+    "hhCouple": "Ja i moj partner",
+    "hhFamily": "Obitelj s djecom",
+    "hhFriends": "Ja i prijatelj",
+    "hhSiblings": "Ja i brat ili sestra",
+    "roomsCouple": "Hoćete li dijeliti spavaću sobu ili želite odvojene sobe?",
+    "roomsFriends": "Pretpostavljam da želite odvojene spavaće sobe. Je li tako?",
+    "roomsOther": "Treba li svatko imati svoju sobu ili neki od vas mogu dijeliti?",
+    "roomsShare": "Zajednička spavaća soba",
+    "roomsSeparate": "Odvojene sobe",
+    "roomsYesSeparate": "Da, odvojene sobe",
+    "roomsNoShare": "Ne, možemo dijeliti",
+    "roomsOwn": "Svatko dobiva svoju sobu",
+    "roomsSome": "Neki od nas mogu dijeliti",
+    "roomsAgain": "Odaberite jednu od opcija.",
+    "budgetRent": "Razgovarajmo rano o budžetu jer on najviše odlučuje. Koja je najviša mjesečna najamnina koja vam odgovara?",
+    "budgetBuy": "Razgovarajmo rano o budžetu jer on najviše odlučuje. Koji raspon cijena razmatrate i hoćete li platiti kreditom, gotovinom ili kombinacijom?",
+    "stepReading": "Čitam vaše odgovore…",
+    "stepPlace": "Postavljam pretragu na {place}…",
+    "stepAreas": "Provjeravam koja područja graniče s {area}…",
+    "placeholderScope": "Samo ovo područje ili i obližnja?",
+    "placeholderHousehold": "npr. ja i moja djevojka",
+    "placeholderRooms": "Zajedničke ili odvojene sobe?",
+    "tags": {
+      "dishwasher": "Perilica posuđa",
+      "washing-machine": "Perilica rublja",
+      "storage-unit": "Spremište",
+      "fireplace": "Kamin",
+      "garage": "Garaža",
+      "pet-friendly": "Prihvaća ljubimce",
+      "quiet": "Mirno",
+      "walkable": "Pogodno za šetnju",
+      "family-friendly": "Prikladno za obitelji",
+      "urban": "Gradski život",
+      "suburban": "Predgrađe",
+      "nightlife": "Noćni život",
+      "near-parks": "Blizu parkova",
+      "city-center": "Središnje",
+      "nature": "Blizu prirode",
+      "pets": "Ljubimci",
+      "home-office": "Kućni ured",
+      "accessible": "Pristupačno",
+      "historic-character": "Stara zgrada s karakterom",
+      "flexible-tenure": "Fleksibilan boravak",
+      "long-term-ownership": "Dom za dugo",
+      "family-growth-planned": "Planiranje obitelji",
+      "parking": "Parking",
+      "balcony": "Balkon",
+      "elevator": "Dizalo",
+      "garden": "Vrt"
+    }
+  },
+  "settings": {
+    "metaTitle": "Postavke",
+    "metaDescription": "Promijenite izgled i jezik za Realt AI.",
+    "title": "Postavke",
+    "back": "Natrag na razgovor",
+    "appearance": "Izgled",
+    "appearanceDescription": "Odaberite kako Realt AI izgleda. „Sustav” prati vaš uređaj.",
+    "language": "Jezik",
+    "languageDescription": "Odaberite jezik na kojem se aplikacija prikazuje.",
+    "moreSoon": "Uskoro stiže više postavki.",
+    "appearanceSystem": "Izgled (svijetli ili tamni) automatski prati postavku vašeg uređaja.",
+    "subtitle": "Upravljajte izgledom, jezikom i svojim podacima.",
+    "sectionGeneral": "Općenito",
+    "sectionData": "Podaci",
+    "themeSystem": "Sustav",
+    "themeLight": "Svijetla",
+    "themeDark": "Tamna",
+    "clearTitle": "Obriši povijest pretraživanja",
+    "clearDescription": "Uklanja spremljene pretrage iz ovog preglednika.",
+    "clearButton": "Obriši",
+    "clearConfirm": "Kliknite ponovno za potvrdu",
+    "clearDone": "Obrisano",
+    "nav": {
+      "account": "Račun",
+      "app": "Aplikacija",
+      "profile": "Profil",
+      "general": "Općenito",
+      "backToApp": "Natrag na aplikaciju"
+    }
+  },
+  "profile": {
+    "metaTitle": "Profil",
+    "metaDescription": "Vaš Realt AI račun.",
+    "title": "Profil",
+    "back": "Natrag na razgovor",
+    "email": "E-pošta",
+    "nameSoon": "Vaše ime i inicijali pojavit će se ovdje kad ih budete mogli unijeti pri registraciji.",
+    "signedOut": "Niste prijavljeni.",
+    "signOut": "Odjava",
+    "subtitle": "Pregledajte podatke svog računa.",
+    "sectionDetails": "Pojedinosti",
+    "name": "Ime",
+    "nameDescription": "Ime povezano s vašim računom",
+    "displayName": "Nadimak",
+    "displayNameDescription": "Kako vas Realt AI zove",
+    "emailDescription": "Adresa e-pošte povezana s vašim računom",
+    "plan": "Paket",
+    "planDescription": "Realt AI je besplatan za sve koji traže dom",
+    "planValue": "Besplatno"
+  }
+}

@@ -1,0 +1,1540 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Ait olduğun yeri bul",
+      "text": "Realt AI, ev bulmanın yaşayacak bir yer bulmaktan daha fazlası olması gerektiği inancıyla kuruldu. Hayatın gerçekten yeşerebileceği bir yeri keşfetmek olmalı.",
+      "scroll": "Aşağı kaydır"
+    },
+    "hero": {
+      "heading": "Yeni bir ev mi arıyorsun? Doğru yerdesin.",
+      "paragraph1": "İster bir daire kiralamak, ister ilk evini satın almak, ister yeniden başlayacak bir yer bulmak iste, Realt AI tüm ev arama yolculuğunda yanında. Yeni olasılıkları keşfet, yaşam tarzına uyan bölgeleri bul ve sana gerçekten doğru gelen bir ev bulmak için yardım al – sadece kâğıt üzerinde değil, günlük hayatta da.",
+      "paragraph2": "En güzel yanı mı? Realt AI ev arayanlar için tamamen ücretsiz. Gizli ücret yok, ücretli yükseltme yok, ek maliyet yok. Doğru yeri bulmana yardım etmek için buradayız – ve bu sana hiçbir şeye mal olmamalı.",
+      "cta": "Sıradaki evimi bul"
+    },
+    "showcase": {
+      "label": "Aynı Realt AI sohbetini gösteren bir dizüstü bilgisayar ve bir telefon. Biri nerede yaşamak istediğini yazıyor, yüzde 87 eşleşme alıyor ve Realt AI uygulamasının 15 Şubat 2027'de çıkacağını öğreniyor.",
+      "newSearch": "Yeni arama",
+      "history": "Son sohbetler",
+      "syncedPhone": "Telefonla senkronize",
+      "syncedLaptop": "Bilgisayarla senkronize",
+      "placeholder": "Realt AI'ye mesaj yaz…",
+      "bestMatch": "En iyi eşleşme",
+      "home": "Balkonlu, aydınlık 1+1",
+      "homeFacts": "Södermalm · 54 m² · 3.950.000 kr",
+      "lines": {
+        "q1": "Nerede yaşamak istiyorsun? Semti ve şehri söyle.",
+        "q2": "Harika. Kiralamak mı istiyorsun, satın almak mı?",
+        "a2": "Satın almak, balkonlu bir 1+1",
+        "found": "Evleri inceledim ve sana en uygun olanı buldum.",
+        "app": "Bu arada bir sır: Realt AI, 15 Şubat 2027'de iPhone ve Android için uygulama olarak geliyor. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Hakkımızda",
+      "statement": "Ait olduğun yeri bulmanın en akıllı yolunu inşa ediyoruz.",
+      "cols": {
+        "what": {
+          "title": "Ne yapıyoruz",
+          "text": "Realt AI ihtiyaçlarını, bütçeni ve günlük hayatını anlar ve sana gerçekten uyan evleri bulur. Her öneri açıklanır, böylece nedenini bilirsin."
+        },
+        "money": {
+          "title": "Nasıl para kazanıyoruz",
+          "text": "Realt AI ev arayanlar için ücretsizdir ve öyle kalacak. Gelirimizi emlakçılar ve konut şirketleriyle ortaklıklardan elde ederiz, asla senden değil."
+        },
+        "vision": {
+          "title": "Vizyonumuz",
+          "text": "Öğrenciler ve gençlerle başladık. Şimdi tüm konut piyasası için inşa ediyoruz; önce İsveç'te, sonra dünyanın geri kalanında."
+        }
+      },
+      "stats": {
+        "freeLabel": "Ev arayanlar için ücretsiz",
+        "launchLabel": "İsveç'te başlıyor",
+        "aiLabel": "Her seçimi açıklayan"
+      }
+    },
+    "countdown": {
+      "date": "1 ŞUB 2027 · 10:00",
+      "eyebrow": "Lansman",
+      "heading": "Lansman: 1 Şubat 2027, saat 10:00",
+      "sweden": "İsveç'te başlıyoruz.",
+      "days": "gün",
+      "hours": "saat",
+      "minutes": "dakika",
+      "seconds": "saniye",
+      "launched": "Realt AI yayında.",
+      "waitlist": {
+        "heading": "Bekleme listesine katıl",
+        "description": "E-posta adresini gir, Realt AI yayına girdiğinde sana tek bir mesaj gönderelim.",
+        "placeholder": "E-posta adresin",
+        "button": "Katıl",
+        "sending": "Katılıyor…",
+        "success": "Listedesin. Realt AI yayına girdiğinde sana e-posta göndereceğiz.",
+        "invalid": "Lütfen geçerli bir e-posta adresi gir.",
+        "error": "Bir şeyler ters gitti. Lütfen tekrar dene.",
+        "consent": "E-posta adresini yalnızca lansmanı haber vermek için kullanıyoruz."
+      }
+    },
+    "how": {
+      "heading": "Realt AI nasıl çalışır?",
+      "subheading": "Çoğu arama aracı sana evleri gösterir. Realt AI ise senden başlar: neyin önemli olduğunu öğrenir, bunu dürüstçe tartar ve her öneriyi açıklar.",
+      "steps": {
+        "describe": {
+          "title": "Seni sade bir dille anlar",
+          "description": "Konuştuğun gibi yaz. Realt AI bütçeyi, işe ulaşımı, alanı, yaşam tarzını ve asla kabul etmeyeceklerini kendi sözlerinden okur ve bunları düzenli bir profile dönüştürür."
+        },
+        "weights": {
+          "title": "En önemli olanı öğrenir",
+          "description": "Her istek aynı ağırlıkta değildir. Öncelikler ağırlığa dönüşür, böylece en çok önem verdiğin şeyler sonucu belirler."
+        },
+        "conflicts": {
+          "title": "Çelişkileri senden önce fark eder",
+          "description": "İki istek ters yönlere çektiğinde Realt AI bunu sana hemen söyler ve her şeye sahip olabileceğini iddia etmek yerine seçim yapmana yardım eder."
+        },
+        "score": {
+          "title": "Her evi şeffaf şekilde puanlar",
+          "description": "Her ev, ağırlıklandırılmış önceliklerine göre bir eşleşme puanı alır; lehte ve aleyhte nedenler gösterilir, kara kutu yoktur."
+        }
+      },
+      "visual": {
+        "message": "İki kişiyiz, Stockholm'de 3 odalı bir ev, 4 milyon kr'nin altında, işe en fazla 30 dakika, sakin bir semt.",
+        "chipBudget": "Bütçe ≤ 4.000.000 kr",
+        "chipCommute": "Ulaşım ≤ 30 dk",
+        "chipSpace": "3 oda",
+        "chipLifestyle": "Sakin semt",
+        "weightBudget": "Bütçe",
+        "weightCommute": "Ulaşım",
+        "weightSpace": "Alan",
+        "conflictTitle": "Öncelik çelişkisi",
+        "conflictA": "Sakin semt",
+        "conflictB": "Hareketli şehir merkezi",
+        "conflictHint": "Bunlar çoğu zaman ters yönlere çeker. Hangisi daha önemli?",
+        "score": "Eşleşme puanı %87",
+        "reasonBudget": "Bütçene uygun",
+        "reasonCommute": "İşe 24 dk",
+        "reasonTradeoff": "Otopark dahil değil",
+        "caption": "Temsili örnek."
+      }
+    },
+    "features": {
+      "eyebrow": "Özellikler",
+      "heading": "Sıradan bir aramadan fazlası",
+      "caption": "Temsili örnekler.",
+      "visual": {
+        "work": "İş",
+        "gym": "Spor salonu",
+        "friends": "Arkadaşlar",
+        "minutes": "dk"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Evin çevresindeki hayatı keşfet",
+          "text": "İşe, spor salonuna ve arkadaşlarına ne kadar uzak olduğunu ve köşede neler olduğunu gör: marketler, parklar ve toplu taşıma. Hepsi tek bir haritada, eve bakmaya gitmeden önce.",
+          "label": "Ortasında bir ev bulunan ve işe (22 dk), spor salonuna (6 dk) ve arkadaşlara (15 dk) ulaşım sürelerini, ayrıca yakındaki marketleri, parkları ve toplu taşımayı gösteren bir harita.",
+          "filters": {
+            "groceries": "Marketler",
+            "parks": "Parklar",
+            "transit": "Toplu taşıma"
+          }
+        },
+        "report": {
+          "title": "Karar raporun",
+          "text": "Realt AI seni tanıdıktan sonra, sana en uygun evleri, neden uyduklarını ve nelerden ödün vermen gerekebileceğini gösteren bir rapor alırsın. Kaydet ya da birlikte yaşayacağın kişiyle paylaş.",
+          "label": "En iyi eşleşmenin %87 ile balkonlu, aydınlık 2+1 bir daire olduğu, lehte ve aleyhte nedenlerin ve %81 ile %74'lük iki seçeneğin daha yer aldığı bir karar raporu.",
+          "visual": {
+            "save": "Kaydet",
+            "share": "Paylaş",
+            "title": "Karar raporun",
+            "bestMatch": "En iyi eşleşme",
+            "home": "Balkonlu aydınlık daire",
+            "facts": "3 oda · 74 m² · 3.950.000 kr",
+            "pro1": "Bütçene uygun",
+            "pro2": "İşe 24 dk",
+            "pro3": "Parka yakın sakin sokak",
+            "con1": "Asansör yok",
+            "more": "Diğer iyi seçenekler",
+            "alt1": "Sakin semtte sıra ev",
+            "alt2": "Geniş balkonlu daire"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Peki ne bekliyorsun? Hayalindeki evi bul.",
+      "text": "Realt AI'ye senin için neyin önemli olduğunu anlatmak birkaç dakika sürer. Tamamen ücretsiz, gizli şartı yok.",
+      "steps": {
+        "tell": "Ne istediğini anlat",
+        "report": "Karar raporunu al",
+        "home": "Evini bul"
+      },
+      "button": "Başla"
+    },
+    "work": {
+      "heading": "Emlak sektöründe misin? Realt AI Work'e bir göz at.",
+      "text": "Emlak ve inşaat şirketlerine günlük işlerinde yardımcı olan yapay zekâ; otomasyondan daha akıllı araçlara kadar. İşin daha kolay ve hızlı olsun diye.",
+      "text2": "Sektördeki işin büyük kısmı aynı görevlere tekrar tekrar gider: bilgi toplamak, evrak hazırlamak ve aynı sorulara cevap vermek. Realt AI Work bu kısımları üstlenir, böylece zamanını gerçekten sana ihtiyaç duyan işlere ayırabilirsin.",
+      "status": "Şu anda geliştiriliyor: emlakçılar için Realt AI Work",
+      "tablet": {
+        "label": "Müşteri görüşmesinde Realt AI Work'ün açık olduğu bir tablet: emlakçı müşterinin ne aradığını yazar, Work ofisin en uygun üç evini seçer ve rapor müşteriye gönderilir.",
+        "office": "Emlak ofisin",
+        "nav": {
+          "meeting": "Müşteri görüşmesi",
+          "listings": "Evlerimiz",
+          "reports": "Raporlar"
+        },
+        "onlyOurs": "Yalnızca ofisin evleri",
+        "placeholder": "Müşterinin ne aradığını anlat …",
+        "request": "Bir çocuklu aile. Müstakil ev ya da sıra ev, en fazla 3,2 milyon, okula ve doğaya yakın.",
+        "found": "Ofisin evlerinden üçü bu müşteriye uyuyor. İşte en iyisinden başlayarak.",
+        "listings": {
+          "one": {
+            "title": "Bahçeli müstakil ev",
+            "facts": "5 oda · 142 m² · 2.950.000 kr"
+          },
+          "two": {
+            "title": "Okula yakın sıra ev",
+            "facts": "4 oda · 104 m² · 2.450.000 kr"
+          },
+          "three": {
+            "title": "Aydınlık ikiz ev",
+            "facts": "4 oda · 118 m² · 3.150.000 kr"
+          }
+        },
+        "send": "Raporu müşteriye gönder",
+        "sent": "Rapor müşteriye gönderildi"
+      },
+      "industries": {
+        "heading": "Tüm sektör için tek platform",
+        "now": "Şimdi",
+        "soon": "Çok yakında",
+        "agents": {
+          "title": "Emlakçılar",
+          "text": "Müşteri görüşmesinde, müşteriyi ofisin kendi evleriyle eşleştiren ve eve götürülecek bir rapor hazırlayan yapay zekâ desteği."
+        },
+        "property": {
+          "title": "Gayrimenkul şirketleri ve yöneticileri",
+          "text": "Kiralama, kiracı soruları ve evrak işlerinde yardım; böylece asıl yönetime daha çok zaman kalır."
+        },
+        "build": {
+          "title": "İnşaat",
+          "text": "Günlük işte daha akıllı evraklar ve daha az tekrarlanan görev; planlamadan teslime kadar."
+        }
+      },
+      "instagram": "Realt AI Work'ü Instagram'da takip et"
+    }
+  },
+  "nav": {
+    "primary": "Ana gezinme",
+    "findMyHome": "Evimi bul"
+  },
+  "footer": {
+    "tagline": "Realt AI, evlere bakmadan önce önceliklerini anlamana yardım eder.",
+    "copyright": "© {year} Realt AI. Tüm hakları saklıdır.",
+    "privacyLink": "Gizlilik politikası",
+    "termsLink": "Kullanım koşulları",
+    "contactHeading": "Bize ulaşın",
+    "contactIntro": "Sorular, iş birlikleri ve daha fazlası için CEO'muz ve baş geliştiricimizle iletişime geç.",
+    "followHeading": "Bizi takip et",
+    "legalNav": "Yasal bağlantılar"
+  },
+  "metadata": {
+    "title": "Realt AI – Daha iyi konut kararları ver",
+    "description": "Realt AI, önceliklerini anlamana, artıları ve eksileri tartmana ve doğru evi güvenle seçmene yardım eden akıllı bir karar asistanıdır."
+  },
+  "common": {
+    "skipToContent": "Ana içeriğe geç"
+  },
+  "locale": {
+    "search": "Dil ara",
+    "noResults": "Dil bulunamadı",
+    "label": "Dil"
+  },
+  "accountMenu": {
+    "menuLabel": "Hesap menüsü",
+    "signIn": "Giriş yap",
+    "signInTitle": "Giriş yap",
+    "signInDescription": "Aramaları kaydetmek ve kaldığın yerden devam etmek için giriş yap.",
+    "profile": "Profil",
+    "settings": "Ayarlar",
+    "mySearches": "Kayıtlı aramalar",
+    "signOut": "Çıkış yap"
+  },
+  "welcome": {
+    "back": "Tekrar hoş geldin, {name}",
+    "first": "Hoş geldin, {name}",
+    "backNoName": "Tekrar hoş geldin",
+    "firstNoName": "Hoş geldin"
+  },
+  "notFound": {
+    "title": "Bu sayfa mevcut değil",
+    "text": "Bağlantı yanlış olabilir ya da sayfa taşınmış olabilir.",
+    "home": "Ana sayfaya",
+    "search": "Sıradaki evimi bul"
+  },
+  "theme": {
+    "light": "açık",
+    "dark": "koyu",
+    "system": "sistem",
+    "switchLabel": "Temayı değiştir, şu anda {theme}"
+  },
+  "onboarding": {
+    "metaTitle": "Ne aradığınızı bize anlatın",
+    "metaDescription": "Realt AI'ın sizin için neyin önemli olduğunu anlaması için önceliklerinizi anlatın.",
+    "progressLabel": "Başlangıç ilerlemesi",
+    "describe": {
+      "heading": "Ne aradığınızı bize anlatın",
+      "description": "İdeal evinizi kendi sözlerinizle anlatın. En önemli şeyleri ekleyin — bütçe, işe ulaşım, alan, güvenlik, okullar veya yaşam tarzı.",
+      "label": "Öncelikleriniz",
+      "placeholder": "Dört kişilik bir aileyiz ve 6 000 000 kr altında, 3–4 yatak odalı bir ev arıyoruz; tercihen merkeze arabayla en fazla 30 dakika, iyi okulları olan sakin ve aile dostu bir mahallede. Bahçe güzel olurdu, otoparkı olmayan her şey ise elenir.",
+      "hint": "Realt AI yalnızca buraya yazdıklarınızı kullanır — söylemediğiniz ayrıntıları uydurmaz.",
+      "submit": "Devam",
+      "submitting": "Öncelikleriniz anlaşılıyor…"
+    },
+    "review": {
+      "heading": "Önceliklerinizi gözden geçirin",
+      "description": "Realt AI'ın anladığı bu. Size uygun evleri aramadan önce istediğiniz her şeyi değiştirin.",
+      "offlineTitle": "Çevrimdışı modda çalışıyor",
+      "offlineDescription": "Yapılandırılmış bir AI modeli yok, bu yüzden öncelikler daha basit, kurala dayalı bir okuyucuyla çıkarıldı. Aşağıdaki alanları dikkatlice gözden geçirin.",
+      "back": "Geri",
+      "confirm": "Bana uygun evleri göster"
+    },
+    "clarify": {
+      "heading": "Birkaç kısa soru",
+      "intro": "Yalnızca iyi eşleşmeler bulmak için gereken ayrıntılar — fazlası değil.",
+      "skip": "Emin değilim — atla",
+      "continue": "Devam",
+      "budget": {
+        "question": "Bütçe aralığınız nedir?",
+        "hint": "Yaklaşık bir aralık yeterli — daha sonra netleştirebilirsiniz.",
+        "min": "En az",
+        "max": "En fazla"
+      },
+      "commute": {
+        "question": "Nasıl ulaşım sağlamak istiyorsunuz ve kabul edebileceğiniz en uzun yolculuk ne kadar?",
+        "questionTime": "İşe veya okula kabul edebileceğiniz en uzun yolculuk ne kadar?",
+        "mode": "Ulaşım şekli",
+        "maxMinutes": "En uzun yolculuk (dakika)"
+      },
+      "space": {
+        "question": "En az kaç yatak odası ve banyoya ihtiyacınız var, yaklaşık kaç metrekare?",
+        "bedrooms": "Yatak odası",
+        "bathrooms": "Banyo"
+      },
+      "weights": {
+        "question": "Bunlardan hangisi sizin için en önemli? En fazla iki tane seçin.",
+        "hint": "Evleri puanlarken bunlara daha fazla ağırlık vereceğiz.",
+        "balanced": "Hiçbiri öne çıkmıyor — dengeli tut"
+      }
+    },
+    "summary": {
+      "heading": "Anladığımız bu",
+      "description": "Realt AI size uygun evleri bulmak ve puanlamak için bunu kullanacak.",
+      "budget": "Bütçe",
+      "commute": "Ulaşım",
+      "commuteValue": "{mode}, en fazla {minutes} dk",
+      "space": "Alan",
+      "spaceValue": "En az {bedrooms} yatak odası, {bathrooms} banyo",
+      "topPriorities": "En önemli olan",
+      "topPrioritiesBalanced": "Tüm etkenlere eşit ağırlık",
+      "mustHaves": "Olmazsa olmazlar",
+      "dealBreakers": "Eleme nedenleri",
+      "lifestyle": "Yaşam tarzı",
+      "assumedNote": "Şunlar için varsayılan değer kullandık: {fields} — istediğiniz zaman «Ayrıntıları düzenle» bölümünden değiştirin.",
+      "edit": "Ayrıntıları düzenle",
+      "confirm": "Bana uygun evleri göster",
+      "fieldLabels": {
+        "budget": "bütçe",
+        "commute": "ulaşım",
+        "space": "alan",
+        "weights": "öncelik sıralaması"
+      }
+    },
+    "errors": {
+      "generic": "Bir şeyler ters gitti."
+    },
+    "fields": {
+      "budget": {
+        "legend": "Bütçe",
+        "min": "En az",
+        "max": "En fazla"
+      },
+      "commute": {
+        "legend": "Ulaşım",
+        "maxMinutes": "En uzun yolculuk (dakika)",
+        "mode": "Ulaşım şekli",
+        "modes": {
+          "drive": "Araba",
+          "transit": "Toplu taşıma",
+          "walk": "Yürüyerek",
+          "bike": "Bisiklet"
+        }
+      },
+      "space": {
+        "legend": "Alan",
+        "bedrooms": "En az yatak odası",
+        "bathrooms": "En az banyo"
+      },
+      "mustHaves": {
+        "label": "Olmazsa olmazlar",
+        "description": "Evde mutlaka olması gereken olanaklar.",
+        "placeholder": "ör. otopark"
+      },
+      "dealBreakers": {
+        "label": "Eleme nedenleri",
+        "description": "Bir evi eleyen her şey.",
+        "placeholder": "ör. asansör yok"
+      },
+      "lifestyle": {
+        "label": "Yaşam tarzı",
+        "description": "Mahallenin nasıl hissettirmesini istediğiniz.",
+        "placeholder": "ör. yürünebilir"
+      },
+      "importance": {
+        "legend": "Her etken ne kadar önemli?",
+        "levelLabel": "5 üzerinden {level}"
+      },
+      "categories": {
+        "budget": "Bütçe",
+        "commute": "Ulaşım",
+        "space": "Alan",
+        "safety": "Güvenlik",
+        "schools": "Okullar",
+        "lifestyle": "Yaşam tarzı"
+      }
+    },
+    "tags": {
+      "remove": "{tag} kaldır",
+      "selected": "{label} seçildi"
+    }
+  },
+  "recommendations": {
+    "metaTitle": "Realt Karar Raporunuz",
+    "metaDescription": "Önceliklerinizin, ödünleşimlerinizin ve size en uygun evlerin eksiksiz ve açıklanabilir bir analizi.",
+    "loading": "Karar raporunuz hazırlanıyor…",
+    "missing": {
+      "heading": "Önce önceliklerinizle başlayalım",
+      "description": "Bu oturumda henüz önceliklerinize sahip değiliz.",
+      "cta": "Ne aradığınızı bize anlatın"
+    },
+    "error": {
+      "generic": "Karar raporunuz yüklenemedi. Lütfen tekrar deneyin.",
+      "retry": "Tekrar dene"
+    },
+    "conflict": {
+      "severity": {
+        "low": "Dikkate değer",
+        "medium": "Önemli ödünleşim",
+        "high": "Doğrudan çatışma"
+      },
+      "optionsToggle": "Gerçekçi orta yolları görün",
+      "consequenceLabel": "Uzun vadeli ödünleşim:"
+    }
+  },
+  "report": {
+    "v2": {
+      "title": "Karar raporu",
+      "upTo": "En fazla {max}",
+      "back": "Tüm evlere dön",
+      "analysisHeading": "Tam analiz",
+      "weight": "ağırlık {weight}/5",
+      "headlineBest": "Size en uygun olan {title}.",
+      "basis1": "Kendi yanıtlarınıza dayanır.",
+      "basis2": "{date} tarihinde oluşturuldu.",
+      "basis3": "Realt AI sizin yerinize seçmez, lehte ve aleyhte olanı gösterir.",
+      "nextStep": "Sonraki adım",
+      "agent": {
+        "shownBy": "Sunan: {name}.",
+        "brokerText": "Bu ev bir emlakçı aracılığıyla satılıyor.",
+        "landlordText": "Bu evi bir ev sahibi kiraya veriyor.",
+        "rentalSiteText": "Bu ev bir kiralık ilan sitesinde yayında.",
+        "brokerCta": "Emlakçının ilanına git",
+        "landlordCta": "Ev sahibinin ilanına git",
+        "rentalSiteCta": "Kiralık ilan sitesindeki ilana git",
+        "comingSoon": "Bağlantı, gerçek ilanlar bağlandığında görünür.",
+        "toNamed": "{name} ilanına git",
+        "openListing": "İlana git",
+        "opensNewTab": "yeni sekmede açılır",
+        "yourListing": "İlanınız"
+      },
+      "map": "Harita",
+      "mapLabel": "Harita: {place}",
+      "mapOpen": "{place} haritasını tam ekran aç",
+      "mapExpand": "Haritayı aç",
+      "mapClose": "Kapat",
+      "mapView": "Harita görünümü",
+      "mapViewMap": "Harita",
+      "mapViewSatellite": "Uydu",
+      "mapNoLocation": "Harita, evin konumu olduğunda görünür.",
+      "nearby": {
+        "title": "Bu evin yakınında",
+        "subtitle": "En yakın önce",
+        "loading": "En yakın yerler aranıyor…",
+        "error": "Yakındaki yerler şu anda yüklenemedi.",
+        "noneWithin": "{km} km içinde yok",
+        "km": "{km} km",
+        "meters": "{meters} m",
+        "minutes": "{minutes} dk",
+        "unnamed": "Adsız yer",
+        "searching": "Aranıyor…",
+        "unavailable": "Arama şu anda yanıt vermiyor. Yeri kesin olarak bulmak için adresi sohbete ekleyin.",
+        "notFound": "Adres bulunamadı",
+        "approx": "≈ {value}",
+        "hours": "{hours} sa",
+        "hoursMinutes": "{hours} sa {minutes} dk",
+        "emptyMine": "İş, okul, aile, arkadaşlar ve hobileri sohbete ekleyin; burada güzergah ve yolculuk süresiyle görünürler.",
+        "tabs": {
+          "mine": "Seçimleriniz",
+          "essential": "Temel ihtiyaçlar"
+        },
+        "modeLabel": "Ulaşım şekli",
+        "modeButtons": {
+          "foot": "Yürüyüş",
+          "bike": "Bisiklet",
+          "car": "Araba"
+        },
+        "categories": {
+          "gym": "Spor salonu",
+          "padel": "Padel",
+          "tennis": "Tenis",
+          "golf": "Golf sahası",
+          "swimming": "Yüzme havuzu",
+          "climbing": "Tırmanış",
+          "football": "Futbol sahası",
+          "grocery": "Market",
+          "pharmacy": "Eczane",
+          "mall": "Alışveriş merkezi",
+          "fuel": "Benzin istasyonu",
+          "parking": "Otopark",
+          "charging": "Elektrikli araç şarjı",
+          "healthcare": "Sağlık merkezi",
+          "hospital": "Hastane",
+          "transit": "Otobüs veya tren durağı",
+          "work": "İş veya okul",
+          "people": "Aile ve arkadaşlar",
+          "hobby": "Boş zaman"
+        }
+      },
+      "f": {
+        "budgetOk": "Fiyat {price}, bütçeniz dahilinde",
+        "budgetOver": "Fiyat {price} – {max} olan üst sınırınızın üzerinde",
+        "budgetUnder": "Fiyat {price}, bütçenizin altında",
+        "commuteOk": "{minutes} dk {mode}, {max} dk sınırınız dahilinde",
+        "commuteOver": "{minutes} dk {mode} – {max} dk sınırınızın üzerinde",
+        "commuteUnknown": "Yolculuk süresi henüz bilinmiyor",
+        "spaceOk": "{bedrooms, plural, one {# yatak odası} other {# yatak odası}} ve {bathrooms, plural, one {# banyo} other {# banyo}} – herkese yer var",
+        "spaceBedrooms": "İhtiyacınızdan küçük: {min} yerine {bedrooms, plural, one {# yatak odası} other {# yatak odası}}",
+        "spaceBathrooms": "İhtiyacınızdan az banyo: {min} yerine {bathrooms}",
+        "safetyOk": "Güvenli bölge: {score}/100",
+        "safetyLow": "Daha düşük güvenlik puanı: {score}/100",
+        "schoolsOk": "Yakında iyi okullar: {rating}/10",
+        "schoolsLow": "Yakındaki okulların puanı {rating}/10",
+        "lifestyleOk": "Yaşam tarzı isteklerinize uyuyor",
+        "lifestyleLow": "Yaşam tarzı isteklerinize uymuyor",
+        "lifestyleSome": "{total} yaşam tarzı isteğinden {matched} tanesine uyuyor",
+        "missingMustHave": "Olmazsa olmaz olarak belirttiğiniz {item} yok"
+      },
+      "contextBuy": "{place} – satın alma",
+      "contextRent": "{place} – kiralama",
+      "contextAny": "{place}",
+      "share": "Paylaş",
+      "settings": "Ayarlar",
+      "settingsLanguage": "Dil",
+      "settingsTheme": "Tema",
+      "themeLight": "Açık",
+      "themeDark": "Koyu",
+      "themeSystem": "Cihazla aynı",
+      "allSettings": "Tüm ayarlar",
+      "linkCopied": "Bağlantı kopyalandı",
+      "pdf": "PDF indir",
+      "oneMinute": "Bir dakikada kararınız",
+      "headlineWithChecks": "Size en uygun olan {title} – ama önce {count, plural, one {bir şeyi} other {# şeyi}} kontrol edin.",
+      "headlineClean": "Size en uygun olan {title} ve önünde büyük bir engel yok.",
+      "headlineNone": "Henüz iyi uyan bir seçenek yok – bunu değiştirebilecek şeyler şunlar.",
+      "basis": "Kendi yanıtlarınıza dayanır. {date} tarihinde oluşturuldu. Realt AI sizin yerinize seçmez, lehte ve aleyhte olanı gösterir.",
+      "bestMatch": "EN İYİ EŞLEŞME",
+      "ofCount": "{count} evden 1'i",
+      "compareLink": "Nedenini görün ve diğerleriyle karşılaştırın →",
+      "scoreAria": "Realt Puanı 100 üzerinden {score}",
+      "score": {
+        "strong": "Bize anlattıklarınızla güçlü bir eşleşme.",
+        "partial": "Makul bir eşleşme, gözden geçirilmesi gereken gerçek ödünleşimlerle.",
+        "weak": "Henüz güçlü bir eşleşme yok. Aramayı genişletmeyi düşünün.",
+        "none": "Henüz puanlanacak ev yok."
+      },
+      "confidence": "Rapor ne kadar kesin",
+      "confidenceText": {
+        "high": "Yüksek – kendi verdiğiniz yanıtlara dayanır.",
+        "medium": "Orta – bazı kısımlar varsayılan değerlere dayanır.",
+        "low": "Düşük – birkaç soruya daha yanıt vermek onu netleştirir."
+      },
+      "doFirst": "Önce bunu kontrol edin",
+      "homesEyebrow": "Size en uygun evler",
+      "homesHeading": "{count, plural, one {# ev} other {# ev}}, uygunluğa göre sıralandı",
+      "homesEmpty": "Henüz eleme nedenlerinizi geçen bir ev yok. Bir olmazsa olmazı değiştirmeyi deneyin.",
+      "tier": {
+        "strong": "Güçlü",
+        "partial": "İyi",
+        "weak": "Zayıf"
+      },
+      "met": "İsteğinizi karşılıyor",
+      "notMet": "Yetersiz kalıyor",
+      "fullAnalysis": "Tam analiz",
+      "compareHeading": "Yan yana",
+      "youAskedFor": "İstedikleriniz",
+      "rowBudget": "Fiyat, en fazla {max}",
+      "rowBedrooms": "En az {min, plural, one {# yatak odası} other {# yatak odası}}",
+      "rowCommute": "Ulaşım, en fazla {max} dk",
+      "rowSafety": "Mahalle güvenliği",
+      "rowSchools": "Yakındaki okullar",
+      "minutes": "{minutes} dk",
+      "cat": {
+        "budget": "Bütçe",
+        "commute": "Ulaşım",
+        "space": "Alan",
+        "safety": "Güvenlik",
+        "schools": "Okullar",
+        "lifestyle": "Yaşam tarzı"
+      },
+      "youEyebrow": "Sizin hakkınızda bildiklerimiz",
+      "youHeading": "Rapor buna dayanıyor",
+      "changeAnswers": "Yanıtları sohbette değiştirin",
+      "commuteValue": "En fazla {minutes} dk, {mode}",
+      "spaceValue": "En az {bedrooms, plural, one {# yatak odası} other {# yatak odası}}, {bathrooms, plural, one {# banyo} other {# banyo}}",
+      "weightsEyebrow": "En çok ağırlık taşıyan",
+      "tradeoffsEyebrow": "Ödünleşimler",
+      "tradeoffsHeading": "İsteklerinizin farklı yönlere çektiği yerler",
+      "severity": {
+        "high": "Büyük ödünleşim",
+        "medium": "Tartmaya değer",
+        "low": "Küçük"
+      },
+      "appreciate": "12 ay sonra muhtemelen değerini bileceğiniz",
+      "appreciateEmpty": "Henüz öne çıkan bir şey yok.",
+      "regret": "Pişmanlık riski",
+      "regretEmpty": "En iyi eşleşmeniz için dikkate değer bir risk yok.",
+      "checkEyebrow": "Karar vermeden önce",
+      "checkHeading": "Kontrol listeniz",
+      "checkHeadingFor": "{title} için kontrol listesi",
+      "checkProgress": "{total} maddeden {done} tanesi tamam · işaretler bu cihazda kaydedilir",
+      "openQuestions": "Yalnızca sizin yanıtlayabileceğiniz sorular",
+      "askHeading": "Rapor hakkında Realt AI'a sorun",
+      "askHint": "Örneğin: «Bütçeyi biraz artırırsak ne olur?»",
+      "askCta": "Sohbeti aç",
+      "disclaimer": "Realt AI bir karar yardımcısıdır, finansal veya hukuki danışmanlık değildir. Gösterilen ilanlar, gerçek ilanlar bağlanana kadar örnektir. Karar vermeden önce önemli ayrıntıları kontrol edin.",
+      "photos": {
+        "gallery": "slayt gösterisi",
+        "alt": "{title}, fotoğraf {number}/{total}",
+        "previous": "Önceki fotoğraf",
+        "next": "Sonraki fotoğraf",
+        "show": "{number}/{total} fotoğrafı göster"
+      },
+      "agentWords": {
+        "broker": "Emlakçının sözleri",
+        "landlord": "Ev sahibinin sözleri",
+        "rentalSite": "Kiralık ilan sitesinin sözleri",
+        "quote": "“{text}”"
+      },
+      "shareClient": {
+        "button": "Müşteriyle paylaş",
+        "title": "Raporu müşterinizle paylaşın",
+        "description": "Müşterinizin telefonunda veya bilgisayarında açabileceği özel bir bağlantı oluşturun.",
+        "working": "Bağlantı oluşturuluyor…",
+        "error": "Bağlantı şu anda oluşturulamadı. Lütfen tekrar deneyin.",
+        "retry": "Tekrar dene",
+        "linkLabel": "Müşterinizin raporunun bağlantısı",
+        "expires": "Bağlantı {date} tarihine kadar geçerli.",
+        "copy": "Bağlantıyı kopyala",
+        "copied": "Kopyalandı",
+        "send": "Gönder",
+        "open": "Aç",
+        "privacy": "Bağlantıya sahip olan herkes, müşterinizin hane ve mali durumla ilgili yanıtları da dahil olmak üzere raporu görebilir. Yalnızca müşterinize gönderin.",
+        "shareTitle": "Ev raporunuz"
+      },
+      "sharedFrom": "{office} tarafından hazırlanan rapor. Bağlantı {date} tarihine kadar geçerli.",
+      "sharedPrivacy": {
+        "title": "Verileriniz hakkında",
+        "text": "Bu rapor, emlakçıya anlattıklarınıza dayanarak {office} tarafından Realt AI ile hazırlandı. Verilerinizden {office} sorumludur; Realt AI bunları yalnızca size bu raporu göstermek için işler. Yalnızca bu bağlantıyla açılabilir ve 30 gün sonra silinir. Daha erken silinmesini istiyorsanız veya verilerinizle ilgili sorularınız varsa emlakçınızla iletişime geçin."
+      },
+      "disclaimerBroker": "Realt AI bir karar desteğidir, finansal veya hukuki danışmanlık değildir. Karar vermeden önce önemli ayrıntıları emlakçıyla kontrol edin.",
+      "perMonth": "Aylık {price}",
+      "commuteNoWorkplace": "İş yeri veya okul belirtilmedi, bu yüzden ulaşım hesaba katılmadı",
+      "question": {
+        "budget": "Gerçekte hangi fiyat aralığı geçerli? Rapor şimdilik varsayılan bir değer kullanıyor.",
+        "commute": "Gerçekte ne kadar uzun bir yolculuğa katlanabilirsiniz ve nasıl seyahat ediyorsunuz?",
+        "space": "Gerçekte kaç yatak odası ve banyoya ihtiyacınız var?",
+        "weights": "En önemlisi hangisi: bütçe, ulaşım, alan, güvenlik, okullar mı yoksa yaşam tarzı mı? Henüz hiçbiri belirtilmedi.",
+        "conflict": "{title}: sizin için hangisi daha önemli?"
+      },
+      "frame": {
+        "appreciate": {
+          "budget": "Finansal nefes payı zamanla daha az değil, daha çok önem kazanır.",
+          "commute": "Kısa bir yolculuk birikir: kazandığınız zaman bir yılda saatlerce olur.",
+          "space": "Yeterli alan birkaç ay sonra nadiren lüks gibi gelir. Vazgeçmek istemediğiniz bir normal olur.",
+          "safety": "Güvenli bir bölge kolayca olağan kabul edilir ve taşınsanız ilk özleyeceğiniz şey odur.",
+          "schools": "İyi okullar, değeri haftalarla değil yıllarla ortaya çıkan bir karardır.",
+          "lifestyle": "Yaşam tarzınıza uyan bir bölgeyi yalnızca taşınma gününde değil, her gün hissedersiniz."
+        },
+        "regret": {
+          "budget": "Sıkı bir bütçe başta iyi görünebilir ama hayat değişirse az alan bırakır.",
+          "commute": "Uzun bir yolculuk ilk günden nadiren daha iyi hissettirir ve yıllar içinde birikir.",
+          "space": "Alan darlığı hissi zamanla daha belirgin olur, özellikle hane büyürse.",
+          "safety": "Güvensizlik hissi taşınma heyecanında kolayca kabul edilir, heyecan geçince onunla yaşamak zorlaşır.",
+          "schools": "Okul kalitesini taşındıktan sonra değiştirmek zordur, o yüzden şimdi emin olun.",
+          "lifestyle": "Hayatınıza tam uymayan bir bölge, düşündüğünüzden fazla büyüyen küçük bir günlük sürtüşmedir."
+        }
+      },
+      "empty": {
+        "noneInArea": "Realt AI'da henüz {place} bölgesinde ev yok. Daha geniş bir bölge veya başka bir yer deneyin.",
+        "noneForRent": "Realt AI'da henüz uygun kiralık ev yok. Satın alma aramayı deneyin veya daha fazla ev sahibi katıldığında tekrar gelin.",
+        "noneForSale": "Henüz uygun satılık ev yok. Kiralık aramayı deneyin.",
+        "allExcluded": "Şu anda gereksinimlerinizi karşılayan bir ev yok, genellikle bütçe veya bir eleme nedeni yüzünden. Bunlardan birini sohbette değiştirmeyi deneyin.",
+        "brokerNoListings": "Ajansın henüz Realt AI'da evi yok.",
+        "cta": "Aramayı sohbette değiştirin"
+      },
+      "conflict": {
+        "inverted-budget-range": {
+          "title": "Girdiğiniz bütçe aralığı tutarlı değil",
+          "description": "En düşük bütçe en yüksekten fazla. Büyük olasılıkla gerçek bir tercih değil, yazım hatası.",
+          "o1": {
+            "label": "Rakamları düzeltin",
+            "description": "Aralığın gerçekten harcayabileceğinizi göstermesi için en az ve en fazla değerlerini yer değiştirin veya düzeltin.",
+            "consequence": "Düzeltilene kadar her puan var olamayacak bir aralığa göre ölçülür, bu yüzden sıralamaya güvenilemez."
+          }
+        },
+        "budget-vs-location": {
+          "title": "Bütçe ve konum",
+          "description": "Hem kısa bir yolculuk hem de sıkı bir bütçe istiyorsunuz ve ikisi de sizin için çok önemli. İşe ve toplu taşımaya yakın evler, uzaktaki benzer alanlardan neredeyse her zaman daha pahalıdır. Bu, İsveç konut piyasasının en belirgin örüntülerinden biridir.",
+          "o1": {
+            "label": "Konuma öncelik verin",
+            "description": "Kısa yolculuğu koruyun ve doğru ev için bütçenin esnemesine izin verin.",
+            "consequence": "Orada yaşadığınız sürece her gün zaman kazanırsınız, ama daha fazla ödersiniz veya daha küçük bir birikim tutarsınız."
+          },
+          "o2": {
+            "label": "Bütçeye öncelik verin",
+            "description": "Bütçeyi sabit tutun ve daha uzun bir yolculuğu ya da daha az merkezi bir bölgeyi kabul edin.",
+            "consequence": "Finansal özgürlüğünüzü korursunuz ama yolculuk birikir. Birkaç yıl içinde hayatınızın haftaları yolda geçer."
+          },
+          "o3": {
+            "label": "Ortada buluşun",
+            "description": "İkisinden birini kilitlemek yerine yolculuk sınırını biraz gevşetin, örneğin 15'ten 30 dakikaya.",
+            "consequence": "Hiçbir şeyden tamamen vazgeçmeden daha fazla ev devreye girer, ama günlük hayatta hangisinin daha önemli olduğuna karar verin."
+          }
+        },
+        "space-vs-budget-scale": {
+          "title": "Geniş alan ve bütçe",
+          "description": "Dört veya daha fazla yatak odası hem fiyatta hem büyüklükte büyük bir sıçramadır ve alanı ve bütçeyi eşit derecede önemli saydınız. Sıkı bir bütçeye de uyan büyük evler çoğu İsveç şehrinde nadirdir.",
+          "o1": {
+            "label": "Odaları koruyun, bütçeyi gevşetin",
+            "description": "Alan gereksinimini koruyun ve bütçe tavanını esnetilebilecek bir başlangıç noktası olarak görün.",
+            "consequence": "İhtiyacınız olan alanı şimdi alırsınız, ama daha yüksek maliyet ihtiyaçtan daha uzun sürebilecek uzun bir taahhüttür."
+          },
+          "o2": {
+            "label": "Bütçeyi koruyun, odaları gevşetin",
+            "description": "Dört yerine çalışma odası gibi esnek bir düzene sahip üç yatak odasının işe yarayıp yaramayacağını düşünün.",
+            "consequence": "Bugün bütçe içinde kalırsınız, ama alan yetmezse daha erken taşınmanız gerekebilir ve taşınmanın maliyeti vardır."
+          }
+        },
+        "commute-vs-lifestyle-nature": {
+          "title": "Huzur ve doğa genellikle daha uzun yolculuk demektir",
+          "description": "Doğaya ve yeşil alanlara yakın yaşamak istiyorsunuz ama kısa bir yolculuk da istiyorsunuz. Gerçek yeşilliği ve sessizliği olan evler genellikle büyük iş merkezlerinden daha uzaktadır, yani ikisi zıt yönlere çeker.",
+          "o1": {
+            "label": "Daha uzun yolculuğu kabul edin",
+            "description": "Gerçek doğası olan bölgelere ulaşmak için kendinize 10–15 dakika daha fazla yolculuk payı verin.",
+            "consequence": "Biraz daha uzun bir günlük yolculuk, her gün yaşadığınız çevre için küçük ve öngörülebilir bir bedeldir."
+          },
+          "o2": {
+            "label": "Şehirde yeşil alan arayın",
+            "description": "Kırsal doğa yerine şehirde park veya su kenarına yakın evlere öncelik verin.",
+            "consequence": "Yolculuk kısa kalır, ama huzur ve ferahlık hissi banliyöden veya kırsaldan daha azdır."
+          }
+        },
+        "family-growth-vs-space": {
+          "title": "Aile planları ve bugünkü alan ihtiyacı",
+          "description": "Büyüyen bir aile planlıyorsunuz ama yatak odası sayısı bugünkü hanenize göre. Şimdi yeten bir ev birkaç yıl sonra dar gelebilir.",
+          "o1": {
+            "label": "Gelecek için satın alın",
+            "description": "Henüz ihtiyacınız olmasa bile en az yatak odası sayısını şimdiden bir artırın.",
+            "consequence": "Bugün daha yüksek maliyet, ama birkaç yıl sonra yeniden taşınmaktan kurtulursunuz."
+          },
+          "o2": {
+            "label": "Bugün için alın, sonra taşının",
+            "description": "Mevcut gereksinimi koruyun ve bu evi bir dönemlik ev olarak görün.",
+            "consequence": "Şimdi daha düşük maliyet, ama yeniden taşınmanın da bedeli var: emlakçı komisyonu, nakliye ve karmaşa, üstelik çocuklarla."
+          }
+        },
+        "safety-vs-affordability": {
+          "title": "Güvenlik ve bütçe",
+          "description": "Hem güvenliği hem bütçeyi kritik olarak değerlendirdiniz, ama sıkı bir bütçe çoğu zaman güvenliği daha düşük bölgelere yönlendirir. İkisi çoğu zaman bağlantılıdır.",
+          "o1": {
+            "label": "Güvenliği koruyun",
+            "description": "Güvenliği şart koşun ve farkı bütçenin karşılamasına izin verin.",
+            "consequence": "Yıllarca gönül rahatlığı için ödersiniz ve başka şeylere daha az pay kalır."
+          },
+          "o2": {
+            "label": "Daha geniş bir bölgede arayın",
+            "description": "Merkezden daha uzağa bakın; aynı paraya güvenlik ve fiyat orada çoğu zaman daha iyidir.",
+            "consequence": "Biraz yolculuk süresini ikisini de karşılayan bir bölgeyle takas edebilirsiniz. Mümkün olmadığını varsaymadan önce deneyin."
+          }
+        },
+        "nature-vs-city-center": {
+          "title": "Doğa ve şehir merkezinde yaşamak bir arada zordur",
+          "description": "Hem doğadan ve yeşil alandan hem de merkezde yaşamaktan söz ettiniz. Bunlar farklı ortamlardır ve bir ev nadiren ikisini birden tam sunar. Hangisinin daha önemli olduğuna karar verin.",
+          "o1": {
+            "label": "Doğayı seçin",
+            "description": "Yeşilliğe ve sessizliğe öncelik verin, merkezden uzakta yaşamayı kabul edin.",
+            "consequence": "Daha sakin bir günlük yaşamınız olur, ama şehrin mağazalarına, restoranlarına ve gece hayatına daha uzak olursunuz."
+          },
+          "o2": {
+            "label": "Şehir merkezini seçin",
+            "description": "Yürünebilirliğe ve şehir hayatına öncelik verin, daha az yeşil alanı kabul edin.",
+            "consequence": "Her gün kolaylık ve canlılık elde edersiniz, ama doğa köşe başında değil, bilinçli bir çaba gerektirir."
+          },
+          "o3": {
+            "label": "Orta yol arayın",
+            "description": "Parkları veya suyuyla bilinen ama yine de merkezi olan bölgeleri düşünün.",
+            "consequence": "Bu birleşim daha nadir ve çoğu zaman daha pahalı olduğundan daha az ev uygun olur."
+          }
+        },
+        "nightlife-vs-noise-sensitivity": {
+          "title": "Gece hayatı ve sessizlik zıt yönlere çeker",
+          "description": "Gece hayatına yakın yaşamak istiyorsunuz ama sessizliğin önemli olduğunu da söylediniz. Gerçek gece hayatı olan bölgeler, özellikle muhtemelen evde olduğunuz akşamlar ve hafta sonları, neredeyse her zaman daha gürültülüdür.",
+          "o1": {
+            "label": "Gece hayatına öncelik verin",
+            "description": "Barların ve restoranların yakında olmasının bedeli olarak biraz gürültüyü kabul edin.",
+            "consequence": "Sık dışarı çıkıyorsanız daha az önemlidir, ama alışkanlıklarınız değişirse yıpratmaya başlayabilir."
+          },
+          "o2": {
+            "label": "Sessizliğe öncelik verin",
+            "description": "Gece hayatının ortasında değil, biraz uzağında yaşayın: yürüyecek kadar yakın, uyuyacak kadar uzak.",
+            "consequence": "Biraz kendiliğindenlikten vazgeçersiniz, ama genellikle en kalıcı uzlaşma budur."
+          }
+        },
+        "wfh-vs-layout": {
+          "title": "Evden çalışma ve alan ihtiyacınız",
+          "description": "Evden çalışıyorsunuz ama yatak odası sayısı bir çalışma alanı için belirgin bir yer bırakmıyor. Uzun süre yatak odasından veya oturma odasından çalışmak yaygın bir pişmanlık nedenidir.",
+          "o1": {
+            "label": "Bunun için bir oda ekleyin",
+            "description": "Küçük de olsa ayrı bir çalışma odası için en az yatak odası sayısını bir artırın.",
+            "consequence": "Şimdi daha yüksek maliyet, ama iş ile ev arasında gerçek bir sınır. Birkaç ay sonra arama sürecinden daha çok önem taşır."
+          },
+          "o2": {
+            "label": "Esnek bir alan planlayın",
+            "description": "Daha büyük bir oturma odası veya masa sığan bir köşe arayın.",
+            "consequence": "Daha düşük maliyet, ama aynı odada hem odaklanıp hem dinlenebilip dinlenemeyeceğiniz konusunda dürüst olun."
+          }
+        },
+        "pets-vs-rental-restrictions": {
+          "title": "Evcil hayvanlar seçeneklerinizi daraltabilir",
+          "description": "Evcil hayvanınız var. Birçok bina hayvanları kısıtlar veya yasaklar, özellikle kiralıklar ama bazı konut kooperatifleri de. Bu her zaman ilanda görünmez, bu yüzden varsaymak yerine sorun.",
+          "o1": {
+            "label": "Evcil hayvan kurallarını erken kontrol edin",
+            "description": "Bir eve bağlanmadan önce evcil hayvan kurallarını doğrudan sorun; kooperatif yönetmeliğinde veya ev sahibine.",
+            "consequence": "Biraz araştırma, sonradan reddedilirseniz yaşayacağınız çok daha büyük bir hayal kırıklığını önler."
+          },
+          "o2": {
+            "label": "Evcil hayvan dostu olmayı olmazsa olmaz yapın",
+            "description": "Henüz eklemediyseniz olmazsa olmazlarınıza ekleyin.",
+            "consequence": "Geç öğrendiğiniz bir şey olmak yerine eşleştirmenin görünür bir parçası olur."
+          }
+        },
+        "future-plans-vs-budget": {
+          "title": "Gelecek planları ve bugünkü bütçe",
+          "description": "Daha fazla çocuk veya uzun süre kalmak gibi planlarınız genellikle ileride daha büyük ihtiyaçlar demektir, oysa bütçe bugün sıkı. Bütçenizin tam sınırında satın almak, bu planlar gerçekleşirse az alan bırakır.",
+          "o1": {
+            "label": "Bir tampon bırakın",
+            "description": "En yüksek bütçeniz ile borç alabileceğiniz veya harcamak istediğiniz miktar arasında pay bırakın.",
+            "consequence": "Bugün seçebileceğiniz ev daha az, ama hayat planlandığı gibi değişirse sıkışmazsınız."
+          },
+          "o2": {
+            "label": "Yeniden taşınmayı bekleyin",
+            "description": "Bugünkü bütçeye göre optimize edin ve evi yolda bir basamak olarak görün.",
+            "consequence": "Şimdi daha düşük risk, ama bir taşınmanın daha gerçek maliyetleri var. Yalnızca baştan bekliyorsanız iyi bir seçim."
+          }
+        },
+        "ownership-vs-flexibility": {
+          "title": "Hem uzun vadeli istikrar hem esneklik istiyorsunuz",
+          "description": "Hem uzun vadeli bir evden hem de esneklikten veya daha kısa bir kalıştan söz ettiniz. Bunlar genellikle çok farklı evlere işaret eder: satın alma veya kiralama, uzun veya kısa sözleşme. Önce bunu netleştirmeye değer.",
+          "o1": {
+            "label": "Gerçek zaman ufkunu belirleyin",
+            "description": "Bir sonraki taşınmanın 1–2 yıl sonra mı yoksa tamamen belirsiz mi olduğuna dürüstçe karar verin. Yanıt, neyin optimize edilmeye değer olduğunu değiştirir.",
+            "consequence": "Kısa vadeli satın almak, maliyetlerin her kazancı yemesi riskini taşır; yerleştikten sonra uzun süre kiralamak ise kullanmadığınız esnekliğe para ödemek demektir."
+          },
+          "o2": {
+            "label": "Şimdi kirala, sonra satın al",
+            "description": "Bunu ikisini birden yapması gereken tek bir ev yerine art arda iki karar olarak görün.",
+            "consequence": "Planlarınız şekillenirken esnekliğinizi korursunuz, ama bu sürede varlık biriktirmezsiniz."
+          }
+        },
+        "parking-vs-central-location": {
+          "title": "Otopark ve merkezi konum",
+          "description": "Hem otopark hem de kısa, merkezi bir yolculuk istiyorsunuz. Özel otopark merkezi bölgelerde nadir ve çoğu zaman pahalıdır, bu yüzden ikisi aynı az sayıdaki yer için yarışır.",
+          "o1": {
+            "label": "Otoparkı koruyun, yolculuğu gevşetin",
+            "description": "Güvenli ve daha ucuz otopark için biraz daha uzun bir yolculuğu kabul edin.",
+            "consequence": "Günde birkaç dakika fazlasına karşılık daha öngörülebilir araba masrafları."
+          },
+          "o2": {
+            "label": "Konumu koruyun, toplu taşıma kullanın",
+            "description": "Bu kadar merkezde yaşarken arabaya ihtiyacınız olup olmadığını düşünün. Toplu taşıma çoğunu karşılayabilir.",
+            "consequence": "Otopark, sigorta ve belki arabanın kendisinden epey tasarruf edebilirsiniz, ama yalnızca yolculuklarınız buna gerçekten uyuyorsa."
+          }
+        },
+        "accessibility-vs-older-buildings": {
+          "title": "Erişilebilirlik ve karakterli eski binalar",
+          "description": "Erişilebilirliğe ihtiyacınız var ve karakterli eski binaları da seviyorsunuz. Eski binalarda, özellikle şehir merkezlerinde, asansör, basamaksız giriş ve yeni binalarda zorunlu olan diğer özellikler daha sık eksiktir.",
+          "o1": {
+            "label": "Erişilebilirliğe öncelik verin",
+            "description": "Erişilebilirliği şart koşun ve iyi inşa edilmiş yeni binalara bakın.",
+            "consequence": "Biraz karakter kaybedersiniz, ama günlük yaşam her gün işler ve çekicilik zamanla daha az fark ettiğiniz bir şeydir."
+          },
+          "o2": {
+            "label": "Yenilenmiş istisnaları arayın",
+            "description": "Bazı eski binalara asansör veya basamaksız giriş eklenmiştir. Bunlar var ama daha nadir, bu yüzden özellikle sorun.",
+            "consequence": "Böyle bir yer bulursanız iki istek de karşılanabilir, ama seçenekler çok daralır."
+          }
+        }
+      }
+    },
+    "header": {
+      "eyebrow": "Realt Karar Raporu",
+      "heading": "Kararınız, açıklanmış hâliyle",
+      "subheading": "Bir ilan sayfası değil — ne aradığınızın, nerede kendisiyle çeliştiğinin ve uzun vadede ne anlama geldiğinin eksiksiz ve dürüst bir analizi.",
+      "generatedOn": "{date} tarihinde oluşturuldu",
+      "print": "Yazdır / PDF olarak kaydet",
+      "realtScoreLabel": "Realt Puanı",
+      "realtScoreExplain": {
+        "strong": "Mevcut en iyi eşleşmeniz, bize anlattıklarınızla güçlü biçimde uyuşuyor.",
+        "partial": "Mevcut en iyi eşleşmeniz makul ölçüde uygun, gözden geçirmeye değer gerçek ödünleşimlerle.",
+        "weak": "Şu anda mevcut hiçbir şey güçlü biçimde uymuyor — önceliklerinizi yeniden gözden geçirmeye veya aramayı genişletmeye değer."
+      },
+      "confidenceScoreLabel": "Güven Puanı",
+      "confidenceScoreExplain": {
+        "high": "Bu rapor, varsayılan değerlere değil, kendi onayladığınız önceliklere dayanıyor.",
+        "medium": "Bu raporun bir kısmı hâlâ varsayılan değerlere dayanıyor — aşağıdaki açık sorulara bakın.",
+        "low": "Bu raporun çoğu varsayılan değerlere dayanıyor. Birkaç soruya daha yanıt vermek onu önemli ölçüde netleştirir."
+      }
+    },
+    "profile": {
+      "heading": "Profiliniz, kendi ifadelerinizle"
+    },
+    "priorityRanking": {
+      "heading": "En önemli olanlar, sırasıyla",
+      "description": "Her etkene verdiğiniz öneme göre sıralandı — yukarıdaki puan tam olarak buna göre ağırlıklandırıldı."
+    },
+    "conflicts": {
+      "heading": "Tespit edilen çatışmalar",
+      "description": "Herhangi bir ilanın sorunu değil, isteklerinizdeki gerilimler. Bunları anlamak genellikle iyi bir kararla aceleci bir karar arasındaki farktır.",
+      "empty": "Anlattıklarınızda anlamlı bir çatışma tespit edilmedi."
+    },
+    "compromises": {
+      "heading": "Uzlaşma analizi",
+      "description": "Mevcut en iyi eşleşmenizin, varsa, sizden neden vazgeçmenizi istediği.",
+      "empty": "En iyi eşleşmeniz, olmazsa olmaz olarak belirttiğiniz hiçbir şeyden vazgeçmenizi istemiyor."
+    },
+    "longTermConsequences": {
+      "heading": "Uzun vadeli sonuçlar",
+      "description": "Yukarıdaki çatışmaların, hangi yöne eğildiğinize bağlı olarak zamanla nasıl geliştiği.",
+      "empty": "Anlattıklarınızdan önemli bir uzun vadeli ödünleşim tespit edilmedi."
+    },
+    "appreciate": {
+      "heading": "12 ay sonra muhtemelen değerini bileceğiniz",
+      "description": "En iyi eşleşmenizin gerçek güçlü yönlerine dayanır — zamanla önemi azalmayan, artan türden.",
+      "empty": "En iyi eşleşmenizde henüz güçlü, kalıcı bir artı olarak öne çıkan bir şey yok."
+    },
+    "regret": {
+      "heading": "12 ay sonra olası pişmanlıklar",
+      "description": "En iyi eşleşmenizin gerçek risk etkenlerine dayanır — karar vermeden önce üzerinde düşünmeye değer.",
+      "empty": "En iyi eşleşmeniz için dikkate değer uzun vadeli risk etkeni tespit edilmedi."
+    },
+    "openQuestions": {
+      "heading": "Yanıtlanmamış önemli sorular",
+      "description": "Realt AI sizin yerinize seçmez — bunlar bu rapora tamamen güvenmeden önce kendiniz çözmeye değer boşluklardır.",
+      "empty": "Çözülmemiş önemli bir şey kalmadı — bu rapor eksiksiz bir tabloya dayanıyor."
+    },
+    "matches": {
+      "heading": "Önerilen evler",
+      "description": "Seçilmiş, eksiksiz değil — yukarıdaki her şeye en iyi uyan evler, en uygundan en az uygun olana.",
+      "empty": "Şu anda eleme nedenlerinizi geçen bir ev yok. Olmazsa olmazlarınızı veya eleme nedenlerinizi yeniden gözden geçirmeyi düşünün."
+    }
+  },
+  "matchScore": {
+    "strong": "Güçlü eşleşme",
+    "partial": "Kısmi eşleşme",
+    "weak": "Zayıf eşleşme",
+    "ariaLabel": "Eşleşme puanı 100 üzerinden {score}, {tier}"
+  },
+  "propertyCard": {
+    "whyItFits": "Neden uygun",
+    "risks": "Riskler",
+    "criticalConcern": "Ciddi endişe",
+    "compromises": "Uzlaşmalar",
+    "viewOriginalListing": "Orijinal ilanı görüntüle",
+    "originalListingTooltip": "Canlı ilanlar (Hemnet, Booli, emlakçılar, ev sahipleri) yakında geliyor — henüz bağlı değil.",
+    "seeFullAnalysis": "Bu puanın arkasındaki tam analizi görün",
+    "breakdown": {
+      "toggle": "Tam eşleşme dökümünü görün",
+      "importance": "Önem: {level}/5"
+    }
+  },
+  "account": {
+    "signIn": "Giriş yap",
+    "signOut": "Çıkış yap",
+    "mySearches": "Kayıtlı aramalar",
+    "signedInAs": "{email} olarak giriş yapıldı",
+    "dialog": {
+      "title": "Giriş yap",
+      "description": "Aramaları kaydetmek ve kaldığınız yerden devam etmek için giriş yapın.",
+      "providerUnavailable": "Bu giriş yöntemi henüz kullanılamıyor. Şimdilik e-posta kullanın.",
+      "notConfigured": "Giriş henüz yapılandırılmadı.",
+      "emailLabel": "E-posta",
+      "emailPlaceholder": "you@example.com",
+      "passwordLabel": "Şifre",
+      "passwordPlaceholder": "••••••••",
+      "continueWith": {
+        "google": "Google ile devam et",
+        "microsoft": "Microsoft ile devam et",
+        "apple": "Apple ile devam et"
+      },
+      "orDivider": "veya",
+      "signIn": "Giriş yap",
+      "createAccount": "Hesap oluştur",
+      "signingIn": "Giriş yapılıyor…",
+      "creatingAccount": "Hesap oluşturuluyor…",
+      "toggleToSignUp": "Hesabınız yok mu? Oluşturun",
+      "toggleToSignIn": "Zaten hesabınız var mı? Giriş yapın",
+      "forgotPassword": "Şifrenizi mi unuttunuz?",
+      "sendResetLink": "Sıfırlama bağlantısı gönder",
+      "sendingReset": "Gönderiliyor…",
+      "resetSent": "{email} için bir hesap varsa şifre sıfırlama bağlantısı gönderdik.",
+      "backToSignIn": "Girişe dön",
+      "passwordTooShort": "Şifre en az {min} karakter olmalıdır.",
+      "error": "Bir şeyler ters gitti. Lütfen tekrar deneyin.",
+      "firstNameLabel": "Ad",
+      "lastNameLabel": "Soyad",
+      "displayNameLabel": "Realt AI size nasıl hitap etsin?",
+      "displayNamePlaceholder": "Takma adınız",
+      "ageConfirm": "13 yaşında veya daha büyük olduğumu onaylıyorum.",
+      "namesRequired": "Lütfen adınızı ve soyadınızı girin.",
+      "ageRequired": "13 yaşında veya daha büyük olduğunuzu onaylamanız gerekir."
+    }
+  },
+  "resetPassword": {
+    "metaTitle": "Şifrenizi sıfırlayın",
+    "metaDescription": "Realt AI hesabınız için yeni bir şifre belirleyin.",
+    "heading": "Yeni şifre belirleyin",
+    "subheading": "Hesabınız için yeni bir şifre seçin.",
+    "notConfigured": "Şifre sıfırlama henüz yapılandırılmadı.",
+    "newPasswordLabel": "Yeni şifre",
+    "confirmPasswordLabel": "Yeni şifreyi onaylayın",
+    "submit": "Şifreyi güncelle",
+    "submitting": "Güncelleniyor…",
+    "successHeading": "Şifre güncellendi",
+    "successDescription": "Şifreniz değiştirildi. Yeni şifrenizle giriş yaptınız.",
+    "backHome": "Ana sayfaya dön",
+    "passwordTooShort": "Şifre en az {min} karakter olmalıdır.",
+    "passwordsDontMatch": "Şifreler eşleşmiyor."
+  },
+  "saveSearch": {
+    "save": "Bu aramayı kaydet",
+    "saving": "Kaydediliyor…",
+    "saved": "Kaydedildi",
+    "signInPrompt": "Bu aramayı kaydetmek için giriş yapın",
+    "error": "Bu arama kaydedilemedi. Lütfen tekrar deneyin."
+  },
+  "mySearches": {
+    "metaTitle": "Kayıtlı aramalar",
+    "metaDescription": "İstediğiniz zaman dönebileceğiniz kayıtlı aramalar.",
+    "heading": "Kayıtlı aramalar",
+    "subheading": "Bir karar raporundan kaydettiğiniz aramalar. Eşleşmeleri yeniden görmek için birini açın.",
+    "savedOn": "{date} tarihinde kaydedildi",
+    "viewMatches": "Eşleşmeleri gör",
+    "delete": "Sil",
+    "loading": "Kayıtlı aramalarınız yükleniyor…",
+    "error": "Kayıtlı aramalarınız yüklenemedi. Lütfen tekrar deneyin.",
+    "empty": {
+      "heading": "Henüz kayıtlı arama yok",
+      "description": "Burada görmek için karar raporunuzdan bir arama kaydedin.",
+      "cta": "Yeni arama başlat"
+    },
+    "signInRequired": {
+      "heading": "Kayıtlı aramalarınızı görmek için giriş yapın",
+      "description": "Kayıtlı aramalar deneme hesabınıza bağlıdır.",
+      "cta": "Giriş yap"
+    },
+    "intent": {
+      "buy": "Ev satın alma",
+      "rent": "Ev kiralama",
+      "any": "Ev arama"
+    },
+    "itemDetails": "{budget} · en az {bedrooms, plural, one {# yatak odası} other {# yatak odası}}",
+    "upTo": "en fazla {max}"
+  },
+  "assistant": {
+    "name": "Realt AI Asistanı",
+    "metaTitle": "Realt AI Asistanı",
+    "metaDescription": "Aradığınız ev hakkında Realt AI Asistanı ile sohbet edin.",
+    "greeting": "Merhaba! Ben Realt AI Asistanı. Aradığınız evi kendi sözlerinizle anlatın — bütçe, ulaşım, alan, güvenlik, okullar veya yaşam tarzı.",
+    "placeholder": "İdeal evinizi anlatın…",
+    "inputLabel": "Mesajınız",
+    "send": "Gönder",
+    "voiceStart": "Yanıtınızı sesli söyleyin",
+    "voiceStop": "Dinlemeyi durdur",
+    "suggestPlace1": "Södermalm, Stockholm",
+    "suggestPlace2": "Göteborg merkez",
+    "suggestPlace3": "Västra Hamnen, Malmö",
+    "thinking": "Düşünüyorum…",
+    "summaryIntro": "Teşekkürler! Anladığım bu. Size uygun evleri bulmadan önce kontrol edin ve istediğinizi değiştirin.",
+    "emptyHeading": "Nasıl bir ev arıyorsunuz?",
+    "newChat": "Yeni arama",
+    "newChatTitle": "Yeni arama",
+    "history": "Önceki sohbetler",
+    "noHistory": "Aramalarınız burada görünecek.",
+    "deleteChat": "Sil",
+    "showMenu": "Kenar çubuğunu aç",
+    "hideMenu": "Kenar çubuğunu kapat",
+    "backToSite": "Siteye dön",
+    "situationTitle": "Durumunuz",
+    "conflictsTitle": "Öncelik çatışması",
+    "gate": {
+      "title": "Devam etmek için giriş yapın",
+      "subtitle": "Asistanla konuşmak için giriş yapın veya ücretsiz bir hesap oluşturun.",
+      "back": "Ana sayfaya dön"
+    },
+    "pinned": "Sabitlenmiş",
+    "pin": "Sabitle",
+    "unpin": "Sabitlemeyi kaldır",
+    "rename": "Yeniden adlandır",
+    "moreOptions": "Diğer seçenekler",
+    "composerMenu": "Diğer seçenekler",
+    "forBrokers": "Emlakçılar için",
+    "workTagline": "Emlakçılar için",
+    "forBrokersText": "Emlakçılar için Realt AI'ı ayrı bir sohbette açın.",
+    "forSeekers": "Ev arayanlar için",
+    "forSeekersText": "Ev arayanlara yönelik sohbete dön.",
+    "metaTitleBroker": "Emlakçılar için Realt AI",
+    "metaDescriptionBroker": "İlanlarınız ve alıcılarınız hakkında Realt AI ile sohbet edin.",
+    "tenureAckRentArea": "Anladım, {city} şehrinin {area} bölgesinde kiralamak istiyorsunuz. Aramamızı oraya ayarlıyorum.",
+    "tenureAckBuyArea": "Anladım, {city} şehrinin {area} bölgesinde satın almak istiyorsunuz. Aramamızı oraya ayarlıyorum.",
+    "firstQuestion": "Nerede yaşamak istiyorsunuz? Yeri ve şehri söyleyin.",
+    "placeholderLocation": "ör. Södermalm, Stockholm",
+    "placeholderTenure": "Kiralık mı, satılık mı?",
+    "askTenure": "Harika. Kiralamak mı yoksa satın almak mı istiyorsunuz?",
+    "askTenureAgain": "Lütfen kiralama veya satın alma seçin.",
+    "rent": "Kiralama",
+    "buy": "Satın alma",
+    "rentNext": "Anladım, {city} şehrinde kiralama. Sizi oradaki kiralık evlere yönlendireceğim. (Kiralama sayfası yakında geliyor.)",
+    "buyNext": "Anladım, {city} şehrinde satın alma. Sizi oradaki bir emlakçıyla buluşturacağım. (Emlakçı bağlantıları yakında geliyor.)",
+    "continuePrompt": "Bu arada aradığınız evi kendi sözlerinizle anlatın — bütçe, ulaşım, alan, güvenlik, okullar veya yaşam tarzı.",
+    "startLate": "Bir sonraki evinizi bulalım, {name}.",
+    "startLateNoName": "Bir sonraki evinizi bulalım.",
+    "you": "Siz",
+    "disclaimer": "Realt AI hata yapabilir. Konut kararınızı vermeden önce önemli ayrıntıları tekrar kontrol edin.",
+    "tenureAckRent": "Anladım, {place} bölgesinde kiralamak istiyorsunuz. Aramamızı {place} olarak ayarlıyorum.",
+    "tenureAckBuy": "Anladım, {place} bölgesinde satın almak istiyorsunuz. Aramamızı {place} olarak ayarlıyorum.",
+    "scopeAsk": "Yalnızca {area} bölgesinde mi arayayım, yoksa yanındaki bölgelerde ve belki biraz daha genişte de mi? Siz karar verin, daha sonra değiştirebilirsiniz.",
+    "scopeOnly": "Yalnızca {area}",
+    "scopeNearby": "{area} ve yakın bölgeler",
+    "scopeWider": "Daha geniş bir bölge de",
+    "scopeOnlyReply": "Tamam, yalnızca {area} bölgesine odaklanacağım.",
+    "scopeNearbyReply": "İyi fikir. {area} yakınında daha fazla seçenek görmeniz için komşu bölgeleri de ekleyeceğim.",
+    "scopeWiderReply": "Anladım, daha geniş de arayacağım ve her evin {area} bölgesine ne kadar uzak olduğunu göstereceğim.",
+    "scopeAgain": "Lütfen seçin: yalnızca {area}, yakın bölgeler de veya daha geniş bir bölge.",
+    "householdAsk": "Sırada: orada kim yaşayacak ve kaç kişisiniz?",
+    "householdAgain": "Tam anlayamadım. Orada kim yaşayacak? Örneğin «ben ve kız arkadaşım» veya «iki arkadaş».",
+    "householdCountAsk": "Toplam kaç kişisiniz? Örneğin «iki yetişkin ve iki çocuk».",
+    "greetMorning1": "Günaydın, {name}",
+    "greetMorning2": "Günaydın, {name}",
+    "greetMorning3": "Uyan, yeni gün başladı",
+    "greetMorning4": "Önce kahve, sonra ev arama?",
+    "greetMorning5": "Bugün erken mi başladınız?",
+    "greetMorning6": "Aramanız için taze bir başlangıç",
+    "greetMorning7": "Günaydın. Etrafa bakmaya hazır mısınız?",
+    "greetMorning8": "Günaydın! Bugün nereye bakalım?",
+    "greetMorning9": "Erken mi kalktınız, {name}?",
+    "greetMorning10": "Güne bir sonraki evinizle başlayalım",
+    "greetDay1": "Merhaba, {name}",
+    "greetDay2": "İyi günler, {name}",
+    "greetDay3": "Merhaba",
+    "greetDay4": "Tekrar hoş geldiniz, {name}",
+    "greetDay5": "Sizi görmek güzel, {name}",
+    "greetDay6": "Molada ev arama mı?",
+    "greetDay7": "Yerinizi bulalım",
+    "greetDay8": "Bugün ne arıyoruz?",
+    "greetDay9": "Siz hazır olduğunuzda ben de hazırım",
+    "greetDay10": "Selam {name}, sırada neresi var?",
+    "greetEvening1": "İyi akşamlar, {name}",
+    "greetEvening2": "Güzel bir akşam, {name}",
+    "greetEvening3": "Dinleniyor musunuz?",
+    "greetEvening4": "Ev aramak için keyifli bir akşam",
+    "greetEvening5": "Yeniden merhaba, {name}",
+    "greetEvening6": "Biraz hayal kurma zamanı mı?",
+    "greetEvening7": "Dönmeyi seveceğiniz bir ev bulalım",
+    "greetEvening8": "Akşam planı: yeni bir ev mi?",
+    "greetEvening9": "Arkanıza yaslanın, aramayı ben yaparım",
+    "greetEvening10": "Bu akşam sizi görmek güzel, {name}",
+    "greetLate1": "Gece geç saate kadar mı çalışıyorsunuz, {name}?",
+    "greetLate2": "Hâlâ uyanık mısınız, {name}?",
+    "greetLate3": "Gece kuşu modu mu?",
+    "greetLate4": "Uyuyamıyor musunuz? Evlere bakalım",
+    "greetLate5": "Gece geç saat, büyük planlar",
+    "greetLate6": "Yeni bir ev mi hayal ediyorsunuz, {name}?",
+    "greetLate7": "Sessiz saatler planlama için harikadır",
+    "greetLate8": "Geç saate kadar uyanık mısınız, {name}?",
+    "greetLate9": "Gece araması, sadece ikimiz",
+    "greetLate10": "Uyumadan önce bir bakış daha?",
+    "startLine1": "Bir sonraki evinizi bulmaya başlayalım.",
+    "startLine2": "Hayatınıza uyan bir yer bulalım.",
+    "startLine3": "Ev sizin için ne demek, anlatın.",
+    "startLine4": "Bir sonraki eviniz birkaç soruyla başlıyor.",
+    "startLine5": "Nerede yaşamak istediğinizi söyleyin, oradan devam edelim.",
+    "startLine6": "Bir sonraki evinize yalnızca birkaç soru uzaktasınız.",
+    "startLine7": "Bu kararı biraz kolaylaştıralım.",
+    "startLine8": "Adım adım ilerleyeceğiz.",
+    "ask_reason": "Önce, taşınmak istemenizin nedeni ne? Bu bana bir sonraki evde neyin daha iyi olması gerektiğini söyler.",
+    "placeholder_reason": "ör. bebek doğduğundan beri dairemiz çok küçük",
+    "why_reason": "Neden soruyorum: taşınma nedeniniz çoğu zaman doğru yapılması gereken en önemli şeydir.",
+    "reasonSmall": "Daha fazla alana ihtiyacım var",
+    "reasonCost": "Şu an çok pahalı",
+    "reasonWork": "Yeni iş veya eğitim",
+    "reasonLife": "Hayat değişikliği (partner, çocuk, ayrılık)",
+    "reasonArea": "Farklı bir bölge istiyorum",
+    "reasonFirst": "İlk kez evden çıkıyorum",
+    "profile_reason": "Taşınma nedeni",
+    "ask_current": "Bugün nasıl yaşıyorsunuz?",
+    "placeholder_current": "ör. Lund'da tek yatak odalı bir daire kiralıyorum",
+    "why_current": "Neden soruyorum: bugün ev sahibiyseniz önce satmanız gerekebilir; ayrıca neye alışkın olduğunuzu gösterir.",
+    "currentParents": "Ailemle",
+    "currentRent": "Kiracıyım",
+    "currentSublet": "İkinci el kira veya alt kira",
+    "currentOwn": "Ev sahibiyim",
+    "currentStudent": "Öğrenci yurdu",
+    "profile_current": "Şu anki konut",
+    "ask_hobbyAddress": "Spor salonunuz veya kulübünüz gibi boş zamanlarınızda gittiğiniz yerlerin adreslerini eklemek ister misiniz? O zaman her evden oraya giden yolu gösteririm ve arama daha isabetli olur. Örneğin «Spor salonu: Storgatan 5, Hultsfred» yazın. Birden fazla adresi noktalı virgülle ayırın. Şehirde yeni misiniz? Düğmeye dokunun, her evin yakınında yeni yerler bulayım.",
+    "why_hobbyAddress": "Neden soruyorum: adresle kendi yerlerinize ne kadar uzak olduğunu tam olarak görürsünüz, yalnızca en yakın olanlara değil.",
+    "placeholder_hobbyAddress": "ör. Spor salonu: Storgatan 5, Hultsfred; Padel: Industrigatan 3, Hultsfred",
+    "profile_hobbyAddress": "Boş zaman yerlerinin adresleri",
+    "hobbyFindForMe": "Benim için yeni yerler bul",
+    "ask_networkAddress": "Aile veya arkadaşların adresini eklemek ister misiniz? O zaman haritada her evden ne kadar uzak olduğunu ve hangi yoldan gideceğinizi gösteririm. Örneğin «Annem: Storgatan 5, Lund» yazın. Birden fazla adresi noktalı virgülle ayırın.",
+    "placeholder_networkAddress": "ör. Annem: Storgatan 5, Lund; Alex: Möllevångsgatan 12, Malmö",
+    "why_networkAddress": "Neden soruyorum: en sık gördüğünüz kişilere yolculuk süresini gösterebilirim. Adresler yalnızca haritanız için kullanılır.",
+    "profile_networkAddress": "Aile ve arkadaşların adresleri",
+    "ask_workAddress": "İşinizin veya okulunuzun adresi nedir? O zaman her evden oraya güzergahı ve yolculuk süresini gösteririm.",
+    "placeholder_workAddress": "ör. Stortorget 1, Malmö",
+    "why_workAddress": "Neden soruyorum: işe veya okula uzun yolculuk, birçok kişinin taşındıktan sonra pişman olduğu bir şeydir.",
+    "profile_workAddress": "İş veya okul adresi",
+    "parkEv": "Evet, elektrikli araç şarjıyla",
+    "ask_rentalTerms": "Eşyalı mı yoksa eşyasız mı istiyorsunuz ve ne kadar süreyle?",
+    "placeholder_rentalTerms": "ör. eşyasız, en az iki yıl",
+    "why_rentalTerms": "Neden soruyorum: kısa süreli ve eşyalı kiralıklar farklı fiyatları olan farklı bir pazardır.",
+    "termUnfurnishedLong": "Eşyasız, uzun süreli",
+    "termFurnishedLong": "Eşyalı, uzun süreli",
+    "termShort": "Kısa süreli de olur",
+    "termAny": "Fark etmez",
+    "profile_rentalTerms": "Kira koşulları",
+    "mhSmokeFree": "Sigara içilmeyen bina",
+    "mhAllergy": "Alerji dostu",
+    "mhLaundry": "Evde çamaşır makinesi",
+    "mhStorage": "Bol depolama alanı",
+    "moveAsap": "Mümkün olan en kısa sürede",
+    "ask_financing": "Satın almayı nasıl finanse edeceksiniz?",
+    "placeholder_financing": "ör. bankamdan kredi ön onayı, %15 peşinat",
+    "why_financing": "Neden soruyorum: kredi ön onayı ne kadar teklif verebileceğinizi gösterir; ben de gezilerden önce neleri ayarlamanız gerektiğini hatırlatabilirim.",
+    "finPromise": "Kredi ön onayım var",
+    "finApplying": "Şu an başvuruyorum",
+    "finCash": "Nakit ödüyorum",
+    "finNotYet": "Henüz başlamadım",
+    "profile_financing": "Finansman",
+    "ask_moneyPriority": "Para söz konusu olduğunda sizin için en önemli olan ne?",
+    "placeholder_moneyPriority": "ör. her ay bir birikim payı tutmak",
+    "why_moneyPriority": "Neden soruyorum: en ucuz seçeneğe mi, en iyi eve mi yoksa en güvenli seçime mi yöneleceğimi belirler.",
+    "moneyLowest": "Mümkün olan en düşük maliyet",
+    "moneyBest": "Bütçem dahilinde en iyi ev",
+    "moneySafe": "Düşük risk ve birikim payı",
+    "moneyInvest": "İyi bir uzun vadeli yatırım",
+    "profile_moneyPriority": "Para önceliği",
+    "ackBudgetMax": "Not edildi: en fazla {max} kr.",
+    "ackRentMax": "Not edildi: aylık en fazla {max} kr.",
+    "budgetUpTo": "En fazla {max}",
+    "budgetUpToMonth": "Aylık en fazla {max}",
+    "placeholder_budgetRent": "ör. aylık en fazla 12 000 kr",
+    "sectionIntroNumbers": "Son bölüm. Evleri sizin için doğru puanlayabilmem için yalnızca birkaç ayrıntı.",
+    "placeholder_budget": "ör. 3–4 milyon, %15 peşinat",
+    "ask_parking": "Kendinize ait bir park yerine ihtiyacınız var mı?",
+    "placeholder_parking": "ör. evet, tercihen garaj",
+    "parkYes": "Evet, park yerine ihtiyacım var",
+    "parkMaybe": "Olsa iyi olur",
+    "parkNo": "Gerek yok",
+    "vibeSafe": "Güvenli ve sakin",
+    "profile_parking": "Otopark",
+    "profileHint": "Değiştirmek için bir yanıta tıklayın.",
+    "profileSave": "Kaydet",
+    "profileEdit": "{field} değiştir",
+    "why_budget": "Neden soruyorum: hangi bölgelerin ve evlerin gerçekçi olduğunu bütçe belirler, bu yüzden erken soruyorum.",
+    "why_pets": "Neden soruyorum: bazı binalar ve ev sahipleri evcil hayvanları kısıtlar, köpeklerin de yakınlarda yeşil alana ihtiyacı vardır.",
+    "why_hobbies": "Neden soruyorum: yürüyüş yolları, spor salonları, su veya restoranlar gibi yakınınızda ne olmasını istediğinizi söyler.",
+    "why_network": "Neden soruyorum: sizin için önemli olan insanlara yakın olmak çoğu zaman evin kendisinden daha önemlidir.",
+    "why_work": "Neden soruyorum: yolculuğunuzu ve ev ofisi için alana ihtiyacınız olup olmadığını belirler.",
+    "why_transport": "Neden soruyorum: toplu taşımanın mı, bisiklet yollarının mı yoksa otoparkın mı en önemli olduğunu belirler.",
+    "why_parking": "Neden soruyorum: bazı bölgelerde otopark kıt ve pahalı olabilir.",
+    "why_vibe": "Neden soruyorum: iki ev aynı olabilir ama bölge yüzünden bambaşka hissettirebilir.",
+    "why_schools": "Neden soruyorum: okul bölgeleri hem seçimi hem fiyatı değiştirebilir.",
+    "why_future": "Neden soruyorum: önümüzdeki birkaç yılı planlamak sizi bir taşınmadan kurtarabilir.",
+    "why_housing": "Neden soruyorum: aramayı doğru ev türüne daraltır.",
+    "why_outdoor": "Neden soruyorum: dış alan fiyatı çok değiştirir ve sonradan eklemek zordur.",
+    "why_environment": "Neden soruyorum: ışık ve gürültü evin her gün nasıl hissettirdiğini etkiler.",
+    "why_accessibility": "Neden soruyorum: size uymayan evleri asla önermemek için.",
+    "why_condition": "Neden soruyorum: tadilat gerektiren evler daha ucuz olabilir ama zaman ve paraya mal olur.",
+    "why_contract": "Neden soruyorum: sözleşme türü konutunuzun ne kadar güvenceli olduğunu belirler.",
+    "why_mustHaves": "Neden soruyorum: olmazsa olmazlar filtreler, eleme nedenleri evleri tamamen dışarıda bırakır.",
+    "why_moveIn": "Neden soruyorum: ne kadar acil olduğunu ve hangi ilanların takip edileceğini söyler.",
+    "why_stayLength": "Neden soruyorum: kiralamanın mı satın almanın mı daha mantıklı olduğunu etkiler.",
+    "why_monthly": "Neden soruyorum: aylık maliyet çoğu zaman bir evin gerçekten işe yarayıp yaramadığını belirleyen şeydir.",
+    "progressLabel": "Bölüm {n}/{total}",
+    "sectionBasics": "Temel bilgiler",
+    "sectionLife": "Günlük hayatınız",
+    "sectionHome": "Evin kendisi",
+    "sectionTiming": "Zamanlama ve maliyetler",
+    "sectionNumbers": "Son ayrıntılar",
+    "sectionIntroLife": "Şimdi günlük hayatınızı biraz tanımak istiyorum. Bu, yalnızca bir ev değil, size gerçekten uyan bir bölge bulmama yardımcı olur. Her soruyu atlayabilirsiniz.",
+    "sectionIntroHome": "Harika. Şimdi evin kendisiyle ilgili birkaç soru.",
+    "sectionIntroTiming": "Neredeyse bitti. Zamanlama ve maliyetlerle ilgili birkaç kısa soru.",
+    "skipQuestion": "Atla",
+    "ask_pets": "Evcil hayvanınız var mı veya edinmeyi planlıyor musunuz? Hangi evlerin ve binaların uygun olduğunu etkiler.",
+    "ask_hobbies": "Boş zamanlarınızda ne yapmayı seversiniz? Spor, doğa, dışarı çıkmak veya evde sakin akşamlar, hepsi doğru bölgeyi seçmeme yardımcı olur.",
+    "ask_network": "Aileniz ve arkadaşlarınız nerede yaşıyor? Aynı şehirdeler mi ve onlara yakın olmak önemli mi?",
+    "ask_work": "Nerede çalışıyor veya okuyorsunuz ve bazı günler evden çalışıyor musunuz? Öyleyse ev ofisi için alan isteyebilirsiniz.",
+    "ask_transport": "Günlük hayatta çoğunlukla nasıl ulaşım sağlıyorsunuz?",
+    "ask_vibe": "Mahalle nasıl hissettirmeli?",
+    "ask_schools": "Yakında iyi okulların ve anaokullarının olması ne kadar önemli? İsterseniz çocukların yaşlarını söyleyin.",
+    "ask_future": "Önümüzdeki birkaç yılda hayatınızın değişeceğini düşünüyor musunuz? Örneğin çocuklar, birinin yanınıza taşınması veya daha çok evden çalışmak.",
+    "ask_housing": "Nasıl bir ev hayal ediyorsunuz: daire, müstakil ev, sıra ev mi, yoksa her şeye açık mısınız?",
+    "ask_outdoor": "Size ait bir dış alan istiyor musunuz?",
+    "ask_environment": "Işık, gürültü ve oturduğunuz kat konusunda sizin için önemli olan ne?",
+    "ask_environment_house": "Işık ve gürültü konusunda sizin için önemli olan ne?",
+    "ask_accessibility_house": "Sizin veya hanedeki birinin basamaksız erişim ya da sağlık hizmetlerine yakınlık gibi özel ihtiyaçları var mı?",
+    "ask_accessibility": "Sizin veya birlikte yaşadığınız birinin asansör, basamaksız erişim ya da sağlık hizmetlerine yakınlık gibi erişim ihtiyaçları var mı?",
+    "ask_condition": "Tadilat gerektiren bir evi düşünür müsünüz, yoksa hemen taşınmaya hazır olmasını mı istersiniz?",
+    "ask_contract": "Birinci elden sözleşmeye mi ihtiyacınız var, yoksa ikinci el (alt kira) sözleşme de olur mu?",
+    "ask_mustHaves": "Evde mutlaka olması gereken ve evi eleyecek bir şey var mı?",
+    "ask_moveIn": "Ne zaman taşınmak istersiniz?",
+    "ask_stayLength": "Orada ne kadar süre yaşayacağınızı düşünüyorsunuz?",
+    "ask_monthly": "Her şey dahil (kira veya aidat, elektrik, ısınma, sigorta) her ay rahatça ödeyebileceğiniz en yüksek tutar nedir?",
+    "placeholder_pets": "ör. bir köpek veya evcil hayvan yok",
+    "placeholder_hobbies": "ör. koşu, kafeler, doğa",
+    "placeholder_network": "ör. aile Lund'da, arkadaşlar Malmö'de",
+    "placeholder_work": "ör. Malmö Central, haftada iki gün evden",
+    "placeholder_transport": "ör. yazın bisiklet, kışın otobüs",
+    "placeholder_vibe": "ör. sakin ama kafelere yakın",
+    "placeholder_schools": "ör. çok önemli, çocuklar 3 ve 7 yaşında",
+    "placeholder_future": "ör. 2–3 yıl içinde çocuk planlıyoruz",
+    "placeholder_housing": "ör. balkonlu daire",
+    "placeholder_outdoor": "ör. güneye bakan balkon",
+    "placeholder_environment": "ör. bol ışık, zemin kat olmasın",
+    "placeholder_accessibility": "ör. asansör gerekli",
+    "placeholder_condition": "ör. boya olur, komple tadilat olmaz",
+    "placeholder_contract": "ör. yalnızca birinci el",
+    "placeholder_mustHaves": "ör. balkon; zemin kat olmasın",
+    "placeholder_moveIn": "ör. yaza kadar",
+    "placeholder_stayLength": "ör. en az beş yıl",
+    "placeholder_monthly": "ör. toplam aylık en fazla 9 000 kr",
+    "petsNone": "Evcil hayvan yok",
+    "petsDog": "Bir köpek",
+    "petsCat": "Bir kedi",
+    "petsMore": "Birden fazla evcil hayvan",
+    "trCar": "Araba",
+    "trTransit": "Toplu taşıma",
+    "trBike": "Bisiklet",
+    "trWalk": "Çoğunlukla yürüyerek",
+    "vibeQuiet": "Sakin ve yeşil",
+    "vibeLively": "Canlı, şehir merkezine yakın",
+    "vibeFamily": "Aile dostu",
+    "vibeNature": "Doğaya ve denize yakın",
+    "schoolsImportant": "İyi okullar çok önemli",
+    "schoolsSome": "Biraz önemli",
+    "schoolsNo": "Şu an önemli değil",
+    "futureKids": "Aile kurmayı planlıyorum",
+    "futurePartner": "Biri yanıma taşınabilir",
+    "futureRemote": "Daha çok evden çalışma",
+    "futureSame": "Muhtemelen şimdiki gibi",
+    "housingApartment": "Daire",
+    "housingHouse": "Müstakil ev",
+    "housingTownhouse": "Sıra ev",
+    "housingAny": "Her şeye açığım",
+    "outBalcony": "Balkon",
+    "outGarden": "Bahçe",
+    "outTerrace": "Teras veya avlu",
+    "outNone": "Fark etmez",
+    "envQuiet": "Sakin bir sokak",
+    "envLight": "Bol gün ışığı",
+    "envHigh": "Yüksek kat",
+    "envNone": "Belirgin bir tercihim yok",
+    "accElevator": "Asansör gerekli",
+    "accStepFree": "Basamaksız giriş",
+    "accCare": "Sağlık hizmetlerine yakın",
+    "accNone": "Özel ihtiyacım yok",
+    "condReady": "Taşınmaya hazır",
+    "condSmall": "Küçük onarımlar olur",
+    "condRenovate": "Tadilat yapmaya gönüllüyüm",
+    "contractFirst": "Yalnızca birinci el",
+    "contractSecond": "İkinci el de olur",
+    "contractEither": "İkisi de olur",
+    "moveSoon": "3 ay içinde",
+    "move3to6": "3–6 ay içinde",
+    "move6to12": "6–12 ay içinde",
+    "moveLooking": "Şimdilik sadece bakıyorum",
+    "stay1to2": "1–2 yıl",
+    "stay3to5": "3–5 yıl",
+    "stay5plus": "5 yıl veya daha fazla",
+    "stayUnsure": "Henüz emin değilim",
+    "extraAck1": "Teşekkürler, bu faydalı.",
+    "extraAck2": "Anladım, aklımda tutacağım.",
+    "extraAck3": "Bunu bilmek iyi.",
+    "extraAck4": "Not edildi.",
+    "extraAck5": "Bu yardımcı oluyor, teşekkürler.",
+    "extraAck6": "Harika, bunu dikkate alacağım.",
+    "extraAckSkip": "Sorun değil, devam edelim.",
+    "profileTitle": "Hayatınız ve istekleriniz",
+    "profile_pets": "Evcil hayvanlar",
+    "profile_hobbies": "Boş zaman",
+    "profile_network": "Aile ve arkadaşlar",
+    "profile_work": "İş veya eğitim",
+    "profile_transport": "Ulaşım",
+    "profile_vibe": "Mahalle",
+    "profile_schools": "Okullar",
+    "profile_future": "Önümüzdeki yıllar",
+    "profile_housing": "Ev türü",
+    "profile_outdoor": "Dış alan",
+    "profile_environment": "Işık ve gürültü",
+    "profile_accessibility": "Erişim ihtiyaçları",
+    "profile_condition": "Durum",
+    "profile_contract": "Sözleşme",
+    "profile_mustHaves": "Olmazsa olmazlar",
+    "profile_moveIn": "Taşınma",
+    "profile_stayLength": "Kalış süresi",
+    "profile_monthly": "Aylık maliyetler",
+    "checklistTitle": "Karar vermeden önce",
+    "checklistIntro": "Ciddi olarak düşündüğünüz her ev için kontrol etmeye değer şeyler. Her eşleşme için bunlarda size yardım edeceğim.",
+    "checkBuy1": "Bostadsrätt (kooperatif daire) için: derneğin yıllık raporunu okuyun ve metrekare başına borcu kontrol edin.",
+    "checkBuy2": "Planlanan aidat artışlarını, bakım planını ve boruların en son ne zaman değiştirildiğini sorun.",
+    "checkBuy3": "Müstakil ev için: bağımsız bir ekspertiz yaptırın (nem, çatı, kanalizasyon, elektrik).",
+    "checkBuy4": "Yalnızca fiyata değil, enerji kimlik belgesine ve gerçek işletme maliyetlerine bakın.",
+    "checkBuy5": "Teklif vermeden önce kredi ön onayı alın ve daha yüksek bir faizin sizi nasıl etkileyeceğini hesaplayın.",
+    "checkBuy6": "Tapuyu, ipotekleri ve olası anlaşmazlıkları kontrol edin; belirsiz bir şey varsa hukuki danışmanlık alın.",
+    "checkRent1": "Ev sahibinin gerçek olduğundan ve evin sahibi olduğundan emin olun. Görmeden ve imzalamadan asla ödeme yapmayın.",
+    "checkRent2": "Alt kira için: sahibin veya derneğin onaylayıp onaylamadığını ve ne kadar sürebileceğini kontrol edin.",
+    "checkRent3": "Sözleşmeyi okuyun: kira tutarı, nelerin dahil olduğu, ihbar süresi ve depozito.",
+    "checkRent4": "Kirayı bölgedeki benzer evlerle karşılaştırın.",
+    "checkRent5": "Taşındığınızda evin durumunun fotoğraflarını çekin.",
+    "checkAll1": "Gürültüyü duymak ve ışığı görmek için günün farklı saatlerinde ziyaret edin.",
+    "checkAll2": "Yolculuğunuzu gerçekten seyahat edeceğiniz saatte deneyin.",
+    "checkAll3": "Bölgedeki planlanan inşaatlara, yollara ve sel riskine bakın.",
+    "titleRent": "{place} – kiralama",
+    "titleBuy": "{place} – satın alma",
+    "ackBudget": "Not edildi: {min} ile {max} kr arası bütçe.",
+    "ackCommute": "Not edildi: en fazla {minutes} dakika, {mode}.",
+    "mode_drive": "arabayla",
+    "mode_transit": "toplu taşımayla",
+    "mode_walk": "yürüyerek",
+    "mode_bike": "bisikletle",
+    "hhAlone": "Sadece ben",
+    "hhCouple": "Ben ve partnerim",
+    "hhFamily": "Çocuklu aile",
+    "hhFriends": "Ben ve bir arkadaşım",
+    "hhSiblings": "Ben ve kardeşim",
+    "roomsCouple": "Yatak odasını paylaşacak mısınız, yoksa ayrı odalar mı istiyorsunuz?",
+    "roomsFriends": "Ayrı yatak odaları istediğinizi varsayıyorum. Doğru mu?",
+    "roomsOther": "Herkesin kendi odası mı olmalı, yoksa bazılarınız paylaşabilir mi?",
+    "roomsShare": "Yatak odasını paylaş",
+    "roomsSeparate": "Ayrı odalar",
+    "roomsYesSeparate": "Evet, ayrı odalar",
+    "roomsNoShare": "Hayır, paylaşabiliriz",
+    "roomsOwn": "Herkesin kendi odası olacak",
+    "roomsSome": "Bazılarımız paylaşabilir",
+    "roomsAgain": "Lütfen seçeneklerden birini seçin.",
+    "budgetRent": "Bütçeyi erken konuşalım, çünkü en çok o belirler. Size uyan en yüksek aylık kira ne kadar?",
+    "budgetBuy": "Bütçeyi erken konuşalım, çünkü en çok o belirler. Hangi fiyat aralığına bakıyorsunuz ve konut kredisiyle mi, nakit mi yoksa ikisinin karışımıyla mı ödeyeceksiniz?",
+    "stepReading": "Yanıtlarınız okunuyor…",
+    "stepPlace": "Arama {place} olarak ayarlanıyor…",
+    "stepAreas": "{area} bölgesine komşu bölgeler kontrol ediliyor…",
+    "placeholderScope": "Yalnızca bu bölge mi, yakındakiler de mi?",
+    "placeholderHousehold": "ör. ben ve kız arkadaşım",
+    "placeholderRooms": "Ortak mı ayrı odalar mı?",
+    "tags": {
+      "dishwasher": "Bulaşık makinesi",
+      "washing-machine": "Çamaşır makinesi",
+      "storage-unit": "Depo",
+      "fireplace": "Şömine",
+      "garage": "Garaj",
+      "pet-friendly": "Evcil hayvan dostu",
+      "quiet": "Sakin",
+      "walkable": "Yürünebilir",
+      "family-friendly": "Aile dostu",
+      "urban": "Şehir hayatı",
+      "suburban": "Banliyö",
+      "nightlife": "Gece hayatı",
+      "near-parks": "Parklara yakın",
+      "city-center": "Merkezi",
+      "nature": "Doğaya yakın",
+      "pets": "Evcil hayvanlar",
+      "home-office": "Ev ofisi",
+      "accessible": "Erişilebilir",
+      "historic-character": "Karakterli eski bina",
+      "flexible-tenure": "Esnek kalış",
+      "long-term-ownership": "Uzun vadeli ev",
+      "family-growth-planned": "Aile planlaması",
+      "parking": "Otopark",
+      "balcony": "Balkon",
+      "elevator": "Asansör",
+      "garden": "Bahçe"
+    }
+  },
+  "settings": {
+    "metaTitle": "Ayarlar",
+    "metaDescription": "Realt AI'ın görünümünü ve dilini değiştirin.",
+    "title": "Ayarlar",
+    "back": "Sohbete dön",
+    "appearance": "Görünüm",
+    "appearanceDescription": "Realt AI'ın nasıl görüneceğini seçin. «Sistem» cihazınızı izler.",
+    "language": "Dil",
+    "languageDescription": "Uygulamanın gösterileceği dili seçin.",
+    "moreSoon": "Daha fazla ayar geliyor.",
+    "appearanceSystem": "Görünüm (açık veya koyu) otomatik olarak cihaz ayarınızı izler.",
+    "subtitle": "Görünümü, dili ve verilerinizi yönetin.",
+    "sectionGeneral": "Genel",
+    "sectionData": "Veriler",
+    "themeSystem": "Sistem",
+    "themeLight": "Açık",
+    "themeDark": "Koyu",
+    "clearTitle": "Arama geçmişini temizle",
+    "clearDescription": "Kayıtlı aramalarınızı bu tarayıcıdan kaldırır.",
+    "clearButton": "Temizle",
+    "clearConfirm": "Onaylamak için tekrar tıklayın",
+    "clearDone": "Temizlendi",
+    "nav": {
+      "account": "Hesap",
+      "app": "Uygulama",
+      "profile": "Profil",
+      "general": "Genel",
+      "backToApp": "Uygulamaya dön"
+    }
+  },
+  "profile": {
+    "metaTitle": "Profil",
+    "metaDescription": "Realt AI hesabınız.",
+    "title": "Profil",
+    "back": "Sohbete dön",
+    "email": "E-posta",
+    "nameSoon": "Kayıt sırasında girebildiğinizde adınız ve baş harfleriniz burada görünecek.",
+    "signedOut": "Giriş yapmadınız.",
+    "signOut": "Çıkış yap",
+    "subtitle": "Hesap bilgilerinizi gözden geçirin.",
+    "sectionDetails": "Ayrıntılar",
+    "name": "Ad",
+    "nameDescription": "Hesabınıza bağlı ad",
+    "displayName": "Takma ad",
+    "displayNameDescription": "Realt AI'ın size hitap şekli",
+    "emailDescription": "Hesabınıza bağlı e-posta adresi",
+    "plan": "Plan",
+    "planDescription": "Realt AI ev arayan herkes için ücretsiz",
+    "planValue": "Ücretsiz"
+  }
+}

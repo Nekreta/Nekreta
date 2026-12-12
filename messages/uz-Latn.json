@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "O‘zingni uydagidek his qiladigan joyni top",
+      "text": "Realt AI uy qidirish shunchaki yashash uchun joy topishdan ko‘proq bo‘lishi kerak degan ishonch bilan tashkil etilgan. Bu hayot chinakamiga gullab-yashnashi mumkin bo‘lgan joyni kashf etish bo‘lishi kerak.",
+      "scroll": "Pastga aylantir"
+    },
+    "hero": {
+      "heading": "Yangi uy qidiryapsanmi? To‘g‘ri joyga kelding.",
+      "paragraph1": "Kvartira ijaraga olmoqchimisan, birinchi uyingni sotib olmoqchimisan yoki hayotni yangidan boshlash uchun joy qidiryapsanmi, Realt AI uy qidirishning butun yo‘lida senga yordam beradi. Yangi imkoniyatlarni o‘rgan, turmush tarzingga mos mahallalarni top va senga chinakam mos keladigan uyni topishda yordam ol – faqat qog‘ozda emas, kundalik hayotda ham.",
+      "paragraph2": "Eng yaxshisi-chi? Realt AI uy qidiruvchilar uchun mutlaqo bepul. Yashirin to‘lovlar, pullik yangilanishlar va qo‘shimcha xarajatlar yo‘q. Biz senga to‘g‘ri joyni topishda yordam berish uchun shu yerdamiz – va bu senga bir tiyin ham turmasligi kerak.",
+      "cta": "Keyingi uyimni top"
+    },
+    "showcase": {
+      "label": "Bir xil Realt AI suhbatini ko‘rsatayotgan noutbuk va telefon. Kimdir qayerda yashashni xohlashini yozadi, 87 foiz moslik oladi va Realt AI ilovasi 2027-yil 15-fevralda chiqishini bilib oladi.",
+      "newSearch": "Yangi qidiruv",
+      "history": "So‘nggi suhbatlar",
+      "syncedPhone": "Telefon bilan sinxronlandi",
+      "syncedLaptop": "Noutbuk bilan sinxronlandi",
+      "placeholder": "Realt AI ga yoz…",
+      "bestMatch": "Eng yaxshi moslik",
+      "home": "Balkonli yorug‘ bir xonali kvartira",
+      "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
+      "lines": {
+        "q1": "Qayerda yashashni xohlaysan? Menga mahalla va shaharni ayt.",
+        "q2": "Ajoyib. Ijaraga olmoqchimisan yoki sotib olmoqchimisan?",
+        "a2": "Sotib olish, balkonli bitta yotoqxona",
+        "found": "Men uylarni ko‘rib chiqdim va senga eng mosini topdim.",
+        "app": "Aytgancha, bir sir: Realt AI 2027-yil 15-fevralda iPhone va Android uchun ilova sifatida chiqadi. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Biz haqimizda",
+      "statement": "Biz o‘zingni uydagidek his qiladigan joyni topishning eng aqlli usulini yaratmoqdamiz.",
+      "cols": {
+        "what": {
+          "title": "Biz nima qilamiz",
+          "text": "Realt AI ehtiyojlaring, byudjeting va kundalik hayotingni tushunadi hamda senga chinakam mos keladigan uylarni topadi. Har bir tavsiya tushuntiriladi, shunda sababini bilasan."
+        },
+        "money": {
+          "title": "Qanday daromad qilamiz",
+          "text": "Realt AI uy qidiruvchilar uchun bepul va bepul bo‘lib qoladi. Biz ko‘chmas mulk agentlari va uy-joy kompaniyalari bilan hamkorlikdan daromad qilamiz, hech qachon sendan emas."
+        },
+        "vision": {
+          "title": "Bizning qarashimiz",
+          "text": "Biz talabalar va yoshlardan boshladik. Endi butun uy-joy bozori uchun yaratmoqdamiz, avval Shvetsiyada, keyin dunyoning qolgan qismida."
+        }
+      },
+      "stats": {
+        "freeLabel": "Uy qidiruvchilar uchun bepul",
+        "launchLabel": "Shvetsiyada ishga tushirish",
+        "aiLabel": "Har bir tanlovni tushuntiradigan"
+      }
+    },
+    "countdown": {
+      "date": "1 FEV 2027 · 10:00",
+      "eyebrow": "Ishga tushirish",
+      "heading": "Ishga tushirish 2027-yil 1-fevral soat 10:00 da",
+      "sweden": "Biz Shvetsiyadan boshlaymiz.",
+      "days": "kun",
+      "hours": "soat",
+      "minutes": "daqiqa",
+      "seconds": "soniya",
+      "launched": "Realt AI ishga tushdi.",
+      "waitlist": {
+        "heading": "Kutish ro‘yxatiga qo‘shil",
+        "description": "Elektron pochtangni kirit, Realt AI ishga tushganda senga faqat bitta xabar yuboramiz.",
+        "placeholder": "Elektron pochta manzilingiz",
+        "button": "Qo‘shilish",
+        "sending": "Qo‘shilmoqda…",
+        "success": "Sen ro‘yxatdasan. Realt AI ishga tushganda senga xat yozamiz.",
+        "invalid": "To‘g‘ri elektron pochta manzilini kirit.",
+        "error": "Nimadir xato ketdi. Qayta urinib ko‘r.",
+        "consent": "Pochtangdan faqat ishga tushirish haqida xabar berish uchun foydalanamiz."
+      }
+    },
+    "how": {
+      "heading": "Realt AI qanday ishlaydi?",
+      "subheading": "Aksariyat qidiruv xizmatlari shunchaki uylarni ko‘rsatadi. Realt AI sendan boshlaydi: nima muhimligini o‘rganadi, uni halol baholaydi va har bir tavsiyani tushuntiradi.",
+      "steps": {
+        "describe": {
+          "title": "Seni oddiy tilda tushunadi",
+          "description": "Gapirgandek yoz. Realt AI sening o‘z so‘zlaringdan byudjet, ishga yo‘l, maydon, turmush tarzi va mutlaqo qabul qilmaydigan narsalaringni aniqlab, ularni tuzilgan profilga aylantiradi."
+        },
+        "weights": {
+          "title": "Eng muhimini o‘rganadi",
+          "description": "Barcha istaklar bir xil vaznga ega emas. Ustuvorliklaring vaznga aylanadi, natijani sen uchun eng muhim narsa belgilaydi."
+        },
+        "conflicts": {
+          "title": "Ziddiyatlarni sendan oldin sezadi",
+          "description": "Ikki istak qarama-qarshi tomonga tortganda, Realt AI darhol aytadi va tanlashga yordam beradi, hammasiga ega bo‘lish mumkindek ko‘rsatmaydi."
+        },
+        "score": {
+          "title": "Har bir uyni shaffof baholaydi",
+          "description": "Har bir uy sening vaznli ustuvorliklaringga asoslangan moslik balini oladi, foydasi va zarari sabablari bilan, qora qutisiz."
+        }
+      },
+      "visual": {
+        "message": "Biz ikki kishimiz, Stokgolmda 3 xonali uy, 4 million kr dan past, ishgacha ko‘pi bilan 30 daqiqa, tinch mahalla.",
+        "chipBudget": "Byudjet ≤ 4 000 000 kr",
+        "chipCommute": "Yo‘l ≤ 30 daq",
+        "chipSpace": "3 xona",
+        "chipLifestyle": "Tinch mahalla",
+        "weightBudget": "Byudjet",
+        "weightCommute": "Yo‘l",
+        "weightSpace": "Maydon",
+        "conflictTitle": "Ustuvorliklar ziddiyati",
+        "conflictA": "Tinch mahalla",
+        "conflictB": "Gavjum shahar markazi",
+        "conflictHint": "Bu ikkisi ko‘pincha to‘qnashadi. Qaysi biri muhimroq?",
+        "score": "87% moslik",
+        "reasonBudget": "Byudjetingga mos",
+        "reasonCommute": "Ishgacha 24 daq",
+        "reasonTradeoff": "Avtoturargoh kirmaydi",
+        "caption": "Tasviriy misol."
+      }
+    },
+    "features": {
+      "eyebrow": "Imkoniyatlar",
+      "heading": "Oddiy qidiruvdan ko‘proq",
+      "caption": "Tasviriy misollar.",
+      "visual": {
+        "work": "Ish",
+        "gym": "Sport zali",
+        "friends": "Do‘stlar",
+        "minutes": "daq"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Uy atrofidagi hayotni o‘rgan",
+          "text": "Ish, sport zali va do‘stlar qanchalik uzoqligini hamda yaqin atrofda nima borligini ko‘r: do‘konlar, bog‘lar va jamoat transporti. Hammasi bitta xaritada, ko‘rishga borishdan oldin.",
+          "label": "Markazida uy joylashgan xarita: ishga (22 daq), sport zaliga (6 daq) va do‘stlarga (15 daq) yo‘l vaqti, shuningdek yaqin atrofdagi do‘konlar, bog‘lar va jamoat transporti.",
+          "filters": {
+            "groceries": "Do‘kon",
+            "parks": "Bog‘",
+            "transit": "Transport"
+          }
+        },
+        "report": {
+          "title": "Qaror hisobotingiz",
+          "text": "Realt AI seni taniganidan keyin senga eng mos uylar, ular nega mos kelishi va qayerda murosaga borishing kerak bo‘lishi mumkinligi haqida hisobot olasan. Uni saqla yoki birga yashaydigan odam bilan ulash.",
+          "label": "Eng yaxshi moslik 87% bilan balkonli yorug‘ ikki xonali kvartira bo‘lgan qaror hisoboti, foydasi va zarari sabablari bilan, hamda 81% va 74% bilan yana ikki variant.",
+          "visual": {
+            "save": "Saqlash",
+            "share": "Ulashish",
+            "title": "Qaror hisobotingiz",
+            "bestMatch": "Eng yaxshi moslik",
+            "home": "Balkonli yorug‘ kvartira",
+            "facts": "3 xona · 74 m² · 3 950 000 kr",
+            "pro1": "Byudjetingga mos",
+            "pro2": "Ishgacha 24 daq",
+            "pro3": "Bog‘ yonidagi tinch ko‘cha",
+            "con1": "Lift yo‘q",
+            "more": "Boshqa yaxshi variantlar",
+            "alt1": "Tinch mahalladagi taunxaus",
+            "alt2": "Katta balkonli kvartira"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Unda nimani kutyapsan? Orzuingdagi uyni top.",
+      "text": "Realt AI ga sen uchun nima muhimligini aytish bir necha daqiqa oladi, xolos. Mutlaqo bepul, yashirin shartlarsiz.",
+      "steps": {
+        "tell": "Nima xohlashingni ayt",
+        "report": "Qaror hisobotingni ol",
+        "home": "Uyingni top"
+      },
+      "button": "Boshlash"
+    },
+    "work": {
+      "heading": "Ko‘chmas mulk sohasida ishlaysanmi? Realt AI Work ga qara.",
+      "text": "Ko‘chmas mulk va qurilish kompaniyalariga kundalik ishda yordam beradigan sun’iy intellekt, avtomatlashtirishdan aqlliroq vositalargacha. Ishing osonroq va tezroq bo‘lishi uchun.",
+      "text2": "Sohadagi ishning katta qismi bir xil vazifalarga qayta-qayta ketadi: ma’lumot to‘plash, hujjatlar tayyorlash va bir xil savollarga javob berish. Realt AI Work bu qismlarni o‘z zimmasiga oladi, shunda vaqtingni chinakam senga muhtoj ishlarga sarflay olasan.",
+      "status": "Hozir ishlab chiqilmoqda: ko‘chmas mulk agentlari uchun Realt AI Work",
+      "tablet": {
+        "label": "Mijoz bilan uchrashuvda Realt AI Work o‘rnatilgan planshet: agent mijoz nima qidirayotganini yozadi, Work ofisning eng mos uchta obyektini tanlaydi va hisobot mijozga yuboriladi.",
+        "office": "Agentliging",
+        "nav": {
+          "meeting": "Mijoz bilan uchrashuv",
+          "listings": "Bizning obyektlar",
+          "reports": "Hisobotlar"
+        },
+        "onlyOurs": "Faqat ofis obyektlari",
+        "placeholder": "Mijoz nima qidirayotganini tasvirla …",
+        "request": "Bir farzandli oila. Uy yoki taunxaus, ko‘pi bilan 3,2 million, maktab va tabiatga yaqin.",
+        "found": "Ofisning uchta obyekti bu mijozga mos keladi. Mana ular, eng yaxshisi birinchi.",
+        "listings": {
+          "one": {
+            "title": "Bog‘li uy",
+            "facts": "5 xona · 142 m² · 2 950 000 kr"
+          },
+          "two": {
+            "title": "Maktablar yonidagi taunxaus",
+            "facts": "4 xona · 104 m² · 2 450 000 kr"
+          },
+          "three": {
+            "title": "Yorug‘ juft uy",
+            "facts": "4 xona · 118 m² · 3 150 000 kr"
+          }
+        },
+        "send": "Hisobotni mijozga yuborish",
+        "sent": "Hisobot mijozga yuborildi"
+      },
+      "industries": {
+        "heading": "Butun soha uchun bitta platforma",
+        "now": "Hozir",
+        "soon": "Tez kunda",
+        "agents": {
+          "title": "Ko‘chmas mulk agentlari",
+          "text": "Mijoz bilan uchrashuvda mijozni ofisning o‘z obyektlari bilan moslashtiradigan va uyga olib ketish uchun hisobot tayyorlaydigan sun’iy intellekt yordami."
+        },
+        "property": {
+          "title": "Mulk kompaniyalari va boshqaruvchilar",
+          "text": "Ijara, ijarachilar savollari va hujjatlar bilan yordam, haqiqiy boshqaruvga ko‘proq vaqt qolishi uchun."
+        },
+        "build": {
+          "title": "Qurilish",
+          "text": "Rejalashtirishdan topshirishgacha, aqlliroq hujjatlashtirish va har kuni kamroq takroriy vazifalar."
+        }
+      },
+      "instagram": "Realt AI Work ni Instagramda kuzat"
+    }
+  },
+  "nav": {
+    "primary": "Asosiy navigatsiya",
+    "findMyHome": "Uyimni top"
+  },
+  "footer": {
+    "tagline": "Realt AI uylarni ko‘rishdan oldin ustuvorliklaringni tushunishga yordam beradi.",
+    "copyright": "© {year} Realt AI. Barcha huquqlar himoyalangan.",
+    "privacyLink": "Maxfiylik siyosati",
+    "termsLink": "Foydalanish shartlari",
+    "contactHeading": "Biz bilan bog‘lan",
+    "contactIntro": "Savollar, hamkorlik va boshqa masalalar bo‘yicha bosh direktorimiz va yetakchi dasturchimiz bilan bog‘lan.",
+    "followHeading": "Bizni kuzat",
+    "legalNav": "Huquqiy havolalar"
+  },
+  "metadata": {
+    "title": "Realt AI – Uy-joy bo‘yicha yaxshiroq qarorlar qabul qil",
+    "description": "Realt AI ustuvorliklaringni tushunishga, afzallik va kamchiliklarni baholashga hamda to‘g‘ri uyni ishonch bilan tanlashga yordam beradigan aqlli qaror yordamchisidir."
+  },
+  "common": {
+    "skipToContent": "Asosiy mazmunga o‘tish"
+  },
+  "locale": {
+    "search": "Til qidirish",
+    "noResults": "Til topilmadi",
+    "label": "Til"
+  },
+  "accountMenu": {
+    "menuLabel": "Hisob menyusi",
+    "signIn": "Kirish",
+    "signInTitle": "Kirish",
+    "signInDescription": "Qidiruvlarni saqlash va to‘xtagan joyingdan davom etish uchun kir.",
+    "profile": "Profil",
+    "settings": "Sozlamalar",
+    "mySearches": "Saqlangan qidiruvlar",
+    "signOut": "Chiqish"
+  },
+  "welcome": {
+    "back": "Qaytganing bilan, {name}",
+    "first": "Xush kelibsan, {name}",
+    "backNoName": "Qaytganing bilan",
+    "firstNoName": "Xush kelibsan"
+  },
+  "notFound": {
+    "title": "Bu sahifa mavjud emas",
+    "text": "Havola noto‘g‘ri bo‘lishi mumkin yoki sahifa ko‘chirilgan.",
+    "home": "Bosh sahifaga o‘tish",
+    "search": "Keyingi uyimni top"
+  },
+  "theme": {
+    "light": "yorug‘",
+    "dark": "qorong‘i",
+    "system": "tizim",
+    "switchLabel": "Mavzuni o‘zgartirish, hozir {theme}"
+  }
+}

@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Finn staden der du høyrer heime",
+      "text": "Realt AI vart grunnlagt i trua på at det å finne ein heim skal handle om meir enn å finne ein stad å bu. Det skal handle om å oppdage ein stad der livet verkeleg kan folde seg ut.",
+      "scroll": "Rull ned"
+    },
+    "hero": {
+      "heading": "Leitar du etter ein ny heim? Då har du kome til rett stad.",
+      "paragraph1": "Anten du vil leige ei leilegheit, kjøpe ditt første hus eller finne ein stad å starte på nytt, hjelper Realt AI deg gjennom heile bustadreisa. Utforsk nye moglegheiter, oppdag område som passar livsstilen din, og få hjelp til å finne ein heim som kjennest rett for deg – ikkje berre på papiret, men i kvardagen.",
+      "paragraph2": "Og det beste? Realt AI er heilt gratis for deg som leitar etter bustad. Ingen skjulte gebyr, ingen betalte oppgraderingar og ingen ekstra kostnader. Vi er her for å hjelpe deg å finne rett stad – og det skal ikkje koste deg noko.",
+      "cta": "Finn den neste heimen min"
+    },
+    "showcase": {
+      "label": "Ein berbar PC og ein mobil som viser den same Realt AI-chatten. Nokon skriv kvar dei vil bu, får 87 prosent treff og får vite at Realt AI-appen kjem 15. februar 2027.",
+      "newSearch": "Nytt søk",
+      "history": "Siste samtalar",
+      "syncedPhone": "Synkronisert med mobilen",
+      "syncedLaptop": "Synkronisert med PC-en",
+      "placeholder": "Skriv til Realt AI …",
+      "bestMatch": "Beste treff",
+      "home": "Lys toroms med balkong",
+      "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
+      "lines": {
+        "q1": "Kvar vil du bu? Fortel meg område og by.",
+        "q2": "Flott. Vil du leige eller kjøpe?",
+        "a2": "Kjøpe, ei toroms med balkong",
+        "found": "Eg har gått gjennom bustadene og funne den som passar deg best.",
+        "app": "Forresten, ein løyndom: Realt AI kjem som app for iPhone og Android 15. februar 2027. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Om oss",
+      "statement": "Vi byggjer den smartaste måten å finne staden der du høyrer heime.",
+      "cols": {
+        "what": {
+          "title": "Kva vi gjer",
+          "text": "Realt AI forstår behova dine, budsjettet ditt og kvardagen din, og finn bustadene som verkeleg passar deg. Kvar tilråding blir forklart, så du veit kvifor."
+        },
+        "money": {
+          "title": "Korleis vi tener pengar",
+          "text": "Realt AI er og blir verande gratis for deg som leitar etter bustad. Vi tener pengar på samarbeid med eigedomsmeklarar og bustadselskap, aldri på deg."
+        },
+        "vision": {
+          "title": "Visjonen vår",
+          "text": "Vi starta med studentar og unge vaksne. No byggjer vi for heile bustadmarknaden, først i Sverige, deretter resten av verda."
+        }
+      },
+      "stats": {
+        "freeLabel": "Gratis for bustadsøkjarar",
+        "launchLabel": "Lansering i Sverige",
+        "aiLabel": "Som forklarer kvart val"
+      }
+    },
+    "countdown": {
+      "date": "1. FEB 2027 · KL. 10.00",
+      "eyebrow": "Lansering",
+      "heading": "Lansering 1. februar 2027 kl. 10.00",
+      "sweden": "Vi startar i Sverige.",
+      "days": "dagar",
+      "hours": "timar",
+      "minutes": "minutt",
+      "seconds": "sekund",
+      "launched": "Realt AI er lansert.",
+      "waitlist": {
+        "heading": "Bli med på ventelista",
+        "description": "Skriv inn e-postadressa di, så sender vi deg éi melding når Realt AI blir lansert.",
+        "placeholder": "E-postadressa di",
+        "button": "Bli med",
+        "sending": "Legg deg til …",
+        "success": "Du står på lista. Vi sender deg ein e-post når Realt AI blir lansert.",
+        "invalid": "Skriv inn ei gyldig e-postadresse.",
+        "error": "Noko gjekk gale. Prøv igjen.",
+        "consent": "Vi bruker berre e-postadressa di til å fortelje deg om lanseringa."
+      }
+    },
+    "how": {
+      "heading": "Korleis fungerer Realt AI?",
+      "subheading": "Dei fleste søkjetenester viser deg bustader. Realt AI byrjar med deg: han lærer kva som er viktig, vektar det ærleg og forklarer kvar tilråding.",
+      "steps": {
+        "describe": {
+          "title": "Forstår deg med vanlege ord",
+          "description": "Skriv slik du snakkar. Realt AI les budsjett, pendling, plass, livsstil og absolutte nei frå dine eigne ord og gjer dei om til ein strukturert profil."
+        },
+        "weights": {
+          "title": "Lærer kva som veg tyngst",
+          "description": "Ikkje alle ønske veg like mykje. Prioriteringane dine blir vekter, så det du bryr deg mest om, styrer resultatet."
+        },
+        "conflicts": {
+          "title": "Ser konfliktar før du gjer det",
+          "description": "Når to ønske dreg i kvar si retning, seier Realt AI det med ein gong og hjelper deg å velje, i staden for å late som du kan få alt."
+        },
+        "score": {
+          "title": "Gir kvar bustad poeng, ope",
+          "description": "Kvar bustad får ein treffpoengsum bygd på dei vekta prioriteringane dine, med grunnane for og mot, så det finst ingen svarte boksar."
+        }
+      },
+      "visual": {
+        "message": "Vi er to, ei treroms i Stockholm, under 4 millionar kr, maks 30 minutt til jobben, roleg område.",
+        "chipBudget": "Budsjett ≤ 4 000 000 kr",
+        "chipCommute": "Pendling ≤ 30 min",
+        "chipSpace": "3 rom",
+        "chipLifestyle": "Roleg område",
+        "weightBudget": "Budsjett",
+        "weightCommute": "Pendling",
+        "weightSpace": "Plass",
+        "conflictTitle": "Prioritetskonflikt",
+        "conflictA": "Roleg område",
+        "conflictB": "Livleg sentrum",
+        "conflictHint": "Desse dreg ofte i kvar si retning. Kva er viktigast?",
+        "score": "Treff 87 %",
+        "reasonBudget": "Passar budsjettet ditt",
+        "reasonCommute": "24 min til jobben",
+        "reasonTradeoff": "Ingen parkering inkludert",
+        "caption": "Illustrerande døme."
+      }
+    },
+    "features": {
+      "eyebrow": "Funksjonar",
+      "heading": "Meir enn eit vanleg søk",
+      "caption": "Illustrerande døme.",
+      "visual": {
+        "work": "Jobb",
+        "gym": "Treningssenter",
+        "friends": "Vener",
+        "minutes": "min"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Utforsk livet rundt bustaden",
+          "text": "Sjå kor langt det er til jobben, treningssenteret og venene dine, og kva som finst rundt hjørnet: matbutikkar, parkar og kollektivtransport. Alt på eitt kart, før du dreg på visning.",
+          "label": "Eit kart med ein bustad i midten og reisetider til jobben (22 min), treningssenteret (6 min) og vener (15 min), pluss matbutikkar, parkar og kollektivtransport i nærleiken.",
+          "filters": {
+            "groceries": "Matbutikkar",
+            "parks": "Parkar",
+            "transit": "Kollektivt"
+          }
+        },
+        "report": {
+          "title": "Avgjerdsrapporten din",
+          "text": "Når Realt AI har blitt kjend med deg, får du ein rapport med bustadene som passar deg best, kvifor dei passar og kva du kanskje må gå på kompromiss om. Lagre han, eller del han med den du skal bu saman med.",
+          "label": "Ein avgjerdsrapport der beste treff er ei lys treroms med balkong på 87 %, med grunnane for og mot, og to andre alternativ på 81 % og 74 %.",
+          "visual": {
+            "save": "Lagre",
+            "share": "Del",
+            "title": "Avgjerdsrapporten din",
+            "bestMatch": "Beste treff",
+            "home": "Lys leilegheit med balkong",
+            "facts": "3 rom · 74 m² · 3 950 000 kr",
+            "pro1": "Innanfor budsjettet ditt",
+            "pro2": "24 min til jobben",
+            "pro3": "Roleg gate nær parken",
+            "con1": "Ingen heis",
+            "more": "Fleire gode alternativ",
+            "alt1": "Rekkjehus i roleg område",
+            "alt2": "Toroms med stor balkong"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Så kva ventar du på? Finn draumeheimen din.",
+      "text": "Det tek nokre minutt å fortelje Realt AI kva som er viktig for deg. Heilt gratis, ingen hake.",
+      "steps": {
+        "tell": "Fortel kva du vil ha",
+        "report": "Få avgjerdsrapporten din",
+        "home": "Finn heimen din"
+      },
+      "button": "Kom i gang"
+    },
+    "work": {
+      "heading": "Jobbar du i eigedomsbransjen? Ta ein kikk på Realt AI Work.",
+      "text": "KI som hjelper selskap i eigedoms- og byggjebransjen med det daglege arbeidet, frå automatisering til smartare verktøy. Så jobben din blir enklare og går raskare.",
+      "text2": "Mykje av arbeidet i bransjen går med til dei same oppgåvene om og om att: å samle inn informasjon, setje saman underlag og svare på dei same spørsmåla. Realt AI Work tek seg av dei delane, så du kan bruke tida på det som faktisk krev deg.",
+      "status": "Under arbeid akkurat no: Realt AI Work for eigedomsmeklarar",
+      "tablet": {
+        "label": "Eit nettbrett med Realt AI Work i eit kundemøte: meklaren skriv kva kunden ser etter, Work vel ut dei tre bustadene på kontoret som passar best, og rapporten blir send til kunden.",
+        "office": "Meklarkontoret ditt",
+        "nav": {
+          "meeting": "Kundemøte",
+          "listings": "Bustadene våre",
+          "reports": "Rapportar"
+        },
+        "onlyOurs": "Berre bustadene til kontoret",
+        "placeholder": "Skildre kva kunden ser etter …",
+        "request": "Familie med eitt barn. Einebustad eller rekkjehus, maks 3,2 millionar, nær skule og natur.",
+        "found": "Tre av bustadene til kontoret passar denne kunden. Her er dei, den beste først.",
+        "listings": {
+          "one": {
+            "title": "Einebustad med hage",
+            "facts": "5 rom · 142 m² · 2 950 000 kr"
+          },
+          "two": {
+            "title": "Rekkjehus nær skulen",
+            "facts": "4 rom · 104 m² · 2 450 000 kr"
+          },
+          "three": {
+            "title": "Lys tomannsbustad",
+            "facts": "4 rom · 118 m² · 3 150 000 kr"
+          }
+        },
+        "send": "Send rapporten til kunden",
+        "sent": "Rapporten er send til kunden"
+      },
+      "industries": {
+        "heading": "Éi plattform for heile bransjen",
+        "now": "No",
+        "soon": "Kjem snart",
+        "agents": {
+          "title": "Eigedomsmeklarar",
+          "text": "KI-støtte i kundemøtet som matchar kunden med bustadene til kontoret og lagar ein rapport kunden kan ta med heim."
+        },
+        "property": {
+          "title": "Eigedomsselskap og forvaltarar",
+          "text": "Hjelp med utleige, spørsmål frå leigetakarar og dokumentasjon, så meir tid går til sjølve forvaltinga."
+        },
+        "build": {
+          "title": "Bygg",
+          "text": "Smartare underlag og færre gjentekne oppgåver i kvardagen, frå planlegging til overlevering."
+        }
+      },
+      "instagram": "Følg Realt AI Work på Instagram"
+    }
+  },
+  "nav": {
+    "primary": "Hovudnavigasjon",
+    "findMyHome": "Finn heimen min"
+  },
+  "footer": {
+    "tagline": "Realt AI hjelper deg å forstå prioriteringane dine før du ser på bustader.",
+    "copyright": "© {year} Realt AI. Alle rettar reserverte.",
+    "privacyLink": "Personvernerklæring",
+    "termsLink": "Bruksvilkår",
+    "contactHeading": "Kontakt oss",
+    "contactIntro": "Kontakt dagleg leiar og hovudutviklaren vår for spørsmål, samarbeid og anna.",
+    "followHeading": "Følg oss",
+    "legalNav": "Juridiske lenkjer"
+  },
+  "metadata": {
+    "title": "Realt AI – Ta betre bustadval",
+    "description": "Realt AI er ein intelligent avgjerdsassistent som hjelper deg å forstå prioriteringane dine, vege fordelar mot ulemper og trygt velje rett bustad."
+  },
+  "common": {
+    "skipToContent": "Gå til hovudinnhaldet"
+  },
+  "locale": {
+    "search": "Søk etter språk",
+    "noResults": "Fann ikkje noko språk",
+    "label": "Språk"
+  },
+  "accountMenu": {
+    "menuLabel": "Kontomeny",
+    "signIn": "Logg inn",
+    "signInTitle": "Logg inn",
+    "signInDescription": "Logg inn for å lagre søk og halde fram der du slapp.",
+    "profile": "Profil",
+    "settings": "Innstillingar",
+    "mySearches": "Lagra søk",
+    "signOut": "Logg ut"
+  },
+  "welcome": {
+    "back": "Velkomen tilbake, {name}",
+    "first": "Velkomen, {name}",
+    "backNoName": "Velkomen tilbake",
+    "firstNoName": "Velkomen"
+  },
+  "notFound": {
+    "title": "Denne sida finst ikkje",
+    "text": "Lenkja kan vere feil, eller sida er flytt.",
+    "home": "Til framsida",
+    "search": "Finn den neste heimen min"
+  },
+  "theme": {
+    "light": "lyst",
+    "dark": "mørkt",
+    "system": "system",
+    "switchLabel": "Byt tema, no {theme}"
+  }
+}

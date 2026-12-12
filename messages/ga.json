@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Aimsigh an áit lena mbaineann tú",
+      "text": "Bunaíodh Realt AI ar an gcreideamh gur cheart go mbeadh cuardach tí níos mó ná áit chónaithe a aimsiú. Ba cheart gur faoi áit a aimsiú ina bhféadfadh an saol bláthú i ndáiríre a bheadh sé.",
+      "scroll": "Scrollaigh síos"
+    },
+    "hero": {
+      "heading": "Ag lorg baile nua? Tá tú san áit cheart.",
+      "paragraph1": "Cibé an bhfuil tú ag iarraidh árasán a fháil ar cíos, do chéad teach a cheannach nó áit a aimsiú le tosú as an nua, cabhraíonn Realt AI leat ar feadh an chuardaigh tithíochta ar fad. Fiosraigh féidearthachtaí nua, aimsigh ceantair a oireann do do stíl mhaireachtála agus faigh cabhair chun baile a aimsiú a oireann duit i ndáiríre – ní ar pháipéar amháin, ach sa saol laethúil freisin.",
+      "paragraph2": "Agus an chuid is fearr? Tá Realt AI saor in aisce go hiomlán dóibh siúd atá ag lorg tí. Gan táillí folaithe, gan uasghráduithe íoctha agus gan costais bhreise. Táimid anseo chun cabhrú leat an áit cheart a aimsiú – agus níor cheart go gcosnódh sé pingin ort.",
+      "cta": "Aimsigh mo chéad bhaile eile"
+    },
+    "showcase": {
+      "label": "Ríomhaire glúine agus fón a thaispeánann an comhrá céanna le Realt AI. Clóscríobhann duine cá háit ar mian leis cónaí, faigheann sé meaitseáil 87 faoin gcéad agus faigheann sé amach go mbeidh aip Realt AI ar fáil ar 15 Feabhra 2027.",
+      "newSearch": "Cuardach nua",
+      "history": "Comhráite le déanaí",
+      "syncedPhone": "Sioncronaithe leis an bhfón",
+      "syncedLaptop": "Sioncronaithe leis an ríomhaire glúine",
+      "placeholder": "Seol teachtaireacht chuig Realt AI…",
+      "bestMatch": "An mheaitseáil is fearr",
+      "home": "Árasán geal aon seomra leapa le balcóin",
+      "homeFacts": "Södermalm · 54 m² · 3,950,000 kr",
+      "lines": {
+        "q1": "Cá háit ar mhaith leat cónaí? Inis dom an ceantar agus an chathair.",
+        "q2": "Ar fheabhas. Ar mhaith leat cíos a íoc nó ceannach?",
+        "a2": "Ceannach, aon seomra leapa le balcóin",
+        "found": "D'fhéach mé trí na tithe agus d'aimsigh mé an ceann is fearr a oireann duit.",
+        "app": "Dála an scéil, rún: beidh Realt AI ar fáil mar aip do iPhone agus Android ar 15 Feabhra 2027. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Fúinn",
+      "statement": "Táimid ag tógáil an bhealaigh is cliste chun an áit lena mbaineann tú a aimsiú.",
+      "cols": {
+        "what": {
+          "title": "Cad a dhéanaimid",
+          "text": "Tuigeann Realt AI do riachtanais, do bhuiséad agus do shaol laethúil, agus aimsíonn sé tithe a oireann duit i ndáiríre. Mínítear gach moladh ionas go mbeidh a fhios agat cén fáth."
+        },
+        "money": {
+          "title": "Conas a thuillimid airgead",
+          "text": "Tá Realt AI saor in aisce agus fanfaidh sé saor in aisce dóibh siúd atá ag lorg tí. Tuillimid airgead trí chomhpháirtíochtaí le gníomhairí eastáit agus cuideachtaí tithíochta, riamh uaitse."
+        },
+        "vision": {
+          "title": "Ár bhfís",
+          "text": "Thosaíomar le mic léinn agus daoine óga. Anois táimid ag tógáil don mhargadh tithíochta ar fad, sa tSualainn ar dtús agus ansin sa chuid eile den domhan."
+        }
+      },
+      "stats": {
+        "freeLabel": "Saor in aisce do lucht cuardaigh tí",
+        "launchLabel": "Seoladh sa tSualainn",
+        "aiLabel": "A mhíníonn gach rogha"
+      }
+    },
+    "countdown": {
+      "date": "1 FEABH 2027 · 10:00",
+      "eyebrow": "Seoladh",
+      "heading": "Seoladh ar 1 Feabhra 2027 ag 10:00",
+      "sweden": "Táimid ag tosú sa tSualainn.",
+      "days": "lá",
+      "hours": "uair",
+      "minutes": "nóiméad",
+      "seconds": "soicind",
+      "launched": "Tá Realt AI seolta.",
+      "waitlist": {
+        "heading": "Cláraigh ar an liosta feithimh",
+        "description": "Cuir isteach do ríomhphost agus seolfaimid teachtaireacht amháin nuair a sheolfar Realt AI.",
+        "placeholder": "Do sheoladh ríomhphoist",
+        "button": "Cláraigh",
+        "sending": "Ag clárú…",
+        "success": "Tá tú ar an liosta. Seolfaimid ríomhphost chugat nuair a sheolfar Realt AI.",
+        "invalid": "Cuir isteach seoladh ríomhphoist bailí.",
+        "error": "Chuaigh rud éigin mícheart. Bain triail eile as.",
+        "consent": "Ní úsáidimid do ríomhphost ach chun an seoladh a chur in iúl duit."
+      }
+    },
+    "how": {
+      "heading": "Conas a oibríonn Realt AI?",
+      "subheading": "Ní dhéanann formhór na seirbhísí cuardaigh ach tithe a thaispeáint. Tosaíonn Realt AI leatsa: foghlaimíonn sé cad atá tábhachtach, meánn sé é go macánta agus míníonn sé gach moladh.",
+      "steps": {
+        "describe": {
+          "title": "Tuigeann sé thú i ngnáthchaint",
+          "description": "Scríobh mar a labhraíonn tú. Léann Realt AI do bhuiséad, do thuras chun na hoibre, an spás, do stíl mhaireachtála agus na rudaí nach nglacfaidh tú leo ar chor ar bith ó do chuid focal féin, agus déanann sé próifíl struchtúrtha díobh."
+        },
+        "weights": {
+          "title": "Foghlaimíonn sé cad is tábhachtaí",
+          "description": "Níl an meáchan céanna ag gach mian. Éiríonn do thosaíochtaí ina meáchain, ionas gurb é an rud is mó a bhfuil cúram agat de a shocraíonn an toradh."
+        },
+        "conflicts": {
+          "title": "Feiceann sé coinbhleachtaí romhat",
+          "description": "Nuair a tharraingíonn dhá mhian i dtreonna éagsúla, insíonn Realt AI duit láithreach agus cabhraíonn sé leat roghnú, in ionad ligean air go bhféadfá gach rud a bheith agat."
+        },
+        "score": {
+          "title": "Tugann sé scór trédhearcach do gach teach",
+          "description": "Faigheann gach teach scór meaitseála bunaithe ar do thosaíochtaí ualaithe, le cúiseanna ar a shon agus ina choinne, gan bhosca dubh."
+        }
+      },
+      "visual": {
+        "message": "Beirt atá ionainn, teach 3 sheomra i Stócólm, faoi bhun 4 mhilliún kr, 30 nóiméad ar a mhéad chun na hoibre, ceantar ciúin.",
+        "chipBudget": "Buiséad ≤ 4,000,000 kr",
+        "chipCommute": "Turas ≤ 30 nóim",
+        "chipSpace": "3 sheomra",
+        "chipLifestyle": "Ceantar ciúin",
+        "weightBudget": "Buiséad",
+        "weightCommute": "Turas",
+        "weightSpace": "Spás",
+        "conflictTitle": "Coinbhleacht tosaíochtaí",
+        "conflictA": "Ceantar ciúin",
+        "conflictB": "Lár cathrach bríomhar",
+        "conflictHint": "Is minic a bhíonn an dá rud seo in aghaidh a chéile. Cé acu is tábhachtaí?",
+        "score": "87% meaitseáil",
+        "reasonBudget": "Laistigh de do bhuiséad",
+        "reasonCommute": "24 nóim chun na hoibre",
+        "reasonTradeoff": "Páirceáil gan áireamh",
+        "caption": "Sampla léiritheach."
+      }
+    },
+    "features": {
+      "eyebrow": "Gnéithe",
+      "heading": "Níos mó ná gnáthchuardach",
+      "caption": "Samplaí léiritheacha.",
+      "visual": {
+        "work": "Obair",
+        "gym": "Giomnáisiam",
+        "friends": "Cairde",
+        "minutes": "nóim"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Fiosraigh an saol timpeall an tí",
+          "text": "Féach cé chomh fada is atá an obair, an giomnáisiam agus do chairde, agus cad atá in aice láimhe: siopaí bia, páirceanna agus iompar poiblí. Gach rud ar léarscáil amháin, sula dtéann tú chuig taispeántas.",
+          "label": "Léarscáil leis an teach sa lár agus amanna taistil chuig an obair (22 nóim), an giomnáisiam (6 nóim) agus cairde (15 nóim), chomh maith le siopaí bia, páirceanna agus iompar poiblí in aice láimhe.",
+          "filters": {
+            "groceries": "Siopaí bia",
+            "parks": "Páirc",
+            "transit": "Iompar"
+          }
+        },
+        "report": {
+          "title": "Do thuarascáil chinnidh",
+          "text": "Nuair a chuireann Realt AI aithne ort, faigheann tú tuarascáil ar na tithe is fearr a oireann, cén fáth a n-oireann siad agus cá mb'fhéidir go mbeadh ort géilleadh. Sábháil í nó roinn í leis an duine a mbeidh tú ag cónaí leis.",
+          "label": "Tuarascáil chinnidh inarb í an mheaitseáil is fearr árasán geal dhá sheomra leapa le balcóin ag 87%, le cúiseanna ar a shon agus ina choinne, agus dhá rogha eile ag 81% agus 74%.",
+          "visual": {
+            "save": "Sábháil",
+            "share": "Roinn",
+            "title": "Do thuarascáil chinnidh",
+            "bestMatch": "An mheaitseáil is fearr",
+            "home": "Árasán geal le balcóin",
+            "facts": "3 sheomra · 74 m² · 3,950,000 kr",
+            "pro1": "Laistigh de do bhuiséad",
+            "pro2": "24 nóim chun na hoibre",
+            "pro3": "Sráid chiúin in aice le páirc",
+            "con1": "Gan ardaitheoir",
+            "more": "Roghanna maithe eile",
+            "alt1": "Teach sraithe i gceantar ciúin",
+            "alt2": "Árasán le balcóin mhór"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Mar sin, cad atá tú ag fanacht leis? Aimsigh teach do bhrionglóidí.",
+      "text": "Ní thógann sé ach cúpla nóiméad a insint do Realt AI cad atá tábhachtach duit. Saor in aisce go hiomlán, gan aon chleas.",
+      "steps": {
+        "tell": "Inis dúinn cad atá uait",
+        "report": "Faigh do thuarascáil chinnidh",
+        "home": "Aimsigh do bhaile"
+      },
+      "button": "Tosaigh"
+    },
+    "work": {
+      "heading": "Ag obair i réimse na maoine? Féach ar Realt AI Work.",
+      "text": "Intleacht shaorga a chabhraíonn le cuideachtaí maoine agus tógála ina gcuid oibre laethúla, ó uathoibriú go huirlisí níos cliste. Ionas go mbeidh do chuid oibre níos éasca agus níos tapúla.",
+      "text2": "Téann cuid mhór den obair sa tionscal ar na tascanna céanna arís agus arís eile: faisnéis a bhailiú, cáipéisí a ullmhú agus na ceisteanna céanna a fhreagairt. Glacann Realt AI Work na codanna sin air féin, ionas gur féidir leat do chuid ama a chaitheamh ar an rud a dteastaíonn tusa uaidh i ndáiríre.",
+      "status": "Á fhorbairt anois: Realt AI Work do ghníomhairí eastáit",
+      "tablet": {
+        "label": "Táibléad le Realt AI Work i gcruinniú cliaint: clóscríobhann an gníomhaire cad atá á lorg ag an gcliant, roghnaíonn Work na trí mhaoin is fearr a oireann ón oifig agus seoltar an tuarascáil chuig an gcliant.",
+        "office": "Do ghníomhaireacht",
+        "nav": {
+          "meeting": "Cruinniú cliaint",
+          "listings": "Ár maoine",
+          "reports": "Tuarascálacha"
+        },
+        "onlyOurs": "Maoine na hoifige amháin",
+        "placeholder": "Déan cur síos ar a bhfuil á lorg ag an gcliant …",
+        "request": "Teaghlach le leanbh amháin. Teach nó teach sraithe, 3.2 milliún ar a mhéad, gar do scoileanna agus don dúlra.",
+        "found": "Oireann trí mhaoin de chuid na hoifige don chliant seo. Seo iad, an ceann is fearr ar dtús.",
+        "listings": {
+          "one": {
+            "title": "Teach le gairdín",
+            "facts": "5 sheomra · 142 m² · 2,950,000 kr"
+          },
+          "two": {
+            "title": "Teach sraithe gar do scoileanna",
+            "facts": "4 sheomra · 104 m² · 2,450,000 kr"
+          },
+          "three": {
+            "title": "Teach leathscoite geal",
+            "facts": "4 sheomra · 118 m² · 3,150,000 kr"
+          }
+        },
+        "send": "Seol an tuarascáil chuig an gcliant",
+        "sent": "Seoladh an tuarascáil chuig an gcliant"
+      },
+      "industries": {
+        "heading": "Ardán amháin don tionscal ar fad",
+        "now": "Anois",
+        "soon": "Ar fáil go luath",
+        "agents": {
+          "title": "Gníomhairí eastáit",
+          "text": "Tacaíocht intleachta saorga sa chruinniú cliaint a mheaitseálann cliaint le maoine na hoifige féin agus a ullmhaíonn tuarascáil le tabhairt abhaile."
+        },
+        "property": {
+          "title": "Cuideachtaí maoine agus bainisteoirí",
+          "text": "Cabhair le ligean, ceisteanna tionóntaí agus páipéarachas, ionas go mbeidh níos mó ama don bhainistíocht féin."
+        },
+        "build": {
+          "title": "Tógáil",
+          "text": "Doiciméadú níos cliste agus níos lú tascanna athchleachtacha gach lá, ón bpleanáil go dtí an tabhairt anonn."
+        }
+      },
+      "instagram": "Lean Realt AI Work ar Instagram"
+    }
+  },
+  "nav": {
+    "primary": "Príomh-nascleanúint",
+    "findMyHome": "Aimsigh mo bhaile"
+  },
+  "footer": {
+    "tagline": "Cabhraíonn Realt AI leat do thosaíochtaí a thuiscint sula bhféachann tú ar thithe.",
+    "copyright": "© {year} Realt AI. Gach ceart ar cosaint.",
+    "privacyLink": "Polasaí príobháideachta",
+    "termsLink": "Téarmaí úsáide",
+    "contactHeading": "Déan teagmháil linn",
+    "contactIntro": "Déan teagmháil lenár bPríomhfheidhmeannach agus lenár bpríomhfhorbróir le haghaidh ceisteanna, comhpháirtíochtaí agus tuilleadh.",
+    "followHeading": "Lean muid",
+    "legalNav": "Naisc dhlíthiúla"
+  },
+  "metadata": {
+    "title": "Realt AI – Déan cinntí tithíochta níos fearr",
+    "description": "Is cúntóir cinnteoireachta cliste é Realt AI a chabhraíonn leat do thosaíochtaí a thuiscint, na buntáistí agus na míbhuntáistí a mheá agus an teach ceart a roghnú le muinín."
+  },
+  "common": {
+    "skipToContent": "Léim go dtí an príomhábhar"
+  },
+  "locale": {
+    "search": "Cuardaigh teanga",
+    "noResults": "Níor aimsíodh aon teanga",
+    "label": "Teanga"
+  },
+  "accountMenu": {
+    "menuLabel": "Roghchlár cuntais",
+    "signIn": "Sínigh isteach",
+    "signInTitle": "Sínigh isteach",
+    "signInDescription": "Sínigh isteach chun cuardaigh a shábháil agus leanúint ar aghaidh ón áit ar stop tú.",
+    "profile": "Próifíl",
+    "settings": "Socruithe",
+    "mySearches": "Cuardaigh shábháilte",
+    "signOut": "Sínigh amach"
+  },
+  "welcome": {
+    "back": "Fáilte ar ais, {name}",
+    "first": "Fáilte, {name}",
+    "backNoName": "Fáilte ar ais",
+    "firstNoName": "Fáilte"
+  },
+  "notFound": {
+    "title": "Níl an leathanach seo ann",
+    "text": "D'fhéadfadh an nasc a bheith mícheart, nó b'fhéidir gur bogadh an leathanach.",
+    "home": "Téigh go dtí an leathanach baile",
+    "search": "Aimsigh mo chéad bhaile eile"
+  },
+  "theme": {
+    "light": "geal",
+    "dark": "dorcha",
+    "system": "córas",
+    "switchLabel": "Athraigh an téama, faoi láthair {theme}"
+  }
+}

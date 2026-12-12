@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Leia koht, kuhu sa kuulud",
+      "text": "Realt AI sündis veendumusest, et kodu leidmine peaks olema rohkem kui lihtsalt elukoha leidmine. See peaks olema sellise koha avastamine, kus elu saab tõeliselt õide puhkeda.",
+      "scroll": "Keri alla"
+    },
+    "hero": {
+      "heading": "Otsid uut kodu? Oled õiges kohas.",
+      "paragraph1": "Olgu sul plaanis üürida korter, osta oma esimene maja või leida koht uueks alguseks, Realt AI aitab sind kogu teekonna vältel. Avasta uusi võimalusi, leia sinu elustiiliga sobivaid piirkondi ja saa abi kodu leidmisel, mis tundub sulle tõeliselt õige – mitte ainult paberil, vaid ka igapäevaelus.",
+      "paragraph2": "Ja parim osa? Realt AI on koduotsijatele täiesti tasuta. Ei mingeid varjatud tasusid, tasulisi uuendusi ega lisakulusid. Oleme siin, et aidata sul leida õige koht – ja see ei tohiks sulle midagi maksma minna.",
+      "cta": "Leia minu järgmine kodu"
+    },
+    "showcase": {
+      "label": "Sülearvuti ja telefon, mis näitavad sama Realt AI vestlust. Keegi kirjutab, kus ta tahab elada, saab 87-protsendilise vaste ja saab teada, et Realt AI rakendus ilmub 15. veebruaril 2027.",
+      "newSearch": "Uus otsing",
+      "history": "Viimased vestlused",
+      "syncedPhone": "Sünkroonitud telefoniga",
+      "syncedLaptop": "Sünkroonitud sülearvutiga",
+      "placeholder": "Kirjuta Realt AI-le…",
+      "bestMatch": "Parim vaste",
+      "home": "Valgusküllane ühetoaline balkoniga",
+      "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
+      "lines": {
+        "q1": "Kus sa tahad elada? Ütle mulle piirkond ja linn.",
+        "q2": "Suurepärane. Kas tahad üürida või osta?",
+        "a2": "Osta, ühetoaline balkoniga",
+        "found": "Vaatasin kodud läbi ja leidsin selle, mis sulle kõige paremini sobib.",
+        "app": "Muide, üks saladus: Realt AI tuleb rakendusena iPhone'ile ja Androidile 15. veebruaril 2027. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Meist",
+      "statement": "Loome kõige nutikama viisi leida koht, kuhu sa kuulud.",
+      "cols": {
+        "what": {
+          "title": "Mida me teeme",
+          "text": "Realt AI mõistab sinu vajadusi, eelarvet ja igapäevaelu ning leiab kodud, mis sulle tõeliselt sobivad. Iga soovitus on selgitatud, et teaksid, miks."
+        },
+        "money": {
+          "title": "Kuidas me raha teenime",
+          "text": "Realt AI on ja jääb koduotsijatele tasuta. Teenime partnerlustest kinnisvaramaaklerite ja elamuettevõtetega, mitte kunagi sinult."
+        },
+        "vision": {
+          "title": "Meie visioon",
+          "text": "Alustasime üliõpilaste ja noortega. Nüüd ehitame kogu eluasemeturu jaoks – esmalt Rootsis, siis ülejäänud maailmas."
+        }
+      },
+      "stats": {
+        "freeLabel": "Tasuta koduotsijatele",
+        "launchLabel": "Käivitub Rootsis",
+        "aiLabel": "Mis selgitab iga valikut"
+      }
+    },
+    "countdown": {
+      "date": "1. VEEBR 2027 · 10:00",
+      "eyebrow": "Käivitamine",
+      "heading": "Käivitamine 1. veebruaril 2027 kell 10:00",
+      "sweden": "Alustame Rootsis.",
+      "days": "päeva",
+      "hours": "tundi",
+      "minutes": "minutit",
+      "seconds": "sekundit",
+      "launched": "Realt AI on käivitunud.",
+      "waitlist": {
+        "heading": "Liitu ootenimekirjaga",
+        "description": "Sisesta oma e-posti aadress ja saadame sulle ühe sõnumi, kui Realt AI käivitub.",
+        "placeholder": "Sinu e-posti aadress",
+        "button": "Liitu",
+        "sending": "Liitumine…",
+        "success": "Oled nimekirjas. Kirjutame sulle, kui Realt AI käivitub.",
+        "invalid": "Sisesta kehtiv e-posti aadress.",
+        "error": "Midagi läks valesti. Proovi uuesti.",
+        "consent": "Kasutame sinu e-posti ainult selleks, et anda teada käivitamisest."
+      }
+    },
+    "how": {
+      "heading": "Kuidas Realt AI töötab?",
+      "subheading": "Enamik otsinguteenuseid näitab sulle lihtsalt kodusid. Realt AI alustab sinust: õpib, mis on oluline, kaalub seda ausalt ja selgitab iga soovitust.",
+      "steps": {
+        "describe": {
+          "title": "Mõistab sind lihtsate sõnadega",
+          "description": "Kirjuta nii, nagu räägid. Realt AI loeb sinu enda sõnadest välja eelarve, tööle sõidu, ruumi, elustiili ja selle, mis ei tule kõne allagi, ning teeb neist korrastatud profiili."
+        },
+        "weights": {
+          "title": "Õpib, mis on kõige tähtsam",
+          "description": "Kõik soovid ei kaalu ühepalju. Sinu prioriteedid muutuvad kaaludeks, nii et tulemust juhib see, mis on sulle kõige olulisem."
+        },
+        "conflicts": {
+          "title": "Märkab vastuolusid enne sind",
+          "description": "Kui kaks soovi tõmbavad eri suundades, ütleb Realt AI seda kohe ja aitab sul valida, selle asemel et teeselda, nagu saaksid kõik."
+        },
+        "score": {
+          "title": "Hindab iga kodu läbipaistvalt",
+          "description": "Iga kodu saab sobivusskoori sinu kaalutud prioriteetide põhjal, koos poolt- ja vastuargumentidega, ilma mustade kastideta."
+        }
+      },
+      "visual": {
+        "message": "Meid on kaks, kolmetoaline Stockholmis, alla 4 miljoni kr, kõige rohkem 30 minutit tööle, rahulik piirkond.",
+        "chipBudget": "Eelarve ≤ 4 000 000 kr",
+        "chipCommute": "Tööle sõit ≤ 30 min",
+        "chipSpace": "3 tuba",
+        "chipLifestyle": "Rahulik piirkond",
+        "weightBudget": "Eelarve",
+        "weightCommute": "Tööle sõit",
+        "weightSpace": "Ruum",
+        "conflictTitle": "Prioriteetide konflikt",
+        "conflictA": "Rahulik piirkond",
+        "conflictB": "Elav kesklinn",
+        "conflictHint": "Need tõmbavad sageli eri suundades. Kumb on tähtsam?",
+        "score": "Sobivus 87%",
+        "reasonBudget": "Mahub eelarvesse",
+        "reasonCommute": "24 min tööle",
+        "reasonTradeoff": "Parkimiskohta pole",
+        "caption": "Illustreeriv näide."
+      }
+    },
+    "features": {
+      "eyebrow": "Funktsioonid",
+      "heading": "Rohkem kui tavaline otsing",
+      "caption": "Illustreerivad näited.",
+      "visual": {
+        "work": "Töö",
+        "gym": "Jõusaal",
+        "friends": "Sõbrad",
+        "minutes": "min"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Avasta elu kodu ümber",
+          "text": "Vaata, kui kaugel on töö, jõusaal ja sõbrad ning mis on nurga taga: toidupoed, pargid ja ühistransport. Kõik ühel kaardil, enne kui vaatama lähed.",
+          "label": "Kaart, mille keskel on kodu ning sõiduajad tööle (22 min), jõusaali (6 min) ja sõprade juurde (15 min), lisaks lähedal asuvad toidupoed, pargid ja ühistransport.",
+          "filters": {
+            "groceries": "Toidupoed",
+            "parks": "Pargid",
+            "transit": "Ühistransport"
+          }
+        },
+        "report": {
+          "title": "Sinu otsuseraport",
+          "text": "Kui Realt AI on sind tundma õppinud, saad raporti kodudega, mis sulle kõige paremini sobivad, miks need sobivad ja milles peaksid ehk järele andma. Salvesta see või jaga seda inimesega, kellega koos elama hakkad.",
+          "label": "Otsuseraport, kus parim vaste on valgusküllane kahe magamistoaga korter balkoniga 87%-ga, koos poolt- ja vastuargumentidega, ning veel kaks valikut 81% ja 74%-ga.",
+          "visual": {
+            "save": "Salvesta",
+            "share": "Jaga",
+            "title": "Sinu otsuseraport",
+            "bestMatch": "Parim vaste",
+            "home": "Valgusküllane korter balkoniga",
+            "facts": "3 tuba · 74 m² · 3 950 000 kr",
+            "pro1": "Mahub eelarvesse",
+            "pro2": "24 min tööle",
+            "pro3": "Rahulik tänav pargi lähedal",
+            "con1": "Lifti pole",
+            "more": "Veel häid valikuid",
+            "alt1": "Ridaelamu rahulikus piirkonnas",
+            "alt2": "Korter suure balkoniga"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Mida sa siis ootad? Leia oma unistuste kodu.",
+      "text": "Mõne minutiga saad Realt AI-le öelda, mis on sulle oluline. Täiesti tasuta, ilma konksuta.",
+      "steps": {
+        "tell": "Ütle meile, mida tahad",
+        "report": "Saa oma otsuseraport",
+        "home": "Leia oma kodu"
+      },
+      "button": "Alusta"
+    },
+    "work": {
+      "heading": "Töötad kinnisvaravaldkonnas? Vaata Realt AI Worki.",
+      "text": "Tehisintellekt, mis aitab kinnisvara- ja ehitusettevõtteid igapäevatöös, automatiseerimisest nutikamate tööriistadeni. Et su töö oleks lihtsam ja kiirem.",
+      "text2": "Suur osa valdkonna tööst kulub ikka ja jälle samadele ülesannetele: info kogumisele, dokumentide koostamisele ja samadele küsimustele vastamisele. Realt AI Work võtab need osad enda peale, et saaksid oma aja pühendada sellele, mis tõesti sind vajab.",
+      "status": "Praegu töös: Realt AI Work kinnisvaramaakleritele",
+      "tablet": {
+        "label": "Tahvelarvuti Realt AI Workiga kliendikohtumisel: maakler kirjutab, mida klient otsib, Work valib büroo kolm kõige sobivamat kodu ja raport saadetakse kliendile.",
+        "office": "Sinu büroo",
+        "nav": {
+          "meeting": "Kliendikohtumine",
+          "listings": "Meie kodud",
+          "reports": "Raportid"
+        },
+        "onlyOurs": "Ainult büroo kodud",
+        "placeholder": "Kirjelda, mida klient otsib …",
+        "request": "Ühe lapsega pere. Maja või ridaelamu, kuni 3,2 miljonit, kooli ja looduse lähedal.",
+        "found": "Sellele kliendile sobivad kolm büroo kodu. Siin nad on, parim esimesena.",
+        "listings": {
+          "one": {
+            "title": "Aiaga maja",
+            "facts": "5 tuba · 142 m² · 2 950 000 kr"
+          },
+          "two": {
+            "title": "Ridaelamu kooli lähedal",
+            "facts": "4 tuba · 104 m² · 2 450 000 kr"
+          },
+          "three": {
+            "title": "Valgusküllane paarismaja",
+            "facts": "4 tuba · 118 m² · 3 150 000 kr"
+          }
+        },
+        "send": "Saada raport kliendile",
+        "sent": "Raport on kliendile saadetud"
+      },
+      "industries": {
+        "heading": "Üks platvorm kogu valdkonnale",
+        "now": "Nüüd",
+        "soon": "Peagi",
+        "agents": {
+          "title": "Kinnisvaramaaklerid",
+          "text": "Tehisintellekti tugi kliendikohtumisel, mis viib kliendi kokku büroo enda kodudega ja koostab raporti, mille saab koju kaasa võtta."
+        },
+        "property": {
+          "title": "Kinnisvaraettevõtted ja haldurid",
+          "text": "Abi üürimisel, üürnike küsimustes ja paberitöös, et rohkem aega jääks haldamisele endale."
+        },
+        "build": {
+          "title": "Ehitus",
+          "text": "Nutikamad dokumendid ja vähem korduvaid ülesandeid igapäevatöös, planeerimisest üleandmiseni."
+        }
+      },
+      "instagram": "Jälgi Realt AI Worki Instagramis"
+    }
+  },
+  "nav": {
+    "primary": "Peanavigatsioon",
+    "findMyHome": "Leia minu kodu"
+  },
+  "footer": {
+    "tagline": "Realt AI aitab sul mõista oma prioriteete enne, kui kodusid vaatama hakkad.",
+    "copyright": "© {year} Realt AI. Kõik õigused kaitstud.",
+    "privacyLink": "Privaatsuspoliitika",
+    "termsLink": "Kasutustingimused",
+    "contactHeading": "Võta meiega ühendust",
+    "contactIntro": "Võta ühendust meie tegevjuhi ja juhtiva arendajaga küsimuste, koostöö ja muu osas.",
+    "followHeading": "Jälgi meid",
+    "legalNav": "Õiguslikud lingid"
+  },
+  "metadata": {
+    "title": "Realt AI – Tee paremaid eluasemeotsuseid",
+    "description": "Realt AI on nutikas otsustusabiline, mis aitab sul mõista oma prioriteete, kaaluda plusse ja miinuseid ning valida enesekindlalt õige kodu."
+  },
+  "common": {
+    "skipToContent": "Liigu põhisisu juurde"
+  },
+  "locale": {
+    "search": "Otsi keelt",
+    "noResults": "Keelt ei leitud",
+    "label": "Keel"
+  },
+  "accountMenu": {
+    "menuLabel": "Konto menüü",
+    "signIn": "Logi sisse",
+    "signInTitle": "Logi sisse",
+    "signInDescription": "Logi sisse, et otsinguid salvestada ja jätkata sealt, kus pooleli jäid.",
+    "profile": "Profiil",
+    "settings": "Seaded",
+    "mySearches": "Salvestatud otsingud",
+    "signOut": "Logi välja"
+  },
+  "welcome": {
+    "back": "Tere tulemast tagasi, {name}",
+    "first": "Tere tulemast, {name}",
+    "backNoName": "Tere tulemast tagasi",
+    "firstNoName": "Tere tulemast"
+  },
+  "notFound": {
+    "title": "Seda lehte pole olemas",
+    "text": "Link võib olla vale või leht on teisaldatud.",
+    "home": "Avalehele",
+    "search": "Leia minu järgmine kodu"
+  },
+  "theme": {
+    "light": "hele",
+    "dark": "tume",
+    "system": "süsteem",
+    "switchLabel": "Vaheta teemat, praegu {theme}"
+  }
+}

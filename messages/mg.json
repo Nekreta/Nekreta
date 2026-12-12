@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Tadiavo ny toerana tsapanao ho anao",
+      "text": "Naorina ny Realt AI noho ny finoana fa ny fitadiavana trano dia tokony ho mihoatra noho ny fahitana toerana hipetrahana fotsiny. Tokony ho fahitana toerana ahafahan'ny fiainana miroborobo tokoa izany.",
+      "scroll": "Midina"
+    },
+    "hero": {
+      "heading": "Mitady trano vaovao ve ianao? Tonga amin'ny toerana mety ianao.",
+      "paragraph1": "Na te hanofa trano ianao, na te hividy ny tranonao voalohany, na mitady toerana hanombohana indray, manampy anao mandritra ny dia rehetra amin'ny fitadiavana fonenana ny Realt AI. Jereo ireo fahafahana vaovao, tadiavo ireo faritra mifanaraka amin'ny fomba fiainanao ary mahazoa fanampiana hahitana trano tena mety aminao – tsy amin'ny taratasy ihany, fa amin'ny fiainana andavanandro koa.",
+      "paragraph2": "Ary ny tsara indrindra? Maimaimpoana tanteraka ho an'ireo mpitady trano ny Realt AI. Tsy misy sarany miafina, tsy misy fanatsarana aloa ary tsy misy fandaniana fanampiny. Eto izahay hanampy anao hahita ny toerana mety – ary tsy tokony handany na dia ariary iray aza ianao.",
+      "cta": "Tadiavo ny tranoko manaraka"
+    },
+    "showcase": {
+      "label": "Solosaina finday sy telefaona mampiseho resaka Realt AI mitovy. Misy olona manoratra izay toerana tiany hipetrahana, mahazo fifanarahana 87 isan-jato ary mahafantatra fa ho avy amin'ny 15 Febroary 2027 ny rindranasa Realt AI.",
+      "newSearch": "Fikarohana vaovao",
+      "history": "Resaka farany",
+      "syncedPhone": "Mifandray amin'ny telefaona",
+      "syncedLaptop": "Mifandray amin'ny solosaina",
+      "placeholder": "Soraty ho an'ny Realt AI…",
+      "bestMatch": "Mifanaraka indrindra",
+      "home": "Trano mazava misy efitra fatoriana iray sy lavarangana",
+      "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
+      "lines": {
+        "q1": "Aiza no tianao hipetrahana? Lazao amiko ny faritra sy ny tanàna.",
+        "q2": "Tsara be. Te hanofa sa te hividy ianao?",
+        "a2": "Hividy, efitra fatoriana iray misy lavarangana",
+        "found": "Nojereko ireo trano ary hitako ilay mety aminao indrindra.",
+        "app": "Raha ny marina, tsiambaratelo iray: ho tonga ho rindranasa ho an'ny iPhone sy Android ny Realt AI amin'ny 15 Febroary 2027. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Momba anay",
+      "statement": "Manorina ny fomba hendry indrindra hahitana ny toerana tsapanao ho anao izahay.",
+      "cols": {
+        "what": {
+          "title": "Ny ataonay",
+          "text": "Mahatakatra ny filanao, ny teti-bolanao ary ny fiainanao andavanandro ny Realt AI, ary mahita trano tena mety aminao. Hazavaina ny torohevitra tsirairay mba hahafantaranao ny antony."
+        },
+        "money": {
+          "title": "Ny fomba ahazoanay vola",
+          "text": "Maimaimpoana ary hijanona ho maimaimpoana ho an'ireo mpitady trano ny Realt AI. Mahazo vola amin'ny fiaraha-miasa amin'ireo mpanelanelana trano sy orinasa mpanome trano izahay, tsy aminao mihitsy."
+        },
+        "vision": {
+          "title": "Ny vinanay",
+          "text": "Nanomboka tamin'ny mpianatra sy ny tanora izahay. Izao dia manorina ho an'ny tsenan'ny trano manontolo, any Soeda aloha ary avy eo manerana an'izao tontolo izao."
+        }
+      },
+      "stats": {
+        "freeLabel": "Maimaimpoana ho an'ny mpitady trano",
+        "launchLabel": "Fanombohana any Soeda",
+        "aiLabel": "Manazava ny safidy tsirairay"
+      }
+    },
+    "countdown": {
+      "date": "1 FEB 2027 · 10:00",
+      "eyebrow": "Fanombohana",
+      "heading": "Fanombohana amin'ny 1 Febroary 2027 amin'ny 10:00",
+      "sweden": "Manomboka any Soeda izahay.",
+      "days": "andro",
+      "hours": "ora",
+      "minutes": "minitra",
+      "seconds": "segondra",
+      "launched": "Nanomboka ny Realt AI.",
+      "waitlist": {
+        "heading": "Midira amin'ny lisitra fiandrasana",
+        "description": "Ampidiro ny mailakao ary hafatra iray monja no handefasanay anao rehefa manomboka ny Realt AI.",
+        "placeholder": "Ny adiresy mailakao",
+        "button": "Midira",
+        "sending": "Miditra…",
+        "success": "Ao amin'ny lisitra ianao. Handefa mailaka aminao izahay rehefa manomboka ny Realt AI.",
+        "invalid": "Ampidiro adiresy mailaka marina.",
+        "error": "Nisy zavatra tsy nety. Andramo indray.",
+        "consent": "Ampiasainay fotsiny ny mailakao hampahafantarana anao ny fanombohana."
+      }
+    },
+    "how": {
+      "heading": "Ahoana no fiasan'ny Realt AI?",
+      "subheading": "Ny ankamaroan'ny tolotra fikarohana dia mampiseho trano fotsiny. Manomboka aminao ny Realt AI: mianatra izay zava-dehibe, mandanja izany amim-pahamarinana ary manazava ny torohevitra tsirairay.",
+      "steps": {
+        "describe": {
+          "title": "Mahatakatra anao amin'ny fiteny tsotra",
+          "description": "Soraty toy ny fitenenanao. Vakian'ny Realt AI avy amin'ny teninao ny teti-bola, ny dia mankany am-piasana, ny habaka, ny fomba fiainana ary ireo zavatra tsy ekenao mihitsy, ary avadiny ho mombamomba voarafitra."
+        },
+        "weights": {
+          "title": "Mianatra izay zava-dehibe indrindra",
+          "description": "Tsy mitovy lanja ny faniriana rehetra. Lasa lanja ireo laharam-pahamehanao, mba ho ny zava-dehibe indrindra aminao no hamaritra ny vokatra."
+        },
+        "conflicts": {
+          "title": "Mahita fifanoherana mialoha anao",
+          "description": "Rehefa misintona amin'ny lalana mifanohitra ny faniriana roa, milaza aminao avy hatrany ny Realt AI ary manampy anao hisafidy, fa tsy mody manao hoe azonao daholo ny zavatra rehetra."
+        },
+        "score": {
+          "title": "Manome isa mangarahara ho an'ny trano tsirairay",
+          "description": "Mahazo isa fifanarahana mifototra amin'ny laharam-pahamehanao voalanja ny trano tsirairay, miaraka amin'ny antony manohana sy manohitra, tsy misy boaty mainty."
+        }
+      },
+      "visual": {
+        "message": "Roa izahay, trano misy efitra 3 any Stockholm, latsaky ny 4 tapitrisa kr, 30 minitra farafahabetsany mankany am-piasana, faritra mangina.",
+        "chipBudget": "Teti-bola ≤ 4 000 000 kr",
+        "chipCommute": "Dia ≤ 30 min",
+        "chipSpace": "Efitra 3",
+        "chipLifestyle": "Faritra mangina",
+        "weightBudget": "Teti-bola",
+        "weightCommute": "Dia",
+        "weightSpace": "Habaka",
+        "conflictTitle": "Fifanoheran'ny laharam-pahamehana",
+        "conflictA": "Faritra mangina",
+        "conflictB": "Afovoan-tanàna velona",
+        "conflictHint": "Matetika mifandona ireto roa ireto. Iza no zava-dehibe kokoa?",
+        "score": "87% mifanaraka",
+        "reasonBudget": "Ao anatin'ny teti-bolanao",
+        "reasonCommute": "24 min mankany am-piasana",
+        "reasonTradeoff": "Tsy tafiditra ny toeram-piantsonana",
+        "caption": "Ohatra fotsiny."
+      }
+    },
+    "features": {
+      "eyebrow": "Endri-javatra",
+      "heading": "Mihoatra noho ny fikarohana mahazatra",
+      "caption": "Ohatra fotsiny.",
+      "visual": {
+        "work": "Asa",
+        "gym": "Toeram-panatanjahantena",
+        "friends": "Namana",
+        "minutes": "min"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Jereo ny fiainana manodidina ny trano",
+          "text": "Jereo ny halaviran'ny asa, ny toeram-panatanjahantena ary ny namana, ary izay akaiky: fivarotana sakafo, zaridaina ary fitaterana ho an'ny besinimaro. Ao anaty sarintany iray daholo, alohan'ny handehananao hijery.",
+          "label": "Sarintany misy ny trano eo afovoany sy ny fotoana handehanana mankany am-piasana (22 min), toeram-panatanjahantena (6 min) ary namana (15 min), miampy fivarotana sakafo, zaridaina ary fitaterana ho an'ny besinimaro akaiky.",
+          "filters": {
+            "groceries": "Fivarotana sakafo",
+            "parks": "Zaridaina",
+            "transit": "Fitaterana"
+          }
+        },
+        "report": {
+          "title": "Ny tatitry ny fanapahan-kevitrao",
+          "text": "Rehefa mahafantatra anao ny Realt AI, mahazo tatitra momba ireo trano mety indrindra ianao, ny antony mahamety azy ary izay mety tsy maintsy hanaovanao marimaritra iraisana. Tehirizo izany na zarao amin'ilay olona hiara-mipetraka aminao.",
+          "label": "Tatitry ny fanapahan-kevitra izay ny mifanaraka indrindra dia trano mazava misy efitra fatoriana roa sy lavarangana amin'ny 87%, miaraka amin'ny antony manohana sy manohitra, ary safidy roa hafa amin'ny 81% sy 74%.",
+          "visual": {
+            "save": "Tehirizo",
+            "share": "Zarao",
+            "title": "Ny tatitry ny fanapahan-kevitrao",
+            "bestMatch": "Mifanaraka indrindra",
+            "home": "Trano mazava misy lavarangana",
+            "facts": "Efitra 3 · 74 m² · 3 950 000 kr",
+            "pro1": "Ao anatin'ny teti-bolanao",
+            "pro2": "24 min mankany am-piasana",
+            "pro3": "Arabe mangina akaikin'ny zaridaina",
+            "con1": "Tsy misy ascenseur",
+            "more": "Safidy tsara hafa",
+            "alt1": "Trano mifanila amin'ny faritra mangina",
+            "alt2": "Trano misy lavarangana lehibe"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Inona ary no andrasanao? Tadiavo ny trano nofinofinao.",
+      "text": "Minitra vitsivitsy monja no ilaina hilazana amin'ny Realt AI izay zava-dehibe aminao. Maimaimpoana tanteraka, tsy misy fandrika.",
+      "steps": {
+        "tell": "Lazao aminay izay tianao",
+        "report": "Raiso ny tatitry ny fanapahan-kevitrao",
+        "home": "Tadiavo ny tranonao"
+      },
+      "button": "Manomboka"
+    },
+    "work": {
+      "heading": "Miasa amin'ny sehatry ny trano ve ianao? Jereo ny Realt AI Work.",
+      "text": "AI manampy ny orinasa mpivarotra trano sy mpanorina amin'ny asa andavanandro, manomboka amin'ny fanaovana ho azy ka hatramin'ny fitaovana hendry kokoa. Mba ho mora sy haingana kokoa ny asanao.",
+      "text2": "Ny ankamaroan'ny asa amin'ity sehatra ity dia lany amin'ny asa mitovy imbetsaka: manangona fampahalalana, manomana antontan-taratasy ary mamaly fanontaniana mitovy. Raisin'ny Realt AI Work ireo ampahany ireo, mba hahafahanao mampiasa ny fotoananao amin'izay tena mila anao.",
+      "status": "Ankehitriny am-panamboarana: Realt AI Work ho an'ny mpanelanelana trano",
+      "tablet": {
+        "label": "Takelaka misy Realt AI Work amin'ny fivoriana amin'ny mpanjifa: manoratra izay tadiavin'ny mpanjifa ny mpanelanelana, misafidy fananana telo mety indrindra an'ny birao ny Work ary alefa any amin'ny mpanjifa ny tatitra.",
+        "office": "Ny masoivohonao",
+        "nav": {
+          "meeting": "Fivoriana amin'ny mpanjifa",
+          "listings": "Ny fanananay",
+          "reports": "Tatitra"
+        },
+        "onlyOurs": "Fananan'ny birao ihany",
+        "placeholder": "Lazalazao izay tadiavin'ny mpanjifa …",
+        "request": "Fianakaviana manana zanaka iray. Trano na trano mifanila, 3,2 tapitrisa farafahabetsany, akaikin'ny sekoly sy ny natiora.",
+        "found": "Fananana telo an'ny birao no mifanaraka amin'ity mpanjifa ity. Indreto, ny tsara indrindra aloha.",
+        "listings": {
+          "one": {
+            "title": "Trano misy zaridaina",
+            "facts": "Efitra 5 · 142 m² · 2 950 000 kr"
+          },
+          "two": {
+            "title": "Trano mifanila akaikin'ny sekoly",
+            "facts": "Efitra 4 · 104 m² · 2 450 000 kr"
+          },
+          "three": {
+            "title": "Trano mazava zaraina",
+            "facts": "Efitra 4 · 118 m² · 3 150 000 kr"
+          }
+        },
+        "send": "Alefaso any amin'ny mpanjifa ny tatitra",
+        "sent": "Nalefa tany amin'ny mpanjifa ny tatitra"
+      },
+      "industries": {
+        "heading": "Sehatra iray ho an'ny sehatr'asa manontolo",
+        "now": "Ankehitriny",
+        "soon": "Tsy ho ela",
+        "agents": {
+          "title": "Mpanelanelana trano",
+          "text": "Fanohanana AI amin'ny fivoriana amin'ny mpanjifa izay mampifanaraka ny mpanjifa amin'ny fananan'ny birao ihany ary manomana tatitra ho entina mody."
+        },
+        "property": {
+          "title": "Orinasa fananana sy mpitantana",
+          "text": "Fanampiana amin'ny fanofana, ny fanontanian'ny mpanofa ary ny taratasy, mba hisian'ny fotoana bebe kokoa ho an'ny fitantanana tena izy."
+        },
+        "build": {
+          "title": "Fanorenana",
+          "text": "Antontan-taratasy hendry kokoa sy asa miverimberina vitsy kokoa isan'andro, manomboka amin'ny fandrindrana ka hatramin'ny fanolorana."
+        }
+      },
+      "instagram": "Araho ny Realt AI Work ao amin'ny Instagram"
+    }
+  },
+  "nav": {
+    "primary": "Fitetezana lehibe",
+    "findMyHome": "Tadiavo ny tranoko"
+  },
+  "footer": {
+    "tagline": "Manampy anao hahatakatra ny laharam-pahamehanao ny Realt AI alohan'ny hijerenao trano.",
+    "copyright": "© {year} Realt AI. Zo rehetra voatokana.",
+    "privacyLink": "Politikan'ny tsiambaratelo",
+    "termsLink": "Fepetra fampiasana",
+    "contactHeading": "Mifandraisa aminay",
+    "contactIntro": "Mifandraisa amin'ny talen'ny orinasa sy mpamorona lehibenay raha misy fanontaniana, fiaraha-miasa sy ny hafa.",
+    "followHeading": "Araho izahay",
+    "legalNav": "Rohy ara-dalàna"
+  },
+  "metadata": {
+    "title": "Realt AI – Mandraisa fanapahan-kevitra tsara kokoa momba ny trano",
+    "description": "Mpanampy hendry amin'ny fanapahan-kevitra ny Realt AI izay manampy anao hahatakatra ny laharam-pahamehanao, handanja ny tombony sy ny fatiantoka ary hisafidy ny trano mety amim-pahatokiana."
+  },
+  "common": {
+    "skipToContent": "Mankany amin'ny votoaty lehibe"
+  },
+  "locale": {
+    "search": "Hitady fiteny",
+    "noResults": "Tsy nisy fiteny hita",
+    "label": "Fiteny"
+  },
+  "accountMenu": {
+    "menuLabel": "Menion'ny kaonty",
+    "signIn": "Midira",
+    "signInTitle": "Midira",
+    "signInDescription": "Midira mba hitahiry ny fikarohana sy hanohy amin'izay nijanonanao.",
+    "profile": "Mombamomba",
+    "settings": "Fikirana",
+    "mySearches": "Fikarohana voatahiry",
+    "signOut": "Mivoaha"
+  },
+  "welcome": {
+    "back": "Tongasoa indray, {name}",
+    "first": "Tongasoa, {name}",
+    "backNoName": "Tongasoa indray",
+    "firstNoName": "Tongasoa"
+  },
+  "notFound": {
+    "title": "Tsy misy ity pejy ity",
+    "text": "Mety ho diso ny rohy, na nafindra ny pejy.",
+    "home": "Mankany amin'ny pejy fandraisana",
+    "search": "Tadiavo ny tranoko manaraka"
+  },
+  "theme": {
+    "light": "mazava",
+    "dark": "maizina",
+    "system": "rafitra",
+    "switchLabel": "Ovay ny lohahevitra, amin'izao {theme}"
+  }
+}

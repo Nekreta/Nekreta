@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Nemo wurin da kake jin naka ne",
+      "text": "An kafa Realt AI bisa imanin cewa neman gida ya kamata ya fi kawai samun wurin zama. Ya kamata ya zama gano wurin da rayuwa za ta bunƙasa da gaske.",
+      "scroll": "Gungura ƙasa"
+    },
+    "hero": {
+      "heading": "Kana neman sabon gida? Ka zo wurin da ya dace.",
+      "paragraph1": "Ko kana son hayar gida, siyan gidanka na farko ko samun wurin fara sabuwar rayuwa, Realt AI na taimaka maka a duk tafiyar neman gida. Bincika sababbin damammaki, gano unguwannin da suka dace da salon rayuwarka kuma ka sami taimako wajen nemo gidan da ya dace da kai da gaske – ba a takarda kawai ba, har ma a rayuwar yau da kullum.",
+      "paragraph2": "Kuma mafi kyau? Realt AI kyauta ne gaba ɗaya ga masu neman gida. Babu kuɗaɗen ɓoye, babu haɓakawa da ake biya kuma babu ƙarin kuɗi. Muna nan don mu taimaka maka ka sami wurin da ya dace – kuma bai kamata ya ci maka ko sisi ba.",
+      "cta": "Nemo gidana na gaba"
+    },
+    "showcase": {
+      "label": "Kwamfutar tafi-da-gidanka da waya da ke nuna tattaunawar Realt AI iri ɗaya. Wani ya rubuta inda yake son zama, ya sami daidaito na kashi 87 kuma ya gano cewa manhajar Realt AI za ta fito a ranar 15 ga Fabrairu 2027.",
+      "newSearch": "Sabon bincike",
+      "history": "Tattaunawa na kwanan nan",
+      "syncedPhone": "An daidaita da waya",
+      "syncedLaptop": "An daidaita da kwamfuta",
+      "placeholder": "Rubuta wa Realt AI…",
+      "bestMatch": "Mafi dacewa",
+      "home": "Gida mai haske mai ɗakin kwana ɗaya da baranda",
+      "homeFacts": "Södermalm · 54 m² · 3,950,000 kr",
+      "lines": {
+        "q1": "A ina kake son zama? Faɗa mini unguwa da birnin.",
+        "q2": "Madalla. Kana son yin haya ko siya?",
+        "a2": "Siya, ɗakin kwana ɗaya da baranda",
+        "found": "Na duba gidajen kuma na sami wanda ya fi dacewa da kai.",
+        "app": "Af, wani sirri: Realt AI zai zo a matsayin manhaja ta iPhone da Android a ranar 15 ga Fabrairu 2027. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Game da mu",
+      "statement": "Muna gina hanya mafi wayo ta nemo wurin da kake jin naka ne.",
+      "cols": {
+        "what": {
+          "title": "Abin da muke yi",
+          "text": "Realt AI yana fahimtar buƙatunka, kasafin kuɗinka da rayuwarka ta yau da kullum, kuma yana nemo gidajen da suka dace da kai da gaske. Ana bayyana kowace shawara don ka san dalili."
+        },
+        "money": {
+          "title": "Yadda muke samun kuɗi",
+          "text": "Realt AI kyauta ne kuma zai ci gaba da zama kyauta ga masu neman gida. Muna samun kuɗi ta hanyar haɗin gwiwa da dillalan gidaje da kamfanonin gidaje, ba daga gare ka ba."
+        },
+        "vision": {
+          "title": "Hangen nesanmu",
+          "text": "Mun fara da ɗalibai da matasa. Yanzu muna ginawa don duk kasuwar gidaje, da farko a Sweden sannan a sauran duniya."
+        }
+      },
+      "stats": {
+        "freeLabel": "Kyauta ga masu neman gida",
+        "launchLabel": "Ƙaddamarwa a Sweden",
+        "aiLabel": "Wanda ke bayyana kowane zaɓi"
+      }
+    },
+    "countdown": {
+      "date": "1 FAB 2027 · 10:00",
+      "eyebrow": "Ƙaddamarwa",
+      "heading": "Ƙaddamarwa a ranar 1 ga Fabrairu 2027 da ƙarfe 10:00",
+      "sweden": "Muna farawa a Sweden.",
+      "days": "kwanaki",
+      "hours": "awanni",
+      "minutes": "mintuna",
+      "seconds": "daƙiƙoƙi",
+      "launched": "An ƙaddamar da Realt AI.",
+      "waitlist": {
+        "heading": "Shiga jerin jira",
+        "description": "Shigar da imel ɗinka kuma za mu aiko maka saƙo ɗaya kacal idan Realt AI ya ƙaddamar.",
+        "placeholder": "Adireshin imel ɗinka",
+        "button": "Shiga",
+        "sending": "Ana shiga…",
+        "success": "Kana cikin jerin. Za mu aiko maka imel idan Realt AI ya ƙaddamar.",
+        "invalid": "Shigar da ingantaccen adireshin imel.",
+        "error": "Wani abu ya faru ba daidai ba. Sake gwadawa.",
+        "consent": "Muna amfani da imel ɗinka ne kawai don sanar da kai game da ƙaddamarwa."
+      }
+    },
+    "how": {
+      "heading": "Ta yaya Realt AI ke aiki?",
+      "subheading": "Yawancin sabis na bincike kawai suna nuna maka gidaje. Realt AI yana farawa da kai: yana koyon abin da ke da muhimmanci, yana auna shi da gaskiya kuma yana bayyana kowace shawara.",
+      "steps": {
+        "describe": {
+          "title": "Yana fahimtar ka da harshe mai sauƙi",
+          "description": "Rubuta kamar yadda kake magana. Realt AI yana karanta kasafin kuɗinka, tafiyar zuwa aiki, faɗin wuri, salon rayuwa da abubuwan da ba za ka yarda da su ba daga kalmominka, kuma ya mai da su bayanin martaba mai tsari."
+        },
+        "weights": {
+          "title": "Yana koyon abin da ya fi muhimmanci",
+          "description": "Ba duk buƙatu ne ke da nauyi ɗaya ba. Abubuwan da ka fi bai wa fifiko sun zama nauyi, don abin da ya fi muhimmanci a gare ka ya ƙayyade sakamakon."
+        },
+        "conflicts": {
+          "title": "Yana ganin saɓani kafin kai",
+          "description": "Idan buƙatu biyu suna ja ta hanyoyi masu saɓani, Realt AI yana faɗa maka nan take kuma ya taimaka maka ka zaɓa, maimakon yin kamar za ka iya samun komai."
+        },
+        "score": {
+          "title": "Yana ba kowane gida maki a fili",
+          "description": "Kowane gida yana samun makin daidaito bisa abubuwan da ka bai wa fifiko masu nauyi, tare da dalilai na goyon baya da adawa, babu akwatin baƙi."
+        }
+      },
+      "visual": {
+        "message": "Mu biyu ne, gida mai ɗakuna 3 a Stockholm, ƙasa da kr miliyan 4, aƙalla mintuna 30 zuwa aiki, unguwa mai shiru.",
+        "chipBudget": "Kasafin kuɗi ≤ 4,000,000 kr",
+        "chipCommute": "Tafiya ≤ 30 min",
+        "chipSpace": "Ɗakuna 3",
+        "chipLifestyle": "Unguwa mai shiru",
+        "weightBudget": "Kasafin kuɗi",
+        "weightCommute": "Tafiya",
+        "weightSpace": "Faɗin wuri",
+        "conflictTitle": "Saɓanin fifiko",
+        "conflictA": "Unguwa mai shiru",
+        "conflictB": "Tsakiyar birni mai cunkoso",
+        "conflictHint": "Waɗannan biyun sukan yi karo. Wanne ya fi muhimmanci?",
+        "score": "Daidaito 87%",
+        "reasonBudget": "A cikin kasafin kuɗinka",
+        "reasonCommute": "Minti 24 zuwa aiki",
+        "reasonTradeoff": "Babu wurin ajiye mota",
+        "caption": "Misali kawai."
+      }
+    },
+    "features": {
+      "eyebrow": "Fasaloli",
+      "heading": "Fiye da bincike na yau da kullum",
+      "caption": "Misalai kawai.",
+      "visual": {
+        "work": "Aiki",
+        "gym": "Wurin motsa jiki",
+        "friends": "Abokai",
+        "minutes": "min"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Bincika rayuwar da ke kewaye da gidan",
+          "text": "Duba nisan aiki, wurin motsa jiki da abokai, da abin da ke kusa: shagunan kayan abinci, wuraren shakatawa da sufurin jama'a. Duka a taswira ɗaya, kafin ka je dubawa.",
+          "label": "Taswira da gidan a tsakiya da lokutan tafiya zuwa aiki (min 22), wurin motsa jiki (min 6) da abokai (min 15), tare da shagunan kayan abinci, wuraren shakatawa da sufurin jama'a da ke kusa.",
+          "filters": {
+            "groceries": "Shagunan abinci",
+            "parks": "Wurin shakatawa",
+            "transit": "Sufuri"
+          }
+        },
+        "report": {
+          "title": "Rahoton yanke shawararka",
+          "text": "Idan Realt AI ya san ka, za ka sami rahoton gidajen da suka fi dacewa, dalilin da ya sa suka dace da inda za ka iya buƙatar sassauci. Ajiye shi ko raba shi da wanda za ku zauna tare.",
+          "label": "Rahoton yanke shawara inda mafi dacewa shi ne gida mai haske mai ɗakunan kwana biyu da baranda a kashi 87%, tare da dalilai na goyon baya da adawa, da ƙarin zaɓuɓɓuka biyu a 81% da 74%.",
+          "visual": {
+            "save": "Ajiye",
+            "share": "Raba",
+            "title": "Rahoton yanke shawararka",
+            "bestMatch": "Mafi dacewa",
+            "home": "Gida mai haske da baranda",
+            "facts": "Ɗakuna 3 · 74 m² · 3,950,000 kr",
+            "pro1": "A cikin kasafin kuɗinka",
+            "pro2": "Minti 24 zuwa aiki",
+            "pro3": "Titi mai shiru kusa da wurin shakatawa",
+            "con1": "Babu lif",
+            "more": "Sauran zaɓuɓɓuka masu kyau",
+            "alt1": "Gida mai haɗe a unguwa mai shiru",
+            "alt2": "Gida mai babban baranda"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "To me kake jira? Nemo gidan mafarkinka.",
+      "text": "Mintuna kaɗan ne kawai ake buƙata don faɗa wa Realt AI abin da ke da muhimmanci a gare ka. Kyauta gaba ɗaya, babu wani ɓoyayyen sharaɗi.",
+      "steps": {
+        "tell": "Faɗa mana abin da kake so",
+        "report": "Samu rahoton yanke shawararka",
+        "home": "Nemo gidanka"
+      },
+      "button": "Fara"
+    },
+    "work": {
+      "heading": "Kana aiki a harkar gidaje? Duba Realt AI Work.",
+      "text": "AI da ke taimaka wa kamfanonin gidaje da gine-gine a aikinsu na yau da kullum, daga sarrafa kai har zuwa kayan aiki masu wayo. Don aikinka ya zama mai sauƙi da sauri.",
+      "text2": "Yawancin aiki a wannan masana'anta yana tafiya kan ayyuka iri ɗaya akai-akai: tattara bayanai, shirya takardu da amsa tambayoyi iri ɗaya. Realt AI Work yana karɓe waɗannan sassan, don ka iya ba da lokacinka ga abin da ke buƙatar ka da gaske.",
+      "status": "Ana haɓakawa yanzu: Realt AI Work don dillalan gidaje",
+      "tablet": {
+        "label": "Kwamfutar hannu mai Realt AI Work a taron abokin ciniki: dillali yana rubuta abin da abokin ciniki ke nema, Work yana zaɓar kadarori uku na ofishin da suka fi dacewa kuma ana aika rahoton ga abokin ciniki.",
+        "office": "Hukumarka",
+        "nav": {
+          "meeting": "Taron abokin ciniki",
+          "listings": "Kadarorinmu",
+          "reports": "Rahotanni"
+        },
+        "onlyOurs": "Kadarorin ofis kawai",
+        "placeholder": "Bayyana abin da abokin ciniki ke nema …",
+        "request": "Iyali mai yaro ɗaya. Gida ko gida mai haɗe, aƙalla miliyan 3.2, kusa da makarantu da yanayi.",
+        "found": "Kadarori uku na ofishin sun dace da wannan abokin ciniki. Ga su, mafi kyau da farko.",
+        "listings": {
+          "one": {
+            "title": "Gida mai lambu",
+            "facts": "Ɗakuna 5 · 142 m² · 2,950,000 kr"
+          },
+          "two": {
+            "title": "Gida mai haɗe kusa da makarantu",
+            "facts": "Ɗakuna 4 · 104 m² · 2,450,000 kr"
+          },
+          "three": {
+            "title": "Gida mai haske na tagwaye",
+            "facts": "Ɗakuna 4 · 118 m² · 3,150,000 kr"
+          }
+        },
+        "send": "Aika rahoto ga abokin ciniki",
+        "sent": "An aika rahoton ga abokin ciniki"
+      },
+      "industries": {
+        "heading": "Dandali ɗaya ga dukan masana'antar",
+        "now": "Yanzu",
+        "soon": "Nan ba da jimawa ba",
+        "agents": {
+          "title": "Dillalan gidaje",
+          "text": "Taimakon AI a taron abokin ciniki wanda ke haɗa abokan ciniki da kadarorin ofishin kansa kuma ya shirya rahoto don a kai gida."
+        },
+        "property": {
+          "title": "Kamfanonin kadarori da manajoji",
+          "text": "Taimako wajen bayar da haya, tambayoyin masu haya da takardu, don a sami ƙarin lokaci don ainihin gudanarwa."
+        },
+        "build": {
+          "title": "Gine-gine",
+          "text": "Takardu masu wayo da ƙarancin ayyuka masu maimaitawa kowace rana, daga tsarawa zuwa miƙawa."
+        }
+      },
+      "instagram": "Bi Realt AI Work a Instagram"
+    }
+  },
+  "nav": {
+    "primary": "Babban kewayawa",
+    "findMyHome": "Nemo gidana"
+  },
+  "footer": {
+    "tagline": "Realt AI yana taimaka maka ka fahimci abubuwan da ka fi bai wa fifiko kafin ka duba gidaje.",
+    "copyright": "© {year} Realt AI. An kiyaye duk haƙƙoƙi.",
+    "privacyLink": "Manufar sirri",
+    "termsLink": "Sharuɗɗan amfani",
+    "contactHeading": "Tuntuɓe mu",
+    "contactIntro": "Tuntuɓi babban jami'in gudanarwa kuma babban mai haɓakawa namu don tambayoyi, haɗin gwiwa da ƙari.",
+    "followHeading": "Bi mu",
+    "legalNav": "Hanyoyin doka"
+  },
+  "metadata": {
+    "title": "Realt AI – Yi mafi kyawun shawarwari kan gidaje",
+    "description": "Realt AI mataimaki ne mai wayo na yanke shawara wanda ke taimaka maka ka fahimci fifikonka, ka auna fa'idodi da rashin fa'ida kuma ka zaɓi gidan da ya dace da kwarin gwiwa."
+  },
+  "common": {
+    "skipToContent": "Tsallaka zuwa babban abun ciki"
+  },
+  "locale": {
+    "search": "Nemi harshe",
+    "noResults": "Ba a sami wani harshe ba",
+    "label": "Harshe"
+  },
+  "accountMenu": {
+    "menuLabel": "Menu na asusu",
+    "signIn": "Shiga",
+    "signInTitle": "Shiga",
+    "signInDescription": "Shiga don ajiye bincike da ci gaba daga inda ka tsaya.",
+    "profile": "Bayanin martaba",
+    "settings": "Saituna",
+    "mySearches": "Binciken da aka ajiye",
+    "signOut": "Fita"
+  },
+  "welcome": {
+    "back": "Barka da dawowa, {name}",
+    "first": "Barka da zuwa, {name}",
+    "backNoName": "Barka da dawowa",
+    "firstNoName": "Barka da zuwa"
+  },
+  "notFound": {
+    "title": "Wannan shafin babu shi",
+    "text": "Hanyar haɗin na iya zama ba daidai ba, ko an matsar da shafin.",
+    "home": "Je zuwa shafin farko",
+    "search": "Nemo gidana na gaba"
+  },
+  "theme": {
+    "light": "haske",
+    "dark": "duhu",
+    "system": "tsarin",
+    "switchLabel": "Canza jigo, yanzu {theme}"
+  }
+}

@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 
+import { TRANSLATED_LOCALES } from "@/i18n/languages";
 import { routing } from "@/i18n/routing";
 import { SITE_URL } from "@/lib/site";
 
@@ -17,7 +18,7 @@ function localizedPath(locale: string, path: string): string {
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return Object.entries(PATH_PRIORITY).flatMap(([path, priority]) =>
-    routing.locales.map((locale) => ({
+    TRANSLATED_LOCALES.map((locale) => ({
       url: `${SITE_URL}${localizedPath(locale, path)}`,
       changeFrequency: "monthly" as const,
       priority,

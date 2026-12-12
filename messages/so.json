@@ -1,0 +1,1540 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Hel meesha aad ka tirsan tahay",
+      "text": "Realt AI waxaa lagu aasaasay rumaysadka ah in raadinta guri ay ahaato wax ka badan helitaanka meel lagu noolaado. Waa inay noqotaa helitaanka meel noloshu runtii ku koraan karto.",
+      "scroll": "Hoos u dhaadhac"
+    },
+    "hero": {
+      "heading": "Ma raadinaysaa guri cusub? Waxaad timid meeshii saxda ahayd.",
+      "paragraph1": "Haddii aad rabto inaad kirayso aqal, iibsato gurigaagii ugu horreeyay ama hesho meel aad bilow cusub ka samayso, Realt AI ayaa kaa caawinaysa safarka guri raadinta oo dhan. Baadh fursado cusub, hel xaafado ku habboon habka noloshaada, oo hel caawimaad aad ku hesho guri adiga kugu habboon – ma aha warqad keliya, ee nolol maalmeedka.",
+      "paragraph2": "Waxa ugu fiican? Realt AI waa bilaash dhammaystiran dadka guri raadinaya. Ma jiraan lacag qarsoon, kor-u-qaadis lacag leh ama kharash dheeraad ah. Waxaan halkan u joognaa inaan kaa caawinno helitaanka meesha saxda ah – waana inaysan waxba kugu kicin.",
+      "cta": "Hel gurigayga xiga"
+    },
+    "showcase": {
+      "label": "Laptop iyo taleefan oo muujinaya isla sheekaysiga Realt AI. Qof ayaa qoraya meesha uu rabo inuu ku noolaado, wuxuu helayaa 87 boqolkiiba is-waafaqid, wuxuuna ogaanayaa in app-ka Realt AI uu soo baxayo 15 Febraayo 2027.",
+      "newSearch": "Raadin cusub",
+      "history": "Sheekaysiyadii u dambeeyay",
+      "syncedPhone": "La jaanqaaday taleefanka",
+      "syncedLaptop": "La jaanqaaday laptop-ka",
+      "placeholder": "U qor Realt AI…",
+      "bestMatch": "Is-waafaqidda ugu fiican",
+      "home": "Aqal iftiin leh oo hal qol jiif iyo balakoon leh",
+      "homeFacts": "Södermalm · 54 m² · 3,950,000 kr",
+      "lines": {
+        "q1": "Xaggee baad rabtaa inaad ku noolaato? Ii sheeg xaafadda iyo magaalada.",
+        "q2": "Fiican. Ma rabtaa inaad kirayso mise iibsato?",
+        "a2": "Iibsasho, hal qol jiif oo balakoon leh",
+        "found": "Waan eegay guryaha, waxaanan helay kan sida ugu fiican kuugu habboon.",
+        "app": "Haddaba, sir: Realt AI waxay u imanaysaa app ahaan iPhone iyo Android 15 Febraayo 2027. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Annaga",
+      "statement": "Waxaan dhisaynaa habka ugu caqliga badan ee lagu helo meesha aad ka tirsan tahay.",
+      "cols": {
+        "what": {
+          "title": "Waxa aan qabanno",
+          "text": "Realt AI waxay fahantaa baahiyahaaga, miisaaniyaddaada iyo noloshaada maalinlaha ah, waxayna helaysaa guryaha runtii kugu habboon. Talo kasta waa la sharxaa, si aad u ogaato sababta."
+        },
+        "money": {
+          "title": "Sida aan lacag u samayno",
+          "text": "Realt AI waa bilaash dadka guri raadinaya, waana sii ahaanaysaa. Waxaan lacag ka helnaa iskaashiga dillaaliinta guryaha iyo shirkadaha guryaha, weligeed adiga kaama helno."
+        },
+        "vision": {
+          "title": "Aragtideena",
+          "text": "Waxaan ku bilownay ardayda iyo dhallinyarada. Hadda waxaan u dhisaynaa suuqa guryaha oo dhan, marka hore Iswiidhan, kadibna adduunka intiisa kale."
+        }
+      },
+      "stats": {
+        "freeLabel": "Bilaash dadka guri raadinaya",
+        "launchLabel": "Ka bilaabanaysa Iswiidhan",
+        "aiLabel": "Oo sharxa doorasho kasta"
+      }
+    },
+    "countdown": {
+      "date": "1 FEB 2027 · 10:00",
+      "eyebrow": "Bilaabid",
+      "heading": "Bilaabidda 1 Febraayo 2027 saacadda 10:00",
+      "sweden": "Waxaan ka bilaabaynaa Iswiidhan.",
+      "days": "maalmood",
+      "hours": "saacadood",
+      "minutes": "daqiiqo",
+      "seconds": "ilbiriqsi",
+      "launched": "Realt AI waa la bilaabay.",
+      "waitlist": {
+        "heading": "Ku biir liiska sugitaanka",
+        "description": "Geli iimaylkaaga, waxaanan kuu soo diri doonnaa hal fariin marka Realt AI la bilaabo.",
+        "placeholder": "Ciwaankaaga iimaylka",
+        "button": "Ku biir",
+        "sending": "Waa lagu darayaa…",
+        "success": "Waxaad ku jirtaa liiska. Waxaan kuu soo diri doonnaa iimayl marka Realt AI la bilaabo.",
+        "invalid": "Fadlan geli iimayl sax ah.",
+        "error": "Wax baa khaldamay. Fadlan isku day mar kale.",
+        "consent": "Iimaylkaaga waxaan u isticmaalnaa oo keliya inaan kuu sheegno bilaabidda."
+      }
+    },
+    "how": {
+      "heading": "Sidee ayay Realt AI u shaqaysaa?",
+      "subheading": "Inta badan adeegyada raadintu waxay ku tusaan guryo. Realt AI waxay ka bilaabataa adiga: waxay bartaa waxa muhiimka ah, si daacad ah ayay u miisaamtaa, oo talo kasta way sharxdaa.",
+      "steps": {
+        "describe": {
+          "title": "Waxay kugu fahantaa erayo fudud",
+          "description": "U qor sida aad u hadasho. Realt AI waxay erayadaada ka akhridaa miisaaniyadda, socdaalka shaqada, booska, habka nolosha iyo waxyaabaha aadan aqbalayn, waxayna u beddeshaa muuqaal habaysan."
+        },
+        "weights": {
+          "title": "Waxay bartaa waxa ugu muhiimsan",
+          "description": "Rabitaan kasta miisaan isku mid ah ma laha. Mudnaantaadu waxay noqotaa miisaan, si waxa aad ugu daryeesho ay u hagaan natiijada."
+        },
+        "conflicts": {
+          "title": "Waxay arkaysaa isku dhacyada adiga kahor",
+          "description": "Markay laba rabitaan is diidaan, Realt AI isla markiiba way kuu sheegtaa oo kaa caawisaa inaad doorato, halkii ay iska yeeli lahayd inaad wax walba heli karto."
+        },
+        "score": {
+          "title": "Guri kasta si hufan ayay u qiimaysaa",
+          "description": "Guri kasta wuxuu helaa dhibcaha is-waafaqidda oo laga dhisay mudnaantaada la miisaamay, iyadoo la muujinayo sababaha u roon iyo kuwa ka soo horjeeda, sanduuq madow ma jiro."
+        }
+      },
+      "visual": {
+        "message": "Waxaan nahay labo, guri 3 qol ah oo Stockholm ku yaal, ka hooseeya 4 milyan kr, ugu badnaan 30 daqiiqo ilaa shaqada, xaafad deggan.",
+        "chipBudget": "Miisaaniyad ≤ 4,000,000 kr",
+        "chipCommute": "Socdaal ≤ 30 daq",
+        "chipSpace": "3 qol",
+        "chipLifestyle": "Xaafad deggan",
+        "weightBudget": "Miisaaniyad",
+        "weightCommute": "Socdaal",
+        "weightSpace": "Boos",
+        "conflictTitle": "Isku dhac mudnaanta",
+        "conflictA": "Xaafad deggan",
+        "conflictB": "Bartamaha magaalada oo firfircoon",
+        "conflictHint": "Labadan badanaa way is diidaan. Kee baa ka muhiimsan?",
+        "score": "Is-waafaqid 87%",
+        "reasonBudget": "Ku habboon miisaaniyaddaada",
+        "reasonCommute": "24 daq ilaa shaqada",
+        "reasonTradeoff": "Baarkin kuma jiro",
+        "caption": "Tusaale sharaxaad ah."
+      }
+    },
+    "features": {
+      "eyebrow": "Astaamaha",
+      "heading": "Ka badan raadin caadi ah",
+      "caption": "Tusaalooyin sharaxaad ah.",
+      "visual": {
+        "work": "Shaqo",
+        "gym": "Jimicsi",
+        "friends": "Saaxiibo",
+        "minutes": "daq"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Baadh nolosha ku xeeran guriga",
+          "text": "Arag inta ay jirto shaqada, goobta jimicsiga iyo saaxiibadaa, iyo waxa ku dhow: dukaamada cuntada, beero iyo gaadiidka dadweynaha. Dhammaan hal khariidad, ka hor intaadan u tegin daawashada.",
+          "label": "Khariidad uu guri dhexda ku yaal oo leh waqtiga socdaalka ilaa shaqada (22 daq), jimicsiga (6 daq) iyo saaxiibada (15 daq), iyo dukaamada, beeraha iyo gaadiidka dadweynaha ee u dhow.",
+          "filters": {
+            "groceries": "Dukaamo",
+            "parks": "Beero",
+            "transit": "Gaadiid"
+          }
+        },
+        "report": {
+          "title": "Warbixintaada go'aanka",
+          "text": "Marka Realt AI ay ku barato, waxaad helaysaa warbixin ay ku jiraan guryaha sida ugu fiican kuugu habboon, sababta ay kuugu habboon yihiin iyo waxa laga yaabo inaad tanaasul ka samayso. Kaydi ama la wadaag qofka aad la noolaan doonto.",
+          "label": "Warbixin go'aan oo is-waafaqidda ugu fiican ay tahay aqal iftiin leh oo laba qol jiif iyo balakoon leh 87%, oo leh sababaha u roon iyo kuwa ka soo horjeeda, iyo laba doorasho oo kale 81% iyo 74%.",
+          "visual": {
+            "save": "Kaydi",
+            "share": "Wadaag",
+            "title": "Warbixintaada go'aanka",
+            "bestMatch": "Is-waafaqidda ugu fiican",
+            "home": "Aqal iftiin leh oo balakoon leh",
+            "facts": "3 qol · 74 m² · 3,950,000 kr",
+            "pro1": "Ku jira miisaaniyaddaada",
+            "pro2": "24 daq ilaa shaqada",
+            "pro3": "Waddo deggan oo beerta u dhow",
+            "con1": "Wiish ma leh",
+            "more": "Doorashooyin kale oo fiican",
+            "alt1": "Guri safka ah oo xaafad deggan ku yaal",
+            "alt2": "Aqal leh balakoon weyn"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Haddaba maxaad sugaysaa? Hel guriga riyadaada.",
+      "text": "Dhawr daqiiqo ayay qaadanaysaa inaad u sheegto Realt AI waxa kuu muhiimka ah. Bilaash dhammaystiran, shuruud qarsoon ma leh.",
+      "steps": {
+        "tell": "Noo sheeg waxa aad rabto",
+        "report": "Hel warbixintaada go'aanka",
+        "home": "Hel gurigaaga"
+      },
+      "button": "Bilow"
+    },
+    "work": {
+      "heading": "Ma ka shaqaysaa ganacsiga guryaha? Eeg Realt AI Work.",
+      "text": "AI caawisa shirkadaha guryaha iyo dhismaha shaqadooda maalinlaha ah, laga bilaabo otomaatig ilaa qalab caqli badan. Si shaqadaadu u fududaato oo u dhaqsato.",
+      "text2": "Shaqada badankeeda waxay ku baxdaa hawlo isku mid ah oo soo noqnoqda: ururinta macluumaadka, diyaarinta dukumentiyada iyo ka jawaabidda isla su'aalaha. Realt AI Work ayaa qabata qaybahaas, si aad waqtigaaga u siiso waxa runtii adiga u baahan.",
+      "status": "Hadda la dhisayaa: Realt AI Work dillaaliinta guryaha",
+      "tablet": {
+        "label": "Tablet uu ku shaqaynayo Realt AI Work kulan macmiil: dillaalku wuxuu qorayaa waxa macmiilku raadinayo, Work wuxuu doortaa saddexda guri ee xafiiska ugu habboon, warbixintana waxaa loo diraa macmiilka.",
+        "office": "Xafiiskaaga dillaalka",
+        "nav": {
+          "meeting": "Kulanka macmiilka",
+          "listings": "Guryahayaga",
+          "reports": "Warbixinno"
+        },
+        "onlyOurs": "Guryaha xafiiska oo keliya",
+        "placeholder": "Sharax waxa macmiilku raadinayo …",
+        "request": "Qoys leh hal ilmo. Guri ama guri safka ah, ugu badnaan 3.2 milyan, u dhow dugsi iyo dabeecad.",
+        "found": "Saddex ka mid ah guryaha xafiiska ayaa ku habboon macmiilkan. Waa kuwan, kan ugu fiican ayaa hore.",
+        "listings": {
+          "one": {
+            "title": "Guri beer leh",
+            "facts": "5 qol · 142 m² · 2,950,000 kr"
+          },
+          "two": {
+            "title": "Guri safka ah oo dugsiga u dhow",
+            "facts": "4 qol · 104 m² · 2,450,000 kr"
+          },
+          "three": {
+            "title": "Guri mataano ah oo iftiin leh",
+            "facts": "4 qol · 118 m² · 3,150,000 kr"
+          }
+        },
+        "send": "U dir warbixinta macmiilka",
+        "sent": "Warbixinta waxaa loo diray macmiilka"
+      },
+      "industries": {
+        "heading": "Hal madal oo loogu talagalay warshadda oo dhan",
+        "now": "Hadda",
+        "soon": "Dhowaan",
+        "agents": {
+          "title": "Dillaaliinta guryaha",
+          "text": "Taageero AI ah oo kulanka macmiilka ka dhex shaqaysa, isku xidha macmiilka iyo guryaha xafiiska, oo diyaarisa warbixin uu guriga u qaato."
+        },
+        "property": {
+          "title": "Shirkadaha guryaha iyo maamulayaasha",
+          "text": "Caawimaad kirada, su'aalaha kireystayaasha iyo waraaqaha, si waqti badan loogu talagalo maamulka laftiisa."
+        },
+        "build": {
+          "title": "Dhismo",
+          "text": "Dukumentiyo caqli badan iyo hawlo soo noqnoqda oo ka yar shaqada maalinlaha ah, laga bilaabo qorshaynta ilaa wareejinta."
+        }
+      },
+      "instagram": "Raac Realt AI Work Instagram-ka"
+    }
+  },
+  "nav": {
+    "primary": "Hagidda ugu muhiimsan",
+    "findMyHome": "Hel gurigayga"
+  },
+  "footer": {
+    "tagline": "Realt AI waxay kaa caawisaa inaad fahanto mudnaantaada ka hor intaadan eegin guryaha.",
+    "copyright": "© {year} Realt AI. Xuquuqda oo dhan way dhowran tahay.",
+    "privacyLink": "Siyaasadda asturnaanta",
+    "termsLink": "Shuruudaha isticmaalka",
+    "contactHeading": "Nala soo xiriir",
+    "contactIntro": "La xiriir maamulahayaga guud iyo horumariyaha sare su'aalo, iskaashi iyo wax kale.",
+    "followHeading": "Na raac",
+    "legalNav": "Xiriiriyeyaasha sharciga"
+  },
+  "metadata": {
+    "title": "Realt AI – Gaar go'aanno guri oo ka wanaagsan",
+    "description": "Realt AI waa kaaliye go'aan oo caqli leh oo kaa caawiya inaad fahanto mudnaantaada, miisaanto faa'iidooyinka iyo khasaarooyinka, oo si kalsooni leh u doorato guriga saxda ah."
+  },
+  "common": {
+    "skipToContent": "U gudub nuxurka ugu muhiimsan"
+  },
+  "locale": {
+    "search": "Raadi luqad",
+    "noResults": "Luqad lama helin",
+    "label": "Luqad"
+  },
+  "accountMenu": {
+    "menuLabel": "Liiska akoonka",
+    "signIn": "Gal",
+    "signInTitle": "Gal",
+    "signInDescription": "Gal si aad u kaydiso raadintaada oo aad uga sii wadato meeshii aad joogtay.",
+    "profile": "Muuqaalka",
+    "settings": "Dejinta",
+    "mySearches": "Raadintii la kaydiyay",
+    "signOut": "Ka bax"
+  },
+  "welcome": {
+    "back": "Ku soo dhowow mar kale, {name}",
+    "first": "Soo dhowow, {name}",
+    "backNoName": "Ku soo dhowow mar kale",
+    "firstNoName": "Soo dhowow"
+  },
+  "notFound": {
+    "title": "Boggan ma jiro",
+    "text": "Xiriiriyaha ayaa laga yaabaa inuu khaldan yahay, ama bogga waa la raray.",
+    "home": "Bogga hore",
+    "search": "Hel gurigayga xiga"
+  },
+  "theme": {
+    "light": "iftiin",
+    "dark": "mugdi",
+    "system": "nidaamka",
+    "switchLabel": "Beddel muuqaalka, hadda {theme}"
+  },
+  "onboarding": {
+    "metaTitle": "Noo sheeg waxaad raadinayso",
+    "metaDescription": "Sharax mudnaantaada si Realt AI u fahmo waxa kuu muhiimka ah.",
+    "progressLabel": "Horumarka bilowga",
+    "describe": {
+      "heading": "Noo sheeg waxaad raadinayso",
+      "description": "Ku sharax gurigaaga ku habboon ereyadaada. Ku dar waxa ugu muhiimsan — miisaaniyadda, safarka shaqada, booska, nabadgelyada, dugsiyada ama hab-nololeedka.",
+      "label": "Mudnaantaada",
+      "placeholder": "Waxaan nahay qoys afar qof ah oo raadinaya guri 3–4 qol jiif ah oo ka yar 6 000 000 kr, ugu badnaan 30 daqiiqo baabuur ah oo u jira bartamaha, xaafad deggan oo qoysaska ku habboon oo leh dugsiyo wanaagsan. Beer way fiicnaan lahayd, waxaanan diidaynaa wax kasta oo aan lahayn meel baabuur la dhigto.",
+      "hint": "Realt AI wuxuu isticmaalaa oo keliya waxaad halkan ku qorto — ma abuurayo faahfaahin aadan sheegin.",
+      "submit": "Sii wad",
+      "submitting": "Waxaa la fahmayaa mudnaantaada…"
+    },
+    "review": {
+      "heading": "Dib u eeg mudnaantaada",
+      "description": "Kani waa waxa Realt AI fahmay. Wax kasta beddel ka hor intaanan raadin guryo kugu habboon.",
+      "offlineTitle": "Wuxuu ku shaqaynayaa hab aan khadka ahayn",
+      "offlineDescription": "Ma jiro moodel AI ah oo la dejiyay, sidaa darteed mudnaanta waxaa lagu soo saaray akhriye fudud oo xeerar ku salaysan. Si taxaddar leh dib ugu eeg meelaha hoose.",
+      "back": "Dib u noqo",
+      "confirm": "Tus guryaha igu habboon"
+    },
+    "clarify": {
+      "heading": "Laba su'aalood oo degdeg ah",
+      "intro": "Kaliya faahfaahinta aan u baahanahay si aan u helno guryo wanaagsan — wax kale maya.",
+      "skip": "Ma hubo — ka bood tan",
+      "continue": "Sii wad",
+      "budget": {
+        "question": "Waa imisa xadka miisaaniyaddaadu?",
+        "hint": "Xad qiyaas ah waa ku filan — hadhow waad sixi kartaa.",
+        "min": "Ugu yaraan",
+        "max": "Ugu badnaan"
+      },
+      "commute": {
+        "question": "Sidee rabtaa inaad u socoto, waana imisa safarka ugu dheer ee aad aqbali karto?",
+        "questionTime": "Waa imisa safarka ugu dheer ee shaqada ama dugsiga ee aad aqbali karto?",
+        "mode": "Habka",
+        "maxMinutes": "Safarka ugu badan (daqiiqado)"
+      },
+      "space": {
+        "question": "Immisa qol jiif iyo musqul ayaad ugu yaraan u baahan tahay, qiyaas ahaanna immisa mitir oo laba jibbaaran?",
+        "bedrooms": "Qolalka jiifka",
+        "bathrooms": "Musqulaha"
+      },
+      "weights": {
+        "question": "Kuwan midkee kuu ugu muhiimsan? Dooro ilaa laba.",
+        "hint": "Kuwan ayaan miisaan weyn siin doonnaa marka aan qiimaynayno guryaha.",
+        "balanced": "Waxba ma soo baxaan — ka dhig mid isku dheeli tiran"
+      }
+    },
+    "summary": {
+      "heading": "Kani waa waxa aan fahamnay",
+      "description": "Kani waa waxa Realt AI u isticmaali doono inuu helo oo qiimeeyo guryaha kugu habboon.",
+      "budget": "Miisaaniyadda",
+      "commute": "Safarka",
+      "commuteValue": "{mode}, ilaa {minutes} daqiiqo",
+      "space": "Booska",
+      "spaceValue": "Ugu yaraan {bedrooms} qol jiif, {bathrooms} musqul",
+      "topPriorities": "Waxa ugu muhiimsan",
+      "topPrioritiesBalanced": "Miisaan siman dhammaan arrimaha",
+      "mustHaves": "Waxyaabaha lagama maarmaanka ah",
+      "dealBreakers": "Waxyaabaha diidmada keena",
+      "lifestyle": "Hab-nololeedka",
+      "assumedNote": "Waxaan qiime caadi ah u isticmaalnay: {fields} — wakhti kasta ka beddel «Wax ka beddel faahfaahinta».",
+      "edit": "Wax ka beddel faahfaahinta",
+      "confirm": "Tus guryaha igu habboon",
+      "fieldLabels": {
+        "budget": "miisaaniyadda",
+        "commute": "safarka",
+        "space": "booska",
+        "weights": "kala horreynta mudnaanta"
+      }
+    },
+    "errors": {
+      "generic": "Wax baa khaldamay."
+    },
+    "fields": {
+      "budget": {
+        "legend": "Miisaaniyadda",
+        "min": "Ugu yaraan",
+        "max": "Ugu badnaan"
+      },
+      "commute": {
+        "legend": "Safarka",
+        "maxMinutes": "Safarka ugu badan (daqiiqado)",
+        "mode": "Habka",
+        "modes": {
+          "drive": "Baabuur",
+          "transit": "Gaadiidka dadweynaha",
+          "walk": "Lugeyn",
+          "bike": "Baaskiil"
+        }
+      },
+      "space": {
+        "legend": "Booska",
+        "bedrooms": "Ugu yaraan qolalka jiifka",
+        "bathrooms": "Ugu yaraan musqulaha"
+      },
+      "mustHaves": {
+        "label": "Waxyaabaha lagama maarmaanka ah",
+        "description": "Adeegyada uu gurigu si dhab ah ugu baahan yahay.",
+        "placeholder": "tusaale meel baabuur la dhigto"
+      },
+      "dealBreakers": {
+        "label": "Waxyaabaha diidmada keena",
+        "description": "Wax kasta oo guri kaa dhigaya mid aan la qaadan karin.",
+        "placeholder": "tusaale wiish la'aan"
+      },
+      "lifestyle": {
+        "label": "Hab-nololeedka",
+        "description": "Sida aad rabto in xaafaddu dareento.",
+        "placeholder": "tusaale lugeyn ku habboon"
+      },
+      "importance": {
+        "legend": "Arrin kasta intee in le'eg ayay muhiim u tahay?",
+        "levelLabel": "{level} ka mid ah 5"
+      },
+      "categories": {
+        "budget": "Miisaaniyadda",
+        "commute": "Safarka",
+        "space": "Booska",
+        "safety": "Nabadgelyada",
+        "schools": "Dugsiyada",
+        "lifestyle": "Hab-nololeedka"
+      }
+    },
+    "tags": {
+      "remove": "Ka saar {tag}",
+      "selected": "{label} waa la doortay"
+    }
+  },
+  "recommendations": {
+    "metaTitle": "Warbixintaada Go'aanka Realt",
+    "metaDescription": "Faahfaahin dhammaystiran oo la sharxi karo oo ku saabsan mudnaantaada, tanaasulaadka iyo guryaha kuugu habboon.",
+    "loading": "Waxaa la diyaarinayaa warbixinta go'aankaaga…",
+    "missing": {
+      "heading": "Aan ku bilowno mudnaantaada marka hore",
+      "description": "Weli ma hayno mudnaantaada fadhigan.",
+      "cta": "Noo sheeg waxaad raadinayso"
+    },
+    "error": {
+      "generic": "Lama soo rarin karin warbixinta go'aankaaga. Fadlan isku day mar kale.",
+      "retry": "Isku day mar kale"
+    },
+    "conflict": {
+      "severity": {
+        "low": "Mudan in la xuso",
+        "medium": "Tanaasul weyn",
+        "high": "Iskahorimaad toos ah"
+      },
+      "optionsToggle": "Eeg xalal dhexdhexaad ah oo macquul ah",
+      "consequenceLabel": "Tanaasulka muddada dheer:"
+    }
+  },
+  "report": {
+    "v2": {
+      "title": "Warbixinta go'aanka",
+      "upTo": "Ilaa {max}",
+      "back": "Ku noqo dhammaan guryaha",
+      "analysisHeading": "Falanqaynta buuxda",
+      "weight": "miisaanka {weight}/5",
+      "headlineBest": "{title} ayaa kuugu habboon.",
+      "basis1": "Waxaa lagu dhisay jawaabahaaga.",
+      "basis2": "Waxaa la sameeyay {date}.",
+      "basis3": "Realt AI kuuma doorto, wuxuu muujiyaa waxa taageeraya iyo waxa ka soo horjeeda.",
+      "nextStep": "Tallaabada xigta",
+      "agent": {
+        "shownBy": "Waxaa soo bandhigay {name}.",
+        "brokerText": "Gurigan waxaa lagu iibiyaa dillaal guryaha.",
+        "landlordText": "Gurigan waxaa kireeya mulkiile.",
+        "rentalSiteText": "Gurigan waxaa lagu soo bandhigay goob kirada ah.",
+        "brokerCta": "U gudub xayeysiiska dillaalka",
+        "landlordCta": "U gudub xayeysiiska mulkiilaha",
+        "rentalSiteCta": "U gudub xayeysiiska goobta kirada",
+        "comingSoon": "Xiriirku wuxuu soo baxayaa marka xayeysiisyo dhab ah la xiriiriyo.",
+        "toNamed": "U gudub xayeysiiska {name}",
+        "openListing": "Tag xayeysiiska",
+        "opensNewTab": "wuxuu ka furmayaa tab cusub",
+        "yourListing": "Xayeysiiskaaga"
+      },
+      "map": "Khariidad",
+      "mapLabel": "Khariidad: {place}",
+      "mapOpen": "Ku fur khariidadda {place} shaashad buuxda",
+      "mapExpand": "Fur khariidadda",
+      "mapClose": "Xir",
+      "mapView": "Muuqaalka khariidadda",
+      "mapViewMap": "Khariidad",
+      "mapViewSatellite": "Dayax-gacmeed",
+      "mapNoLocation": "Khariidaddu waxay soo baxaysaa marka gurigu leeyahay goob.",
+      "nearby": {
+        "title": "Meelaha u dhow gurigan",
+        "subtitle": "Kan ugu dhow marka hore",
+        "loading": "Waxaa la raadinayaa meelaha ugu dhow…",
+        "error": "Hadda lama soo rarin karin meelaha u dhow.",
+        "noneWithin": "Waxba kuma jiraan {km} km gudahood",
+        "km": "{km} km",
+        "meters": "{meters} m",
+        "minutes": "{minutes} daq",
+        "unnamed": "Meel aan magac lahayn",
+        "searching": "Waa la raadinayaa…",
+        "unavailable": "Raadintu hadda ma jawaabayso. Ciwaanka ku dar sheekada si aad hubaal u hesho meesha.",
+        "notFound": "Ciwaanka lama helin",
+        "approx": "≈ {value}",
+        "hours": "{hours} s",
+        "hoursMinutes": "{hours} s {minutes} daq",
+        "emptyMine": "Ku dar shaqada, dugsiga, qoyska, saaxiibada iyo hiwaayadaha sheekada, halkan ayay ka muuqan doonaan iyagoo leh waddada iyo wakhtiga safarka.",
+        "tabs": {
+          "mine": "Doorashadaada",
+          "essential": "Waxyaabaha aasaasiga ah"
+        },
+        "modeLabel": "Habka safarka",
+        "modeButtons": {
+          "foot": "Lugeyn",
+          "bike": "Baaskiil",
+          "car": "Baabuur"
+        },
+        "categories": {
+          "gym": "Jimicsi",
+          "padel": "Padel",
+          "tennis": "Teniska",
+          "golf": "Garoonka golf-ka",
+          "swimming": "Barkadda dabaasha",
+          "climbing": "Fuulitaan",
+          "football": "Garoonka kubbadda cagta",
+          "grocery": "Dukaanka cuntada",
+          "pharmacy": "Farmashiye",
+          "mall": "Suuq weyn",
+          "fuel": "Kaalinta shidaalka",
+          "parking": "Meel baabuur la dhigto",
+          "charging": "Dallacaadda baabuurta korontada",
+          "healthcare": "Xarun caafimaad",
+          "hospital": "Isbitaal",
+          "transit": "Joogsiga baska ama tareenka",
+          "work": "Shaqada ama dugsiga",
+          "people": "Qoyska iyo saaxiibada",
+          "hobby": "Wakhtiga firaaqada"
+        }
+      },
+      "f": {
+        "budgetOk": "Qiimaha {price}, miisaaniyaddaada gudaheeda",
+        "budgetOver": "Qiimaha {price} – wuu ka badan yahay xadkaaga ugu badan ee {max}",
+        "budgetUnder": "Qiimaha {price}, wuu ka hooseeyaa miisaaniyaddaada",
+        "commuteOk": "{minutes} daqiiqo {mode}, xadkaaga {max} daqiiqo gudihiisa",
+        "commuteOver": "{minutes} daqiiqo {mode} – wuu ka badan yahay xadkaaga {max} daqiiqo",
+        "commuteUnknown": "Wakhtiga safarka weli lama yaqaan",
+        "spaceOk": "{bedrooms, plural, one {# qol jiif} other {# qol jiif}} iyo {bathrooms, plural, one {# musqul} other {# musqulood}} – boos qof walba ku filan",
+        "spaceBedrooms": "Wuu ka yar yahay waxaad u baahan tahay: {bedrooms, plural, one {# qol jiif} other {# qol jiif}} halkii {min}",
+        "spaceBathrooms": "Musqulo ka yar intaad u baahan tahay: {bathrooms} halkii {min}",
+        "safetyOk": "Aag nabad ah: {score}/100",
+        "safetyLow": "Dhibcaha nabadgelyada oo hooseeya: {score}/100",
+        "schoolsOk": "Dugsiyo wanaagsan oo u dhow: {rating}/10",
+        "schoolsLow": "Dugsiyada u dhow waxaa lagu qiimeeyay {rating}/10",
+        "lifestyleOk": "Wuxuu la jaanqaadaa rabitaanka hab-nololeedkaaga",
+        "lifestyleLow": "Lama jaanqaado rabitaanka hab-nololeedkaaga",
+        "lifestyleSome": "Wuxuu la jaanqaadaa {matched} ka mid ah {total} rabitaan hab-nololeed",
+        "missingMustHave": "Ma laha {item}, oo aad ku qortay lagama maarmaan"
+      },
+      "contextBuy": "Iibsasho {place}",
+      "contextRent": "Kiraysi {place}",
+      "contextAny": "{place}",
+      "share": "Wadaag",
+      "settings": "Dejinta",
+      "settingsLanguage": "Luqadda",
+      "settingsTheme": "Muuqaalka",
+      "themeLight": "Iftiin",
+      "themeDark": "Mugdi",
+      "themeSystem": "Sida qalabka",
+      "allSettings": "Dhammaan dejinta",
+      "linkCopied": "Xiriirka waa la koobiyeeyay",
+      "pdf": "Soo deji PDF",
+      "oneMinute": "Go'aankaaga hal daqiiqo gudaheed",
+      "headlineWithChecks": "{title} ayaa kuugu habboon – laakiin marka hore hubi {count, plural, one {hal arrin} other {# arrimood}}.",
+      "headlineClean": "{title} ayaa kuugu habboon, oo ma jiro wax weyn oo hor taagan.",
+      "headlineNone": "Wax la heli karo oo si fiican kuugu habboon weli ma jiro – waa kan waxa beddeli kara taas.",
+      "basis": "Waxaa lagu dhisay jawaabahaaga. Waxaa la sameeyay {date}. Realt AI kuuma doorto, wuxuu muujiyaa waxa taageeraya iyo waxa ka soo horjeeda.",
+      "bestMatch": "KAN UGU HABBOON",
+      "ofCount": "1 ka mid ah {count} guri",
+      "compareLink": "Eeg sababta, oo la barbar dhig kuwa kale →",
+      "scoreAria": "Dhibcaha Realt {score} ka mid ah 100",
+      "score": {
+        "strong": "Ku habboonaan xooggan oo ku saabsan waxaad noo sheegtay.",
+        "partial": "Ku habboonaan macquul ah, oo leh tanaasulaad dhab ah oo mudan in dib loo eego.",
+        "weak": "Waxba si xooggan kuugu habboon weli ma jiraan. Ka fikir inaad ballaariso raadinta.",
+        "none": "Weli ma jiro guri la qiimeeyo."
+      },
+      "confidence": "Intee warbixintu hubaal ka tahay",
+      "confidenceText": {
+        "high": "Sare – waxaa lagu dhisay jawaabo aad adigu bixisay.",
+        "medium": "Dhexdhexaad – qaybo ka mid ah waxay ku tiirsan yihiin qiimayaal caadi ah.",
+        "low": "Hoose – ka jawaabista dhowr su'aalood oo kale ayaa ka dhigaysa mid sax ah."
+      },
+      "doFirst": "Marka hore hubi tan",
+      "homesEyebrow": "Guryaha kuugu habboon",
+      "homesHeading": "{count, plural, one {# guri} other {# guri}}, oo loo kala soocay sida ay kuugu habboon yihiin",
+      "homesEmpty": "Weli ma jiro guri la heli karo oo ka gudba shuruudahaaga diidmada. Isku day inaad beddesho shay lagama maarmaan ah.",
+      "tier": {
+        "strong": "Xooggan",
+        "partial": "Wanaagsan",
+        "weak": "Daciif"
+      },
+      "met": "Wuxuu buuxiyaa rabitaankaaga",
+      "notMet": "Wuu ka gaabiyaa",
+      "fullAnalysis": "Falanqaynta buuxda",
+      "compareHeading": "Dhinac dhinac",
+      "youAskedFor": "Waxaad codsatay",
+      "rowBudget": "Qiimaha, ugu badnaan {max}",
+      "rowBedrooms": "Ugu yaraan {min, plural, one {# qol jiif} other {# qol jiif}}",
+      "rowCommute": "Safarka, ugu badnaan {max} daqiiqo",
+      "rowSafety": "Nabadgelyada xaafadda",
+      "rowSchools": "Dugsiyada u dhow",
+      "minutes": "{minutes} daq",
+      "cat": {
+        "budget": "Miisaaniyadda",
+        "commute": "Safarka",
+        "space": "Booska",
+        "safety": "Nabadgelyada",
+        "schools": "Dugsiyada",
+        "lifestyle": "Hab-nololeedka"
+      },
+      "youEyebrow": "Waxa aan kaa ognahay",
+      "youHeading": "Warbixintu waxay ku dhisan tahay tan",
+      "changeAnswers": "Ka beddel jawaabaha sheekada",
+      "commuteValue": "Ilaa {minutes} daqiiqo, {mode}",
+      "spaceValue": "Ugu yaraan {bedrooms, plural, one {# qol jiif} other {# qol jiif}}, {bathrooms, plural, one {# musqul} other {# musqulood}}",
+      "weightsEyebrow": "Waxa ugu miisaanka weyn",
+      "tradeoffsEyebrow": "Tanaasulaadka",
+      "tradeoffsHeading": "Halka rabitaannadaadu u jiidayaan jihooyin kala duwan",
+      "severity": {
+        "high": "Tanaasul weyn",
+        "medium": "Mudan in la miisaamo",
+        "low": "Yar"
+      },
+      "appreciate": "12 bilood kadib waxaad u badan tahay inaad qiimayn doonto",
+      "appreciateEmpty": "Weli waxba ma soo baxaan.",
+      "regret": "Khatarta qoomamaynta",
+      "regretEmpty": "Ma jiraan khataro muuqda oo ku saabsan gurigaaga ugu habboon.",
+      "checkEyebrow": "Ka hor intaadan go'aansan",
+      "checkHeading": "Liiska hubintaada",
+      "checkHeadingFor": "Liiska hubinta {title}",
+      "checkProgress": "{done} ka mid ah {total} waa la dhammeeyay · calaamadaha waxaa lagu kaydiyaa qalabkan",
+      "openQuestions": "Su'aalo adiga keligaa ka jawaabi karto",
+      "askHeading": "Realt AI wax ka weydii warbixinta",
+      "askHint": "Tusaale: «Maxaa dhacaya haddii aan miisaaniyadda wax yar kor u qaadno?»",
+      "askCta": "Fur sheekada",
+      "disclaimer": "Realt AI waa caawimaad go'aan, ma aha talo maaliyadeed ama sharci. Xayeysiisyada la muujiyay waa tusaalooyin ilaa xayeysiisyo dhab ah la xiriiriyo. Hubi faahfaahinta muhiimka ah ka hor intaadan go'aansan.",
+      "photos": {
+        "gallery": "bandhig sawirro",
+        "alt": "{title}, sawirka {number} ka mid ah {total}",
+        "previous": "Sawirka hore",
+        "next": "Sawirka xiga",
+        "show": "Tus sawirka {number} ka mid ah {total}"
+      },
+      "agentWords": {
+        "broker": "Ereyada dillaalka",
+        "landlord": "Ereyada mulkiilaha",
+        "rentalSite": "Ereyada goobta kirada",
+        "quote": "“{text}”"
+      },
+      "shareClient": {
+        "button": "La wadaag macmiilka",
+        "title": "Warbixinta la wadaag macmiilkaaga",
+        "description": "Samee xiriir gaar ah oo macmiilkaagu ka furi karo taleefankiisa ama kombiyuutarkiisa.",
+        "working": "Waxaa la samaynayaa xiriirka…",
+        "error": "Hadda lama samayn karin xiriirka. Fadlan isku day mar kale.",
+        "retry": "Isku day mar kale",
+        "linkLabel": "Xiriirka warbixinta macmiilkaaga",
+        "expires": "Xiriirku wuu shaqaynayaa ilaa {date}.",
+        "copy": "Koobiyee xiriirka",
+        "copied": "Waa la koobiyeeyay",
+        "send": "Dir",
+        "open": "Fur",
+        "privacy": "Qof kasta oo haysta xiriirka wuu arki karaa warbixinta, oo ay ku jiraan jawaabaha macmiilkaaga ee ku saabsan qoyska iyo dhaqaalaha. U dir macmiilkaaga oo keliya.",
+        "shareTitle": "Warbixinta gurigaaga"
+      },
+      "sharedFrom": "Warbixin ka timid {office}. Xiriirku wuu shaqaynayaa ilaa {date}.",
+      "sharedPrivacy": {
+        "title": "Ku saabsan xogtaada",
+        "text": "Warbixintan waxaa sameeyay {office} iyadoo la adeegsanayo Realt AI, iyadoo lagu salaynayo waxaad u sheegtay dillaalka. {office} ayaa mas'uul ka ah xogtaada, Realt AI-na wuxuu u maamulaa oo keliya si uu kuu tuso warbixintan. Waxaa lagu furi karaa oo keliya xiriirkan, waxaana la tirtiraa 30 maalmood kadib. Haddii aad rabto in la tirtiro goor hore, ama aad su'aalo ka qabto xogtaada, la xiriir dillaalkaaga."
+      },
+      "disclaimerBroker": "Realt AI waa taageero go'aan, ma aha talo maaliyadeed ama sharci. Ka hubi faahfaahinta muhiimka ah dillaalka ka hor intaadan go'aansan.",
+      "perMonth": "{price} bishii",
+      "commuteNoWorkplace": "Lama sheegin goob shaqo ama dugsi, sidaa darteed safarka lama xisaabin",
+      "question": {
+        "budget": "Xadka qiimaha kee baa dhab ahaan khuseeya? Warbixintu hadda waxay isticmaalaysaa qiime caadi ah.",
+        "commute": "Safar intee le'eg ayaad dhab ahaan la noolaan kartaa, oo sidee u socotaa?",
+        "space": "Immisa qol jiif iyo musqul ayaad dhab ahaan u baahan tahay?",
+        "weights": "Maxaa ugu muhiimsan: miisaaniyadda, safarka, booska, nabadgelyada, dugsiyada ama hab-nololeedka? Weli waxba lama soo bixin.",
+        "conflict": "{title}: kee baa kuu muhiimsan?"
+      },
+      "frame": {
+        "appreciate": {
+          "budget": "Neefsashada dhaqaale waxay u egtahay inay wakhti la socoto noqoto mid muhiim ah, ma yaraato.",
+          "commute": "Safar gaaban wuu isku darmaa: wakhtiga aad badbaadiso wuxuu noqdaa saacado badan sanadkii.",
+          "space": "Boos ku filan inta badan uma eka raaxo dhowr bilood kadib. Wuxuu noqdaa caadi aadan rabin inaad ka tagto.",
+          "safety": "Aag nabad ah way fududahay in loo qaato wax caadi ah, waana waxa ugu horreeya ee aad tabi lahayd haddii aad guurto.",
+          "schools": "Dugsiyo wanaagsan waa go'aan qiimihiisu muuqdo sanado, ma aha toddobaadyo.",
+          "lifestyle": "Aag ku habboon sida aad u nooshahay waa wax aad dareento maalin kasta, ma aha maalinta guuritaanka oo keliya."
+        },
+        "regret": {
+          "budget": "Miisaaniyad cidhiidhi ah waxay marka hore u ekaan kartaa mid fiican, laakiin waxay ka tagtaa meel yar haddii noloshu isbeddesho.",
+          "commute": "Safar dheer inta badan kama fiicnaado maalinta kowaad, sanadahana wuu isku darmaa.",
+          "space": "Dareenka boos yaraanta wuxuu noqdaa mid aad u muuqda wakhti la socoto, gaar ahaan haddii qoysku koro.",
+          "safety": "Dareenka nabadgelyo la'aanta way fududahay in la aqbalo xamaasadda guuritaanka, way adag tahay in lala noolaado marka ay dhammaato.",
+          "schools": "Tayada dugsiga way adag tahay in la beddelo marka aad guurto, sidaa darteed hadda hubso.",
+          "lifestyle": "Aag aan si buuxda noloshaada ugu habboonayn waa xanuun yar oo maalinle ah oo ka sii weynaada intaad u malaynayso."
+        }
+      },
+      "empty": {
+        "noneInArea": "Weli ma jiraan guryo {place} ku yaal Realt AI. Isku day aag ballaaran ama magaalo kale.",
+        "noneForRent": "Weli ma jiraan guryo kiro ah oo ku habboon Realt AI. Isku day inaad raadiso iibsasho, ama soo noqo marka mulkiileyaal badan ku biiraan.",
+        "noneForSale": "Weli ma jiraan guryo iib ah oo ku habboon. Isku day inaad raadiso kiro.",
+        "allExcluded": "Hadda ma jiro guri buuxiya shuruudahaaga, inta badan miisaaniyadda ama shuruud diidmo dartood. Isku day inaad mid ka mid ah ku beddesho sheekada.",
+        "brokerNoListings": "Hay'adda weli guryo kuma laha Realt AI.",
+        "cta": "Ka beddel raadinta sheekada"
+      },
+      "conflict": {
+        "inverted-budget-range": {
+          "title": "Xadka miisaaniyaddaadu macno ma samaynayo sida loo geliyay",
+          "description": "Miisaaniyadda ugu yar ayaa ka badan tan ugu badan. Waxay u badan tahay qalad qoraal, ma aha rabitaan dhab ah.",
+          "o1": {
+            "label": "Sax tirooyinka",
+            "description": "Is-beddel ama sax tan ugu yar iyo tan ugu badan si xadku u muujiyo waxaad dhab ahaan bixin karto.",
+            "consequence": "Ilaa la saxo, dhibic kasta waxaa lagu cabbiraa xad aan jiri karin, sidaa darteed kala horreynta laguma kalsoonaan karo."
+          }
+        },
+        "budget-vs-location": {
+          "title": "Miisaaniyadda iyo goobta",
+          "description": "Waxaad rabtaa safar gaaban iyo miisaaniyad adag labadaba, labaduba aad bay kuu muhiim yihiin. Guryaha u dhow shaqooyinka iyo gaadiidka had iyo jeer waxay ka qaalisan yihiin boos la mid ah oo meel fog ah. Waa mid ka mid ah qaababka ugu cad suuqa guryaha Iswiidhan.",
+          "o1": {
+            "label": "Mudnaan sii goobta",
+            "description": "Hay safarka gaaban oo miisaaniyadda u oggolow inay kordho gurigii saxda ahaa.",
+            "consequence": "Maalin kasta wakhti ayaad dib u helaysaa inta aad halkaas deggan tahay, laakiin waxaad bixinaysaa wax badan ama waxaad haysanaysaa kayd yar."
+          },
+          "o2": {
+            "label": "Mudnaan sii miisaaniyadda",
+            "description": "Miisaaniyadda adkee oo aqbal safar dheer ama aag aan bartamaha ahayn.",
+            "consequence": "Xorriyad dhaqaale ayaad haysanaysaa, laakiin safarku wuu isku darmaa. Dhowr sano gudahood wuxuu noqdaa toddobaadyo noloshaada ka mid ah oo aad safar ku jirto."
+          },
+          "o3": {
+            "label": "Dhexda ku kulma",
+            "description": "Xadka safarka wax yar dabci, tusaale 15 ilaa 30 daqiiqo, halkii aad mid ka mid ah xiri lahayd.",
+            "consequence": "Guryo badan ayaa soo galaya iyadoon waxba gebi ahaanba laga tanaasulin, laakiin go'aanso kee baa maalin kasta muhiimsan."
+          }
+        },
+        "space-vs-budget-scale": {
+          "title": "Boos badan iyo miisaaniyadda",
+          "description": "Afar qol jiif ama ka badan waa tallaabo weyn xagga qiimaha iyo cabbirka labadaba, adiguna booska iyo miisaaniyadda waxaad u qiimaysay muhiimad siman. Guryo waaweyn oo sidoo kale ku habboon miisaaniyad adag waa wax naadir ah magaalooyinka badankood ee Iswiidhan.",
+          "o1": {
+            "label": "Hay qolalka jiifka, dabci miisaaniyadda",
+            "description": "Hay shuruudda booska oo xadka miisaaniyadda u qaado bar bilow ah oo la ballaarin karo.",
+            "consequence": "Waxaad hadda helaysaa booska aad u baahan tahay, laakiin kharash sare waa ballan dheer oo ka sii dheeraan kara baahida."
+          },
+          "o2": {
+            "label": "Hay miisaaniyadda, dabci qolalka jiifka",
+            "description": "Ka fikir haddii saddex qol jiif oo leh qaab dabacsan, sida qol waxbarasho, ay shaqayn karaan halkii afar.",
+            "consequence": "Maanta miisaaniyadda ayaad ku jirtaa, laakiin waxaa laga yaabaa inaad goor hore guurto haddii booska kaa dhammaado, guuritaankuna lacag buu ku kacaa."
+          }
+        },
+        "commute-vs-lifestyle-nature": {
+          "title": "Nabadda iyo dabeecaddu inta badan waxay keenaan safar dheer",
+          "description": "Waxaad rabtaa inaad ku noolaato meel u dhow dabeecadda iyo meelaha cagaarka ah, laakiin sidoo kale safar gaaban. Guryaha leh cagaar dhab ah iyo xasilloonaan inta badan way ka fog yihiin goobaha shaqada ee waaweyn, sidaa darteed labadu waxay u jiidaan jihooyin kala duwan.",
+          "o1": {
+            "label": "Oggolow safar dheer",
+            "description": "Is sii 10–15 daqiiqo oo safar dheeri ah si aad u gaarto aagag leh dabeecad dhab ah.",
+            "consequence": "Safar maalinle ah oo wax yar dheer waa kharash yar oo la saadaalin karo oo loogu talagalay deegaan aad maalin kasta ku nooshahay."
+          },
+          "o2": {
+            "label": "Ka raadi meelo cagaar ah magaalada",
+            "description": "Mudnaan sii guryaha u dhow beeraha dadweynaha ama biyaha ee magaalada halkii dabeecadda miyiga.",
+            "consequence": "Safarku wuu gaaban yahay, laakiin dareenka xasilloonida iyo booska wuu ka yar yahay kan agagaarka magaalada ama miyiga."
+          }
+        },
+        "family-growth-vs-space": {
+          "title": "Qorshayaasha qoyska iyo baahida booska maanta",
+          "description": "Waxaad u qorshaynaysaa qoys koraya, laakiin tirada qolalka jiifka waxay ku salaysan tahay qoyskaaga maanta. Guri hadda ku filan wuxuu dhowr sano kadib dareemi karaa cidhiidhi.",
+          "o1": {
+            "label": "U iibso mustaqbalka",
+            "description": "Hadda hal qol ku dar tirada ugu yar ee qolalka jiifka, xitaa haddii aadan weli u baahnayn.",
+            "consequence": "Kharash sare maanta, laakiin waxaad iska ilaalinaysaa inaad mar kale guurto dhowr sano kadib."
+          },
+          "o2": {
+            "label": "U iibso maanta oo hadhow guur",
+            "description": "Hay shuruudda hadda oo u arag gurigan mid muddo ah.",
+            "consequence": "Kharash yar hadda, laakiin mar kale guuritaankuna wuu kacaa: khidmadda dillaalka, guuritaanka iyo qalalaasaha, gaar ahaan marka carruur jiraan."
+          }
+        },
+        "safety-vs-affordability": {
+          "title": "Nabadgelyada iyo miisaaniyadda",
+          "description": "Waxaad nabadgelyada iyo miisaaniyadda labadaba u qiimaysay kuwo aad muhiim u ah, laakiin miisaaniyad adag inta badan waxay keentaa aagag nabadgelyadoodu hooseyso. Labadu inta badan way isku xiran yihiin.",
+          "o1": {
+            "label": "Ilaali nabadgelyada",
+            "description": "Nabadgelyada ka dhig shuruud oo miisaaniyaddu ha qaadato farqiga.",
+            "consequence": "Waxaad bixinaysaa nabad maskaxeed sanado badan, oo meel yar u haraysa waxyaabo kale."
+          },
+          "o2": {
+            "label": "Raadi aag ballaaran",
+            "description": "Ka raadi meel ka fog bartamaha, halkaas oo nabadgelyada iyo qiimaha labaduba inta badan ka fiican yihiin meelaha u dhow lacag isku mid ah.",
+            "consequence": "Waxaa laga yaabaa inaad wakhti safar ah ku beddesho aag labadaba buuxiya. Tijaabi ka hor intaadan u malayn inaysan suurtagal ahayn."
+          }
+        },
+        "nature-vs-city-center": {
+          "title": "Dabeecadda iyo ku noolaanshaha bartamaha magaalada way adag tahay in mar wada la helo",
+          "description": "Waxaad sheegtay dabeecadda iyo meelaha cagaarka ah iyo ku noolaanshaha bartamaha labadaba. Kuwani waa deegaanno kala duwan, hal guri naadir ayuu labadaba si buuxda u bixiyaa. Go'aanso kee baa kuu muhiimsan.",
+          "o1": {
+            "label": "Dooro dabeecadda",
+            "description": "Mudnaan sii cagaarka iyo xasilloonida, oo aqbal inaad ku noolaato meel ka fog bartamaha.",
+            "consequence": "Nolol maalmeed degan ayaad helaysaa, laakiin waxaad ka fogaanaysaa dukaamada, makhaayadaha iyo nolosha habeenka ee magaalada."
+          },
+          "o2": {
+            "label": "Dooro bartamaha magaalada",
+            "description": "Mudnaan sii lugeynta iyo nolosha magaalada, oo aqbal meel cagaar ah oo yar.",
+            "consequence": "Fududaan iyo firfircooni ayaad maalin kasta helaysaa, laakiin dabeecaddu waxay u baahan tahay dadaal ula kac ah halkii ay geeska kuu joogi lahayd."
+          },
+          "o3": {
+            "label": "Raadi meel dhexe",
+            "description": "Ka fikir aagag lagu yaqaan beero dadweyne ama biyo oo weli bartamaha ku yaal.",
+            "consequence": "Guryo yar ayaa ku habboon, maadaama isku-darkaasi naadir yahay oo inta badan qaali yahay."
+          }
+        },
+        "nightlife-vs-noise-sensitivity": {
+          "title": "Nolosha habeenka iyo xasilloonidu waxay u jiidaan jihooyin kala duwan",
+          "description": "Waxaad rabtaa inaad u dhowaato nolosha habeenka laakiin sidoo kale waxaad sheegtay in xasilloonidu muhiim tahay. Aagagga leh nolol habeen dhab ah had iyo jeer way buuq badan yihiin, gaar ahaan fiidka iyo dhammaadka toddobaadka marka aad u badan tahay inaad guriga joogto.",
+          "o1": {
+            "label": "Mudnaan sii nolosha habeenka",
+            "description": "Aqbal xoogaa buuq ah oo ah qiimaha haysashada baararka iyo makhaayadaha agagaarkaaga.",
+            "consequence": "Wax yar ayay khusaysaa haddii aad badanaa baxdo, laakiin way ku daali kartaa haddii caadooyinkaagu isbeddelaan."
+          },
+          "o2": {
+            "label": "Mudnaan sii xasilloonida",
+            "description": "Ku noolow masaafo yar oo ka fog nolosha habeenka halkii aad dhexdeeda ku noolaan lahayd: kuu dhow inaad lugeyso, kaana fog inaad seexato.",
+            "consequence": "Waxaad ka tanaasulaysaa xoogaa degdegnimo ah, laakiin inta badan waa tanaasulka ugu waarta."
+          }
+        },
+        "wfh-vs-layout": {
+          "title": "Ka shaqaynta guriga iyo baahida booskaaga",
+          "description": "Waxaad ka shaqaysaa guriga, laakiin tirada qolalka jiifku ma ka tagto meel cad oo shaqo. Ka shaqaynta qolka jiifka ama qolka fadhiga muddo dheer waa sabab caadi ah oo qoomamo keenta.",
+          "o1": {
+            "label": "Ugu dar qol",
+            "description": "Hal qol ku dar tirada ugu yar ee qolalka jiifka si aad u hesho xafiis gaar ah, xitaa mid yar.",
+            "consequence": "Kharash sare hadda, laakiin xad dhab ah oo u dhexeeya shaqada iyo guriga. Wuxuu muhiim noqdaa dhowr bilood kadib, ka badan inta raadintu socoto."
+          },
+          "o2": {
+            "label": "U qorshee boos dabacsan",
+            "description": "Raadi qol fadhi weyn ama gees miis ku filan.",
+            "consequence": "Kharash yar, laakiin daacad ka noqo haddii aad isku mid ah qolka diiradda saari karto oo ka nasan karto."
+          }
+        },
+        "pets-vs-rental-restrictions": {
+          "title": "Xayawaannada guryaha waxay yarayn karaan doorashooyinkaaga",
+          "description": "Waxaad leedahay xayawaan guri. Dhismayaal badan ayaa xaddida ama mamnuuca xayawaannada, gaar ahaan kuwa kirada laakiin sidoo kale qaar ka mid ah ururrada guryaha. Had iyo jeer kuma muuqdo xayeysiiska, sidaa darteed weydii halkii aad u qaadan lahayd.",
+          "o1": {
+            "label": "Goor hore hubi xeerarka xayawaannada",
+            "description": "Si toos ah u weydii xeerarka xayawaannada, xeerarka ururka guryaha ama mulkiilaha, ka hor intaadan guri ku xirmin.",
+            "consequence": "Baaritaan yar ayaa kaa badbaadinaya niyad-jab aad u weyn haddii hadhow lagu diido."
+          },
+          "o2": {
+            "label": "Ka dhig oggolaanshaha xayawaannada lagama maarmaan",
+            "description": "Ku dar waxyaabaha lagama maarmaanka ah haddii aadan horay u samayn.",
+            "consequence": "Wuxuu noqonayaa qayb muuqata oo ka mid ah isbarbardhigga halkii aad goor dambe ogaan lahayd."
+          }
+        },
+        "future-plans-vs-budget": {
+          "title": "Qorshayaasha mustaqbalka iyo miisaaniyadda maanta",
+          "description": "Qorshayaashaadu, sida carruur badan ama joogitaan muddo dheer, inta badan waxay keenaan baahiyo waaweyn hadhow, halka miisaaniyaddu maanta adag tahay. Iibsashada xadka miisaaniyaddaada ugu sarreeya waxay ka tagtaa meel yar haddii qorshayaashaas dhacaan.",
+          "o1": {
+            "label": "Samee kayd",
+            "description": "Ka tag meel u dhexaysa miisaaniyaddaada ugu badan iyo waxaad amaahan karto ama rabto inaad bixiso.",
+            "consequence": "Guryo yar oo maanta laga dooranayo, laakiin ma cidhiidhyoonaysid haddii noloshu u isbeddesho sidii la qorsheeyay."
+          },
+          "o2": {
+            "label": "Filo inaad mar kale guurto",
+            "description": "Ku habee miisaaniyadda maanta oo gurigan u arag tallaabo jidka ah.",
+            "consequence": "Khatar yar hadda, laakiin guuritaan kale wuxuu leeyahay kharashyo dhab ah. Doorasho wanaagsan oo keliya haddii aad bilowgaba filayso."
+          }
+        },
+        "ownership-vs-flexibility": {
+          "title": "Waxaad rabtaa xasillooni muddo dheer iyo dabacsanaan labadaba",
+          "description": "Waxaad sheegtay guri muddo dheer ah iyo dabacsanaan ama joogitaan gaaban labadaba. Kuwani inta badan waxay tilmaamaan guryo aad u kala duwan, iibsasho ama kiro, heshiis dheer ama gaaban, waana mudan yihiin in marka hore la xalliyo.",
+          "o1": {
+            "label": "Go'aanso muddada dhabta ah",
+            "description": "Si daacad ah u go'aanso in guuritaanka xigaa yahay 1–2 sano ama gebi ahaanba furan yahay. Jawaabtu waxay beddeshaa waxa mudan in loo habeeyo.",
+            "consequence": "Iibsasho muddo gaaban waxay khatar u tahay in kharashyadu cunaan faa'iido kasta, kirada muddada dheer marka aad degto waxay ka dhigan tahay inaad bixiso dabacsanaan aadan isticmaalin."
+          },
+          "o2": {
+            "label": "Hadda kirayso, hadhow iibso",
+            "description": "U arag laba go'aan oo isku xiga halkii hal guri oo labadaba qabanaya.",
+            "consequence": "Dabacsanaanta ayaad haysanaysaa inta qorshayaashaadu qaab yeelanayaan, laakiin inta lagu jiro ma dhisaysid hanti."
+          }
+        },
+        "parking-vs-central-location": {
+          "title": "Meel baabuur la dhigto iyo goob bartamaha ah",
+          "description": "Waxaad rabtaa meel baabuur la dhigto iyo safar gaaban oo bartamaha ah labadaba. Meelaha baabuurta gaarka ah waa naadir oo inta badan qaali bay ku yihiin bartamaha, sidaa darteed labadu waxay ku tartamaan meelo yar oo isku mid ah.",
+          "o1": {
+            "label": "Hay meesha baabuurka, dabci safarka",
+            "description": "Oggolow safar wax yar dheer si aad u hesho meel baabuur oo ammaan ah oo jaban.",
+            "consequence": "Kharashyo baabuur oo la saadaalin karo, dhowr daqiiqo oo dheeri ah maalin kasta."
+          },
+          "o2": {
+            "label": "Hay goobta, isticmaal gaadiidka dadweynaha",
+            "description": "Ka fikir inaad u baahan tahay baabuur marka aad sidan bartamaha ugu nooshahay. Gaadiidka dadweynuhu waxa uu dabooli karaa inta badan.",
+            "consequence": "Wax badan ayaad ku badbaadin kartaa meesha baabuurka, caymiska iyo laga yaabee baabuurka laftiisa, laakiin kaliya haddii safarkaagu dhab ahaan ku habboon yahay."
+          }
+        },
+        "accessibility-vs-older-buildings": {
+          "title": "Helitaanka fudud iyo dhismayaal duug ah oo dabeecad leh",
+          "description": "Waxaad u baahan tahay helitaan fudud, waxaadna sidoo kale jeceshahay dhismayaal duug ah oo dabeecad leh. Dhismayaasha duugga ah, gaar ahaan bartamaha magaalooyinka, inta badan kama maqna wiish, albaabo aan jaranjar lahayn iyo astaamo kale oo dhismayaasha cusub ay khasab ku tahay inay yeeshaan.",
+          "o1": {
+            "label": "Mudnaan sii helitaanka fudud",
+            "description": "Helitaanka fudud ka dhig shuruud oo eeg dhismayaal cusub oo si fiican loo dhisay.",
+            "consequence": "Waxaad lumisaa xoogaa dabeecad ah, laakiin nolol maalmeedku maalin kasta wuu shaqeeyaa, quruxduna waa wax aad wakhti la socoto yaraysid inaad dareento."
+          },
+          "o2": {
+            "label": "Raadi kuwa duugga ah ee la cusboonaysiiyay",
+            "description": "Dhismayaal duug ah qaar ayaa lagu daray wiish ama albaabo aan jaranjar lahayn. Way jiraan laakiin way yar yihiin, sidaa darteed si gaar ah u weydii.",
+            "consequence": "Labada rabitaanba waa la buuxin karaa haddii aad hesho, laakiin doorashadu aad bay u yaraanaysaa."
+          }
+        }
+      }
+    },
+    "header": {
+      "eyebrow": "Warbixinta Go'aanka Realt",
+      "heading": "Go'aankaaga, oo la sharxay",
+      "subheading": "Ma aha bog xayeysiisyo — waa faahfaahin dhammaystiran oo daacad ah oo ku saabsan waxaad raadinayso, halka ay isku diidayso, iyo waxa ay ka dhigan tahay muddada dheer.",
+      "generatedOn": "Waxaa la sameeyay {date}",
+      "print": "Daabac / U kaydi PDF",
+      "realtScoreLabel": "Dhibcaha Realt",
+      "realtScoreExplain": {
+        "strong": "Gurigaaga ugu habboon ee la heli karo wuxuu si xooggan ugu habboon yahay waxaad noo sheegtay.",
+        "partial": "Gurigaaga ugu habboon ee la heli karo wuu macquul yahay, oo leh tanaasulaad dhab ah oo mudan in dib loo eego.",
+        "weak": "Waxba hadda la heli karo si xooggan kuuguma habboona — waxaa mudan inaad dib u eegto mudnaantaada ama ballaariso raadinta."
+      },
+      "confidenceScoreLabel": "Dhibcaha kalsoonida",
+      "confidenceScoreExplain": {
+        "high": "Warbixintan waxay ku dhisan tahay mudnaan aad adigu xaqiijisay, ma aha qiimayaal caadi ah.",
+        "medium": "Qaybo ka mid ah warbixintan weli waxay ku tiirsan yihiin qiimayaal caadi ah — eeg su'aalaha furan ee hoose.",
+        "low": "Inta badan warbixintan waxay ku tiirsan tahay qiimayaal caadi ah. Ka jawaabista dhowr su'aalood oo kale ayaa si weyn u sixi doonta."
+      }
+    },
+    "profile": {
+      "heading": "Astaantaada, ereyadaada"
+    },
+    "priorityRanking": {
+      "heading": "Waxa ugu muhiimsan, sida ay u kala horreeyaan",
+      "description": "Waxaa lagu kala horreysiiyay muhiimadda aad arrin kasta siisay — tani waa waxa dhibcaha sare dhab ahaan lagu miisaamay."
+    },
+    "conflicts": {
+      "heading": "Iskahorimaadyada la helay",
+      "description": "Kala-dhantaalka waxaad codsatay, ma aha dhibaatooyin xayeysiis kasta. Fahamka kuwan inta badan waa farqiga u dhexeeya go'aan wanaagsan iyo mid degdeg ah.",
+      "empty": "Lama helin iskahorimaad macno leh waxaad noo sheegtay."
+    },
+    "compromises": {
+      "heading": "Falanqaynta tanaasulka",
+      "description": "Waxa gurigaaga ugu habboon kaa codsanayo inaad ka tanaasusho, haddii ay jiraan.",
+      "empty": "Gurigaaga ugu habboon kaama codsanayo inaad ka tanaasusho wax aad ku qortay lagama maarmaan."
+    },
+    "longTermConsequences": {
+      "heading": "Cawaaqibta muddada dheer",
+      "description": "Sida iskahorimaadyada sare u horumaraan wakhti la socoto, iyadoo ku xiran dhinaca aad u janjeerto.",
+      "empty": "Lama helin tanaasulaad muhiim ah oo muddo dheer ah waxaad noo sheegtay."
+    },
+    "appreciate": {
+      "heading": "Waxaad u badan tahay inaad qiimayn doonto 12 bilood kadib",
+      "description": "Waxaa ku salaysan xoogga dhabta ah ee gurigaaga ugu habboon — nooca wakhti la socoto sii muhiim noqda, ma yaraado.",
+      "empty": "Weli ma jiro wax gurigaaga ugu habboon ka mid ah oo u muuqda xoog weyn oo waara."
+    },
+    "regret": {
+      "heading": "Qoomamooyinka suurtagalka ah 12 bilood kadib",
+      "description": "Waxaa ku salaysan khataraha dhabta ah ee gurigaaga ugu habboon — mudan in laga fikiro ka hor go'aanka.",
+      "empty": "Lama helin khataro muuqda oo muddo dheer ah oo ku saabsan gurigaaga ugu habboon."
+    },
+    "openQuestions": {
+      "heading": "Su'aalo muhiim ah oo aan laga jawaabin",
+      "description": "Realt AI kuuma doorto — kuwani waa meelaha banaan ee mudan inaad adigu xalliso ka hor intaadan si buuxda ugu kalsoonaan warbixintan.",
+      "empty": "Ma jiro wax muhiim ah oo weli aan la xallin — warbixintan waxay ku dhisan tahay sawir dhammaystiran."
+    },
+    "matches": {
+      "heading": "Guryaha la soo jeediyay",
+      "description": "La soo xulay, ma aha liis buuxa — guryaha ugu habboon dhammaan waxa sare ku xusan, laga bilaabo kan ugu habboon.",
+      "empty": "Hadda ma jiro guri la heli karo oo ka gudba shuruudahaaga diidmada. Ka fikir inaad dib u eegto waxyaabahaaga lagama maarmaanka ah ama diidmada."
+    }
+  },
+  "matchScore": {
+    "strong": "Ku habboonaan xooggan",
+    "partial": "Ku habboonaan qayb ahaan",
+    "weak": "Ku habboonaan daciif ah",
+    "ariaLabel": "Dhibcaha ku habboonaanta {score} ka mid ah 100, {tier}"
+  },
+  "propertyCard": {
+    "whyItFits": "Sababta uu ugu habboon yahay",
+    "risks": "Khataraha",
+    "criticalConcern": "Walaac aad u weyn",
+    "compromises": "Tanaasulaadka",
+    "viewOriginalListing": "Eeg xayeysiiska asalka ah",
+    "originalListingTooltip": "Xayeysiisyada tooska ah (Hemnet, Booli, dillaaliinta, mulkiileyaasha) dhowaan ayay imanayaan — weli lama xiriirin.",
+    "seeFullAnalysis": "Eeg falanqaynta buuxda ee ka dambaysa dhibcahan",
+    "breakdown": {
+      "toggle": "Eeg faahfaahinta buuxda ee ku habboonaanta",
+      "importance": "Muhiimadda: {level}/5"
+    }
+  },
+  "account": {
+    "signIn": "Gal",
+    "signOut": "Ka bax",
+    "mySearches": "Raadinta la kaydiyay",
+    "signedInAs": "Waxaad ku gashay {email}",
+    "dialog": {
+      "title": "Gal",
+      "description": "Gal si aad u kaydiso raadinta oo aad uga sii wado meeshii aad joogtay.",
+      "providerUnavailable": "Habkan gelitaanka weli lama heli karo. Hadda isticmaal iimayl.",
+      "notConfigured": "Gelitaanka weli lama dejin.",
+      "emailLabel": "Iimayl",
+      "emailPlaceholder": "you@example.com",
+      "passwordLabel": "Furaha sirta",
+      "passwordPlaceholder": "••••••••",
+      "continueWith": {
+        "google": "Ku sii wad Google",
+        "microsoft": "Ku sii wad Microsoft",
+        "apple": "Ku sii wad Apple"
+      },
+      "orDivider": "ama",
+      "signIn": "Gal",
+      "createAccount": "Samee akoon",
+      "signingIn": "Waa la galayaa…",
+      "creatingAccount": "Akoonka waa la samaynayaa…",
+      "toggleToSignUp": "Akoon ma lihid? Samee mid",
+      "toggleToSignIn": "Horay akoon ma u leedahay? Gal",
+      "forgotPassword": "Ma ilowday furaha sirta?",
+      "sendResetLink": "Dir xiriirka dib-u-dejinta",
+      "sendingReset": "Waa la dirayaa…",
+      "resetSent": "Haddii akoon u jiro {email}, waxaan dirnay xiriir lagu dib-u-dejiyo furaha sirta.",
+      "backToSignIn": "Ku noqo gelitaanka",
+      "passwordTooShort": "Furaha sirtu waa inuu ahaadaa ugu yaraan {min} xaraf.",
+      "error": "Wax baa khaldamay. Fadlan isku day mar kale.",
+      "firstNameLabel": "Magaca hore",
+      "lastNameLabel": "Magaca dambe",
+      "displayNameLabel": "Maxay Realt AI kugu magacaabaa?",
+      "displayNamePlaceholder": "Naanaystaada",
+      "ageConfirm": "Waxaan xaqiijinayaa inaan ahay 13 jir ama ka weyn.",
+      "namesRequired": "Fadlan geli magacaaga hore iyo kan dambe.",
+      "ageRequired": "Waa inaad xaqiijisaa inaad tahay 13 jir ama ka weyn."
+    }
+  },
+  "resetPassword": {
+    "metaTitle": "Dib u deji furaha sirtaada",
+    "metaDescription": "Deji furo sir cusub oo loogu talagalay akoonkaaga Realt AI.",
+    "heading": "Deji furo sir cusub",
+    "subheading": "Dooro furo sir cusub oo akoonkaaga ah.",
+    "notConfigured": "Dib-u-dejinta furaha sirta weli lama dejin.",
+    "newPasswordLabel": "Furaha sirta cusub",
+    "confirmPasswordLabel": "Xaqiiji furaha sirta cusub",
+    "submit": "Cusboonaysii furaha sirta",
+    "submitting": "Waa la cusboonaysiinayaa…",
+    "successHeading": "Furaha sirta waa la cusboonaysiiyay",
+    "successDescription": "Furaha sirtaada waa la beddelay. Waxaad ku jirtaa furahaaga cusub.",
+    "backHome": "Ku noqo bogga hore",
+    "passwordTooShort": "Furaha sirtu waa inuu ahaadaa ugu yaraan {min} xaraf.",
+    "passwordsDontMatch": "Furayaasha sirtu isma waafaqsana."
+  },
+  "saveSearch": {
+    "save": "Kaydi raadintan",
+    "saving": "Waa la kaydinayaa…",
+    "saved": "Waa la kaydiyay",
+    "signInPrompt": "Gal si aad u kaydiso raadintan",
+    "error": "Lama kaydin karin raadintan. Fadlan isku day mar kale."
+  },
+  "mySearches": {
+    "metaTitle": "Raadinta la kaydiyay",
+    "metaDescription": "Raadin la kaydiyay oo aad dib ugu noqon karto wakhti kasta.",
+    "heading": "Raadinta la kaydiyay",
+    "subheading": "Raadin aad ka kaydisay warbixin go'aan. Mid fur si aad mar kale u aragto guryaha ku habboon.",
+    "savedOn": "La kaydiyay {date}",
+    "viewMatches": "Eeg guryaha ku habboon",
+    "delete": "Tirtir",
+    "loading": "Waa la soo rarayaa raadintaada la kaydiyay…",
+    "error": "Lama soo rarin karin raadintaada la kaydiyay. Fadlan isku day mar kale.",
+    "empty": {
+      "heading": "Weli ma jirto raadin la kaydiyay",
+      "description": "Ka kaydi raadin warbixintaada go'aanka si aad halkan ugu aragto.",
+      "cta": "Bilow raadin cusub"
+    },
+    "signInRequired": {
+      "heading": "Gal si aad u aragto raadintaada la kaydiyay",
+      "description": "Raadinta la kaydiyay waxay ku xiran tahay akoonkaaga tijaabada.",
+      "cta": "Gal"
+    },
+    "intent": {
+      "buy": "Iibsashada guri",
+      "rent": "Kiraysiga guri",
+      "any": "Raadinta guri"
+    },
+    "itemDetails": "{budget} · ugu yaraan {bedrooms, plural, one {# qol jiif} other {# qol jiif}}",
+    "upTo": "ilaa {max}"
+  },
+  "assistant": {
+    "name": "Caawiyaha Realt AI",
+    "metaTitle": "Caawiyaha Realt AI",
+    "metaDescription": "La sheekayso Caawiyaha Realt AI oo ku saabsan gurigaad raadinayso.",
+    "greeting": "Haye! Waxaan ahay Caawiyaha Realt AI. Iiga sheekee gurigaad raadinayso — miisaaniyadda, safarka, booska, nabadgelyada, dugsiyada ama hab-nololeedka — ereyadaada.",
+    "placeholder": "Sharax gurigaaga ku habboon…",
+    "inputLabel": "Fariintaada",
+    "send": "Dir",
+    "voiceStart": "Codkaaga ku jawaab",
+    "voiceStop": "Jooji dhegaysiga",
+    "suggestPlace1": "Södermalm, Stockholm",
+    "suggestPlace2": "Bartamaha Gothenburg",
+    "suggestPlace3": "Västra Hamnen, Malmö",
+    "thinking": "Waan fikirayaa…",
+    "summaryIntro": "Mahadsanid! Kani waa waxaan fahmay. Hubi oo wax kasta beddel ka hor intaanan helin guryaha kugu habboon.",
+    "emptyHeading": "Guri noocee ah ayaad raadinaysaa?",
+    "newChat": "Raadin cusub",
+    "newChatTitle": "Raadin cusub",
+    "history": "Sheekooyinkii hore",
+    "noHistory": "Raadintaadu halkan ayay ka muuqan doontaa.",
+    "deleteChat": "Tirtir",
+    "showMenu": "Fur liiska dhinaca",
+    "hideMenu": "Xir liiska dhinaca",
+    "backToSite": "Ku noqo bogga",
+    "situationTitle": "Xaaladdaada",
+    "conflictsTitle": "Iskahorimaad mudnaaneed",
+    "gate": {
+      "title": "Gal si aad u sii waddo",
+      "subtitle": "Gal ama samee akoon bilaash ah si aad ula hadasho caawiyaha.",
+      "back": "Ku noqo bogga hore"
+    },
+    "pinned": "La dhejiyay",
+    "pin": "Dheji",
+    "unpin": "Ka qaad dhejinta",
+    "rename": "Magac u bixi",
+    "moreOptions": "Doorashooyin kale",
+    "composerMenu": "Doorashooyin kale",
+    "forBrokers": "Dillaaliinta guryaha",
+    "workTagline": "Dillaaliinta guryaha",
+    "forBrokersText": "Ku fur Realt AI dillaaliinta sheeko gaar ah.",
+    "forSeekers": "Kuwa guri raadinaya",
+    "forSeekersText": "Ku noqo sheekada dadka guri raadinaya.",
+    "metaTitleBroker": "Realt AI dillaaliinta guryaha",
+    "metaDescriptionBroker": "La sheekayso Realt AI oo ku saabsan xayeysiisyadaada iyo iibsadayaashaada.",
+    "tenureAckRentArea": "Waa fahmay, waxaad rabtaa inaad kiraysato aagga {area} ee {city}. Raadintayada halkaas ayaan dhigayaa.",
+    "tenureAckBuyArea": "Waa fahmay, waxaad rabtaa inaad iibsato aagga {area} ee {city}. Raadintayada halkaas ayaan dhigayaa.",
+    "firstQuestion": "Xagee rabtaa inaad ku noolaato? Ii sheeg meesha iyo magaalada.",
+    "placeholderLocation": "tusaale Södermalm, Stockholm",
+    "placeholderTenure": "Kiro mise iibsasho?",
+    "askTenure": "Aad u fiican. Ma rabtaa inaad kiraysato mise iibsato?",
+    "askTenureAgain": "Fadlan dooro kiro ama iibsasho.",
+    "rent": "Kiro",
+    "buy": "Iibsasho",
+    "rentNext": "Waa fahmay, kiro {city}. Waxaan kuu tusi doonaa guryaha kirada ah ee halkaas. (Bogga kiradu dhowaan buu imanayaa.)",
+    "buyNext": "Waa fahmay, iibsasho {city}. Waxaan kugu xiri doonaa dillaal guryaha halkaas. (Xiriirka dillaaliinta dhowaan buu imanayaa.)",
+    "continuePrompt": "Inta lagu jiro, iiga sheekee gurigaad raadinayso — miisaaniyadda, safarka, booska, nabadgelyada, dugsiyada ama hab-nololeedka — ereyadaada.",
+    "startLate": "Aan helno gurigaaga xiga, {name}.",
+    "startLateNoName": "Aan helno gurigaaga xiga.",
+    "you": "Adiga",
+    "disclaimer": "Realt AI wuu qaldami karaa. Hubi faahfaahinta muhiimka ah ka hor intaadan go'aanka gurigaaga gaarin.",
+    "tenureAckRent": "Waa fahmay, waxaad rabtaa inaad kiraysato {place}. Raadintayada waxaan u dhigayaa {place}.",
+    "tenureAckBuy": "Waa fahmay, waxaad rabtaa inaad iibsato {place}. Raadintayada waxaan u dhigayaa {place}.",
+    "scopeAsk": "Ma raadiyaa {area} oo keliya, mise sidoo kale aagagga ku xiga, laga yaabee xoogaa ka ballaaran? Adiga ayaa go'aansanaya, hadhowna waad beddeli kartaa.",
+    "scopeOnly": "{area} oo keliya",
+    "scopeNearby": "{area} iyo aagagga u dhow",
+    "scopeWider": "Aag ka ballaaran sidoo kale",
+    "scopeOnlyReply": "Hagaag, waxaan diiradda saari doonaa {area} oo keliya.",
+    "scopeNearbyReply": "Fikrad wanaagsan. Aagagga deriska ah ayaan sidoo kale ku darayaa, si aad u aragto doorashooyin badan oo u dhow {area}.",
+    "scopeWiderReply": "Waa fahmay, si ballaaran ayaan sidoo kale u eegi doonaa oo waxaan tusi doonaa inta guri kasta u jiro {area}.",
+    "scopeAgain": "Fadlan dooro: {area} oo keliya, aagagga u dhow sidoo kale, ama aag ka ballaaran.",
+    "householdAsk": "Marka xigta, yaa halkaas ku noolaan doona, immisa ayaad tihiin?",
+    "householdAgain": "Si fiican uma fahmin. Yaa halkaas ku noolaan doona? Tusaale “aniga iyo saaxiibtay” ama “laba saaxiib”.",
+    "householdCountAsk": "Immisa ayaad wadar ahaan tihiin? Tusaale “laba qof oo waaweyn iyo laba carruur ah”.",
+    "greetMorning1": "Subax wanaagsan, {name}",
+    "greetMorning2": "Subax wanaagsan, {name}",
+    "greetMorning3": "Kac oo iftiin",
+    "greetMorning4": "Kafee marka hore, kadibna raadin guri?",
+    "greetMorning5": "Bilow hore maanta?",
+    "greetMorning6": "Bilow cusub oo raadintaada ah",
+    "greetMorning7": "Subax wanaagsan. Diyaar ma u tahay inaad wax eegto?",
+    "greetMorning8": "Subax wanaagsan! Xagee maanta eegnaa?",
+    "greetMorning9": "Goor hore ma kacday, {name}?",
+    "greetMorning10": "Aan maalinta ku bilowno gurigaaga xiga",
+    "greetDay1": "Haye, {name}",
+    "greetDay2": "Galab wanaagsan, {name}",
+    "greetDay3": "Haye",
+    "greetDay4": "Ku soo dhowow, {name}",
+    "greetDay5": "Waan ku faraxsanahay inaan ku arko, {name}",
+    "greetDay6": "Raadin guri inta aad nasanayso?",
+    "greetDay7": "Aan helno meeshaada",
+    "greetDay8": "Maxaan maanta raadinaynaa?",
+    "greetDay9": "Diyaar baan ahay markaad diyaar tahay",
+    "greetDay10": "Haye {name}, xagee marka xigta?",
+    "greetEvening1": "Fiid wanaagsan, {name}",
+    "greetEvening2": "Fiid qurux badan, {name}",
+    "greetEvening3": "Ma nasanaysaa?",
+    "greetEvening4": "Fiid raaxo leh oo raadin guri ah",
+    "greetEvening5": "Haye mar kale, {name}",
+    "greetEvening6": "Wakhti aad xoogaa ku riyooto?",
+    "greetEvening7": "Aan helno guri aad jeclaan doonto inaad ku soo noqoto",
+    "greetEvening8": "Qorshaha fiidka: guri cusub?",
+    "greetEvening9": "Fadhiiso, aniga ayaa raadinaya",
+    "greetEvening10": "Waan ku faraxsanahay inaan fiidkan ku arko, {name}",
+    "greetLate1": "Habeen dambe ma shaqaynaysaa, {name}?",
+    "greetLate2": "Weli ma soo jeeddaa, {name}?",
+    "greetLate3": "Habka guumaysta?",
+    "greetLate4": "Ma seexan kartid? Aan eegno guryo",
+    "greetLate5": "Habeen dambe, qorshayaal waaweyn",
+    "greetLate6": "Ma ku riyoonaysaa guri cusub, {name}?",
+    "greetLate7": "Saacadaha xasilloon aad bay ugu fiican yihiin qorshaynta",
+    "greetLate8": "Habeen dambe ma soo jeeddaa, {name}?",
+    "greetLate9": "Raadin habeen ah, annaga labadeenna oo keliya",
+    "greetLate10": "Hal eegmo oo kale ka hor hurdada?",
+    "startLine1": "Aan bilowno helitaanka gurigaaga xiga.",
+    "startLine2": "Aan helno meel noloshaada ku habboon.",
+    "startLine3": "Ii sheeg waxa gurigu kuu yahay.",
+    "startLine4": "Gurigaaga xiga wuxuu ku bilaabmayaa dhowr su'aalood.",
+    "startLine5": "Ii sheeg meesha aad jeclaan lahayd inaad ku noolaato, halkaas ayaan ka sii wadi doonnaa.",
+    "startLine6": "Gurigaaga xiga waa dhowr su'aalood oo keliya.",
+    "startLine7": "Aan go'aankan xoogaa fududayno.",
+    "startLine8": "Tallaabo tallaabo ayaan u qaadi doonnaa.",
+    "ask_reason": "Marka hore, maxaa kaa dhigaya inaad rabto inaad guurto? Waxay ii sheegaysaa waxa ay tahay inuu ka fiicnaado gurigaaga xiga.",
+    "placeholder_reason": "tusaale gurigayagu aad buu u yar yahay tan iyo markii ilmuhu dhashay",
+    "why_reason": "Sababta aan u weydiinayo: sababta aad u guurayso inta badan waa waxa ugu muhiimsan ee la saxo.",
+    "reasonSmall": "Waxaan u baahanahay boos badan",
+    "reasonCost": "Hadda aad buu qaali u yahay",
+    "reasonWork": "Shaqo ama waxbarasho cusub",
+    "reasonLife": "Isbeddel nololeed (lammaane, carruur, kala tegid)",
+    "reasonArea": "Waxaan rabaa aag kale",
+    "reasonFirst": "Markii ugu horreysay inaan guri ka guuro",
+    "profile_reason": "Sababta aad u guurayso",
+    "ask_current": "Sideed maanta u nooshahay?",
+    "placeholder_current": "tusaale kiraysi guri hal qol jiif ah oo Lund ku yaal",
+    "why_current": "Sababta aan u weydiinayo: haddii aad maanta guri leedahay waxaa laga yaabaa inaad marka hore iibiso, waxayna muujinaysaa waxaad u baratay.",
+    "currentParents": "Waalidkay ayaan la joogaa",
+    "currentRent": "Waan kiraystaa",
+    "currentSublet": "Kiro labaad ama hoose",
+    "currentOwn": "Guriga waan leeyahay",
+    "currentStudent": "Guriga ardayda",
+    "profile_current": "Hadda ku nool",
+    "ask_hobbyAddress": "Ma jeclaan lahayd inaad ku darto ciwaannada meelaha aad wakhtiga firaaqada aaddo, sida jimicsigaaga ama kooxdaada? Markaas waxaan tusi doonaa waddada halkaas guri kasta, raadintuna way sii saxnaanaysaa. Qor tusaale “Jimicsi: Storgatan 5, Hultsfred”. Ciwaanno badan ku kala saar hakad-dhibic (;). Magaalada ma ku cusub tahay? Riix badhanka waxaan kuu heli doonaa meelo cusub oo u dhow guri kasta.",
+    "why_hobbyAddress": "Sababta aan u weydiinayo: ciwaanka ayaad si sax ah ku aragtaa inta u jirta meelahaaga, ma aha kuwa ugu dhow oo keliya.",
+    "placeholder_hobbyAddress": "tusaale Jimicsi: Storgatan 5, Hultsfred; Padel: Industrigatan 3, Hultsfred",
+    "profile_hobbyAddress": "Ciwaannada meelaha firaaqada",
+    "hobbyFindForMe": "Ii hel meelo cusub",
+    "ask_networkAddress": "Ma jeclaan lahayd inaad ku darto ciwaanka qoyska ama saaxiibada? Markaas waxaan khariidadda ku tusi doonaa inta ay u jirto iyo jidka aad mari lahayd guri kasta. Qor tusaale “Hooyo: Storgatan 5, Lund”. Ciwaanno badan ku kala saar hakad-dhibic (;).",
+    "placeholder_networkAddress": "tusaale Hooyo: Storgatan 5, Lund; Alex: Möllevångsgatan 12, Malmö",
+    "why_networkAddress": "Sababta aan u weydiinayo: waxaan tusi karaa wakhtiga safarka ee dadka aad inta badan aragto. Ciwaannada waxaa loo isticmaalaa khariidaddaada oo keliya.",
+    "profile_networkAddress": "Ciwaannada qoyska iyo saaxiibada",
+    "ask_workAddress": "Waa maxay ciwaanka shaqadaada ama dugsigaaga? Markaas waxaan tusi doonaa waddada iyo wakhtiga safarka halkaas guri kasta.",
+    "placeholder_workAddress": "tusaale Stortorget 1, Malmö",
+    "why_workAddress": "Sababta aan u weydiinayo: safar dheer oo shaqo ama dugsi ah waa wax dad badan ka qoomameeyaan guuritaanka kadib.",
+    "profile_workAddress": "Ciwaanka shaqada ama dugsiga",
+    "parkEv": "Haa, oo leh dallacaad baabuur koronto",
+    "ask_rentalTerms": "Ma rabtaa mid alaab leh mise mid aan alaab lahayn, muddo intee le'eg?",
+    "placeholder_rentalTerms": "tusaale alaab la'aan, ugu yaraan laba sano",
+    "why_rentalTerms": "Sababta aan u weydiinayo: kirada muddada gaaban iyo kuwa alaabta leh waa suuq kale oo qiimayaal kale leh.",
+    "termUnfurnishedLong": "Alaab la'aan, muddo dheer",
+    "termFurnishedLong": "Alaab leh, muddo dheer",
+    "termShort": "Muddo gaaban waa caadi",
+    "termAny": "Wax kama beddelo",
+    "profile_rentalTerms": "Shuruudaha kirada",
+    "mhSmokeFree": "Dhisme aan sigaar laga cabbin",
+    "mhAllergy": "Ku habboon xasaasiyadda",
+    "mhLaundry": "Mashiinka dharka lagu dhaqo oo guriga ku jira",
+    "mhStorage": "Kayd badan",
+    "moveAsap": "Sida ugu dhaqsaha badan",
+    "ask_financing": "Sideed u maalgelin doontaa iibsashada?",
+    "placeholder_financing": "tusaale ballan amaah oo bankigayga ka timid, 15% lacag hore",
+    "why_financing": "Sababta aan u weydiinayo: ballanta amaahdu waxay muujinaysaa inta aad bixin karto, waxaanan ku xasuusin karaa waxa aad diyaarinayso ka hor booqashooyinka.",
+    "finPromise": "Waxaan haystaa ballan amaah",
+    "finApplying": "Hadda ayaan codsanayaa",
+    "finCash": "Lacag caddaan ah ayaan bixinayaa",
+    "finNotYet": "Weli ma bilaabin",
+    "profile_financing": "Maalgelinta",
+    "ask_moneyPriority": "Xagga lacagta, maxaa kuu ugu muhiimsan?",
+    "placeholder_moneyPriority": "tusaale bil kasta kayd hay",
+    "why_moneyPriority": "Sababta aan u weydiinayo: waxay go'aamisaa inaan u janjeero doorashada ugu jaban, guriga ugu fiican, ama doorashada ugu ammaan badan.",
+    "moneyLowest": "Kharashka ugu yar ee suurtagalka ah",
+    "moneyBest": "Guriga ugu fiican ee miisaaniyaddayda gudaheeda ah",
+    "moneySafe": "Khatar yar iyo kayd",
+    "moneyInvest": "Maalgashi wanaagsan oo muddo dheer ah",
+    "profile_moneyPriority": "Mudnaanta lacagta",
+    "ackBudgetMax": "Waa la qoray: ilaa {max} kr.",
+    "ackRentMax": "Waa la qoray: ilaa {max} kr bishii.",
+    "budgetUpTo": "Ilaa {max}",
+    "budgetUpToMonth": "Ilaa {max} bishii",
+    "placeholder_budgetRent": "tusaale ugu badnaan 12 000 kr bishii",
+    "sectionIntroNumbers": "Qaybta ugu dambaysa. Dhowr faahfaahin oo keliya si aan guryaha si sax ah kuugu qiimeeyo.",
+    "placeholder_budget": "tusaale 3–4 milyan, 15% lacag hore",
+    "ask_parking": "Ma u baahan tahay meel baabuur oo gaar kuu ah?",
+    "placeholder_parking": "tusaale haa, doorbid garaash",
+    "parkYes": "Haa, waxaan u baahanahay meel baabuur",
+    "parkMaybe": "Way fiicnaan lahayd",
+    "parkNo": "Uma baahni",
+    "vibeSafe": "Ammaan iyo xasillooni",
+    "profile_parking": "Meel baabuur la dhigto",
+    "profileHint": "Guji jawaab si aad u beddesho.",
+    "profileSave": "Kaydi",
+    "profileEdit": "Beddel {field}",
+    "why_budget": "Sababta aan u weydiinayo: miisaaniyaddu waxay go'aamisaa aagagga iyo guryaha macquulka ah, sidaa darteed goor hore ayaan weydiiyaa.",
+    "why_pets": "Sababta aan u weydiinayo: dhismayaal iyo mulkiileyaal qaar ayaa xaddida xayawaannada, eeyahuna waxay u baahan yihiin meel cagaar ah oo u dhow.",
+    "why_hobbies": "Sababta aan u weydiinayo: waxay ii sheegaysaa waxaad rabto inuu kuu dhowaado, sida waddooyinka lugta, jimicsiga, biyaha ama makhaayadaha.",
+    "why_network": "Sababta aan u weydiinayo: u dhowaanshaha dadka kuu muhiimka ah inta badan way ka muhiimsan tahay guriga laftiisa.",
+    "why_work": "Sababta aan u weydiinayo: waxay dejisaa safarkaaga iyo inaad u baahan tahay boos xafiis guri.",
+    "why_transport": "Sababta aan u weydiinayo: waxay go'aamisaa in gaadiidka dadweynaha, waddooyinka baaskiilka ama meelaha baabuurta ay ugu muhiimsan yihiin.",
+    "why_parking": "Sababta aan u weydiinayo: meelaha baabuurta way yaraan karaan oo qaali noqon karaan aagag qaar.",
+    "why_vibe": "Sababta aan u weydiinayo: laba guri ayaa isku mid noqon kara laakiin gebi ahaanba si kale u dareemi kara aagga dartiis.",
+    "why_schools": "Sababta aan u weydiinayo: aagagga dugsiyadu waxay beddeli karaan doorashada iyo qiimaha labadaba.",
+    "why_future": "Sababta aan u weydiinayo: qorshaynta dhowrka sano ee soo socda waxay kaa badbaadin kartaa guuritaan.",
+    "why_housing": "Sababta aan u weydiinayo: waxay raadinta ku koobaysaa nooca guri ee saxda ah.",
+    "why_outdoor": "Sababta aan u weydiinayo: booska bannaanku aad buu u beddelaa qiimaha, wayna adag tahay in hadhow lagu daro.",
+    "why_environment": "Sababta aan u weydiinayo: iftiinka iyo buuqu waxay saameeyaan sida gurigu u dareemo maalin kasta.",
+    "why_accessibility": "Sababta aan u weydiinayo: si aanan weligay kuugu soo jeedin guryo aan kuu shaqayn.",
+    "why_condition": "Sababta aan u weydiinayo: guryaha u baahan dayactir way jaban yihiin, laakiin wakhti iyo lacag bay ku kacaan.",
+    "why_contract": "Sababta aan u weydiinayo: nooca heshiisku wuxuu go'aamiyaa sida gurigaagu u ammaan yahay.",
+    "why_mustHaves": "Sababta aan u weydiinayo: waxyaabaha lagama maarmaanka ah way sifeeyaan, waxyaabaha diidmada keenaana gebi ahaanba way ka saaraan guryaha.",
+    "why_moveIn": "Sababta aan u weydiinayo: waxay ii sheegaysaa sida ay degdeg u tahay iyo xayeysiisyada la daawanayo.",
+    "why_stayLength": "Sababta aan u weydiinayo: waxay saamaynaysaa in kiraysi ama iibsasho ay macno badan samaynayso.",
+    "why_monthly": "Sababta aan u weydiinayo: kharashka bishii inta badan waa waxa dhab ahaan go'aamiya in guri shaqaynayo.",
+    "progressLabel": "Qaybta {n} ka mid ah {total}",
+    "sectionBasics": "Waxyaabaha aasaasiga ah",
+    "sectionLife": "Noloshaada maalinlaha ah",
+    "sectionHome": "Guriga laftiisa",
+    "sectionTiming": "Wakhtiga iyo kharashyada",
+    "sectionNumbers": "Faahfaahinta ugu dambaysa",
+    "sectionIntroLife": "Hadda waxaan jeclaan lahaa inaan xoogaa barto noloshaada maalinlaha ah. Waxay iga caawinaysaa inaan helo aag dhab ahaan kugu habboon, ma aha guri oo keliya. Wax kasta waad ka boodi kartaa.",
+    "sectionIntroHome": "Aad u fiican. Hadda dhowr su'aalood oo ku saabsan guriga laftiisa.",
+    "sectionIntroTiming": "Waan ku dhownahay. Dhowr su'aalood oo degdeg ah oo ku saabsan wakhtiga iyo kharashyada.",
+    "skipQuestion": "Ka bood",
+    "ask_pets": "Ma leedahay xayawaan guri, mise waxaad qorshaynaysaa inaad mid hesho? Waxay saamaysaa guryaha iyo dhismayaasha shaqaynaya.",
+    "ask_hobbies": "Maxaad jeceshahay inaad wakhtiga firaaqada samayso? Jimicsi, dabeecad, bixitaan ama fiidad xasilloon oo guriga ah dhammaan way iga caawiyaan inaan doorto aagga saxda ah.",
+    "ask_network": "Xagee ku nool yihiin qoyskaaga iyo saaxiibadaadu? Ma isku magaalo ayay ku jiraan, ma muhiim baa inaad u dhowaato?",
+    "ask_work": "Xagee ka shaqaysaa ama wax ka bartaa, maalmaha qaarna ma guriga ayaad ka shaqaysaa? Haddii ay sidaas tahay, waxaa laga yaabaa inaad rabto boos xafiis guri.",
+    "ask_transport": "Maalin kasta inta badan sideed u socotaa?",
+    "ask_vibe": "Sidee bay tahay inay xaafaddu dareento?",
+    "ask_schools": "Intee in le'eg ayay muhiim u yihiin dugsiyo wanaagsan iyo xannaanooyin u dhow? Haddii aad rabto, ii sheeg da'da carruurta.",
+    "ask_future": "Ma aragtaa noloshaada oo isbeddeleysa dhowrka sano ee soo socda? Tusaale carruur, qof soo guuraya, ama ka shaqayn badan oo guriga ah.",
+    "ask_housing": "Guri noocee ah ayaad maskaxda ku haysaa: guri dabaq ah, guri gaar ah, guri isku xiran, mise wax kasta waad u furan tahay?",
+    "ask_outdoor": "Ma rabtaa boos bannaan oo adiga kuu gaar ah?",
+    "ask_environment": "Maxaa kuu muhiim ah xagga iftiinka, buuqa iyo dabaqa aad ku nooshahay?",
+    "ask_environment_house": "Maxaa kuu muhiim ah xagga iftiinka iyo buuqa?",
+    "ask_accessibility_house": "Adiga ama qof ka mid ah reerka ma leedihiin baahiyo gaar ah, sida jaranjar la'aan ama u dhowaansho daryeel caafimaad?",
+    "ask_accessibility": "Adiga ama qof aad la nooshahay ma leedihiin baahiyo helitaan, sida wiish, jaranjar la'aan, ama u dhowaansho daryeel caafimaad?",
+    "ask_condition": "Ma tixgelin lahayd guri u baahan dayactir, mise waxaad rabtaa mid diyaar u ah in la soo galo?",
+    "ask_contract": "Ma u baahan tahay heshiis gacanta koowaad ah, mise heshiis gacanta labaad (kiro hoose) sidoo kale waa caadi?",
+    "ask_mustHaves": "Ma jiraa wax uu gurigu khasab ku yahay inuu yeesho, iyo wax diidmo keeni lahaa?",
+    "ask_moveIn": "Goorma ayaad jeclaan lahayd inaad soo guurto?",
+    "ask_stayLength": "Intee in le'eg ayaad u malaynaysaa inaad halkaas ku noolaan doonto?",
+    "ask_monthly": "Waa imisa ugu badnaan inta aad ku qanacsan tahay inaad bixiso bil kasta, wax walba oo ku jira (kiro ama khidmad, koronto, kulayl, caymis)?",
+    "placeholder_pets": "tusaale eey, ama xayawaan la'aan",
+    "placeholder_hobbies": "tusaale orod, kafeeyo, dabeecad",
+    "placeholder_network": "tusaale qoys Lund ku nool, saaxiibo Malmö",
+    "placeholder_work": "tusaale Malmö Central, laba maalmood guriga",
+    "placeholder_transport": "tusaale baaskiil xagaaga, bas jiilaalka",
+    "placeholder_vibe": "tusaale xasilloon laakiin u dhow kafeeyada",
+    "placeholder_schools": "tusaale aad muhiim u ah, carruurtu waa 3 iyo 7 jir",
+    "placeholder_future": "tusaale waxaan qorshaynaynaa carruur 2–3 sano gudahood",
+    "placeholder_housing": "tusaale guri dabaq ah oo balakoon leh",
+    "placeholder_outdoor": "tusaale balakoon koonfur u jeeda",
+    "placeholder_environment": "tusaale iftiin badan, ma aha dabaqa hoose",
+    "placeholder_accessibility": "tusaale waxaan u baahanahay wiish",
+    "placeholder_condition": "tusaale rinjiyeyn waa caadi, ma aha dayactir buuxa",
+    "placeholder_contract": "tusaale gacanta koowaad oo keliya",
+    "placeholder_mustHaves": "tusaale balakoon; ma aha dabaqa hoose",
+    "placeholder_moveIn": "tusaale xagaaga ka hor",
+    "placeholder_stayLength": "tusaale ugu yaraan shan sano",
+    "placeholder_monthly": "tusaale ugu badnaan 9 000 kr bishii wadar ahaan",
+    "petsNone": "Xayawaan ma leh",
+    "petsDog": "Eey",
+    "petsCat": "Bisad",
+    "petsMore": "Hal xayawaan wax ka badan",
+    "trCar": "Baabuur",
+    "trTransit": "Gaadiidka dadweynaha",
+    "trBike": "Baaskiil",
+    "trWalk": "Inta badan lugeyn",
+    "vibeQuiet": "Xasilloon oo cagaar ah",
+    "vibeLively": "Firfircoon, u dhow bartamaha magaalada",
+    "vibeFamily": "Ku habboon qoysaska",
+    "vibeNature": "U dhow dabeecadda iyo badda",
+    "schoolsImportant": "Dugsiyo wanaagsan aad bay muhiim u yihiin",
+    "schoolsSome": "Xoogaa muhiim ah",
+    "schoolsNo": "Hadda muhiim ma aha",
+    "futureKids": "Waxaan qorshaynayaa qoys",
+    "futurePartner": "Qof ayaa laga yaabaa inuu soo guuro",
+    "futureRemote": "Ka shaqayn badan oo guriga ah",
+    "futureSame": "Waxay u badan tahay sida hadda oo kale",
+    "housingApartment": "Guri dabaq ah",
+    "housingHouse": "Guri gaar ah",
+    "housingTownhouse": "Guri isku xiran",
+    "housingAny": "Wax kasta waan u furanahay",
+    "outBalcony": "Balakoon",
+    "outGarden": "Beer",
+    "outTerrace": "Teraas ama barxad",
+    "outNone": "Wax kama beddelo",
+    "envQuiet": "Waddo xasilloon",
+    "envLight": "Iftiin maalmeed badan",
+    "envHigh": "Dabaq sare",
+    "envNone": "Doorbid xooggan ma leh",
+    "accElevator": "Waxaan u baahanahay wiish",
+    "accStepFree": "Gelitaan jaranjar la'aan ah",
+    "accCare": "U dhow daryeelka caafimaadka",
+    "accNone": "Baahiyo gaar ah ma leh",
+    "condReady": "Diyaar u ah in la soo galo",
+    "condSmall": "Hagaajin yar waa caadi",
+    "condRenovate": "Waan ku faraxsanahay inaan dayactiro",
+    "contractFirst": "Gacanta koowaad oo keliya",
+    "contractSecond": "Gacanta labaad waa caadi",
+    "contractEither": "Labaduba way shaqeeyaan",
+    "moveSoon": "3 bilood gudahood",
+    "move3to6": "3–6 bilood gudahood",
+    "move6to12": "6–12 bilood gudahood",
+    "moveLooking": "Hadda kaliya waan eegayaa",
+    "stay1to2": "1–2 sano",
+    "stay3to5": "3–5 sano",
+    "stay5plus": "5 sano ama ka badan",
+    "stayUnsure": "Weli ma hubo",
+    "extraAck1": "Mahadsanid, taasi waa faa'iido.",
+    "extraAck2": "Waa fahmay, maskaxda ayaan ku hayn doonaa.",
+    "extraAck3": "Waa wanaagsan tahay in la ogaado.",
+    "extraAck4": "Waa la qoray.",
+    "extraAck5": "Taasi way caawinaysaa, mahadsanid.",
+    "extraAck6": "Aad u fiican, waan tixgelin doonaa.",
+    "extraAckSkip": "Dhib ma leh, aan u gudubno.",
+    "profileTitle": "Noloshaada iyo rabitaannadaada",
+    "profile_pets": "Xayawaannada guryaha",
+    "profile_hobbies": "Wakhtiga firaaqada",
+    "profile_network": "Qoyska iyo saaxiibada",
+    "profile_work": "Shaqada ama waxbarashada",
+    "profile_transport": "Socodka",
+    "profile_vibe": "Xaafadda",
+    "profile_schools": "Dugsiyada",
+    "profile_future": "Sanadaha soo socda",
+    "profile_housing": "Nooca guriga",
+    "profile_outdoor": "Boos bannaan",
+    "profile_environment": "Iftiinka iyo buuqa",
+    "profile_accessibility": "Baahiyaha helitaanka",
+    "profile_condition": "Xaaladda",
+    "profile_contract": "Heshiiska",
+    "profile_mustHaves": "Waxyaabaha lagama maarmaanka ah",
+    "profile_moveIn": "Soo guurista",
+    "profile_stayLength": "Joogitaanka",
+    "profile_monthly": "Kharashyada bishii",
+    "checklistTitle": "Ka hor intaadan go'aansan",
+    "checklistIntro": "Waxyaabo mudan in la hubiyo guri kasta oo aad si dhab ah u tixgelinayso. Waan kaa caawin doonaa guri kasta oo kugu habboon.",
+    "checkBuy1": "Bostadsrätt (guri iskaashi): akhri warbixinta sanadlaha ah ee ururka oo hubi deynta mitir laba jibbaaran kasta.",
+    "checkBuy2": "Weydii kordhinta khidmadda la qorsheeyay, qorshaha dayactirka iyo goorta tuubooyinka ugu dambaysay la beddelay.",
+    "checkBuy3": "Guri gaar ah: samee kormeer madax-bannaan (qoyaan, saqaf, bullaacado, koronto).",
+    "checkBuy4": "Eeg caddaynta tamarta iyo kharashyada dhabta ah ee socodsiinta, ma aha qiimaha oo keliya.",
+    "checkBuy5": "Hel ballan amaah ka hor intaadan qiime soo jeedin oo xisaabi sida dulsaar sare kuu saamayn lahaa.",
+    "checkBuy6": "Hubi lahaanshaha, rahaamadaha iyo khilaaf kasta, oo hel talo sharci haddii wax cad ahayn.",
+    "checkRent1": "Hubi in mulkiiluhu dhab yahay oo uu leeyahay guriga. Weligaa ha bixin lacag ka hor intaadan arkin oo saxiixin.",
+    "checkRent2": "Kiro hoose: hubi in mulkiilaha ama ururku oggolaaday, iyo inta ay socon karto.",
+    "checkRent3": "Akhri heshiiska: heerka kirada, waxa ku jira, muddada ogeysiiska iyo dammaanadda.",
+    "checkRent4": "Isbarbar dhig kirada guryo la mid ah oo aagga ku yaal.",
+    "checkRent5": "Sawir xaaladda marka aad soo guurto.",
+    "checkAll1": "Booqo wakhtiyo kala duwan oo maalinta ah si aad u maqasho buuqa oo u aragto iftiinka.",
+    "checkAll2": "Tijaabi safarkaaga wakhtiga aad dhab ahaan safri lahayd.",
+    "checkAll3": "Raadi dhismaha la qorsheeyay, waddooyinka iyo khatarta daadka ee aagga.",
+    "titleRent": "Kiro {place}",
+    "titleBuy": "Iibsasho {place}",
+    "ackBudget": "Waa la qoray: miisaaniyad {min} ilaa {max} kr.",
+    "ackCommute": "Waa la qoray: ilaa {minutes} daqiiqo, {mode}.",
+    "mode_drive": "baabuur",
+    "mode_transit": "gaadiidka dadweynaha",
+    "mode_walk": "lugeyn",
+    "mode_bike": "baaskiil",
+    "hhAlone": "Aniga oo keliya",
+    "hhCouple": "Aniga iyo lammaanahayga",
+    "hhFamily": "Qoys carruur leh",
+    "hhFriends": "Aniga iyo saaxiib",
+    "hhSiblings": "Aniga iyo walaalkay ama walaashay",
+    "roomsCouple": "Ma wadaagi doontaan qol jiif, mise waxaad rabtaan qolal kala gaar ah?",
+    "roomsFriends": "Waxaan u malaynayaa inaad rabtaan qolal jiif oo kala gaar ah. Saas ma tahay?",
+    "roomsOther": "Qof kasta ma inuu helo qol u gaar ah, mise qaar idinka mid ah way wadaagi karaan?",
+    "roomsShare": "Wadaag qol jiif",
+    "roomsSeparate": "Qolal kala gaar ah",
+    "roomsYesSeparate": "Haa, qolal kala gaar ah",
+    "roomsNoShare": "Maya, waan wadaagi karnaa",
+    "roomsOwn": "Qof kasta wuxuu helayaa qol u gaar ah",
+    "roomsSome": "Qaar naga mid ah way wadaagi karaan",
+    "roomsAgain": "Fadlan dooro mid ka mid ah doorashooyinka.",
+    "budgetRent": "Aan goor hore ka hadalno miisaaniyadda, maadaama ay go'aamiso inta ugu badan. Waa imisa kirada bishii ugu badan ee kuu shaqaynaysa?",
+    "budgetBuy": "Aan goor hore ka hadalno miisaaniyadda, maadaama ay go'aamiso inta ugu badan. Xadka qiimaha noocee ah ayaad eegaysaa, ma ku bixin doontaa amaah guri, lacag caddaan ah mise isku dar?",
+    "stepReading": "Waa la akhrinayaa jawaabahaaga…",
+    "stepPlace": "Raadinta waxaa loo dhigayaa {place}…",
+    "stepAreas": "Waa la hubinayaa aagagga ku xiga {area}…",
+    "placeholderScope": "Aaggan oo keliya, mise kuwa u dhow sidoo kale?",
+    "placeholderHousehold": "tusaale aniga iyo saaxiibtay",
+    "placeholderRooms": "Wadaag mise qolal kala gaar ah?",
+    "tags": {
+      "dishwasher": "Mashiinka weelka",
+      "washing-machine": "Mashiinka dharka",
+      "storage-unit": "Bakhaar kayd",
+      "fireplace": "Dab-shid",
+      "garage": "Garaash",
+      "pet-friendly": "Xayawaannada loo oggol yahay",
+      "quiet": "Xasilloon",
+      "walkable": "Lugeyn ku habboon",
+      "family-friendly": "Ku habboon qoysaska",
+      "urban": "Nolosha magaalada",
+      "suburban": "Agagaarka magaalada",
+      "nightlife": "Nolosha habeenka",
+      "near-parks": "U dhow beeraha dadweynaha",
+      "city-center": "Bartamaha",
+      "nature": "U dhow dabeecadda",
+      "pets": "Xayawaannada guryaha",
+      "home-office": "Xafiis guri",
+      "accessible": "Helitaan fudud",
+      "historic-character": "Dhisme duug ah oo dabeecad leh",
+      "flexible-tenure": "Joogitaan dabacsan",
+      "long-term-ownership": "Guri muddo dheer ah",
+      "family-growth-planned": "Qorshaynta qoys",
+      "parking": "Meel baabuur la dhigto",
+      "balcony": "Balakoon",
+      "elevator": "Wiish",
+      "garden": "Beer"
+    }
+  },
+  "settings": {
+    "metaTitle": "Dejinta",
+    "metaDescription": "Beddel muuqaalka iyo luqadda Realt AI.",
+    "title": "Dejinta",
+    "back": "Ku noqo sheekada",
+    "appearance": "Muuqaalka",
+    "appearanceDescription": "Dooro sida Realt AI u ekaado. «Nidaamka» wuxuu raacaa qalabkaaga.",
+    "language": "Luqadda",
+    "languageDescription": "Dooro luqadda abka lagu muujiyo.",
+    "moreSoon": "Dejin badan ayaa imanaysa.",
+    "appearanceSystem": "Muuqaalka (iftiin ama mugdi) si toos ah ayuu u raacaa dejinta qalabkaaga.",
+    "subtitle": "Maamul muuqaalka, luqadda iyo xogtaada.",
+    "sectionGeneral": "Guud",
+    "sectionData": "Xogta",
+    "themeSystem": "Nidaamka",
+    "themeLight": "Iftiin",
+    "themeDark": "Mugdi",
+    "clearTitle": "Tirtir taariikhda raadinta",
+    "clearDescription": "Waxay ka saartaa raadintaada la kaydiyay biraawsarkan.",
+    "clearButton": "Tirtir",
+    "clearConfirm": "Mar kale guji si aad u xaqiijiso",
+    "clearDone": "Waa la tirtiray",
+    "nav": {
+      "account": "Akoonka",
+      "app": "Abka",
+      "profile": "Astaanta",
+      "general": "Guud",
+      "backToApp": "Ku noqo abka"
+    }
+  },
+  "profile": {
+    "metaTitle": "Astaanta",
+    "metaDescription": "Akoonkaaga Realt AI.",
+    "title": "Astaanta",
+    "back": "Ku noqo sheekada",
+    "email": "Iimayl",
+    "nameSoon": "Magacaaga iyo xarfahaaga hore halkan ayay ka muuqan doonaan marka aad geli karto marka aad is-diiwaangeliso.",
+    "signedOut": "Ma aadan galin.",
+    "signOut": "Ka bax",
+    "subtitle": "Dib u eeg faahfaahinta akoonkaaga.",
+    "sectionDetails": "Faahfaahin",
+    "name": "Magac",
+    "nameDescription": "Magaca ku xiran akoonkaaga",
+    "displayName": "Naanays",
+    "displayNameDescription": "Waxa Realt AI kugu magacaabo",
+    "emailDescription": "Ciwaanka iimaylka ee ku xiran akoonkaaga",
+    "plan": "Qorshe",
+    "planDescription": "Realt AI waa bilaash qof kasta oo guri raadinaya",
+    "planValue": "Bilaash"
+  }
+}

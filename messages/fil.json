@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Hanapin ang lugar kung saan ka nababagay",
+      "text": "Itinatag ang Realt AI sa paniniwalang ang paghahanap ng bahay ay dapat higit pa sa paghahanap ng matitirhan. Dapat itong tungkol sa pagtuklas ng lugar kung saan tunay na makakayabong ang buhay.",
+      "scroll": "Mag-scroll pababa"
+    },
+    "hero": {
+      "heading": "Naghahanap ng bagong tahanan? Nasa tamang lugar ka.",
+      "paragraph1": "Gusto mo mang umupa ng apartment, bumili ng iyong unang bahay o maghanap ng lugar para magsimulang muli, tutulungan ka ng Realt AI sa buong paghahanap ng tirahan. Tuklasin ang mga bagong posibilidad, hanapin ang mga lugar na bagay sa iyong pamumuhay at makakuha ng tulong sa paghahanap ng tahanang talagang angkop – hindi lang sa papel, kundi pati sa araw-araw na buhay.",
+      "paragraph2": "At ang pinakamaganda? Ganap na libre ang Realt AI para sa mga naghahanap ng tirahan. Walang nakatagong bayad, walang bayad na upgrade at walang dagdag na gastos. Narito kami para tulungan kang mahanap ang tamang lugar – at hindi ka dapat gumastos ni isang sentimo.",
+      "cta": "Hanapin ang susunod kong tahanan"
+    },
+    "showcase": {
+      "label": "Isang laptop at isang telepono na nagpapakita ng parehong chat sa Realt AI. May nagta-type kung saan niya gustong tumira, nakakuha ng 87 porsiyentong tugma at nalaman na darating ang Realt AI app sa 15 Pebrero 2027.",
+      "newSearch": "Bagong paghahanap",
+      "history": "Mga kamakailang chat",
+      "syncedPhone": "Naka-sync sa telepono",
+      "syncedLaptop": "Naka-sync sa laptop",
+      "placeholder": "Magmensahe sa Realt AI…",
+      "bestMatch": "Pinakatugma",
+      "home": "Maliwanag na one-bedroom na may balkonahe",
+      "homeFacts": "Södermalm · 54 m² · 3,950,000 kr",
+      "lines": {
+        "q1": "Saan mo gustong tumira? Sabihin mo ang lugar at lungsod.",
+        "q2": "Mahusay. Gusto mo bang umupa o bumili?",
+        "a2": "Bumili, isang kwarto na may balkonahe",
+        "found": "Nasuri ko na ang mga tirahan at nahanap ko ang pinakaangkop sa iyo.",
+        "app": "Siyanga pala, isang lihim: darating ang Realt AI bilang app para sa iPhone at Android sa 15 Pebrero 2027. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Tungkol sa amin",
+      "statement": "Binubuo namin ang pinakamatalinong paraan para mahanap ang lugar kung saan ka nababagay.",
+      "cols": {
+        "what": {
+          "title": "Ang aming ginagawa",
+          "text": "Nauunawaan ng Realt AI ang iyong mga pangangailangan, badyet at araw-araw na buhay, at hinahanap ang mga tirahang tunay na angkop sa iyo. Ipinapaliwanag ang bawat rekomendasyon para alam mo kung bakit."
+        },
+        "money": {
+          "title": "Paano kami kumikita",
+          "text": "Libre ang Realt AI at mananatiling libre para sa mga naghahanap ng tirahan. Kumikita kami sa pakikipagtulungan sa mga ahente ng real estate at mga kumpanya ng pabahay, hindi kailanman sa iyo."
+        },
+        "vision": {
+          "title": "Ang aming bisyon",
+          "text": "Nagsimula kami sa mga estudyante at kabataan. Ngayon, bumubuo kami para sa buong merkado ng pabahay, una sa Sweden at pagkatapos sa buong mundo."
+        }
+      },
+      "stats": {
+        "freeLabel": "Libre para sa mga naghahanap ng tirahan",
+        "launchLabel": "Paglulunsad sa Sweden",
+        "aiLabel": "Na nagpapaliwanag sa bawat pagpili"
+      }
+    },
+    "countdown": {
+      "date": "1 PEB 2027 · 10:00",
+      "eyebrow": "Paglulunsad",
+      "heading": "Paglulunsad sa 1 Pebrero 2027 nang 10:00",
+      "sweden": "Magsisimula kami sa Sweden.",
+      "days": "araw",
+      "hours": "oras",
+      "minutes": "minuto",
+      "seconds": "segundo",
+      "launched": "Nailunsad na ang Realt AI.",
+      "waitlist": {
+        "heading": "Sumali sa waitlist",
+        "description": "Ilagay ang iyong email at magpapadala kami ng isang mensahe kapag inilunsad ang Realt AI.",
+        "placeholder": "Ang iyong email address",
+        "button": "Sumali",
+        "sending": "Sumasali…",
+        "success": "Nasa listahan ka na. Mag-e-email kami kapag inilunsad ang Realt AI.",
+        "invalid": "Pakilagay ang wastong email address.",
+        "error": "May nangyaring mali. Pakisubukang muli.",
+        "consent": "Ginagamit lang namin ang iyong email para ipaalam ang paglulunsad."
+      }
+    },
+    "how": {
+      "heading": "Paano gumagana ang Realt AI?",
+      "subheading": "Karamihan ng mga serbisyo sa paghahanap ay nagpapakita lang ng mga tirahan. Nagsisimula ang Realt AI sa iyo: inaalam nito kung ano ang mahalaga, tapat itong tinitimbang at ipinapaliwanag ang bawat rekomendasyon.",
+      "steps": {
+        "describe": {
+          "title": "Nauunawaan ka sa simpleng salita",
+          "description": "Sumulat na parang nagsasalita ka. Binabasa ng Realt AI ang iyong badyet, biyahe papuntang trabaho, espasyo, pamumuhay at mga bagay na talagang ayaw mo mula sa sarili mong mga salita, at ginagawa itong isang maayos na profile."
+        },
+        "weights": {
+          "title": "Inaalam kung ano ang pinakamahalaga",
+          "description": "Hindi pare-pareho ang bigat ng lahat ng kagustuhan. Nagiging timbang ang iyong mga priyoridad, kaya ang pinakamahalaga sa iyo ang humuhubog sa resulta."
+        },
+        "conflicts": {
+          "title": "Nakikita ang mga salungatan bago mo pa makita",
+          "description": "Kapag nagsasalungat ang dalawang kagustuhan, agad itong sinasabi ng Realt AI at tinutulungan kang pumili, sa halip na magkunwaring makukuha mo ang lahat."
+        },
+        "score": {
+          "title": "Malinaw na minamarkahan ang bawat tirahan",
+          "description": "Bawat tirahan ay may iskor ng pagkakatugma batay sa iyong tinimbang na mga priyoridad, kasama ang mga dahilan para at laban, walang black box."
+        }
+      },
+      "visual": {
+        "message": "Dalawa kami, 3-kuwartong tirahan sa Stockholm, mas mababa sa 4 milyong kr, hanggang 30 minuto papuntang trabaho, tahimik na lugar.",
+        "chipBudget": "Badyet ≤ 4,000,000 kr",
+        "chipCommute": "Biyahe ≤ 30 min",
+        "chipSpace": "3 kuwarto",
+        "chipLifestyle": "Tahimik na lugar",
+        "weightBudget": "Badyet",
+        "weightCommute": "Biyahe",
+        "weightSpace": "Espasyo",
+        "conflictTitle": "Salungatan ng priyoridad",
+        "conflictA": "Tahimik na lugar",
+        "conflictB": "Masiglang sentro ng lungsod",
+        "conflictHint": "Madalas nagsasalungat ang dalawang ito. Alin ang mas mahalaga?",
+        "score": "87% tugma",
+        "reasonBudget": "Pasok sa iyong badyet",
+        "reasonCommute": "24 min papuntang trabaho",
+        "reasonTradeoff": "Hindi kasama ang paradahan",
+        "caption": "Halimbawang paglalarawan."
+      }
+    },
+    "features": {
+      "eyebrow": "Mga tampok",
+      "heading": "Higit pa sa karaniwang paghahanap",
+      "caption": "Mga halimbawang paglalarawan.",
+      "visual": {
+        "work": "Trabaho",
+        "gym": "Gym",
+        "friends": "Mga kaibigan",
+        "minutes": "min"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Tuklasin ang buhay sa paligid ng tirahan",
+          "text": "Tingnan kung gaano kalayo ang trabaho, gym at mga kaibigan, at kung ano ang malapit: grocery, parke at pampublikong sasakyan. Lahat sa iisang mapa, bago ka pumunta sa viewing.",
+          "label": "Isang mapa na nasa gitna ang tirahan, na may oras ng biyahe papuntang trabaho (22 min), gym (6 min) at mga kaibigan (15 min), pati ang kalapit na grocery, parke at pampublikong sasakyan.",
+          "filters": {
+            "groceries": "Grocery",
+            "parks": "Parke",
+            "transit": "Sasakyan"
+          }
+        },
+        "report": {
+          "title": "Ang iyong ulat ng desisyon",
+          "text": "Kapag nakilala ka na ng Realt AI, makakakuha ka ng ulat ng mga tirahang pinakaangkop, kung bakit angkop ang mga ito at kung saan ka maaaring magparaya. I-save ito o ibahagi sa taong makakasama mong tumira.",
+          "label": "Isang ulat ng desisyon kung saan ang pinakatugma ay isang maliwanag na two-bedroom na may balkonahe sa 87%, kasama ang mga dahilan para at laban, at dalawa pang pagpipilian sa 81% at 74%.",
+          "visual": {
+            "save": "I-save",
+            "share": "Ibahagi",
+            "title": "Ang iyong ulat ng desisyon",
+            "bestMatch": "Pinakatugma",
+            "home": "Maliwanag na apartment na may balkonahe",
+            "facts": "3 kuwarto · 74 m² · 3,950,000 kr",
+            "pro1": "Pasok sa iyong badyet",
+            "pro2": "24 min papuntang trabaho",
+            "pro3": "Tahimik na kalye malapit sa parke",
+            "con1": "Walang elevator",
+            "more": "Iba pang magagandang pagpipilian",
+            "alt1": "Townhouse sa tahimik na lugar",
+            "alt2": "Apartment na may malaking balkonahe"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Ano pa ang hinihintay mo? Hanapin ang pangarap mong tahanan.",
+      "text": "Ilang minuto lang para sabihin sa Realt AI kung ano ang mahalaga sa iyo. Ganap na libre, walang nakatagong kondisyon.",
+      "steps": {
+        "tell": "Sabihin sa amin ang gusto mo",
+        "report": "Kunin ang iyong ulat ng desisyon",
+        "home": "Hanapin ang iyong tahanan"
+      },
+      "button": "Magsimula"
+    },
+    "work": {
+      "heading": "Nagtatrabaho sa real estate? Tingnan ang Realt AI Work.",
+      "text": "AI na tumutulong sa mga kumpanya ng real estate at konstruksiyon sa araw-araw na trabaho, mula sa automation hanggang sa mas matatalinong tool. Para mas madali at mas mabilis ang iyong trabaho.",
+      "text2": "Malaking bahagi ng trabaho sa industriya ay napupunta sa parehong mga gawain nang paulit-ulit: pangangalap ng impormasyon, paghahanda ng mga dokumento at pagsagot sa parehong mga tanong. Inaako ng Realt AI Work ang mga bahaging iyon, para magamit mo ang oras mo sa talagang nangangailangan sa iyo.",
+      "status": "Kasalukuyang binubuo: Realt AI Work para sa mga ahente ng real estate",
+      "tablet": {
+        "label": "Isang tablet na may Realt AI Work sa pulong ng kliyente: tina-type ng ahente ang hinahanap ng kliyente, pinipili ng Work ang tatlong pinakaangkop na ari-arian ng opisina at ipinapadala ang ulat sa kliyente.",
+        "office": "Ang iyong ahensiya",
+        "nav": {
+          "meeting": "Pulong ng kliyente",
+          "listings": "Ang aming mga ari-arian",
+          "reports": "Mga ulat"
+        },
+        "onlyOurs": "Ari-arian lang ng opisina",
+        "placeholder": "Ilarawan ang hinahanap ng kliyente …",
+        "request": "Pamilyang may isang anak. Bahay o townhouse, hanggang 3.2 milyon, malapit sa paaralan at kalikasan.",
+        "found": "Tatlong ari-arian ng opisina ang angkop sa kliyenteng ito. Narito sila, una ang pinakamahusay.",
+        "listings": {
+          "one": {
+            "title": "Bahay na may hardin",
+            "facts": "5 kuwarto · 142 m² · 2,950,000 kr"
+          },
+          "two": {
+            "title": "Townhouse malapit sa paaralan",
+            "facts": "4 kuwarto · 104 m² · 2,450,000 kr"
+          },
+          "three": {
+            "title": "Maliwanag na duplex",
+            "facts": "4 kuwarto · 118 m² · 3,150,000 kr"
+          }
+        },
+        "send": "Ipadala ang ulat sa kliyente",
+        "sent": "Naipadala na ang ulat sa kliyente"
+      },
+      "industries": {
+        "heading": "Isang plataporma para sa buong industriya",
+        "now": "Ngayon",
+        "soon": "Malapit na",
+        "agents": {
+          "title": "Mga ahente ng real estate",
+          "text": "Suporta ng AI sa pulong ng kliyente na itinutugma ang kliyente sa sariling mga ari-arian ng opisina at naghahanda ng ulat na maiuuwi."
+        },
+        "property": {
+          "title": "Mga kumpanya ng ari-arian at tagapamahala",
+          "text": "Tulong sa pagpapaupa, mga tanong ng nangungupahan at papeles, para mas maraming oras sa mismong pamamahala."
+        },
+        "build": {
+          "title": "Konstruksiyon",
+          "text": "Mas matalinong dokumentasyon at mas kaunting paulit-ulit na gawain araw-araw, mula pagpaplano hanggang turnover."
+        }
+      },
+      "instagram": "Sundan ang Realt AI Work sa Instagram"
+    }
+  },
+  "nav": {
+    "primary": "Pangunahing nabigasyon",
+    "findMyHome": "Hanapin ang aking tahanan"
+  },
+  "footer": {
+    "tagline": "Tinutulungan ka ng Realt AI na maunawaan ang iyong mga priyoridad bago ka tumingin ng mga tirahan.",
+    "copyright": "© {year} Realt AI. Nakalaan ang lahat ng karapatan.",
+    "privacyLink": "Patakaran sa privacy",
+    "termsLink": "Mga tuntunin ng paggamit",
+    "contactHeading": "Makipag-ugnayan sa amin",
+    "contactIntro": "Makipag-ugnayan sa aming CEO at lead developer para sa mga tanong, pakikipagtulungan at iba pa.",
+    "followHeading": "Sundan kami",
+    "legalNav": "Mga legal na link"
+  },
+  "metadata": {
+    "title": "Realt AI – Gumawa ng mas mahusay na desisyon sa pabahay",
+    "description": "Ang Realt AI ay isang matalinong katuwang sa pagdedesisyon na tumutulong sa iyong maunawaan ang iyong mga priyoridad, timbangin ang mabuti at hindi, at piliin ang tamang tirahan nang may kumpiyansa."
+  },
+  "common": {
+    "skipToContent": "Lumaktaw sa pangunahing nilalaman"
+  },
+  "locale": {
+    "search": "Maghanap ng wika",
+    "noResults": "Walang nahanap na wika",
+    "label": "Wika"
+  },
+  "accountMenu": {
+    "menuLabel": "Menu ng account",
+    "signIn": "Mag-sign in",
+    "signInTitle": "Mag-sign in",
+    "signInDescription": "Mag-sign in para i-save ang mga paghahanap at magpatuloy kung saan ka huminto.",
+    "profile": "Profile",
+    "settings": "Mga setting",
+    "mySearches": "Mga naka-save na paghahanap",
+    "signOut": "Mag-sign out"
+  },
+  "welcome": {
+    "back": "Maligayang pagbabalik, {name}",
+    "first": "Maligayang pagdating, {name}",
+    "backNoName": "Maligayang pagbabalik",
+    "firstNoName": "Maligayang pagdating"
+  },
+  "notFound": {
+    "title": "Wala ang pahinang ito",
+    "text": "Maaaring mali ang link, o nailipat na ang pahina.",
+    "home": "Pumunta sa homepage",
+    "search": "Hanapin ang susunod kong tahanan"
+  },
+  "theme": {
+    "light": "maliwanag",
+    "dark": "madilim",
+    "system": "system",
+    "switchLabel": "Palitan ang tema, kasalukuyang {theme}"
+  }
+}

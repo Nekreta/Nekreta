@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Fumana sebaka seo o ikutlwang o le wa teng",
+      "text": "Realt AI e thehilwe ka tumelo ya hore ho batla ntlo ho lokela ho feta ho fumana sebaka sa ho dula feela. Ho lokela ho ba ho fumana sebaka moo bophelo bo ka atlehang ka nnete.",
+      "scroll": "Theosetsa tlase"
+    },
+    "hero": {
+      "heading": "O batla lehae le letjha? O sebakeng se nepahetseng.",
+      "paragraph1": "Ebang o batla ho hira foleto, ho reka ntlo ya hao ya pele kapa ho fumana sebaka sa ho qala botjha, Realt AI e o thusa leetong lohle la ho batla bodulo. Hlahloba menyetla e metjha, fumana dibaka tse lumellanang le mokgwa wa hao wa bophelo, mme o fumane thuso ya ho fumana lehae le o loketseng ka nnete – e seng pampiring feela, empa le bophelong ba letsatsi le letsatsi.",
+      "paragraph2": "Mme ntho e ntle ka ho fetisisa? Realt AI ke mahala ka ho feletseng ho batho ba batlang matlo. Ha ho ditefello tse patilweng, ha ho dintlafatso tse lefellwang ebile ha ho ditjeho tse eketsehileng. Re mona ho o thusa ho fumana sebaka se nepahetseng – mme ha ho a lokela ho o bitsa le sente.",
+      "cta": "Fumana lehae la ka le latelang"
+    },
+    "showcase": {
+      "label": "Laptop le fono tse bontshang moqoqo o tshwanang wa Realt AI. Motho o thaepa moo a batlang ho dula teng, o fumana ho tshwana ha diperesente tse 87 mme o utlwa hore app ya Realt AI e tla ka la 15 Hlakola 2027.",
+      "newSearch": "Patlo e ntjha",
+      "history": "Meqoqo ya morao tjena",
+      "syncedPhone": "E hokahantswe le fono",
+      "syncedLaptop": "E hokahantswe le laptop",
+      "placeholder": "Ngolla Realt AI…",
+      "bestMatch": "Ho tshwana ho hotle ka ho fetisisa",
+      "home": "Foleto e kganyang ya kamore e le nngwe ya ho robala e nang le balkoni",
+      "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
+      "lines": {
+        "q1": "O batla ho dula kae? Mpolelle sebaka le toropo.",
+        "q2": "Ho hotle. O batla ho hira kapa ho reka?",
+        "a2": "Ho reka, kamore e le nngwe ya ho robala e nang le balkoni",
+        "found": "Ke shebile matlo mme ke fumane le o loketseng ka ho fetisisa.",
+        "app": "Ha e le hantle, lekunutu: Realt AI e tla e le app ya iPhone le Android ka la 15 Hlakola 2027. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Ka rona",
+      "statement": "Re aha tsela e bohlale ka ho fetisisa ya ho fumana sebaka seo o ikutlwang o le wa teng.",
+      "cols": {
+        "what": {
+          "title": "Seo re se etsang",
+          "text": "Realt AI e utlwisisa ditlhoko tsa hao, tekanyetso ya hao le bophelo ba hao ba letsatsi le letsatsi, mme e fumana matlo a o loketseng ka nnete. Tlhahiso e nngwe le e nngwe e a hlaloswa e le hore o tsebe lebaka."
+        },
+        "money": {
+          "title": "Kamoo re etsang tjhelete kateng",
+          "text": "Realt AI ke mahala mme e tla dula e le mahala ho batho ba batlang matlo. Re etsa tjhelete ka ditshebedisano le baemedi ba matlo le dikhampani tsa matlo, eseng ho wena ho hang."
+        },
+        "vision": {
+          "title": "Pono ya rona",
+          "text": "Re qadile ka baithuti le batjha. Jwale re ahela mmaraka wohle wa matlo, pele Sweden mme kamora moo lefatsheng lohle."
+        }
+      },
+      "stats": {
+        "freeLabel": "Mahala ho ba batlang matlo",
+        "launchLabel": "Ho qalwa Sweden",
+        "aiLabel": "E hlalosang kgetho e nngwe le e nngwe"
+      }
+    },
+    "countdown": {
+      "date": "1 HLA 2027 · 10:00",
+      "eyebrow": "Ho qalwa",
+      "heading": "Ho qalwa ka la 1 Hlakola 2027 ka 10:00",
+      "sweden": "Re qala Sweden.",
+      "days": "matsatsi",
+      "hours": "dihora",
+      "minutes": "metsotso",
+      "seconds": "metsotswana",
+      "launched": "Realt AI e qadile.",
+      "waitlist": {
+        "heading": "Kenela lenane la ho emela",
+        "description": "Kenya imeile ya hao mme re tla o romella molaetsa o le mong feela ha Realt AI e qala.",
+        "placeholder": "Aterese ya hao ya imeile",
+        "button": "Kenela",
+        "sending": "E a kenela…",
+        "success": "O lenaneng. Re tla o romella imeile ha Realt AI e qala.",
+        "invalid": "Ka kopo kenya aterese ya imeile e nepahetseng.",
+        "error": "Ho na le ho hong ho sa tsamaeang hantle. Leka hape.",
+        "consent": "Re sebedisa imeile ya hao feela ho o tsebisa ka ho qalwa."
+      }
+    },
+    "how": {
+      "heading": "Realt AI e sebetsa jwang?",
+      "subheading": "Ditshebeletso tse ngata tsa patlo di o bontsha matlo feela. Realt AI e qala ka wena: e ithuta se bohlokwa, e se lekanya ka botshepehi mme e hlalose tlhahiso e nngwe le e nngwe.",
+      "steps": {
+        "describe": {
+          "title": "E o utlwisisa ka puo e bonolo",
+          "description": "Ngola kamoo o buang kateng. Realt AI e bala tekanyetso, leeto la ho ya mosebetsing, sebaka, mokgwa wa bophelo le dintho tseo o sa di amoheleng ho hang mantsweng a hao, mme e di etsa profaele e hlophisitsweng."
+        },
+        "weights": {
+          "title": "E ithuta se bohlokwa ka ho fetisisa",
+          "description": "Ha se ditakatso tsohle tse nang le boima bo lekanang. Dintho tseo o di beang pele di fetoha boima, e le hore se bohlokwa haholo ho wena se etse qeto ya sephetho."
+        },
+        "conflicts": {
+          "title": "E bona dikgohlano pele ho wena",
+          "description": "Ha ditakatso tse pedi di hulela ka mahlakoreng a fapaneng, Realt AI e o bolella hanghang mme e o thuse ho kgetha, ho ena le ho iketsa eka o ka fumana tsohle."
+        },
+        "score": {
+          "title": "E fa ntlo e nngwe le e nngwe dintlha ka ho hlaka",
+          "description": "Ntlo e nngwe le e nngwe e fumana dintlha tsa ho tshwana tse thehilweng hodima dintho tseo o di beang pele tse nang le boima, ka mabaka a ho tshehetsa le ho hanyetsa, ha ho lebokose le letsho."
+        }
+      },
+      "visual": {
+        "message": "Re babedi, ntlo ya dikamore tse 3 Stockholm, ka tlase ho dimilione tse 4 kr, metsotso e 30 ho ya mosebetsing bonyane, sebaka se kgutsitseng.",
+        "chipBudget": "Tekanyetso ≤ 4 000 000 kr",
+        "chipCommute": "Leeto ≤ 30 mts",
+        "chipSpace": "Dikamore tse 3",
+        "chipLifestyle": "Sebaka se kgutsitseng",
+        "weightBudget": "Tekanyetso",
+        "weightCommute": "Leeto",
+        "weightSpace": "Sebaka",
+        "conflictTitle": "Kgohlano ya dintho tse beilweng pele",
+        "conflictA": "Sebaka se kgutsitseng",
+        "conflictB": "Bohareng ba toropo bo phelang",
+        "conflictHint": "Tsena tse pedi hangata di a thulana. Ke efe e bohlokwa haholwanyane?",
+        "score": "87% ho tshwana",
+        "reasonBudget": "Ka hara tekanyetso ya hao",
+        "reasonCommute": "Mts 24 ho ya mosebetsing",
+        "reasonTradeoff": "Sebaka sa ho paka ha se kenyeletswe",
+        "caption": "Mohlala feela."
+      }
+    },
+    "features": {
+      "eyebrow": "Dikarolo",
+      "heading": "Ho feta patlo e tlwaelehileng",
+      "caption": "Mehlala feela.",
+      "visual": {
+        "work": "Mosebetsi",
+        "gym": "Jimi",
+        "friends": "Metswalle",
+        "minutes": "mts"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Hlahloba bophelo bo potolohileng ntlo",
+          "text": "Bona hore na mosebetsi, jimi le metswalle di hole hakae, le hore na ho na le eng haufi: mabenkele a dijo, dirapa le dipalangwang tsa setjhaba. Tsohle mmapeng o le mong, pele o ya ho sheba.",
+          "label": "Mmapa o nang le ntlo bohareng le dinako tsa leeto ho ya mosebetsing (mts 22), jiming (mts 6) le ho metswalle (mts 15), hammoho le mabenkele a dijo, dirapa le dipalangwang tsa setjhaba tse haufi.",
+          "filters": {
+            "groceries": "Mabenkele a dijo",
+            "parks": "Serapa",
+            "transit": "Dipalangwang"
+          }
+        },
+        "report": {
+          "title": "Tlaleho ya hao ya qeto",
+          "text": "Ha Realt AI e o tseba, o fumana tlaleho ya matlo a o loketseng ka ho fetisisa, hore na hobaneng a lokile le moo o ka hlokang ho inehela teng. E boloke kapa o e arolelane le motho eo o tla dula le yena.",
+          "label": "Tlaleho ya qeto moo ho tshwana ho hotle ka ho fetisisa e leng foleto e kganyang ya dikamore tse pedi tsa ho robala e nang le balkoni ho 87%, ka mabaka a ho tshehetsa le ho hanyetsa, le dikgetho tse ding tse pedi ho 81% le 74%.",
+          "visual": {
+            "save": "Boloka",
+            "share": "Arolelana",
+            "title": "Tlaleho ya hao ya qeto",
+            "bestMatch": "Ho tshwana ho hotle ka ho fetisisa",
+            "home": "Foleto e kganyang e nang le balkoni",
+            "facts": "Dikamore tse 3 · 74 m² · 3 950 000 kr",
+            "pro1": "Ka hara tekanyetso ya hao",
+            "pro2": "Mts 24 ho ya mosebetsing",
+            "pro3": "Seterata se kgutsitseng haufi le serapa",
+            "con1": "Ha ho lifti",
+            "more": "Dikgetho tse ding tse ntle",
+            "alt1": "Ntlo e kopantsweng sebakeng se kgutsitseng",
+            "alt2": "Foleto e nang le balkoni e kgolo"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Jwale o emetse eng? Fumana lehae la ditoro tsa hao.",
+      "text": "Ho nka metsotso e seng mekae feela ho bolella Realt AI se bohlokwa ho wena. Mahala ka ho feletseng, ha ho maqiti.",
+      "steps": {
+        "tell": "Re bolelle seo o se batlang",
+        "report": "Fumana tlaleho ya hao ya qeto",
+        "home": "Fumana lehae la hao"
+      },
+      "button": "Qala"
+    },
+    "work": {
+      "heading": "O sebetsa lefapheng la matlo? Sheba Realt AI Work.",
+      "text": "AI e thusang dikhampani tsa matlo le kaho mosebetsing wa letsatsi le letsatsi, ho tloha ho itsamaiseng ho isa ho disebediswa tse bohlale. E le hore mosebetsi wa hao o be bonolo le ho potlaka.",
+      "text2": "Boholo ba mosebetsi lefapheng lena bo ya mesebetsing e tshwanang kgafetsa: ho bokella tlhahisoleseding, ho lokisa ditokomane le ho araba dipotso tse tshwanang. Realt AI Work e nka dikarolo tseo, e le hore o ka sebedisa nako ya hao ho se o hlokang ka nnete.",
+      "status": "Jwale e ntse e ntlafatswa: Realt AI Work bakeng sa baemedi ba matlo",
+      "tablet": {
+        "label": "Tablete e nang le Realt AI Work sebokeng le moreki: moemedi o thaepa seo moreki a se batlang, Work e kgetha thepa e meraro ya ofisi e loketseng ka ho fetisisa mme tlaleho e romelwa ho moreki.",
+        "office": "Ejensi ya hao",
+        "nav": {
+          "meeting": "Seboka le moreki",
+          "listings": "Thepa ya rona",
+          "reports": "Ditlaleho"
+        },
+        "onlyOurs": "Thepa ya ofisi feela",
+        "placeholder": "Hlalosa seo moreki a se batlang …",
+        "request": "Lelapa le nang le ngwana a le mong. Ntlo kapa ntlo e kopantsweng, dimilione tse 3,2 bonyane, haufi le dikolo le tlhaho.",
+        "found": "Thepa e meraro ya ofisi e loketse moreki enwa. Ke ena, e ntle ka ho fetisisa pele.",
+        "listings": {
+          "one": {
+            "title": "Ntlo e nang le serapa",
+            "facts": "Dikamore tse 5 · 142 m² · 2 950 000 kr"
+          },
+          "two": {
+            "title": "Ntlo e kopantsweng haufi le dikolo",
+            "facts": "Dikamore tse 4 · 104 m² · 2 450 000 kr"
+          },
+          "three": {
+            "title": "Ntlo e kganyang e arolelanwang",
+            "facts": "Dikamore tse 4 · 118 m² · 3 150 000 kr"
+          }
+        },
+        "send": "Romela tlaleho ho moreki",
+        "sent": "Tlaleho e rometswe ho moreki"
+      },
+      "industries": {
+        "heading": "Sethala se le seng bakeng sa lefapha lohle",
+        "now": "Jwale",
+        "soon": "Haufinyane",
+        "agents": {
+          "title": "Baemedi ba matlo",
+          "text": "Tshehetso ya AI sebokeng le moreki e hokahanyang bareki le thepa ya ofisi ka boyona mme e lokisetsa tlaleho ya ho isa hae."
+        },
+        "property": {
+          "title": "Dikhampani tsa thepa le batsamaisi",
+          "text": "Thuso ka ho hiriswa, dipotso tsa bahiri le mosebetsi wa dipampiri, e le hore ho be le nako e ngata bakeng sa tsamaiso ka boyona."
+        },
+        "build": {
+          "title": "Kaho",
+          "text": "Ditokomane tse bohlale le mesebetsi e mmalwa e iphetang letsatsi le leng le le leng, ho tloha moralong ho isa ho nehelaneng."
+        }
+      },
+      "instagram": "Latela Realt AI Work ho Instagram"
+    }
+  },
+  "nav": {
+    "primary": "Tsamaiso e ka sehloohong",
+    "findMyHome": "Fumana lehae la ka"
+  },
+  "footer": {
+    "tagline": "Realt AI e o thusa ho utlwisisa dintho tseo o di beang pele pele o sheba matlo.",
+    "copyright": "© {year} Realt AI. Ditokelo tsohle di sireleditswe.",
+    "privacyLink": "Leano la lekunutu",
+    "termsLink": "Dipehelo tsa tshebediso",
+    "contactHeading": "Ikopanye le rona",
+    "contactIntro": "Ikopanye le molaodi wa rona e moholo le moetsi ya ka sehloohong bakeng sa dipotso, ditshebedisano le tse ding.",
+    "followHeading": "Re latele",
+    "legalNav": "Dihokelo tsa molao"
+  },
+  "metadata": {
+    "title": "Realt AI – Etsa diqeto tse betere tsa matlo",
+    "description": "Realt AI ke mothusi wa diqeto ya bohlale ya o thusang ho utlwisisa dintho tseo o di beang pele, ho lekanya melemo le mathata le ho kgetha lehae le nepahetseng ka boitshepo."
+  },
+  "common": {
+    "skipToContent": "Tlolela dikahare tse ka sehloohong"
+  },
+  "locale": {
+    "search": "Batla puo",
+    "noResults": "Ha ho puo e fumanweng",
+    "label": "Puo"
+  },
+  "accountMenu": {
+    "menuLabel": "Lenane la akhaonte",
+    "signIn": "Kena",
+    "signInTitle": "Kena",
+    "signInDescription": "Kena ho boloka dipatlo le ho tswela pele moo o emisitseng teng.",
+    "profile": "Profaele",
+    "settings": "Disetting",
+    "mySearches": "Dipatlo tse bolokilweng",
+    "signOut": "Tswa"
+  },
+  "welcome": {
+    "back": "Rea o amohela hape, {name}",
+    "first": "Rea o amohela, {name}",
+    "backNoName": "Rea o amohela hape",
+    "firstNoName": "Rea o amohela"
+  },
+  "notFound": {
+    "title": "Leqephe lena ha le eo",
+    "text": "Sehokelo se ka ba se fosahetse, kapa leqephe le fallisitswe.",
+    "home": "Eya leqepheng la lapeng",
+    "search": "Fumana lehae la ka le latelang"
+  },
+  "theme": {
+    "light": "kganya",
+    "dark": "lefifi",
+    "system": "sistimi",
+    "switchLabel": "Fetola sehlooho, hajwale {theme}"
+  }
+}

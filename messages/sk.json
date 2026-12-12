@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Nájdi miesto, kam patríš",
+      "text": "Realt AI vznikol z presvedčenia, že hľadanie domova by malo byť viac než len hľadanie miesta na bývanie. Malo by to byť objavenie miesta, kde sa život môže naozaj rozvinúť.",
+      "scroll": "Posuň sa nadol"
+    },
+    "hero": {
+      "heading": "Hľadáš nový domov? Si na správnom mieste.",
+      "paragraph1": "Či už chceš prenajať byt, kúpiť svoj prvý dom alebo nájsť miesto na nový začiatok, Realt AI ti pomôže na celej ceste. Objavuj nové možnosti, nájdi štvrte, ktoré sedia tvojmu životnému štýlu, a nechaj si pomôcť nájsť domov, ktorý ti naozaj sedí – nielen na papieri, ale aj v každodennom živote.",
+      "paragraph2": "A to najlepšie? Realt AI je pre tých, čo hľadajú bývanie, úplne zadarmo. Žiadne skryté poplatky, žiadne platené vylepšenia ani ďalšie náklady. Sme tu, aby sme ti pomohli nájsť správne miesto – a nemalo by ťa to nič stáť.",
+      "cta": "Nájsť môj ďalší domov"
+    },
+    "showcase": {
+      "label": "Notebook a telefón s rovnakým chatom Realt AI. Niekto napíše, kde chce bývať, dostane zhodu 87 percent a dozvie sa, že aplikácia Realt AI vyjde 15. februára 2027.",
+      "newSearch": "Nové hľadanie",
+      "history": "Nedávne chaty",
+      "syncedPhone": "Synchronizované s telefónom",
+      "syncedLaptop": "Synchronizované s notebookom",
+      "placeholder": "Napíš Realt AI…",
+      "bestMatch": "Najlepšia zhoda",
+      "home": "Svetlý dvojizbový byt s balkónom",
+      "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
+      "lines": {
+        "q1": "Kde chceš bývať? Povedz mi štvrť a mesto.",
+        "q2": "Super. Chceš si prenajať, alebo kúpiť?",
+        "a2": "Kúpiť, dvojizbový s balkónom",
+        "found": "Prešiel som ponuky a našiel ten, ktorý ti sedí najviac.",
+        "app": "Mimochodom, tajomstvo: Realt AI vyjde ako aplikácia pre iPhone a Android 15. februára 2027. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "O nás",
+      "statement": "Budujeme najmúdrejší spôsob, ako nájsť miesto, kam patríš.",
+      "cols": {
+        "what": {
+          "title": "Čo robíme",
+          "text": "Realt AI rozumie tvojim potrebám, rozpočtu aj každodennému životu a nájde bývanie, ktoré ti naozaj sedí. Každé odporúčanie je vysvetlené, aby si vedel prečo."
+        },
+        "money": {
+          "title": "Ako zarábame",
+          "text": "Realt AI je a zostane zadarmo pre tých, čo hľadajú bývanie. Zarábame na spolupráci s realitnými maklérmi a bytovými spoločnosťami, nikdy na tebe."
+        },
+        "vision": {
+          "title": "Naša vízia",
+          "text": "Začali sme so študentmi a mladými ľuďmi. Teraz budujeme pre celý trh s bývaním, najprv vo Švédsku a potom vo zvyšku sveta."
+        }
+      },
+      "stats": {
+        "freeLabel": "Zadarmo pre hľadajúcich bývanie",
+        "launchLabel": "Spustenie vo Švédsku",
+        "aiLabel": "Ktorá vysvetlí každú voľbu"
+      }
+    },
+    "countdown": {
+      "date": "1. FEB 2027 · 10:00",
+      "eyebrow": "Spustenie",
+      "heading": "Spustenie 1. februára 2027 o 10:00",
+      "sweden": "Začíname vo Švédsku.",
+      "days": "dní",
+      "hours": "hodín",
+      "minutes": "minút",
+      "seconds": "sekúnd",
+      "launched": "Realt AI je spustený.",
+      "waitlist": {
+        "heading": "Pridaj sa na čakaciu listinu",
+        "description": "Zadaj svoj e-mail a pošleme ti jedinú správu, keď Realt AI spustíme.",
+        "placeholder": "Tvoja e-mailová adresa",
+        "button": "Pridať sa",
+        "sending": "Pridávam…",
+        "success": "Si na zozname. Napíšeme ti, keď Realt AI spustíme.",
+        "invalid": "Zadaj platnú e-mailovú adresu.",
+        "error": "Niečo sa pokazilo. Skús to znova.",
+        "consent": "Tvoj e-mail použijeme len na to, aby sme ťa informovali o spustení."
+      }
+    },
+    "how": {
+      "heading": "Ako funguje Realt AI?",
+      "subheading": "Väčšina vyhľadávačov ti len ukazuje nehnuteľnosti. Realt AI začína pri tebe: zistí, na čom záleží, poctivo to zváži a každé odporúčanie vysvetlí.",
+      "steps": {
+        "describe": {
+          "title": "Rozumie ti bežnými slovami",
+          "description": "Píš, ako hovoríš. Realt AI vyčíta z tvojich slov rozpočet, dochádzanie, priestor, životný štýl aj to, čo neprichádza do úvahy, a vytvorí z toho prehľadný profil."
+        },
+        "weights": {
+          "title": "Naučí sa, na čom záleží najviac",
+          "description": "Nie každé želanie váži rovnako. Tvoje priority sa stanú váhami, takže výsledok určuje to, na čom ti záleží najviac."
+        },
+        "conflicts": {
+          "title": "Odhalí rozpory skôr ako ty",
+          "description": "Keď dve želania ťahajú opačným smerom, Realt AI ti to hneď povie a pomôže ti vybrať, namiesto toho, aby predstieral, že môžeš mať všetko."
+        },
+        "score": {
+          "title": "Hodnotí každý byt transparentne",
+          "description": "Každý byt dostane skóre zhody podľa tvojich vážených priorít, s dôvodmi za aj proti, bez čiernych skriniek."
+        }
+      },
+      "visual": {
+        "message": "Sme dvaja, trojizbový byt v Štokholme, do 4 miliónov kr, najviac 30 minút do práce, pokojná štvrť.",
+        "chipBudget": "Rozpočet ≤ 4 000 000 kr",
+        "chipCommute": "Dochádzanie ≤ 30 min",
+        "chipSpace": "3 izby",
+        "chipLifestyle": "Pokojná štvrť",
+        "weightBudget": "Rozpočet",
+        "weightCommute": "Dochádzanie",
+        "weightSpace": "Priestor",
+        "conflictTitle": "Konflikt priorít",
+        "conflictA": "Pokojná štvrť",
+        "conflictB": "Rušné centrum",
+        "conflictHint": "Tieto veci často idú proti sebe. Čo je dôležitejšie?",
+        "score": "Zhoda 87 %",
+        "reasonBudget": "V rámci rozpočtu",
+        "reasonCommute": "24 min do práce",
+        "reasonTradeoff": "Bez parkovacieho miesta",
+        "caption": "Ilustračný príklad."
+      }
+    },
+    "features": {
+      "eyebrow": "Funkcie",
+      "heading": "Viac než obyčajné hľadanie",
+      "caption": "Ilustračné príklady.",
+      "visual": {
+        "work": "Práca",
+        "gym": "Posilňovňa",
+        "friends": "Priatelia",
+        "minutes": "min"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Preskúmaj život okolo bývania",
+          "text": "Pozri sa, ako ďaleko je to do práce, do posilňovne a za priateľmi a čo je hneď za rohom: obchody, parky a MHD. Všetko na jednej mape, ešte pred obhliadkou.",
+          "label": "Mapa s bytom v strede a časmi cesty do práce (22 min), do posilňovne (6 min) a za priateľmi (15 min), plus obchody, parky a MHD v okolí.",
+          "filters": {
+            "groceries": "Obchody",
+            "parks": "Parky",
+            "transit": "MHD"
+          }
+        },
+        "report": {
+          "title": "Tvoja rozhodovacia správa",
+          "text": "Keď ťa Realt AI spozná, dostaneš správu s bytmi, ktoré ti sedia najviac, prečo ti sedia a v čom možno budeš musieť ustúpiť. Ulož si ju alebo ju zdieľaj s tým, s kým budeš bývať.",
+          "label": "Rozhodovacia správa, v ktorej je najlepšou zhodou svetlý trojizbový byt s balkónom na 87 %, s dôvodmi za aj proti, a ďalšie dve možnosti na 81 % a 74 %.",
+          "visual": {
+            "save": "Uložiť",
+            "share": "Zdieľať",
+            "title": "Tvoja rozhodovacia správa",
+            "bestMatch": "Najlepšia zhoda",
+            "home": "Svetlý byt s balkónom",
+            "facts": "3 izby · 74 m² · 3 950 000 kr",
+            "pro1": "V rámci rozpočtu",
+            "pro2": "24 min do práce",
+            "pro3": "Tichá ulica pri parku",
+            "con1": "Bez výťahu",
+            "more": "Ďalšie dobré možnosti",
+            "alt1": "Radový dom v pokojnej štvrti",
+            "alt2": "Byt s veľkým balkónom"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Tak na čo čakáš? Nájdi domov svojich snov.",
+      "text": "Stačí pár minút, aby si Realt AI povedal, na čom ti záleží. Úplne zadarmo, bez háčika.",
+      "steps": {
+        "tell": "Povedz nám, čo chceš",
+        "report": "Získaj rozhodovaciu správu",
+        "home": "Nájdi svoj domov"
+      },
+      "button": "Začať"
+    },
+    "work": {
+      "heading": "Pracuješ v realitách? Pozri si Realt AI Work.",
+      "text": "AI, ktorá pomáha firmám v oblasti nehnuteľností a stavebníctva s každodennou prácou, od automatizácie po múdrejšie nástroje. Aby bola tvoja práca jednoduchšia a rýchlejšia.",
+      "text2": "Veľká časť práce v odvetví padne na stále tie isté úlohy: zbieranie informácií, skladanie podkladov a odpovedanie na tie isté otázky. Realt AI Work sa o tieto časti postará, aby si mohol venovať čas tomu, čo naozaj potrebuje teba.",
+      "status": "Práve vzniká: Realt AI Work pre realitných maklérov",
+      "tablet": {
+        "label": "Tablet s Realt AI Work na stretnutí s klientom: maklér napíše, čo klient hľadá, Work vyberie tri najvhodnejšie nehnuteľnosti kancelárie a správa odíde klientovi.",
+        "office": "Tvoja realitná kancelária",
+        "nav": {
+          "meeting": "Stretnutie s klientom",
+          "listings": "Naše nehnuteľnosti",
+          "reports": "Správy"
+        },
+        "onlyOurs": "Len nehnuteľnosti kancelárie",
+        "placeholder": "Opíš, čo klient hľadá …",
+        "request": "Rodina s jedným dieťaťom. Dom alebo radový dom, najviac 3,2 milióna, blízko školy a prírody.",
+        "found": "Tomuto klientovi zodpovedajú tri nehnuteľnosti kancelárie. Tu sú, tá najlepšia prvá.",
+        "listings": {
+          "one": {
+            "title": "Dom so záhradou",
+            "facts": "5 izieb · 142 m² · 2 950 000 kr"
+          },
+          "two": {
+            "title": "Radový dom pri škole",
+            "facts": "4 izby · 104 m² · 2 450 000 kr"
+          },
+          "three": {
+            "title": "Svetlý dvojdom",
+            "facts": "4 izby · 118 m² · 3 150 000 kr"
+          }
+        },
+        "send": "Poslať správu klientovi",
+        "sent": "Správa bola odoslaná klientovi"
+      },
+      "industries": {
+        "heading": "Jedna platforma pre celé odvetvie",
+        "now": "Teraz",
+        "soon": "Čoskoro",
+        "agents": {
+          "title": "Realitní makléri",
+          "text": "Podpora AI na stretnutí s klientom, ktorá klienta prepojí s nehnuteľnosťami kancelárie a pripraví správu, ktorú si odnesie domov."
+        },
+        "property": {
+          "title": "Realitné spoločnosti a správcovia",
+          "text": "Pomoc s prenájmom, otázkami nájomníkov a papierovaním, aby zostalo viac času na samotnú správu."
+        },
+        "build": {
+          "title": "Stavebníctvo",
+          "text": "Múdrejšie podklady a menej opakovaných úloh v každodennej práci, od plánovania po odovzdanie."
+        }
+      },
+      "instagram": "Sleduj Realt AI Work na Instagrame"
+    }
+  },
+  "nav": {
+    "primary": "Hlavná navigácia",
+    "findMyHome": "Nájsť môj domov"
+  },
+  "footer": {
+    "tagline": "Realt AI ti pomôže pochopiť tvoje priority skôr, než sa začneš pozerať na byty.",
+    "copyright": "© {year} Realt AI. Všetky práva vyhradené.",
+    "privacyLink": "Zásady ochrany súkromia",
+    "termsLink": "Podmienky používania",
+    "contactHeading": "Kontaktuj nás",
+    "contactIntro": "Obráť sa na nášho generálneho riaditeľa a hlavného vývojára s otázkami, spoluprácou a ďalším.",
+    "followHeading": "Sleduj nás",
+    "legalNav": "Právne odkazy"
+  },
+  "metadata": {
+    "title": "Realt AI – Rozhoduj sa o bývaní lepšie",
+    "description": "Realt AI je múdry asistent na rozhodovanie, ktorý ti pomôže pochopiť tvoje priority, zvážiť klady a zápory a s istotou vybrať správne bývanie."
+  },
+  "common": {
+    "skipToContent": "Prejsť na hlavný obsah"
+  },
+  "locale": {
+    "search": "Hľadať jazyk",
+    "noResults": "Nenašiel sa žiadny jazyk",
+    "label": "Jazyk"
+  },
+  "accountMenu": {
+    "menuLabel": "Ponuka účtu",
+    "signIn": "Prihlásiť sa",
+    "signInTitle": "Prihlásiť sa",
+    "signInDescription": "Prihlás sa, aby si mohol ukladať hľadania a pokračovať tam, kde si skončil.",
+    "profile": "Profil",
+    "settings": "Nastavenia",
+    "mySearches": "Uložené hľadania",
+    "signOut": "Odhlásiť sa"
+  },
+  "welcome": {
+    "back": "Vitaj späť, {name}",
+    "first": "Vitaj, {name}",
+    "backNoName": "Vitaj späť",
+    "firstNoName": "Vitaj"
+  },
+  "notFound": {
+    "title": "Táto stránka neexistuje",
+    "text": "Odkaz je možno nesprávny alebo bola stránka presunutá.",
+    "home": "Na úvodnú stránku",
+    "search": "Nájsť môj ďalší domov"
+  },
+  "theme": {
+    "light": "svetlý",
+    "dark": "tmavý",
+    "system": "systémový",
+    "switchLabel": "Zmeniť motív, teraz {theme}"
+  }
+}

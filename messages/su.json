@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Panggihan tempat anu anjeun rasa milik anjeun",
+      "text": "Realt AI diadegkeun kalayan kayakinan yén néangan imah kudu leuwih ti saukur manggihan tempat pikeun cicing. Kudu ngeunaan manggihan tempat dimana kahirupan bisa mekar sabenerna.",
+      "scroll": "Gulung ka handap"
+    },
+    "hero": {
+      "heading": "Keur néangan imah anyar? Anjeun aya di tempat anu pas.",
+      "paragraph1": "Naha anjeun hayang nyéwa apartemen, meuli imah munggaran atawa manggihan tempat pikeun ngamimitian anyar, Realt AI ngabantu anjeun salila lalampahan néangan tempat cicing. Jelajah kasempetan anyar, panggihan wewengkon anu cocog jeung gaya hirup anjeun sarta meunangkeun bantuan pikeun manggihan imah anu bener-bener pas – lain ngan dina kertas, tapi ogé dina kahirupan sapopoé.",
+      "paragraph2": "Jeung anu pangalusna? Realt AI gratis pisan pikeun anu néangan imah. Euweuh biaya disumputkeun, euweuh paningkatan mayar sarta euweuh biaya tambahan. Kami aya di dieu pikeun ngabantu anjeun manggihan tempat anu pas – sarta éta teu kudu ngaluarkeun duit sapeser ogé.",
+      "cta": "Panggihan imah kuring salajengna"
+    },
+    "showcase": {
+      "label": "Laptop jeung telepon anu némbongkeun obrolan Realt AI anu sarua. Aya jalma ngetik dimana manéhna hayang cicing, meunang kacocogan 87 persén sarta nyaho yén aplikasi Realt AI bakal datang tanggal 15 Pébruari 2027.",
+      "newSearch": "Pamilarian anyar",
+      "history": "Obrolan panganyarna",
+      "syncedPhone": "Disinkronkeun jeung telepon",
+      "syncedLaptop": "Disinkronkeun jeung laptop",
+      "placeholder": "Kirim pesen ka Realt AI…",
+      "bestMatch": "Pangcocogna",
+      "home": "Apartemen caang hiji kamar saré kalayan balkon",
+      "homeFacts": "Södermalm · 54 m² · 3.950.000 kr",
+      "lines": {
+        "q1": "Dimana anjeun hayang cicing? Béjakeun wewengkon jeung kotana.",
+        "q2": "Alus pisan. Anjeun hayang nyéwa atawa meuli?",
+        "a2": "Meuli, hiji kamar saré kalayan balkon",
+        "found": "Kuring geus mariksa imah-imah sarta manggihan anu pangcocogna pikeun anjeun.",
+        "app": "Ku jalan kitu, hiji rusiah: Realt AI bakal datang salaku aplikasi pikeun iPhone jeung Android tanggal 15 Pébruari 2027. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Ngeunaan kami",
+      "statement": "Kami keur ngawangun cara anu pangpinterna pikeun manggihan tempat anu anjeun rasa milik anjeun.",
+      "cols": {
+        "what": {
+          "title": "Naon anu kami lakukeun",
+          "text": "Realt AI ngarti kabutuhan, anggaran jeung kahirupan sapopoé anjeun, sarta manggihan imah anu bener-bener cocog pikeun anjeun. Unggal saran dijelaskeun sangkan anjeun nyaho alesanana."
+        },
+        "money": {
+          "title": "Kumaha kami meunang duit",
+          "text": "Realt AI gratis sarta bakal tetep gratis pikeun anu néangan imah. Kami meunang duit tina kamitraan jeung agén properti sarta pausahaan perumahan, moal pernah ti anjeun."
+        },
+        "vision": {
+          "title": "Visi kami",
+          "text": "Kami ngamimitian ti mahasiswa jeung nonoman. Ayeuna kami ngawangun pikeun sakabéh pasar perumahan, mimiti di Swédia tuluy di sakuliah dunya."
+        }
+      },
+      "stats": {
+        "freeLabel": "Gratis pikeun anu néangan imah",
+        "launchLabel": "Peluncuran di Swédia",
+        "aiLabel": "Anu ngajelaskeun unggal pilihan"
+      }
+    },
+    "countdown": {
+      "date": "1 PÉB 2027 · 10.00",
+      "eyebrow": "Peluncuran",
+      "heading": "Peluncuran tanggal 1 Pébruari 2027 jam 10.00",
+      "sweden": "Kami ngamimitian di Swédia.",
+      "days": "poé",
+      "hours": "jam",
+      "minutes": "menit",
+      "seconds": "detik",
+      "launched": "Realt AI geus diluncurkeun.",
+      "waitlist": {
+        "heading": "Gabung kana daptar antosan",
+        "description": "Asupkeun email anjeun sarta kami bakal ngirim hiji pesen wungkul nalika Realt AI diluncurkeun.",
+        "placeholder": "Alamat email anjeun",
+        "button": "Gabung",
+        "sending": "Keur gabung…",
+        "success": "Anjeun geus aya dina daptar. Kami bakal ngirim email nalika Realt AI diluncurkeun.",
+        "invalid": "Asupkeun alamat email anu valid.",
+        "error": "Aya anu salah. Coba deui.",
+        "consent": "Kami ngan ngagunakeun email anjeun pikeun ngabéjaan ngeunaan peluncuran."
+      }
+    },
+    "how": {
+      "heading": "Kumaha Realt AI digawé?",
+      "subheading": "Lolobana layanan pamilarian ngan némbongkeun imah. Realt AI dimimitian ti anjeun: diajar naon anu penting, nimbang sacara jujur sarta ngajelaskeun unggal saran.",
+      "steps": {
+        "describe": {
+          "title": "Ngarti anjeun dina basa basajan",
+          "description": "Tulis saperti anjeun ngomong. Realt AI maca anggaran, perjalanan ka kantor, rohangan, gaya hirup jeung hal anu pisan teu ditarima tina kecap anjeun sorangan, tuluy dijieun profil anu tertata."
+        },
+        "weights": {
+          "title": "Diajar naon anu pangpentingna",
+          "description": "Henteu sakabéh kahayang boga beurat anu sarua. Prioritas anjeun jadi beurat, sangkan anu pangpentingna pikeun anjeun anu nangtukeun hasilna."
+        },
+        "conflicts": {
+          "title": "Ningali pasualan saméméh anjeun",
+          "description": "Nalika dua kahayang narik ka arah anu béda, Realt AI langsung ngabéjaan sarta ngabantu anjeun milih, tinimbang pura-pura anjeun bisa meunang sagala rupa."
+        },
+        "score": {
+          "title": "Méré skor unggal imah sacara transparan",
+          "description": "Unggal imah meunang skor kacocogan dumasar kana prioritas anjeun anu dibobot, kalayan alesan pro jeung kontra, euweuh kotak hideung."
+        }
+      },
+      "visual": {
+        "message": "Kami duaan, imah 3 kamar di Stockholm, di handap 4 juta kr, paling lila 30 menit ka kantor, wewengkon anu tiis.",
+        "chipBudget": "Anggaran ≤ 4.000.000 kr",
+        "chipCommute": "Perjalanan ≤ 30 mnt",
+        "chipSpace": "3 kamar",
+        "chipLifestyle": "Wewengkon tiis",
+        "weightBudget": "Anggaran",
+        "weightCommute": "Perjalanan",
+        "weightSpace": "Rohangan",
+        "conflictTitle": "Pasualan prioritas",
+        "conflictA": "Wewengkon tiis",
+        "conflictB": "Puseur kota anu ramé",
+        "conflictHint": "Dua hal ieu remen pacogrégan. Mana anu leuwih penting?",
+        "score": "Cocog 87%",
+        "reasonBudget": "Dina anggaran anjeun",
+        "reasonCommute": "24 mnt ka kantor",
+        "reasonTradeoff": "Parkir henteu kaasup",
+        "caption": "Conto ilustrasi."
+      }
+    },
+    "features": {
+      "eyebrow": "Fitur",
+      "heading": "Leuwih ti pamilarian biasa",
+      "caption": "Conto ilustrasi.",
+      "visual": {
+        "work": "Kantor",
+        "gym": "Gym",
+        "friends": "Babaturan",
+        "minutes": "mnt"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Jelajah kahirupan di sabudeureun imah",
+          "text": "Tingali sabaraha jauhna kantor, gym jeung babaturan, sarta naon anu aya di deukeut: toko dahareun, taman jeung transportasi umum. Sadayana dina hiji peta, saméméh anjeun indit ningali.",
+          "label": "Peta kalayan imah di tengah jeung waktu perjalanan ka kantor (22 mnt), gym (6 mnt) jeung babaturan (15 mnt), ogé toko dahareun, taman jeung transportasi umum di deukeut.",
+          "filters": {
+            "groceries": "Toko dahareun",
+            "parks": "Taman",
+            "transit": "Transportasi"
+          }
+        },
+        "report": {
+          "title": "Laporan kaputusan anjeun",
+          "text": "Sanggeus Realt AI wawuh ka anjeun, anjeun meunang laporan imah anu pangcocogna, naha cocog sarta dimana meureun anjeun kudu kompromi. Simpen atawa bagikeun ka jalma anu bakal cicing bareng anjeun.",
+          "label": "Laporan kaputusan anu pangcocogna nyaéta apartemen caang dua kamar saré kalayan balkon dina 87%, kalayan alesan pro jeung kontra, sarta dua pilihan séjén dina 81% jeung 74%.",
+          "visual": {
+            "save": "Simpen",
+            "share": "Bagikeun",
+            "title": "Laporan kaputusan anjeun",
+            "bestMatch": "Pangcocogna",
+            "home": "Apartemen caang kalayan balkon",
+            "facts": "3 kamar · 74 m² · 3.950.000 kr",
+            "pro1": "Dina anggaran anjeun",
+            "pro2": "24 mnt ka kantor",
+            "pro3": "Jalan tiis deukeut taman",
+            "con1": "Euweuh lift",
+            "more": "Pilihan alus séjénna",
+            "alt1": "Imah gandéng di wewengkon tiis",
+            "alt2": "Apartemen kalayan balkon gedé"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Jadi, naon anu diantosan? Panggihan imah impian anjeun.",
+      "text": "Ngan butuh sababaraha menit pikeun ngabéjaan Realt AI naon anu penting pikeun anjeun. Gratis pisan, euweuh jebakan.",
+      "steps": {
+        "tell": "Béjakeun naon anu anjeun hayangkeun",
+        "report": "Kéngingkeun laporan kaputusan anjeun",
+        "home": "Panggihan imah anjeun"
+      },
+      "button": "Mimitian"
+    },
+    "work": {
+      "heading": "Damel di bidang properti? Tingali Realt AI Work.",
+      "text": "AI anu ngabantu pausahaan properti jeung konstruksi dina pagawéan sapopoé, ti otomatisasi nepi ka alat anu leuwih pinter. Sangkan pagawéan anjeun leuwih gampang jeung gancang.",
+      "text2": "Lolobana pagawéan di industri ieu béak ku tugas anu sarua deui jeung deui: ngumpulkeun informasi, nyiapkeun dokumén jeung ngajawab patarosan anu sarua. Realt AI Work nyokot alih bagian éta, sangkan anjeun bisa ngagunakeun waktu pikeun hal anu bener-bener butuh anjeun.",
+      "status": "Ayeuna keur dikembangkeun: Realt AI Work pikeun agén properti",
+      "tablet": {
+        "label": "Tablet kalayan Realt AI Work dina rapat klien: agén ngetik naon anu dipilarian klien, Work milih tilu properti kantor anu pangcocogna sarta laporanana dikirim ka klien.",
+        "office": "Agénsi anjeun",
+        "nav": {
+          "meeting": "Rapat klien",
+          "listings": "Properti kami",
+          "reports": "Laporan"
+        },
+        "onlyOurs": "Ngan properti kantor",
+        "placeholder": "Jelaskeun naon anu dipilarian klien …",
+        "request": "Kulawarga kalayan hiji budak. Imah atawa imah gandéng, paling loba 3,2 juta, deukeut sakola jeung alam.",
+        "found": "Tilu properti kantor cocog pikeun klien ieu. Ieu, anu pangalusna heula.",
+        "listings": {
+          "one": {
+            "title": "Imah kalayan kebon",
+            "facts": "5 kamar · 142 m² · 2.950.000 kr"
+          },
+          "two": {
+            "title": "Imah gandéng deukeut sakola",
+            "facts": "4 kamar · 104 m² · 2.450.000 kr"
+          },
+          "three": {
+            "title": "Imah kembar anu caang",
+            "facts": "4 kamar · 118 m² · 3.150.000 kr"
+          }
+        },
+        "send": "Kirim laporan ka klien",
+        "sent": "Laporan geus dikirim ka klien"
+      },
+      "industries": {
+        "heading": "Hiji platform pikeun sakabéh industri",
+        "now": "Ayeuna",
+        "soon": "Geura datang",
+        "agents": {
+          "title": "Agén properti",
+          "text": "Pangrojong AI dina rapat klien anu nyocogkeun klien jeung properti kantor sorangan sarta nyiapkeun laporan pikeun dibawa ka imah."
+        },
+        "property": {
+          "title": "Pausahaan properti jeung pangurus",
+          "text": "Bantuan pikeun nyéwakeun, patarosan panyéwa jeung urusan kertas, sangkan leuwih loba waktu pikeun pangurusan sabenerna."
+        },
+        "build": {
+          "title": "Konstruksi",
+          "text": "Dokuméntasi anu leuwih pinter jeung tugas anu diulang-ulang leuwih saeutik unggal poé, ti perencanaan nepi ka serah terima."
+        }
+      },
+      "instagram": "Tuturkeun Realt AI Work di Instagram"
+    }
+  },
+  "nav": {
+    "primary": "Navigasi utama",
+    "findMyHome": "Panggihan imah kuring"
+  },
+  "footer": {
+    "tagline": "Realt AI ngabantu anjeun ngarti prioritas anjeun saméméh ningali imah.",
+    "copyright": "© {year} Realt AI. Hak cipta ditangtayungan.",
+    "privacyLink": "Kawijakan privasi",
+    "termsLink": "Sarat pamakéan",
+    "contactHeading": "Hubungi kami",
+    "contactIntro": "Hubungi CEO jeung pamekar utama kami pikeun patarosan, kamitraan jeung sajabana.",
+    "followHeading": "Tuturkeun kami",
+    "legalNav": "Tumbu hukum"
+  },
+  "metadata": {
+    "title": "Realt AI – Jieun kaputusan perumahan anu leuwih alus",
+    "description": "Realt AI mangrupa asistén kaputusan anu pinter anu ngabantu anjeun ngarti prioritas, nimbang kaunggulan jeung kakurangan, sarta milih imah anu pas kalayan yakin."
+  },
+  "common": {
+    "skipToContent": "Langsung ka eusi utama"
+  },
+  "locale": {
+    "search": "Pilarian basa",
+    "noResults": "Euweuh basa anu kapanggih",
+    "label": "Basa"
+  },
+  "accountMenu": {
+    "menuLabel": "Ménu akun",
+    "signIn": "Asup",
+    "signInTitle": "Asup",
+    "signInDescription": "Asup pikeun nyimpen pamilarian jeung neruskeun ti tempat anjeun eureun.",
+    "profile": "Profil",
+    "settings": "Setélan",
+    "mySearches": "Pamilarian anu disimpen",
+    "signOut": "Kaluar"
+  },
+  "welcome": {
+    "back": "Wilujeng sumping deui, {name}",
+    "first": "Wilujeng sumping, {name}",
+    "backNoName": "Wilujeng sumping deui",
+    "firstNoName": "Wilujeng sumping"
+  },
+  "notFound": {
+    "title": "Kaca ieu teu aya",
+    "text": "Tumbuna meureun salah, atawa kacana geus dipindahkeun.",
+    "home": "Ka kaca utama",
+    "search": "Panggihan imah kuring salajengna"
+  },
+  "theme": {
+    "light": "caang",
+    "dark": "poék",
+    "system": "sistem",
+    "switchLabel": "Ganti téma, ayeuna {theme}"
+  }
+}

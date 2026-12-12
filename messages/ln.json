@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Luka esika oyo ozali koyoka ete ezali ya yo",
+      "text": "Realt AI esalemaki na kondima ete koluka ndako esengeli koleka kaka kozwa esika ya kofanda. Esengeli kozala kozwa esika oyo bomoi ekoki kofuluka solo.",
+      "scroll": "Kitisa na nse"
+    },
+    "hero": {
+      "heading": "Ozali koluka ndako ya sika? Ozali na esika ya malamu.",
+      "paragraph1": "Ezala olingi kofuta ndako, kosomba ndako na yo ya liboso to kozwa esika ya kobanda sika, Realt AI esalisaka yo na mobembo mobimba ya koluka esika ya kofanda. Talá makoki ya sika, luka bisika oyo ekokani na lolenge na yo ya bomoi mpe zwa lisalisi ya kozwa ndako oyo ebongi na yo solo – kaka na mokanda te, kasi mpe na bomoi ya mokolo na mokolo.",
+      "paragraph2": "Mpe eloko ya malamu koleka? Realt AI ezali ofele mobimba mpo na baluki ndako. Mbongo ya kobombama ezali te, bobongisi ya kofuta ezali te mpe mbongo ya kobakisa ezali te. Tozali awa mpo na kosalisa yo ozwa esika oyo ebongi – mpe esengeli te kosala yo ata santime moko.",
+      "cta": "Luka ndako na ngai oyo ekolanda"
+    },
+    "showcase": {
+      "label": "Ordinatere ya maboko mpe telefone oyo emonisi lisolo moko ya Realt AI. Moto moko akomi esika alingi kofanda, azwi bokokani ya 87 na nkama mpe ayebi ete application ya Realt AI ekoya na 15 Février 2027.",
+      "newSearch": "Boluki ya sika",
+      "history": "Masolo ya sika",
+      "syncedPhone": "Ekangisami na telefone",
+      "syncedLaptop": "Ekangisami na ordinatere",
+      "placeholder": "Komela Realt AI…",
+      "bestMatch": "Bokokani ya malamu koleka",
+      "home": "Ndako ya pole na shambre moko ya kolala mpe balkó",
+      "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
+      "lines": {
+        "q1": "Olingi kofanda wapi? Yebisa ngai quartier mpe engumba.",
+        "q2": "Malamu mingi. Olingi kofuta to kosomba?",
+        "a2": "Kosomba, shambre moko ya kolala na balkó",
+        "found": "Natali bandako mpe nazwi oyo ebongi na yo koleka.",
+        "app": "Na nzela, sekele moko: Realt AI ekoya lokola application mpo na iPhone mpe Android na 15 Février 2027. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Mpo na biso",
+      "statement": "Tozali kotonga nzela ya mayele koleka mpo na kozwa esika oyo ozali koyoka ete ezali ya yo.",
+      "cols": {
+        "what": {
+          "title": "Oyo tosalaka",
+          "text": "Realt AI ezali koyeba bamposa na yo, mbongo na yo mpe bomoi na yo ya mokolo na mokolo, mpe ezali koluka bandako oyo ebongi na yo solo. Toli nyonso elimbolami mpo oyeba ntina."
+        },
+        "money": {
+          "title": "Ndenge tozwaka mbongo",
+          "text": "Realt AI ezali ofele mpe ekotikala ofele mpo na baluki ndako. Tozwaka mbongo na nzela ya boyokani na bateki bandako mpe bakompanyi ya bandako, epai na yo soki moke te."
+        },
+        "vision": {
+          "title": "Emoneli na biso",
+          "text": "Tobandaki na bayekoli mpe bilenge. Sikoyo tozali kotonga mpo na zando mobimba ya bandako, liboso na Suède mpe sima na mokili mobimba."
+        }
+      },
+      "stats": {
+        "freeLabel": "Ofele mpo na baluki ndako",
+        "launchLabel": "Kofungola na Suède",
+        "aiLabel": "Oyo elimbolaka maponi nyonso"
+      }
+    },
+    "countdown": {
+      "date": "1 FÉV 2027 · 10:00",
+      "eyebrow": "Kofungola",
+      "heading": "Kofungola na 1 Février 2027 na ngonga ya 10:00",
+      "sweden": "Tozali kobanda na Suède.",
+      "days": "mikolo",
+      "hours": "ngonga",
+      "minutes": "miniti",
+      "seconds": "sekonde",
+      "launched": "Realt AI efungwami.",
+      "waitlist": {
+        "heading": "Kota na liste ya kozela",
+        "description": "Tyá email na yo mpe tokotindela yo nsango moko kaka ntango Realt AI ekofungwama.",
+        "placeholder": "Adrɛsi ya email na yo",
+        "button": "Kota",
+        "sending": "Ezali kokota…",
+        "success": "Ozali na liste. Tokotindela yo email ntango Realt AI ekofungwama.",
+        "invalid": "Tyá adrɛsi ya email oyo ebongi.",
+        "error": "Likambo moko esalemi mabe. Meka lisusu.",
+        "consent": "Tosalelaka email na yo kaka mpo na koyebisa yo mpo na kofungola."
+      }
+    },
+    "how": {
+      "heading": "Realt AI esalaka ndenge nini?",
+      "subheading": "Misala mingi ya boluki emonisaka kaka bandako. Realt AI ebandaka na yo: eyekolaka oyo ezali na ntina, emekaka yango na bosembo mpe elimbolaka toli nyonso.",
+      "steps": {
+        "describe": {
+          "title": "Esosolaka yo na monoko ya pete",
+          "description": "Koma ndenge ozali koloba. Realt AI etangaka mbongo, mobembo ya kokende mosala, esika, lolenge ya bomoi mpe makambo oyo okondima soki moke te na maloba na yo moko, mpe ebongolaka yango profil oyo ebongisami."
+        },
+        "weights": {
+          "title": "Eyekolaka oyo ezali na ntina koleka",
+          "description": "Bamposa nyonso ezali na kilo moko te. Makambo oyo otyaka liboso ekomaka kilo, mpo oyo ezali na ntina koleka mpo na yo ekata mbano."
+        },
+        "conflicts": {
+          "title": "Emonaka bokeseni liboso na yo",
+          "description": "Ntango bamposa mibale ezali kobenda na banzela ekeseni, Realt AI eyebisaka yo mbala moko mpe esalisaka yo opona, na esika ya komimonisa lokola okoki kozwa nyonso."
+        },
+        "score": {
+          "title": "Epesaka ndako nyonso pwɛ na polele",
+          "description": "Ndako nyonso ezwaka pwɛ ya bokokani oyo etongami na makambo oyo otyaka liboso na kilo na yango, na bantina ya kondima mpe ya koboya, sanduku ya moindo ezali te."
+        }
+      },
+      "visual": {
+        "message": "Tozali babale, ndako ya bashambre 3 na Stockholm, na nse ya milio 4 kr, miniti 30 mpo na kokende mosala koleka te, quartier ya kimia.",
+        "chipBudget": "Mbongo ≤ 4 000 000 kr",
+        "chipCommute": "Mobembo ≤ 30 min",
+        "chipSpace": "Bashambre 3",
+        "chipLifestyle": "Quartier ya kimia",
+        "weightBudget": "Mbongo",
+        "weightCommute": "Mobembo",
+        "weightSpace": "Esika",
+        "conflictTitle": "Bokeseni ya makambo ya liboso",
+        "conflictA": "Quartier ya kimia",
+        "conflictB": "Katikati ya engumba ya bomoi",
+        "conflictHint": "Mibale oyo ekokanaka mingi te. Nini ezali na ntina koleka?",
+        "score": "87% bokokani",
+        "reasonBudget": "Na kati ya mbongo na yo",
+        "reasonCommute": "Min 24 mpo na mosala",
+        "reasonTradeoff": "Esika ya kotya motuka ezali te",
+        "caption": "Ndakisa kaka."
+      }
+    },
+    "features": {
+      "eyebrow": "Makoki",
+      "heading": "Koleka boluki ya momesano",
+      "caption": "Bandakisa kaka.",
+      "visual": {
+        "work": "Mosala",
+        "gym": "Esika ya masano",
+        "friends": "Baninga",
+        "minutes": "min"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Talá bomoi zingazinga ya ndako",
+          "text": "Talá ndenge mosala, esika ya masano mpe baninga bazali mosika, mpe oyo ezali pene: bandako ya biloko ya kolya, bajardin mpe motuka ya bato nyonso. Nyonso na karte moko, liboso okende kotala.",
+          "label": "Karte oyo ndako ezali katikati na ntango ya mobembo mpo na mosala (min 22), esika ya masano (min 6) mpe baninga (min 15), elongo na bandako ya biloko ya kolya, bajardin mpe motuka ya bato nyonso oyo ezali pene.",
+          "filters": {
+            "groceries": "Bandako ya biloko ya kolya",
+            "parks": "Jardin",
+            "transit": "Motuka"
+          }
+        },
+        "report": {
+          "title": "Rapport na yo ya mokano",
+          "text": "Ntango Realt AI eyebi yo, okozwa rapport ya bandako oyo ebongi na yo koleka, ntina oyo ebongi mpe esika okoki kosala boyokani. Bomba yango to kabola yango na moto oyo okofanda na ye.",
+          "label": "Rapport ya mokano esika bokokani ya malamu koleka ezali ndako ya pole na bashambre mibale ya kolala mpe balkó na 87%, na bantina ya kondima mpe ya koboya, mpe maponi mibale mosusu na 81% mpe 74%.",
+          "visual": {
+            "save": "Bomba",
+            "share": "Kabola",
+            "title": "Rapport na yo ya mokano",
+            "bestMatch": "Bokokani ya malamu koleka",
+            "home": "Ndako ya pole na balkó",
+            "facts": "Bashambre 3 · 74 m² · 3 950 000 kr",
+            "pro1": "Na kati ya mbongo na yo",
+            "pro2": "Min 24 mpo na mosala",
+            "pro3": "Balabala ya kimia pene na jardin",
+            "con1": "Ascenseur ezali te",
+            "more": "Maponi mosusu ya malamu",
+            "alt1": "Ndako ekangami na quartier ya kimia",
+            "alt2": "Ndako na balkó monene"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Bongo ozali kozela nini? Luka ndako ya ndoto na yo.",
+      "text": "Ezwaka kaka miniti moke mpo na koyebisa Realt AI oyo ezali na ntina mpo na yo. Ofele mobimba, motambo ezali te.",
+      "steps": {
+        "tell": "Yebisa biso oyo olingi",
+        "report": "Zwa rapport na yo ya mokano",
+        "home": "Luka ndako na yo"
+      },
+      "button": "Banda"
+    },
+    "work": {
+      "heading": "Osalaka na mosala ya bandako? Talá Realt AI Work.",
+      "text": "AI oyo esalisaka bakompanyi ya bandako mpe ya botongi na mosala ya mokolo na mokolo, banda na automatisation tii na bisaleli ya mayele. Mpo mosala na yo ezala pete mpe noki.",
+      "text2": "Mosala mingi na etape oyo ekendaka na misala moko mbala na mbala: kosangisa makambo, kobongisa mikanda mpe koyanola mituna moko. Realt AI Work ezwaka biteni wana, mpo okoka kosalela ntango na yo na makambo oyo esengeli yo solo.",
+      "status": "Sikoyo ezali kosalema: Realt AI Work mpo na bateki bandako",
+      "tablet": {
+        "label": "Tablette na Realt AI Work na likita na mokiliya: moteki akomi oyo mokiliya alukaka, Work eponi biloko misato ya biro oyo ebongi koleka mpe rapport etindami epai ya mokiliya.",
+        "office": "Agence na yo",
+        "nav": {
+          "meeting": "Likita na mokiliya",
+          "listings": "Biloko na biso",
+          "reports": "Barapport"
+        },
+        "onlyOurs": "Biloko ya biro kaka",
+        "placeholder": "Limbola oyo mokiliya alukaka …",
+        "request": "Libota na mwana moko. Ndako to ndako ekangami, milio 3,2 koleka te, pene na kelasi mpe zamba.",
+        "found": "Biloko misato ya biro ebongi na mokiliya oyo. Tala yango, oyo ya malamu liboso.",
+        "listings": {
+          "one": {
+            "title": "Ndako na jardin",
+            "facts": "Bashambre 5 · 142 m² · 2 950 000 kr"
+          },
+          "two": {
+            "title": "Ndako ekangami pene na bakelasi",
+            "facts": "Bashambre 4 · 104 m² · 2 450 000 kr"
+          },
+          "three": {
+            "title": "Ndako ya pole ya mapasa",
+            "facts": "Bashambre 4 · 118 m² · 3 150 000 kr"
+          }
+        },
+        "send": "Tinda rapport epai ya mokiliya",
+        "sent": "Rapport etindami epai ya mokiliya"
+      },
+      "industries": {
+        "heading": "Plateforme moko mpo na etape mobimba",
+        "now": "Sikoyo",
+        "soon": "Mosika te",
+        "agents": {
+          "title": "Bateki bandako",
+          "text": "Lisalisi ya AI na likita na mokiliya oyo ekokanisaka bakiliya na biloko ya biro yango moko mpe ebongisaka rapport ya komema na ndako."
+        },
+        "property": {
+          "title": "Bakompanyi ya biloko mpe bakambi",
+          "text": "Lisalisi na kofutisa, mituna ya bafuti mpe mikanda, mpo ntango mingi etikala mpo na bokambi solo."
+        },
+        "build": {
+          "title": "Botongi",
+          "text": "Mikanda ya mayele mpe misala moke ya kozongela mokolo na mokolo, banda na mwango tii na kopesa."
+        }
+      },
+      "instagram": "Landa Realt AI Work na Instagram"
+    }
+  },
+  "nav": {
+    "primary": "Botamboli ya monene",
+    "findMyHome": "Luka ndako na ngai"
+  },
+  "footer": {
+    "tagline": "Realt AI esalisaka yo ososola makambo oyo otyaka liboso liboso otala bandako.",
+    "copyright": "© {year} Realt AI. Makoki nyonso ebatelami.",
+    "privacyLink": "Politiki ya sekele",
+    "termsLink": "Mibeko ya kosalela",
+    "contactHeading": "Kutana na biso",
+    "contactIntro": "Kutana na mokambi monene mpe mosali monene ya programme na biso mpo na mituna, boyokani mpe makambo mosusu.",
+    "followHeading": "Landa biso",
+    "legalNav": "Bansinga ya mibeko"
+  },
+  "metadata": {
+    "title": "Realt AI – Zwa mikano ya malamu mpo na ndako",
+    "description": "Realt AI ezali mosalisi ya mikano ya mayele oyo esalisaka yo ososola makambo oyo otyaka liboso, omeka malamu mpe mabe mpe opona ndako oyo ebongi na elikya."
+  },
+  "common": {
+    "skipToContent": "Kende na makambo ya monene"
+  },
+  "locale": {
+    "search": "Luka monoko",
+    "noResults": "Monoko moko te ezwami",
+    "label": "Monoko"
+  },
+  "accountMenu": {
+    "menuLabel": "Menu ya compte",
+    "signIn": "Kota",
+    "signInTitle": "Kota",
+    "signInDescription": "Kota mpo na kobomba baluki mpe kokoba esika otikaki.",
+    "profile": "Profil",
+    "settings": "Mibongiseli",
+    "mySearches": "Baluki oyo ebombami",
+    "signOut": "Bima"
+  },
+  "welcome": {
+    "back": "Boyei malamu lisusu, {name}",
+    "first": "Boyei malamu, {name}",
+    "backNoName": "Boyei malamu lisusu",
+    "firstNoName": "Boyei malamu"
+  },
+  "notFound": {
+    "title": "Lokasa oyo ezali te",
+    "text": "Nsinga ekoki kozala mabe, to lokasa elongolami.",
+    "home": "Kende na lokasa ya liboso",
+    "search": "Luka ndako na ngai oyo ekolanda"
+  },
+  "theme": {
+    "light": "pole",
+    "dark": "molili",
+    "system": "système",
+    "switchLabel": "Bongola thème, sikoyo {theme}"
+  }
+}

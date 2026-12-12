@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Pezani malo amene mumamva kuti ndi anu",
+      "text": "Realt AI idakhazikitsidwa pa chikhulupiriro chakuti kufunafuna nyumba kuyenera kukhala koposa kungopeza malo okhala. Kuyenera kukhala kupeza malo amene moyo ungathe kuyenda bwino kwenikweni.",
+      "scroll": "Pitani pansi"
+    },
+    "hero": {
+      "heading": "Mukufuna nyumba yatsopano? Mwafika pamalo oyenera.",
+      "paragraph1": "Kaya mukufuna kubwereka nyumba, kugula nyumba yanu yoyamba kapena kupeza malo oyambira mwatsopano, Realt AI imakuthandizani paulendo wonse wofunafuna malo okhala. Onani mipata yatsopano, pezani madera ogwirizana ndi moyo wanu ndipo mupeze thandizo lopeza nyumba yomwe ikukuyenererani kwenikweni – osati pa pepala lokha, komanso m'moyo wa tsiku ndi tsiku.",
+      "paragraph2": "Ndipo chabwino koposa? Realt AI ndi yaulere kwathunthu kwa ofunafuna nyumba. Palibe ndalama zobisika, palibe zokweza zolipira ndipo palibe ndalama zowonjezera. Tili pano kukuthandizani kupeza malo oyenera – ndipo sikuyenera kukutayitsani ngakhale tambala.",
+      "cta": "Pezani nyumba yanga yotsatira"
+    },
+    "showcase": {
+      "label": "Laputopu ndi foni zikuwonetsa macheza amodzi a Realt AI. Wina alemba komwe akufuna kukhala, alandira kugwirizana kwa 87 peresenti ndipo adziwa kuti pulogalamu ya Realt AI ikubwera pa 15 Febuluwale 2027.",
+      "newSearch": "Kusaka kwatsopano",
+      "history": "Macheza aposachedwa",
+      "syncedPhone": "Zalumikizidwa ndi foni",
+      "syncedLaptop": "Zalumikizidwa ndi laputopu",
+      "placeholder": "Lemberani Realt AI…",
+      "bestMatch": "Yogwirizana kwambiri",
+      "home": "Nyumba yowala ya chipinda chimodzi chogona yokhala ndi khonde",
+      "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
+      "lines": {
+        "q1": "Mukufuna kukhala kuti? Ndiuzeni dera ndi mzinda.",
+        "q2": "Zabwino. Mukufuna kubwereka kapena kugula?",
+        "a2": "Kugula, chipinda chimodzi chogona chokhala ndi khonde",
+        "found": "Ndayang'ana nyumba ndipo ndapeza yomwe ikukuyenererani kwambiri.",
+        "app": "Mwa njira, chinsinsi: Realt AI ikubwera ngati pulogalamu ya iPhone ndi Android pa 15 Febuluwale 2027. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Za ife",
+      "statement": "Tikumanga njira yanzeru koposa yopezera malo amene mumamva kuti ndi anu.",
+      "cols": {
+        "what": {
+          "title": "Zomwe timachita",
+          "text": "Realt AI imamvetsa zosowa zanu, bajeti yanu ndi moyo wanu wa tsiku ndi tsiku, ndipo imapeza nyumba zomwe zikukuyenererani kwenikweni. Malangizo aliwonse amafotokozedwa kuti mudziwe chifukwa chake."
+        },
+        "money": {
+          "title": "Momwe timapezera ndalama",
+          "text": "Realt AI ndi yaulere ndipo ipitilira kukhala yaulere kwa ofunafuna nyumba. Timapeza ndalama kudzera mu mgwirizano ndi ogulitsa nyumba ndi makampani a nyumba, osati kwa inu."
+        },
+        "vision": {
+          "title": "Masomphenya athu",
+          "text": "Tidayamba ndi ophunzira ndi achinyamata. Tsopano tikumangira msika wonse wa nyumba, choyamba ku Sweden kenako dziko lonse lapansi."
+        }
+      },
+      "stats": {
+        "freeLabel": "Yaulere kwa ofunafuna nyumba",
+        "launchLabel": "Kukhazikitsidwa ku Sweden",
+        "aiLabel": "Yomwe imafotokoza chisankho chilichonse"
+      }
+    },
+    "countdown": {
+      "date": "1 FEB 2027 · 10:00",
+      "eyebrow": "Kukhazikitsidwa",
+      "heading": "Kukhazikitsidwa pa 1 Febuluwale 2027 nthawi ya 10:00",
+      "sweden": "Tikuyambira ku Sweden.",
+      "days": "masiku",
+      "hours": "maola",
+      "minutes": "mphindi",
+      "seconds": "masekondi",
+      "launched": "Realt AI yakhazikitsidwa.",
+      "waitlist": {
+        "heading": "Lowani pa mndandanda wodikira",
+        "description": "Lembani imelo yanu ndipo tidzakutumizirani uthenga umodzi wokha Realt AI ikakhazikitsidwa.",
+        "placeholder": "Adilesi yanu ya imelo",
+        "button": "Lowani",
+        "sending": "Akulowa…",
+        "success": "Muli pa mndandanda. Tidzakutumizirani imelo Realt AI ikakhazikitsidwa.",
+        "invalid": "Chonde lembani adilesi ya imelo yolondola.",
+        "error": "China chake chalakwika. Yesaninso.",
+        "consent": "Timagwiritsa ntchito imelo yanu pokhapokha kukudziwitsani za kukhazikitsidwa."
+      }
+    },
+    "how": {
+      "heading": "Kodi Realt AI imagwira ntchito bwanji?",
+      "subheading": "Ntchito zambiri zosaka zimangokuwonetsani nyumba. Realt AI imayamba ndi inu: imaphunzira zofunika, imaziyeza moona mtima ndipo imafotokoza malangizo aliwonse.",
+      "steps": {
+        "describe": {
+          "title": "Imakumvetsani m'chinenero chosavuta",
+          "description": "Lembani momwe mumalankhulira. Realt AI imawerenga bajeti, ulendo wopita kuntchito, malo, moyo ndi zinthu zomwe simungavomereze konse kuchokera m'mawu anu, ndipo imazipanga mbiri yokonzedwa."
+        },
+        "weights": {
+          "title": "Imaphunzira chofunika kwambiri",
+          "description": "Sizofuna zonse zomwe zili ndi kulemera kofanana. Zinthu zomwe mumaziika patsogolo zimakhala kulemera, kotero chofunika kwambiri kwa inu chimasankha zotsatira."
+        },
+        "conflicts": {
+          "title": "Imawona kusemphana musanaone inu",
+          "description": "Zofuna ziwiri zikakoka mbali zosiyana, Realt AI imakuuzani nthawi yomweyo ndipo imakuthandizani kusankha, m'malo monamizira kuti mutha kupeza zonse."
+        },
+        "score": {
+          "title": "Imapereka zigoli ku nyumba iliyonse mowonekera",
+          "description": "Nyumba iliyonse imalandira zigoli zogwirizana kutengera zinthu zomwe mumaziika patsogolo zolemetsedwa, ndi zifukwa zovomereza ndi zotsutsa, palibe bokosi lakuda."
+        }
+      },
+      "visual": {
+        "message": "Tili awiri, nyumba ya zipinda 3 ku Stockholm, pansi pa mamiliyoni 4 kr, mphindi 30 kupita kuntchito koposa, dera lachete.",
+        "chipBudget": "Bajeti ≤ 4 000 000 kr",
+        "chipCommute": "Ulendo ≤ 30 min",
+        "chipSpace": "Zipinda 3",
+        "chipLifestyle": "Dera lachete",
+        "weightBudget": "Bajeti",
+        "weightCommute": "Ulendo",
+        "weightSpace": "Malo",
+        "conflictTitle": "Kusemphana kwa zofunika",
+        "conflictA": "Dera lachete",
+        "conflictB": "Pakati pa mzinda pamoyo",
+        "conflictHint": "Ziwirizi nthawi zambiri zimasemphana. Ndi chiti chofunika kwambiri?",
+        "score": "87% kugwirizana",
+        "reasonBudget": "Mkati mwa bajeti yanu",
+        "reasonCommute": "Min 24 kupita kuntchito",
+        "reasonTradeoff": "Malo oimika galimoto sakuphatikizidwa",
+        "caption": "Chitsanzo chabe."
+      }
+    },
+    "features": {
+      "eyebrow": "Mawonekedwe",
+      "heading": "Kuposa kusaka kwanthawi zonse",
+      "caption": "Zitsanzo chabe.",
+      "visual": {
+        "work": "Ntchito",
+        "gym": "Malo ochitira masewera",
+        "friends": "Anzanu",
+        "minutes": "min"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Onani moyo wozungulira nyumbayo",
+          "text": "Onani kutalika kwa ntchito, malo ochitira masewera ndi anzanu, ndi zomwe zili pafupi: masitolo a chakudya, mapaki ndi mayendedwe a anthu onse. Zonse pa mapu amodzi, musanapite kukaona.",
+          "label": "Mapu okhala ndi nyumba pakati ndi nthawi zoyenda kupita kuntchito (min 22), ku malo ochitira masewera (min 6) ndi kwa anzanu (min 15), komanso masitolo a chakudya, mapaki ndi mayendedwe a anthu onse apafupi.",
+          "filters": {
+            "groceries": "Masitolo a chakudya",
+            "parks": "Paki",
+            "transit": "Mayendedwe"
+          }
+        },
+        "report": {
+          "title": "Lipoti lanu la chisankho",
+          "text": "Realt AI ikakudziwani, mumalandira lipoti la nyumba zokuyenererani kwambiri, chifukwa chake zikuyenera ndi pamene mungafunike kugonja. Lisungeni kapena mugawane ndi munthu amene mudzakhala naye.",
+          "label": "Lipoti la chisankho pomwe yogwirizana kwambiri ndi nyumba yowala ya zipinda ziwiri zogona yokhala ndi khonde pa 87%, ndi zifukwa zovomereza ndi zotsutsa, ndi zosankha zina ziwiri pa 81% ndi 74%.",
+          "visual": {
+            "save": "Sungani",
+            "share": "Gawanani",
+            "title": "Lipoti lanu la chisankho",
+            "bestMatch": "Yogwirizana kwambiri",
+            "home": "Nyumba yowala yokhala ndi khonde",
+            "facts": "Zipinda 3 · 74 m² · 3 950 000 kr",
+            "pro1": "Mkati mwa bajeti yanu",
+            "pro2": "Min 24 kupita kuntchito",
+            "pro3": "Msewu wachete pafupi ndi paki",
+            "con1": "Palibe chikepe",
+            "more": "Zosankha zina zabwino",
+            "alt1": "Nyumba yolumikizana m'dera lachete",
+            "alt2": "Nyumba yokhala ndi khonde lalikulu"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Ndiye mukudikira chiyani? Pezani nyumba yamaloto anu.",
+      "text": "Zimatenga mphindi zochepa chabe kuuza Realt AI zomwe zili zofunika kwa inu. Yaulere kwathunthu, palibe chobisika.",
+      "steps": {
+        "tell": "Tiuzeni zomwe mukufuna",
+        "report": "Landirani lipoti lanu la chisankho",
+        "home": "Pezani nyumba yanu"
+      },
+      "button": "Yambani"
+    },
+    "work": {
+      "heading": "Mumagwira ntchito m'malo a nyumba? Onani Realt AI Work.",
+      "text": "AI yomwe imathandiza makampani a nyumba ndi zomangamanga pa ntchito ya tsiku ndi tsiku, kuyambira zodzichitira zokha mpaka zida zanzeru. Kuti ntchito yanu ikhale yosavuta komanso yachangu.",
+      "text2": "Ntchito yambiri m'gawoli imapita ku ntchito zofanana mobwerezabwereza: kusonkhanitsa zambiri, kukonza zikalata ndi kuyankha mafunso omwewo. Realt AI Work imatenga mbali zimenezo, kotero mutha kugwiritsa ntchito nthawi yanu pa zomwe zikufunadi inu.",
+      "status": "Tsopano ikupangidwa: Realt AI Work ya ogulitsa nyumba",
+      "tablet": {
+        "label": "Tabuleti yokhala ndi Realt AI Work pa msonkhano ndi kasitomala: wogulitsa alemba zomwe kasitomala akufuna, Work isankha katundu atatu a ofesi oyenerera kwambiri ndipo lipoti litumizidwa kwa kasitomala.",
+        "office": "Bungwe lanu",
+        "nav": {
+          "meeting": "Msonkhano ndi kasitomala",
+          "listings": "Katundu wathu",
+          "reports": "Malipoti"
+        },
+        "onlyOurs": "Katundu wa ofesi yekha",
+        "placeholder": "Fotokozani zomwe kasitomala akufuna …",
+        "request": "Banja lokhala ndi mwana mmodzi. Nyumba kapena nyumba yolumikizana, mamiliyoni 3,2 koposa, pafupi ndi masukulu ndi chilengedwe.",
+        "found": "Katundu atatu a ofesi akugwirizana ndi kasitomala uyu. Nawa, wabwino kwambiri poyamba.",
+        "listings": {
+          "one": {
+            "title": "Nyumba yokhala ndi munda",
+            "facts": "Zipinda 5 · 142 m² · 2 950 000 kr"
+          },
+          "two": {
+            "title": "Nyumba yolumikizana pafupi ndi masukulu",
+            "facts": "Zipinda 4 · 104 m² · 2 450 000 kr"
+          },
+          "three": {
+            "title": "Nyumba yowala yogawana",
+            "facts": "Zipinda 4 · 118 m² · 3 150 000 kr"
+          }
+        },
+        "send": "Tumizani lipoti kwa kasitomala",
+        "sent": "Lipoti latumizidwa kwa kasitomala"
+      },
+      "industries": {
+        "heading": "Nsanja imodzi ya gawo lonse",
+        "now": "Tsopano",
+        "soon": "Posachedwa",
+        "agents": {
+          "title": "Ogulitsa nyumba",
+          "text": "Thandizo la AI pa msonkhano ndi kasitomala lomwe limagwirizanitsa makasitomala ndi katundu wa ofesi yeniyeni ndipo limakonza lipoti lotengera kunyumba."
+        },
+        "property": {
+          "title": "Makampani a katundu ndi oyang'anira",
+          "text": "Thandizo pobwereketsa, mafunso a obwereka ndi mapepala, kuti pakhale nthawi yochulukirapo yoyang'anira kwenikweni."
+        },
+        "build": {
+          "title": "Zomangamanga",
+          "text": "Zolemba zanzeru ndi ntchito zochepa zobwerezabwereza tsiku lililonse, kuyambira kukonzekera mpaka kupereka."
+        }
+      },
+      "instagram": "Tsatirani Realt AI Work pa Instagram"
+    }
+  },
+  "nav": {
+    "primary": "Kuyenda kwakukulu",
+    "findMyHome": "Pezani nyumba yanga"
+  },
+  "footer": {
+    "tagline": "Realt AI imakuthandizani kumvetsa zinthu zomwe mumaziika patsogolo musanayang'ane nyumba.",
+    "copyright": "© {year} Realt AI. Ufulu wonse ndi wotetezedwa.",
+    "privacyLink": "Ndondomeko yachinsinsi",
+    "termsLink": "Malamulo ogwiritsa ntchito",
+    "contactHeading": "Lumikizanani nafe",
+    "contactIntro": "Lumikizanani ndi mkulu wathu wamkulu ndi wopanga wamkulu pa mafunso, mgwirizano ndi zina.",
+    "followHeading": "Titsatireni",
+    "legalNav": "Maulalo a malamulo"
+  },
+  "metadata": {
+    "title": "Realt AI – Pangani zisankho zabwino za nyumba",
+    "description": "Realt AI ndi wothandizira zisankho wanzeru amene amakuthandizani kumvetsa zinthu zomwe mumaziika patsogolo, kuyeza ubwino ndi kuipa ndi kusankha nyumba yoyenera molimba mtima."
+  },
+  "common": {
+    "skipToContent": "Pitani ku zomwe zili zazikulu"
+  },
+  "locale": {
+    "search": "Sakani chinenero",
+    "noResults": "Palibe chinenero chapezeka",
+    "label": "Chinenero"
+  },
+  "accountMenu": {
+    "menuLabel": "Menyu ya akaunti",
+    "signIn": "Lowani",
+    "signInTitle": "Lowani",
+    "signInDescription": "Lowani kuti musunge zosaka ndi kupitiriza pamene munasiyira.",
+    "profile": "Mbiri",
+    "settings": "Zokonda",
+    "mySearches": "Zosaka zosungidwa",
+    "signOut": "Tulukani"
+  },
+  "welcome": {
+    "back": "Takulandiraninso, {name}",
+    "first": "Takulandirani, {name}",
+    "backNoName": "Takulandiraninso",
+    "firstNoName": "Takulandirani"
+  },
+  "notFound": {
+    "title": "Tsambali palibe",
+    "text": "Ulalowo ungakhale wolakwika, kapena tsamba lasunthidwa.",
+    "home": "Pitani ku tsamba loyamba",
+    "search": "Pezani nyumba yanga yotsatira"
+  },
+  "theme": {
+    "light": "kuwala",
+    "dark": "mdima",
+    "system": "dongosolo",
+    "switchLabel": "Sinthani mutu, pakali pano {theme}"
+  }
+}

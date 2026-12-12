@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Troba el lloc on et sents a casa",
+      "text": "Realt AI es va fundar amb la convicció que buscar casa hauria de ser més que trobar un lloc on viure. Hauria de consistir a descobrir un lloc on la vida pugui florir de veritat.",
+      "scroll": "Desplaça't cap avall"
+    },
+    "hero": {
+      "heading": "Busques una casa nova? Ets al lloc adequat.",
+      "paragraph1": "Tant si vols llogar un pis, comprar el teu primer habitatge o trobar un lloc per començar de nou, Realt AI t'ajuda durant tota la cerca d'habitatge. Explora noves possibilitats, descobreix barris que encaixin amb el teu estil de vida i rep ajuda per trobar una llar que realment et convingui – no només sobre el paper, sinó també en el dia a dia.",
+      "paragraph2": "I el millor? Realt AI és completament gratuït per a qui busca habitatge. Sense comissions ocultes, sense millores de pagament i sense costos addicionals. Som aquí per ajudar-te a trobar el lloc adequat – i no t'hauria de costar ni un cèntim.",
+      "cta": "Troba la meva propera llar"
+    },
+    "showcase": {
+      "label": "Un portàtil i un mòbil que mostren el mateix xat de Realt AI. Algú escriu on vol viure, obté una coincidència del 87 per cent i s'assabenta que l'app de Realt AI arriba el 15 de febrer de 2027.",
+      "newSearch": "Nova cerca",
+      "history": "Xats recents",
+      "syncedPhone": "Sincronitzat amb el mòbil",
+      "syncedLaptop": "Sincronitzat amb el portàtil",
+      "placeholder": "Escriu a Realt AI…",
+      "bestMatch": "Millor coincidència",
+      "home": "Pis lluminós d'una habitació amb balcó",
+      "homeFacts": "Södermalm · 54 m² · 3.950.000 kr",
+      "lines": {
+        "q1": "On vols viure? Digues-me el barri i la ciutat.",
+        "q2": "Perfecte. Vols llogar o comprar?",
+        "a2": "Comprar, una habitació amb balcó",
+        "found": "He revisat els habitatges i he trobat el que millor encaixa amb tu.",
+        "app": "Per cert, un secret: Realt AI arriba com a app per a iPhone i Android el 15 de febrer de 2027. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Sobre nosaltres",
+      "statement": "Construïm la manera més intel·ligent de trobar el lloc on et sents a casa.",
+      "cols": {
+        "what": {
+          "title": "Què fem",
+          "text": "Realt AI entén les teves necessitats, el teu pressupost i el teu dia a dia, i troba habitatges que realment et convenen. Cada recomanació s'explica perquè sàpigues per què."
+        },
+        "money": {
+          "title": "Com guanyem diners",
+          "text": "Realt AI és i serà gratuït per a qui busca habitatge. Guanyem diners amb col·laboracions amb agents immobiliaris i empreses d'habitatge, mai amb tu."
+        },
+        "vision": {
+          "title": "La nostra visió",
+          "text": "Vam començar amb estudiants i joves. Ara construïm per a tot el mercat de l'habitatge, primer a Suècia i després a la resta del món."
+        }
+      },
+      "stats": {
+        "freeLabel": "Gratuït per a qui busca habitatge",
+        "launchLabel": "Llançament a Suècia",
+        "aiLabel": "Que explica cada elecció"
+      }
+    },
+    "countdown": {
+      "date": "1 FEB 2027 · 10:00",
+      "eyebrow": "Llançament",
+      "heading": "Llançament l'1 de febrer de 2027 a les 10:00",
+      "sweden": "Comencem a Suècia.",
+      "days": "dies",
+      "hours": "hores",
+      "minutes": "minuts",
+      "seconds": "segons",
+      "launched": "Realt AI ja s'ha llançat.",
+      "waitlist": {
+        "heading": "Uneix-te a la llista d'espera",
+        "description": "Introdueix el teu correu i t'enviarem un sol missatge quan es llanci Realt AI.",
+        "placeholder": "La teva adreça de correu",
+        "button": "Uneix-m'hi",
+        "sending": "Afegint…",
+        "success": "Ja ets a la llista. T'escriurem quan es llanci Realt AI.",
+        "invalid": "Introdueix una adreça de correu vàlida.",
+        "error": "Alguna cosa ha fallat. Torna-ho a provar.",
+        "consent": "Només fem servir el teu correu per avisar-te del llançament."
+      }
+    },
+    "how": {
+      "heading": "Com funciona Realt AI?",
+      "subheading": "La majoria de serveis de cerca només et mostren habitatges. Realt AI comença per tu: aprèn què és important, ho pondera amb honestedat i explica cada recomanació.",
+      "steps": {
+        "describe": {
+          "title": "T'entén en llenguatge planer",
+          "description": "Escriu com parles. Realt AI extreu de les teves paraules el pressupost, el trajecte a la feina, l'espai, l'estil de vida i allò que no acceptes de cap manera, i ho converteix en un perfil estructurat."
+        },
+        "weights": {
+          "title": "Aprèn què és més important",
+          "description": "No tots els desitjos pesen igual. Les teves prioritats es converteixen en pesos, perquè allò que més t'importa decideixi el resultat."
+        },
+        "conflicts": {
+          "title": "Detecta conflictes abans que tu",
+          "description": "Quan dos desitjos estiren en direccions oposades, Realt AI t'ho diu de seguida i t'ajuda a triar, en lloc de fer veure que ho pots tenir tot."
+        },
+        "score": {
+          "title": "Puntua cada habitatge amb transparència",
+          "description": "Cada habitatge rep una puntuació d'afinitat basada en les teves prioritats ponderades, amb motius a favor i en contra, sense caixes negres."
+        }
+      },
+      "visual": {
+        "message": "Som dues persones, un habitatge de 3 habitacions a Estocolm, per sota de 4 milions de kr, com a màxim 30 minuts fins a la feina, un barri tranquil.",
+        "chipBudget": "Pressupost ≤ 4.000.000 kr",
+        "chipCommute": "Trajecte ≤ 30 min",
+        "chipSpace": "3 habitacions",
+        "chipLifestyle": "Barri tranquil",
+        "weightBudget": "Pressupost",
+        "weightCommute": "Trajecte",
+        "weightSpace": "Espai",
+        "conflictTitle": "Conflicte de prioritats",
+        "conflictA": "Barri tranquil",
+        "conflictB": "Centre animat",
+        "conflictHint": "Aquests dos sovint xoquen. Què és més important?",
+        "score": "87% d'afinitat",
+        "reasonBudget": "Dins del teu pressupost",
+        "reasonCommute": "24 min fins a la feina",
+        "reasonTradeoff": "Aparcament no inclòs",
+        "caption": "Exemple il·lustratiu."
+      }
+    },
+    "features": {
+      "eyebrow": "Funcions",
+      "heading": "Més que una cerca normal",
+      "caption": "Exemples il·lustratius.",
+      "visual": {
+        "work": "Feina",
+        "gym": "Gimnàs",
+        "friends": "Amics",
+        "minutes": "min"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Explora la vida al voltant de l'habitatge",
+          "text": "Mira a quina distància queden la feina, el gimnàs i els amics, i què hi ha a prop: supermercats, parcs i transport públic. Tot en un sol mapa, abans d'anar a una visita.",
+          "label": "Un mapa amb l'habitatge al centre i els temps de trajecte a la feina (22 min), al gimnàs (6 min) i als amics (15 min), a més de supermercats, parcs i transport públic propers.",
+          "filters": {
+            "groceries": "Supermercat",
+            "parks": "Parc",
+            "transit": "Transport"
+          }
+        },
+        "report": {
+          "title": "El teu informe de decisió",
+          "text": "Quan Realt AI et coneix, reps un informe amb els habitatges que millor t'encaixen, per què encaixen i on potser hauràs de cedir. Desa'l o comparteix-lo amb la persona amb qui viuràs.",
+          "label": "Un informe de decisió on la millor coincidència és un pis lluminós de dues habitacions amb balcó amb un 87%, amb motius a favor i en contra, i dues opcions més amb un 81% i un 74%.",
+          "visual": {
+            "save": "Desa",
+            "share": "Comparteix",
+            "title": "El teu informe de decisió",
+            "bestMatch": "Millor coincidència",
+            "home": "Pis lluminós amb balcó",
+            "facts": "3 habitacions · 74 m² · 3.950.000 kr",
+            "pro1": "Dins del teu pressupost",
+            "pro2": "24 min fins a la feina",
+            "pro3": "Carrer tranquil a prop d'un parc",
+            "con1": "Sense ascensor",
+            "more": "Altres bones opcions",
+            "alt1": "Casa adossada en un barri tranquil",
+            "alt2": "Pis amb un gran balcó"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Doncs a què esperes? Troba la casa dels teus somnis.",
+      "text": "Només calen uns minuts per dir a Realt AI què t'importa. Completament gratuït, sense lletra petita.",
+      "steps": {
+        "tell": "Explica'ns què vols",
+        "report": "Rep el teu informe de decisió",
+        "home": "Troba la teva llar"
+      },
+      "button": "Comença"
+    },
+    "work": {
+      "heading": "Treballes en el sector immobiliari? Descobreix Realt AI Work.",
+      "text": "IA que ajuda les empreses immobiliàries i de construcció en la feina diària, des de l'automatització fins a eines més intel·ligents. Perquè la teva feina sigui més fàcil i ràpida.",
+      "text2": "Gran part de la feina del sector se'n va en les mateixes tasques una vegada i una altra: recollir informació, preparar documents i respondre les mateixes preguntes. Realt AI Work se n'encarrega perquè puguis dedicar el temps al que realment et necessita.",
+      "status": "Ara en desenvolupament: Realt AI Work per a agents immobiliaris",
+      "tablet": {
+        "label": "Una tauleta amb Realt AI Work en una reunió amb un client: l'agent escriu què busca el client, Work tria els tres immobles de l'agència que millor encaixen i l'informe s'envia al client.",
+        "office": "La teva agència",
+        "nav": {
+          "meeting": "Reunió amb el client",
+          "listings": "Els nostres immobles",
+          "reports": "Informes"
+        },
+        "onlyOurs": "Només immobles de l'agència",
+        "placeholder": "Descriu què busca el client …",
+        "request": "Família amb un fill. Casa o casa adossada, com a màxim 3,2 milions, a prop d'escoles i de la natura.",
+        "found": "Tres immobles de l'agència encaixen amb aquest client. Aquí els tens, el millor primer.",
+        "listings": {
+          "one": {
+            "title": "Casa amb jardí",
+            "facts": "5 habitacions · 142 m² · 2.950.000 kr"
+          },
+          "two": {
+            "title": "Casa adossada a prop d'escoles",
+            "facts": "4 habitacions · 104 m² · 2.450.000 kr"
+          },
+          "three": {
+            "title": "Casa aparellada lluminosa",
+            "facts": "4 habitacions · 118 m² · 3.150.000 kr"
+          }
+        },
+        "send": "Envia l'informe al client",
+        "sent": "L'informe s'ha enviat al client"
+      },
+      "industries": {
+        "heading": "Una plataforma per a tot el sector",
+        "now": "Ara",
+        "soon": "Aviat",
+        "agents": {
+          "title": "Agents immobiliaris",
+          "text": "Suport d'IA a la reunió amb el client que relaciona el client amb els immobles propis de l'agència i prepara un informe per endur-se'n a casa."
+        },
+        "property": {
+          "title": "Empreses immobiliàries i administradors",
+          "text": "Ajuda amb el lloguer, les preguntes dels llogaters i la paperassa, perquè quedi més temps per a la gestió pròpiament dita."
+        },
+        "build": {
+          "title": "Construcció",
+          "text": "Documentació més intel·ligent i menys tasques repetitives cada dia, des de la planificació fins al lliurament."
+        }
+      },
+      "instagram": "Segueix Realt AI Work a Instagram"
+    }
+  },
+  "nav": {
+    "primary": "Navegació principal",
+    "findMyHome": "Troba la meva llar"
+  },
+  "footer": {
+    "tagline": "Realt AI t'ajuda a entendre les teves prioritats abans de mirar habitatges.",
+    "copyright": "© {year} Realt AI. Tots els drets reservats.",
+    "privacyLink": "Política de privadesa",
+    "termsLink": "Condicions d'ús",
+    "contactHeading": "Contacta'ns",
+    "contactIntro": "Contacta amb el nostre CEO i desenvolupador principal per a preguntes, col·laboracions i més.",
+    "followHeading": "Segueix-nos",
+    "legalNav": "Enllaços legals"
+  },
+  "metadata": {
+    "title": "Realt AI – Pren millors decisions d'habitatge",
+    "description": "Realt AI és un assistent intel·ligent de decisions que t'ajuda a entendre les teves prioritats, sospesar pros i contres i triar l'habitatge adequat amb confiança."
+  },
+  "common": {
+    "skipToContent": "Salta al contingut principal"
+  },
+  "locale": {
+    "search": "Cerca un idioma",
+    "noResults": "No s'ha trobat cap idioma",
+    "label": "Idioma"
+  },
+  "accountMenu": {
+    "menuLabel": "Menú del compte",
+    "signIn": "Inicia la sessió",
+    "signInTitle": "Inicia la sessió",
+    "signInDescription": "Inicia la sessió per desar cerques i continuar on ho vas deixar.",
+    "profile": "Perfil",
+    "settings": "Configuració",
+    "mySearches": "Cerques desades",
+    "signOut": "Tanca la sessió"
+  },
+  "welcome": {
+    "back": "Benvingut de nou, {name}",
+    "first": "Benvingut, {name}",
+    "backNoName": "Benvingut de nou",
+    "firstNoName": "Benvingut"
+  },
+  "notFound": {
+    "title": "Aquesta pàgina no existeix",
+    "text": "Pot ser que l'enllaç sigui incorrecte o que la pàgina s'hagi mogut.",
+    "home": "Ves a l'inici",
+    "search": "Troba la meva propera llar"
+  },
+  "theme": {
+    "light": "clar",
+    "dark": "fosc",
+    "system": "sistema",
+    "switchLabel": "Canvia el tema, ara {theme}"
+  }
+}

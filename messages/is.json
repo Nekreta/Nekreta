@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Finndu staðinn þar sem þú átt heima",
+      "text": "Realt AI var stofnað í þeirri trú að það að finna heimili eigi að snúast um meira en að finna stað til að búa á. Það á að snúast um að uppgötva stað þar sem lífið getur virkilega blómstrað.",
+      "scroll": "Skrunaðu niður"
+    },
+    "hero": {
+      "heading": "Ertu að leita að nýju heimili? Þá ertu á réttum stað.",
+      "paragraph1": "Hvort sem þú vilt leigja íbúð, kaupa þitt fyrsta hús eða finna stað til að byrja upp á nýtt, hjálpar Realt AI þér alla leiðina. Kannaðu ný tækifæri, finndu hverfi sem henta þínum lífsstíl og fáðu aðstoð við að finna heimili sem er virkilega rétt fyrir þig – ekki bara á pappír, heldur í daglegu lífi.",
+      "paragraph2": "Og það besta? Realt AI er alveg ókeypis fyrir þá sem leita að húsnæði. Engin falin gjöld, engar greiddar uppfærslur og enginn aukakostnaður. Við erum hér til að hjálpa þér að finna rétta staðinn – og það á ekki að kosta þig neitt.",
+      "cta": "Finna næsta heimili mitt"
+    },
+    "showcase": {
+      "label": "Fartölva og sími sem sýna sama spjall í Realt AI. Einhver skrifar hvar hann vill búa, fær 87 prósenta samsvörun og kemst að því að Realt AI-appið kemur út 15. febrúar 2027.",
+      "newSearch": "Ný leit",
+      "history": "Nýleg spjöll",
+      "syncedPhone": "Samstillt við símann",
+      "syncedLaptop": "Samstillt við fartölvuna",
+      "placeholder": "Skrifaðu til Realt AI…",
+      "bestMatch": "Besta samsvörun",
+      "home": "Björt tveggja herbergja íbúð með svölum",
+      "homeFacts": "Södermalm · 54 m² · 3.950.000 kr",
+      "lines": {
+        "q1": "Hvar viltu búa? Segðu mér hverfið og borgina.",
+        "q2": "Frábært. Viltu leigja eða kaupa?",
+        "a2": "Kaupa, tveggja herbergja með svölum",
+        "found": "Ég fór yfir eignirnar og fann þá sem hentar þér best.",
+        "app": "Annars, leyndarmál: Realt AI kemur sem app fyrir iPhone og Android 15. febrúar 2027. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Um okkur",
+      "statement": "Við byggjum snjallustu leiðina til að finna staðinn þar sem þú átt heima.",
+      "cols": {
+        "what": {
+          "title": "Hvað við gerum",
+          "text": "Realt AI skilur þarfir þínar, fjárhag og daglegt líf og finnur heimilin sem henta þér í raun. Hver tillaga er útskýrð, svo þú vitir hvers vegna."
+        },
+        "money": {
+          "title": "Hvernig við öflum tekna",
+          "text": "Realt AI er og verður ókeypis fyrir þá sem leita að húsnæði. Við öflum tekna með samstarfi við fasteignasala og húsnæðisfélög, aldrei frá þér."
+        },
+        "vision": {
+          "title": "Framtíðarsýn okkar",
+          "text": "Við byrjuðum með námsmönnum og ungu fólki. Nú byggjum við fyrir allan húsnæðismarkaðinn, fyrst í Svíþjóð og síðan í öðrum hlutum heimsins."
+        }
+      },
+      "stats": {
+        "freeLabel": "Ókeypis fyrir húsnæðisleitendur",
+        "launchLabel": "Opnun í Svíþjóð",
+        "aiLabel": "Sem útskýrir hvert val"
+      }
+    },
+    "countdown": {
+      "date": "1. FEB 2027 · KL. 10:00",
+      "eyebrow": "Opnun",
+      "heading": "Opnun 1. febrúar 2027 kl. 10:00",
+      "sweden": "Við byrjum í Svíþjóð.",
+      "days": "dagar",
+      "hours": "klst.",
+      "minutes": "mín.",
+      "seconds": "sek.",
+      "launched": "Realt AI er komið í loftið.",
+      "waitlist": {
+        "heading": "Skráðu þig á biðlistann",
+        "description": "Sláðu inn netfangið þitt og við sendum þér ein skilaboð þegar Realt AI fer í loftið.",
+        "placeholder": "Netfangið þitt",
+        "button": "Skrá mig",
+        "sending": "Skrái…",
+        "success": "Þú ert á listanum. Við sendum þér póst þegar Realt AI fer í loftið.",
+        "invalid": "Sláðu inn gilt netfang.",
+        "error": "Eitthvað fór úrskeiðis. Reyndu aftur.",
+        "consent": "Við notum netfangið þitt aðeins til að láta þig vita af opnuninni."
+      }
+    },
+    "how": {
+      "heading": "Hvernig virkar Realt AI?",
+      "subheading": "Flestar leitarþjónustur sýna þér bara eignir. Realt AI byrjar á þér: lærir hvað skiptir máli, metur það heiðarlega og útskýrir hverja tillögu.",
+      "steps": {
+        "describe": {
+          "title": "Skilur þig á venjulegu máli",
+          "description": "Skrifaðu eins og þú talar. Realt AI les fjárhag, ferðir til vinnu, rými, lífsstíl og það sem kemur alls ekki til greina úr þínum eigin orðum og gerir úr því skipulagðan prófíl."
+        },
+        "weights": {
+          "title": "Lærir hvað skiptir mestu",
+          "description": "Allar óskir vega ekki jafnt. Forgangsröðun þín verður að vægi, svo það sem skiptir þig mestu stýrir niðurstöðunni."
+        },
+        "conflicts": {
+          "title": "Sér árekstra á undan þér",
+          "description": "Þegar tvær óskir toga í gagnstæðar áttir segir Realt AI þér það strax og hjálpar þér að velja, í stað þess að láta eins og þú getir fengið allt."
+        },
+        "score": {
+          "title": "Gefur hverju heimili einkunn, á gagnsæjan hátt",
+          "description": "Hvert heimili fær samsvörunareinkunn byggða á vegnum forgangsatriðum þínum, með rökum með og á móti, engir svartir kassar."
+        }
+      },
+      "visual": {
+        "message": "Við erum tvö, þriggja herbergja íbúð í Stokkhólmi, undir 4 milljónum kr, mest 30 mínútur í vinnuna, rólegt hverfi.",
+        "chipBudget": "Fjárhagur ≤ 4.000.000 kr",
+        "chipCommute": "Ferð ≤ 30 mín",
+        "chipSpace": "3 herbergi",
+        "chipLifestyle": "Rólegt hverfi",
+        "weightBudget": "Fjárhagur",
+        "weightCommute": "Ferð í vinnu",
+        "weightSpace": "Rými",
+        "conflictTitle": "Árekstur forgangsatriða",
+        "conflictA": "Rólegt hverfi",
+        "conflictB": "Líflegur miðbær",
+        "conflictHint": "Þetta togar oft í gagnstæðar áttir. Hvort skiptir meira máli?",
+        "score": "Samsvörun 87%",
+        "reasonBudget": "Innan fjárhags",
+        "reasonCommute": "24 mín í vinnuna",
+        "reasonTradeoff": "Ekkert bílastæði innifalið",
+        "caption": "Dæmi til skýringar."
+      }
+    },
+    "features": {
+      "eyebrow": "Eiginleikar",
+      "heading": "Meira en venjuleg leit",
+      "caption": "Dæmi til skýringar.",
+      "visual": {
+        "work": "Vinna",
+        "gym": "Líkamsrækt",
+        "friends": "Vinir",
+        "minutes": "mín"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Kannaðu lífið í kringum heimilið",
+          "text": "Sjáðu hversu langt er í vinnuna, ræktina og til vinanna og hvað er handan við hornið: matvöruverslanir, garðar og almenningssamgöngur. Allt á einu korti, áður en þú ferð að skoða.",
+          "label": "Kort með heimili í miðjunni og ferðatíma í vinnuna (22 mín), ræktina (6 mín) og til vina (15 mín), auk matvöruverslana, garða og almenningssamgangna í nágrenninu.",
+          "filters": {
+            "groceries": "Matvöruverslanir",
+            "parks": "Garðar",
+            "transit": "Samgöngur"
+          }
+        },
+        "report": {
+          "title": "Ákvörðunarskýrslan þín",
+          "text": "Þegar Realt AI hefur kynnst þér færðu skýrslu með þeim heimilum sem henta þér best, hvers vegna þau henta og hvar þú gætir þurft að gefa eftir. Vistaðu hana eða deildu henni með þeim sem þú ætlar að búa með.",
+          "label": "Ákvörðunarskýrsla þar sem besta samsvörunin er björt þriggja herbergja íbúð með svölum með 87%, með rökum með og á móti, og tveir aðrir kostir með 81% og 74%.",
+          "visual": {
+            "save": "Vista",
+            "share": "Deila",
+            "title": "Ákvörðunarskýrslan þín",
+            "bestMatch": "Besta samsvörun",
+            "home": "Björt íbúð með svölum",
+            "facts": "3 herbergi · 74 m² · 3.950.000 kr",
+            "pro1": "Innan fjárhags",
+            "pro2": "24 mín í vinnuna",
+            "pro3": "Róleg gata nálægt garðinum",
+            "con1": "Engin lyfta",
+            "more": "Fleiri góðir kostir",
+            "alt1": "Raðhús í rólegu hverfi",
+            "alt2": "Íbúð með stórum svölum"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Eftir hverju ertu þá að bíða? Finndu draumaheimilið þitt.",
+      "text": "Það tekur örfáar mínútur að segja Realt AI hvað skiptir þig máli. Alveg ókeypis, engin brögð.",
+      "steps": {
+        "tell": "Segðu okkur hvað þú vilt",
+        "report": "Fáðu ákvörðunarskýrsluna",
+        "home": "Finndu heimilið þitt"
+      },
+      "button": "Byrja"
+    },
+    "work": {
+      "heading": "Vinnurðu í fasteignageiranum? Kíktu á Realt AI Work.",
+      "text": "Gervigreind sem hjálpar fasteigna- og byggingarfyrirtækjum í daglegu starfi, frá sjálfvirkni til snjallari verkfæra. Svo vinnan verði auðveldari og fljótlegri.",
+      "text2": "Stór hluti vinnunnar í greininni fer í sömu verkefnin aftur og aftur: að safna upplýsingum, taka saman gögn og svara sömu spurningunum. Realt AI Work sér um þessa hluti svo þú getir varið tímanum í það sem virkilega þarfnast þín.",
+      "status": "Í vinnslu núna: Realt AI Work fyrir fasteignasala",
+      "tablet": {
+        "label": "Spjaldtölva með Realt AI Work á fundi með viðskiptavini: fasteignasalinn skrifar hvað viðskiptavinurinn leitar að, Work velur þrjár hentugustu eignir skrifstofunnar og skýrslan er send viðskiptavininum.",
+        "office": "Fasteignasalan þín",
+        "nav": {
+          "meeting": "Fundur með viðskiptavini",
+          "listings": "Eignirnar okkar",
+          "reports": "Skýrslur"
+        },
+        "onlyOurs": "Aðeins eignir skrifstofunnar",
+        "placeholder": "Lýstu hvað viðskiptavinurinn leitar að …",
+        "request": "Fjölskylda með eitt barn. Einbýli eða raðhús, mest 3,2 milljónir, nálægt skóla og náttúru.",
+        "found": "Þrjár eignir skrifstofunnar henta þessum viðskiptavini. Hér eru þær, sú besta fyrst.",
+        "listings": {
+          "one": {
+            "title": "Einbýlishús með garði",
+            "facts": "5 herbergi · 142 m² · 2.950.000 kr"
+          },
+          "two": {
+            "title": "Raðhús nálægt skólanum",
+            "facts": "4 herbergi · 104 m² · 2.450.000 kr"
+          },
+          "three": {
+            "title": "Bjart parhús",
+            "facts": "4 herbergi · 118 m² · 3.150.000 kr"
+          }
+        },
+        "send": "Senda skýrsluna til viðskiptavinar",
+        "sent": "Skýrslan hefur verið send viðskiptavininum"
+      },
+      "industries": {
+        "heading": "Einn vettvangur fyrir alla greinina",
+        "now": "Núna",
+        "soon": "Væntanlegt",
+        "agents": {
+          "title": "Fasteignasalar",
+          "text": "Stuðningur gervigreindar á fundi með viðskiptavini sem parar hann við eignir skrifstofunnar og útbýr skýrslu til að taka með heim."
+        },
+        "property": {
+          "title": "Fasteignafélög og umsjónaraðilar",
+          "text": "Aðstoð við útleigu, spurningar leigjenda og pappírsvinnu, svo meiri tími fari í sjálfa umsýsluna."
+        },
+        "build": {
+          "title": "Byggingariðnaður",
+          "text": "Snjallari gögn og færri endurtekin verkefni í daglegu starfi, frá skipulagningu til afhendingar."
+        }
+      },
+      "instagram": "Fylgstu með Realt AI Work á Instagram"
+    }
+  },
+  "nav": {
+    "primary": "Aðalvalmynd",
+    "findMyHome": "Finna heimili mitt"
+  },
+  "footer": {
+    "tagline": "Realt AI hjálpar þér að skilja forgangsatriðin þín áður en þú skoðar eignir.",
+    "copyright": "© {year} Realt AI. Öll réttindi áskilin.",
+    "privacyLink": "Persónuverndarstefna",
+    "termsLink": "Notkunarskilmálar",
+    "contactHeading": "Hafðu samband",
+    "contactIntro": "Hafðu samband við framkvæmdastjóra okkar og aðalforritara með spurningar, samstarf og fleira.",
+    "followHeading": "Fylgdu okkur",
+    "legalNav": "Lagalegir tenglar"
+  },
+  "metadata": {
+    "title": "Realt AI – Taktu betri ákvarðanir um húsnæði",
+    "description": "Realt AI er snjall ákvörðunaraðstoðarmaður sem hjálpar þér að skilja forgangsatriðin þín, vega kosti og galla og velja rétta heimilið af öryggi."
+  },
+  "common": {
+    "skipToContent": "Fara í aðalefni"
+  },
+  "locale": {
+    "search": "Leita að tungumáli",
+    "noResults": "Ekkert tungumál fannst",
+    "label": "Tungumál"
+  },
+  "accountMenu": {
+    "menuLabel": "Aðgangsvalmynd",
+    "signIn": "Skrá inn",
+    "signInTitle": "Skrá inn",
+    "signInDescription": "Skráðu þig inn til að vista leitir og halda áfram þar sem frá var horfið.",
+    "profile": "Prófíll",
+    "settings": "Stillingar",
+    "mySearches": "Vistaðar leitir",
+    "signOut": "Skrá út"
+  },
+  "welcome": {
+    "back": "Velkomin aftur, {name}",
+    "first": "Velkomin, {name}",
+    "backNoName": "Velkomin aftur",
+    "firstNoName": "Velkomin"
+  },
+  "notFound": {
+    "title": "Þessi síða er ekki til",
+    "text": "Tengillinn gæti verið rangur eða síðan hefur verið færð.",
+    "home": "Á forsíðu",
+    "search": "Finna næsta heimili mitt"
+  },
+  "theme": {
+    "light": "ljóst",
+    "dark": "dökkt",
+    "system": "kerfi",
+    "switchLabel": "Skipta um þema, núna {theme}"
+  }
+}

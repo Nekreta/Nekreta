@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Gis bérab bi nga yaakaar ne sa bos la",
+      "text": "Realt AI sosu nañu ko ci gëm-gëm ne seet kër war na ëpp gis bérab bu ñu dëkk rekk. Dafa war a doon gis bérab bu dund mën a naat dëgg-dëgg.",
+      "scroll": "Wàcc ci suuf"
+    },
+    "hero": {
+      "heading": "Danga seet kër bu bees? Yaa ngi ci bérab bu jub.",
+      "paragraph1": "Bu la neexee luwe appartement, jënd sa kër bu njëkk walla seet bérab ngir tàmbali ci bees, Realt AI dina la dimbali ci yoon wépp wi ngay seet fu ngay dëkk. Xoolal yoon yu bees, gis gox yu dëppoo ak sa anam dund te jot ndimbal ngir gis kër bu la jaadu dëgg-dëgg – du ci kayit rekk, waaye ci dund bu bés bu nekk itam.",
+      "paragraph2": "Te li gën a baax? Realt AI dafa amul fay benn yoon ngir ñiy seet kër. Amul fay yu nëbbu, amul yokkute yuñuy fay te amul genn depans bu yokku. Nu ngi fi ngir dimbali la nga gis bérab bu jub – te warul la jëkk benn dërëm.",
+      "cta": "Gis sama kër bi topp"
+    },
+    "showcase": {
+      "label": "Ab ordinatëer ak ab telefon yuy wone waxtaan bi benn ci Realt AI. Kenn dafay bind fu mu bëgg dëkk, am dëppoo bu 87 ci téeméer te xam ne app Realt AI dina ñëw 15 féewaryee 2027.",
+      "newSearch": "Seet bu bees",
+      "history": "Waxtaan yu mujj",
+      "syncedPhone": "Ñu boole ko ak telefon bi",
+      "syncedLaptop": "Ñu boole ko ak ordinatëer bi",
+      "placeholder": "Bindal Realt AI…",
+      "bestMatch": "Dëppoo bi gën",
+      "home": "Appartement bu leer bu am benn néeg bu nelaw ak balkon",
+      "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
+      "lines": {
+        "q1": "Fan nga bëgg dëkk? Wax ma gox bi ak dëkk bi.",
+        "q2": "Baax na lool. Danga bëgg luwe walla jënd?",
+        "a2": "Jënd, benn néeg bu nelaw ak balkon",
+        "found": "Xool naa kër yi te gis naa bi la gën a jaadu.",
+        "app": "Leegi, benn kumpa: Realt AI dina ñëw ni app ngir iPhone ak Android 15 féewaryee 2027. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Ci sunu mbir",
+      "statement": "Nu ngi tabax yoon wi gën a xam-xam ngir gis bérab bi nga yaakaar ne sa bos la.",
+      "cols": {
+        "what": {
+          "title": "Li nuy def",
+          "text": "Realt AI dafay xam say soxla, sa budget ak sa dund bu bés bu nekk, te di gis kër yu la jaadu dëgg-dëgg. Ndigal bu nekk dañu koy leeral ngir nga xam lu tax."
+        },
+        "money": {
+          "title": "Naka lanuy amee xaalis",
+          "text": "Realt AI amul fay te dina des noonu ngir ñiy seet kër. Danuy am xaalis ci jëflante ak ñiy jaay kër ak kompañi kër yi, du ci yaw mukk."
+        },
+        "vision": {
+          "title": "Sunu gis-gis",
+          "text": "Danu tàmbali ak ndongo yi ak ndaw ñi. Leegi danuy tabax ngir marse kër bépp, ci Suwéd jëkk ba noppi ci àddina sépp."
+        }
+      },
+      "stats": {
+        "freeLabel": "Amul fay ngir ñiy seet kër",
+        "launchLabel": "Ubbi ci Suwéd",
+        "aiLabel": "Bu leeral tànnéef bu nekk"
+      }
+    },
+    "countdown": {
+      "date": "1 FÉE 2027 · 10:00",
+      "eyebrow": "Ubbi",
+      "heading": "Ubbi 1 féewaryee 2027 ci 10:00",
+      "sweden": "Ci Suwéd lanuy tàmbali.",
+      "days": "fan",
+      "hours": "waxtu",
+      "minutes": "simili",
+      "seconds": "saa",
+      "launched": "Realt AI ubbi na.",
+      "waitlist": {
+        "heading": "Duggal ci limu xaar bi",
+        "description": "Dugalal sa imeel te dinanu la yónnee benn bataaxal rekk bu Realt AI ubbee.",
+        "placeholder": "Sa adrees imeel",
+        "button": "Duggal",
+        "sending": "Mungi dugg…",
+        "success": "Yaa ngi ci lim bi. Dinanu la yónnee imeel bu Realt AI ubbee.",
+        "invalid": "Dugalal adrees imeel bu jub.",
+        "error": "Am na lu baaxul. Jéemaatal.",
+        "consent": "Danuy jëfandikoo sa imeel rekk ngir xamal la ci ubbi bi."
+      }
+    },
+    "how": {
+      "heading": "Naka la Realt AI di liggéeye?",
+      "subheading": "Liggéey yu bari yu seet dañuy wone kër rekk. Realt AI ci yaw lay tàmbalee: dafay jàng li am solo, natt ko ci dëggu te leeral ndigal bu nekk.",
+      "steps": {
+        "describe": {
+          "title": "Dafa la xam ci làkk wu yomb",
+          "description": "Bindal ni ngay waxe. Realt AI dafay jàng sa budget, sa yoon ci liggéey, bérab bi, sa anam dund ak li nga mukk nangul ci say baat, te soppi ko def ko profil bu tëral."
+        },
+        "weights": {
+          "title": "Dafay jàng li gën a am solo",
+          "description": "Bëgg-bëgg yépp amuñu benn diisaay. Li nga jiital dafay soppiku diisaay, ngir li la gën a am solo moo dogal njeexital li."
+        },
+        "conflicts": {
+          "title": "Dafay gis xuloo yi balaa yaw",
+          "description": "Bu ñaari bëgg-bëgg di xëccoo ci yoon yu wuute, Realt AI dafa lay wax ci saa si te dimbali la nga tànn, te du def ni dangay mën a am lépp."
+        },
+        "score": {
+          "title": "Dafay jox kër gu nekk poñ bu leer",
+          "description": "Kër gu nekk dafay am poñ dëppoo bu sukkandiku ci li nga jiital ak seen diisaay, ak sabab yu nangu ak yu bañ, amul kees bu ñuul."
+        }
+      },
+      "visual": {
+        "message": "Ñaar lanu, kër gu am 3 néeg ci Stockholm, ci suufu 4 milyoŋ kr, 30 simili ci liggéey bi lu ëpp, gox bu dal.",
+        "chipBudget": "Budget ≤ 4 000 000 kr",
+        "chipCommute": "Yoon ≤ 30 sim",
+        "chipSpace": "3 néeg",
+        "chipLifestyle": "Gox bu dal",
+        "weightBudget": "Budget",
+        "weightCommute": "Yoon",
+        "weightSpace": "Bérab",
+        "conflictTitle": "Xuloo ci li ñu jiital",
+        "conflictA": "Gox bu dal",
+        "conflictB": "Digg dëkk bu dund",
+        "conflictHint": "Ñaar ñii dañuy faral di xuloo. Ban moo gën a am solo?",
+        "score": "87% dëppoo",
+        "reasonBudget": "Ci biir sa budget",
+        "reasonCommute": "24 sim ci liggéey",
+        "reasonTradeoff": "Bérab bu ñuy taxawal oto bokkul ci",
+        "caption": "Misaal rekk."
+      }
+    },
+    "features": {
+      "eyebrow": "Jumtukaay yi",
+      "heading": "Ëpp seet bu baaxoo",
+      "caption": "Misaal yu rekk.",
+      "visual": {
+        "work": "Liggéey",
+        "gym": "Bérab bu ñuy jëfe yaram",
+        "friends": "Xarit yi",
+        "minutes": "sim"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Xoolal dund bi ci wetu kër gi",
+          "text": "Xoolal naka la liggéey, bérab bu ñuy jëfe yaram ak xarit yi soree, ak li jege: bitig yu lekk, pàkk yi ak transport bu askan wi. Lépp ci benn kart, balaa ngay dem xool.",
+          "label": "Ab kart bu kër gi nekk ci digg bi ak jamonoy yoon ci liggéey (22 sim), bérab bu ñuy jëfe yaram (6 sim) ak xarit yi (15 sim), ak bitig yu lekk, pàkk yi ak transport bu askan wi yu jege.",
+          "filters": {
+            "groceries": "Bitig yu lekk",
+            "parks": "Pàkk",
+            "transit": "Transport"
+          }
+        },
+        "report": {
+          "title": "Sa rappor dogal",
+          "text": "Bu Realt AI xamee la, dinga am rappor ci kër yi la gën a jaadu, lu tax ñu jaadu ak fu nga mën a war a ñàkk tuuti. Denccal ko walla séddoo ko ak ki ngay dëkkal.",
+          "label": "Ab rappor dogal bu dëppoo bi gën nekk appartement bu leer bu am ñaari néeg yu nelaw ak balkon ci 87%, ak sabab yu nangu ak yu bañ, ak ñaari tànnéef yu yokku ci 81% ak 74%.",
+          "visual": {
+            "save": "Denccal",
+            "share": "Séddoo",
+            "title": "Sa rappor dogal",
+            "bestMatch": "Dëppoo bi gën",
+            "home": "Appartement bu leer bu am balkon",
+            "facts": "3 néeg · 74 m² · 3 950 000 kr",
+            "pro1": "Ci biir sa budget",
+            "pro2": "24 sim ci liggéey",
+            "pro3": "Mbedd mu dal ci wetu pàkk",
+            "con1": "Amul asaŋseer",
+            "more": "Yeneen tànnéef yu baax",
+            "alt1": "Kër yu takkoo ci gox bu dal",
+            "alt2": "Appartement bu am balkon bu mag"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Kon lan ngay xaar? Gisal kër gi ngay gént.",
+      "text": "Simili yu néew rekk la laaj ngir wax Realt AI li la am solo. Amul fay benn yoon, amul fiir.",
+      "steps": {
+        "tell": "Wax nu li nga bëgg",
+        "report": "Jotal sa rappor dogal",
+        "home": "Gisal sa kër"
+      },
+      "button": "Tàmbali"
+    },
+    "work": {
+      "heading": "Danga liggéey ci kër ak suuf? Xoolal Realt AI Work.",
+      "text": "AI buy dimbali kompañi kër ak tabax yi ci liggéey bu bés bu nekk, ci otomatik ba ci jumtukaay yu gën a xam-xam. Ngir sa liggéey gën a yomb te gaaw.",
+      "text2": "Liggéey bu bari ci bii fànn dafay dem ci liggéey yu niroo ay yoon yu bari: dajale xibaar, waajal kayit yi ak tontu laaj yu niroo. Realt AI Work dafay jël pàcc yooyu, ngir nga mën a jëfandikoo sa jamono ci li laaj yaw dëgg-dëgg.",
+      "status": "Leegi ñungi koy defar: Realt AI Work ngir ñiy jaay kër",
+      "tablet": {
+        "label": "Ab tablet bu am Realt AI Work ci ndaje ak kiliyaan: ki di jaay dafay bind li kiliyaan bi di seet, Work dafay tànn ñetti alal yu biro bi yi gën a jaadu te ñu yónnee rappor bi kiliyaan bi.",
+        "office": "Sa ajaans",
+        "nav": {
+          "meeting": "Ndaje ak kiliyaan",
+          "listings": "Sunu alal",
+          "reports": "Rappor yi"
+        },
+        "onlyOurs": "Alal yu biro bi rekk",
+        "placeholder": "Leeralal li kiliyaan bi di seet …",
+        "request": "Njaboot gu am benn doom. Kër walla kër yu takkoo, 3,2 milyoŋ lu ëpp, jege lekool yi ak tabiyaa.",
+        "found": "Ñetti alal yu biro bi dëppoo nañu ak kiliyaan bii. Ñoo ngi nii, bi gën a baax jëkk.",
+        "listings": {
+          "one": {
+            "title": "Kër gu am tool",
+            "facts": "5 néeg · 142 m² · 2 950 000 kr"
+          },
+          "two": {
+            "title": "Kër yu takkoo jege lekool yi",
+            "facts": "4 néeg · 104 m² · 2 450 000 kr"
+          },
+          "three": {
+            "title": "Kër yu seex yu leer",
+            "facts": "4 néeg · 118 m² · 3 150 000 kr"
+          }
+        },
+        "send": "Yónneel rappor bi kiliyaan bi",
+        "sent": "Yónnee nañu rappor bi kiliyaan bi"
+      },
+      "industries": {
+        "heading": "Benn platform ngir fànn bépp",
+        "now": "Leegi",
+        "soon": "Ci lu yàggul",
+        "agents": {
+          "title": "Ñiy jaay kër",
+          "text": "Ndimbalu AI ci ndaje ak kiliyaan buy dëppale kiliyaan yi ak alal yu biro bi ci boppam te waajal rappor ngir yóbbu ci kër."
+        },
+        "property": {
+          "title": "Kompañi alal ak ñiy saytu",
+          "text": "Ndimbal ci luwe, laaji ñiy luwe ak kayit yi, ngir am jamono bu gën a bari ngir saytu bi ci boppam."
+        },
+        "build": {
+          "title": "Tabax",
+          "text": "Kayit yu gën a xam-xam ak liggéey yuy dellu yu néew bés bu nekk, ci tëral ba ci jox."
+        }
+      },
+      "instagram": "Toppal Realt AI Work ci Instagram"
+    }
+  },
+  "nav": {
+    "primary": "Yoonu xool bu mag",
+    "findMyHome": "Gis sama kër"
+  },
+  "footer": {
+    "tagline": "Realt AI dafa lay dimbali nga xam li nga jiital balaa ngay xool kër yi.",
+    "copyright": "© {year} Realt AI. Sañ-sañ yépp yu aar lañu.",
+    "privacyLink": "Politig kumpa",
+    "termsLink": "Sart yu jëfandikoo",
+    "contactHeading": "Jokkoo ak nun",
+    "contactIntro": "Jokkool ak sunu njiit bu mag ak sunu defarkat bu njëkk ngir laaj, jëflante ak yeneen.",
+    "followHeading": "Toppal nu",
+    "legalNav": "Lëkkalekaay yu yoon"
+  },
+  "metadata": {
+    "title": "Realt AI – Defal dogal yu gën a baax ci kër",
+    "description": "Realt AI ab dimbalikat bu xam-xam ci dogal la buy dimbali nga xam li nga jiital, natt njariñ ak lu baaxul te tànn kër gu jub ci kóolute."
+  },
+  "common": {
+    "skipToContent": "Dem ci li gën a am solo"
+  },
+  "locale": {
+    "search": "Seet làkk",
+    "noResults": "Gisuñu benn làkk",
+    "label": "Làkk"
+  },
+  "accountMenu": {
+    "menuLabel": "Menu kont",
+    "signIn": "Dugg",
+    "signInTitle": "Dugg",
+    "signInDescription": "Duggal ngir denc say seet te jàll ci fa nga taxaw.",
+    "profile": "Profil",
+    "settings": "Paramet",
+    "mySearches": "Seet yu ñu denc",
+    "signOut": "Génn"
+  },
+  "welcome": {
+    "back": "Dalal ak jàmm ci dellu bi, {name}",
+    "first": "Dalal ak jàmm, {name}",
+    "backNoName": "Dalal ak jàmm ci dellu bi",
+    "firstNoName": "Dalal ak jàmm"
+  },
+  "notFound": {
+    "title": "Xët wii amul",
+    "text": "Lëkkalekaay bi mën na juum, walla xët wi ñu toxal ko.",
+    "home": "Dem ci xët wu njëkk wi",
+    "search": "Gis sama kër bi topp"
+  },
+  "theme": {
+    "light": "leer",
+    "dark": "lëndëm",
+    "system": "sistem",
+    "switchLabel": "Soppil tem bi, leegi {theme}"
+  }
+}

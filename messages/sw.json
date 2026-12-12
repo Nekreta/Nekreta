@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Pata mahali unapostahili",
+      "text": "Realt AI ilianzishwa kwa imani kwamba kutafuta nyumba kunapaswa kuwa zaidi ya kupata mahali pa kuishi. Kunapaswa kuwa kugundua mahali ambapo maisha yanaweza kustawi kweli.",
+      "scroll": "Sogeza chini"
+    },
+    "hero": {
+      "heading": "Unatafuta nyumba mpya? Umefika mahali sahihi.",
+      "paragraph1": "Iwe unataka kupanga fleti, kununua nyumba yako ya kwanza au kutafuta mahali pa kuanza upya, Realt AI inakusaidia katika safari nzima. Gundua fursa mpya, pata mitaa inayolingana na mtindo wako wa maisha na upate msaada wa kupata nyumba inayokufaa kweli – si kwenye karatasi tu, bali katika maisha ya kila siku.",
+      "paragraph2": "Na sehemu bora zaidi? Realt AI ni bure kabisa kwa wanaotafuta nyumba. Hakuna ada zilizofichwa, hakuna maboresho ya kulipia wala gharama za ziada. Tuko hapa kukusaidia kupata mahali sahihi – na hilo halipaswi kukugharimu chochote.",
+      "cta": "Pata nyumba yangu inayofuata"
+    },
+    "showcase": {
+      "label": "Kompyuta mpakato na simu zinazoonyesha mazungumzo yale yale ya Realt AI. Mtu anaandika anapotaka kuishi, anapata ulinganifu wa asilimia 87 na kujua kwamba programu ya Realt AI inakuja tarehe 15 Februari 2027.",
+      "newSearch": "Utafutaji mpya",
+      "history": "Mazungumzo ya hivi karibuni",
+      "syncedPhone": "Imesawazishwa na simu",
+      "syncedLaptop": "Imesawazishwa na kompyuta",
+      "placeholder": "Mwandikie Realt AI…",
+      "bestMatch": "Ulinganifu bora",
+      "home": "Fleti angavu ya chumba kimoja na balcony",
+      "homeFacts": "Södermalm · 54 m² · kr 3,950,000",
+      "lines": {
+        "q1": "Unataka kuishi wapi? Niambie mtaa na mji.",
+        "q2": "Vizuri. Unataka kupanga au kununua?",
+        "a2": "Kununua, chumba kimoja na balcony",
+        "found": "Nimepitia nyumba na kupata ile inayokufaa zaidi.",
+        "app": "Kwa njia, siri moja: Realt AI inakuja kama programu ya iPhone na Android tarehe 15 Februari 2027. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Kuhusu sisi",
+      "statement": "Tunajenga njia nadhifu zaidi ya kupata mahali unapostahili.",
+      "cols": {
+        "what": {
+          "title": "Tunachofanya",
+          "text": "Realt AI inaelewa mahitaji yako, bajeti yako na maisha yako ya kila siku, na kupata nyumba zinazokufaa kweli. Kila pendekezo linaelezwa, ili ujue kwa nini."
+        },
+        "money": {
+          "title": "Jinsi tunavyopata pesa",
+          "text": "Realt AI ni bure na itabaki bure kwa wanaotafuta nyumba. Tunapata mapato kutokana na ushirikiano na madalali wa nyumba na kampuni za makazi, kamwe si kutoka kwako."
+        },
+        "vision": {
+          "title": "Maono yetu",
+          "text": "Tulianza na wanafunzi na vijana. Sasa tunajenga kwa ajili ya soko zima la nyumba, kwanza Uswidi, kisha ulimwengu mzima."
+        }
+      },
+      "stats": {
+        "freeLabel": "Bure kwa wanaotafuta nyumba",
+        "launchLabel": "Uzinduzi nchini Uswidi",
+        "aiLabel": "Inayoeleza kila chaguo"
+      }
+    },
+    "countdown": {
+      "date": "1 FEB 2027 · 10:00",
+      "eyebrow": "Uzinduzi",
+      "heading": "Uzinduzi tarehe 1 Februari 2027 saa 10:00",
+      "sweden": "Tunaanzia Uswidi.",
+      "days": "siku",
+      "hours": "saa",
+      "minutes": "dakika",
+      "seconds": "sekunde",
+      "launched": "Realt AI imezinduliwa.",
+      "waitlist": {
+        "heading": "Jiunge na orodha ya kusubiri",
+        "description": "Weka barua pepe yako na tutakutumia ujumbe mmoja Realt AI itakapozinduliwa.",
+        "placeholder": "Barua pepe yako",
+        "button": "Jiunge",
+        "sending": "Inajiunga…",
+        "success": "Uko kwenye orodha. Tutakutumia barua pepe Realt AI itakapozinduliwa.",
+        "invalid": "Tafadhali weka barua pepe sahihi.",
+        "error": "Kuna hitilafu. Tafadhali jaribu tena.",
+        "consent": "Tunatumia barua pepe yako tu kukujulisha kuhusu uzinduzi."
+      }
+    },
+    "how": {
+      "heading": "Realt AI inafanyaje kazi?",
+      "subheading": "Huduma nyingi za utafutaji zinakuonyesha nyumba tu. Realt AI inaanza na wewe: inajifunza kilicho muhimu, inakipima kwa uaminifu na kueleza kila pendekezo.",
+      "steps": {
+        "describe": {
+          "title": "Inakuelewa kwa maneno ya kawaida",
+          "description": "Andika jinsi unavyoongea. Realt AI inasoma bajeti, safari ya kazini, nafasi, mtindo wa maisha na mambo usiyoyakubali kabisa kutoka kwa maneno yako na kuyageuza kuwa wasifu uliopangwa."
+        },
+        "weights": {
+          "title": "Inajifunza kilicho muhimu zaidi",
+          "description": "Si kila tamaa ina uzito sawa. Vipaumbele vyako vinakuwa uzito, ili mambo unayojali zaidi yaongoze matokeo."
+        },
+        "conflicts": {
+          "title": "Inagundua migongano kabla yako",
+          "description": "Tamaa mbili zinapovuta pande tofauti, Realt AI inakuambia mara moja na kukusaidia kuchagua, badala ya kujifanya unaweza kupata kila kitu."
+        },
+        "score": {
+          "title": "Inapima kila nyumba kwa uwazi",
+          "description": "Kila nyumba inapata alama ya ulinganifu kulingana na vipaumbele vyako vilivyopimwa, pamoja na sababu za kukubali na kukataa, bila masanduku meusi."
+        }
+      },
+      "visual": {
+        "message": "Tuko wawili, nyumba ya vyumba 3 Stockholm, chini ya kr milioni 4, dakika 30 zaidi hadi kazini, mtaa tulivu.",
+        "chipBudget": "Bajeti ≤ kr 4,000,000",
+        "chipCommute": "Safari ≤ dak 30",
+        "chipSpace": "Vyumba 3",
+        "chipLifestyle": "Mtaa tulivu",
+        "weightBudget": "Bajeti",
+        "weightCommute": "Safari ya kazini",
+        "weightSpace": "Nafasi",
+        "conflictTitle": "Mgongano wa vipaumbele",
+        "conflictA": "Mtaa tulivu",
+        "conflictB": "Katikati ya mji yenye shughuli",
+        "conflictHint": "Haya mara nyingi huvuta pande tofauti. Kipi ni muhimu zaidi?",
+        "score": "Ulinganifu 87%",
+        "reasonBudget": "Ndani ya bajeti yako",
+        "reasonCommute": "Dak 24 hadi kazini",
+        "reasonTradeoff": "Hakuna maegesho",
+        "caption": "Mfano wa kuonyesha."
+      }
+    },
+    "features": {
+      "eyebrow": "Vipengele",
+      "heading": "Zaidi ya utafutaji wa kawaida",
+      "caption": "Mifano ya kuonyesha.",
+      "visual": {
+        "work": "Kazi",
+        "gym": "Gym",
+        "friends": "Marafiki",
+        "minutes": "dak"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Gundua maisha karibu na nyumba",
+          "text": "Ona umbali wa kazini, gym na kwa marafiki zako, na kilicho karibu: maduka ya vyakula, bustani na usafiri wa umma. Yote kwenye ramani moja, kabla hujaenda kuangalia nyumba.",
+          "label": "Ramani yenye nyumba katikati na muda wa safari hadi kazini (dak 22), gym (dak 6) na kwa marafiki (dak 15), pamoja na maduka ya vyakula, bustani na usafiri wa umma karibu.",
+          "filters": {
+            "groceries": "Maduka",
+            "parks": "Bustani",
+            "transit": "Usafiri"
+          }
+        },
+        "report": {
+          "title": "Ripoti yako ya uamuzi",
+          "text": "Realt AI ikishakufahamu, unapata ripoti yenye nyumba zinazokufaa zaidi, kwa nini zinakufaa na mahali ambapo huenda ukahitaji kukubali maelewano. Ihifadhi au ishiriki na mtu utakayeishi naye.",
+          "label": "Ripoti ya uamuzi ambapo ulinganifu bora ni fleti angavu ya vyumba viwili vya kulala na balcony kwa 87%, pamoja na sababu za kukubali na kukataa, na chaguo mbili zaidi kwa 81% na 74%.",
+          "visual": {
+            "save": "Hifadhi",
+            "share": "Shiriki",
+            "title": "Ripoti yako ya uamuzi",
+            "bestMatch": "Ulinganifu bora",
+            "home": "Fleti angavu yenye balcony",
+            "facts": "Vyumba 3 · 74 m² · kr 3,950,000",
+            "pro1": "Ndani ya bajeti yako",
+            "pro2": "Dak 24 hadi kazini",
+            "pro3": "Barabara tulivu karibu na bustani",
+            "con1": "Hakuna lifti",
+            "more": "Chaguo nyingine nzuri",
+            "alt1": "Nyumba ya safu katika mtaa tulivu",
+            "alt2": "Fleti yenye balcony kubwa"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Basi unasubiri nini? Pata nyumba ya ndoto zako.",
+      "text": "Inachukua dakika chache tu kuiambia Realt AI kilicho muhimu kwako. Bure kabisa, bila masharti yaliyofichwa.",
+      "steps": {
+        "tell": "Tuambie unachotaka",
+        "report": "Pata ripoti yako ya uamuzi",
+        "home": "Pata nyumba yako"
+      },
+      "button": "Anza"
+    },
+    "work": {
+      "heading": "Unafanya kazi katika sekta ya mali isiyohamishika? Angalia Realt AI Work.",
+      "text": "AI inayosaidia kampuni za mali isiyohamishika na ujenzi katika kazi za kila siku, kuanzia uendeshaji wa kiotomatiki hadi zana nadhifu zaidi. Ili kazi yako iwe rahisi na ya haraka zaidi.",
+      "text2": "Sehemu kubwa ya kazi katika sekta hii huenda kwenye kazi zile zile tena na tena: kukusanya taarifa, kuandaa nyaraka na kujibu maswali yale yale. Realt AI Work inashughulikia sehemu hizo, ili utumie muda wako kwa kile kinachokuhitaji kweli.",
+      "status": "Inaundwa sasa hivi: Realt AI Work kwa madalali wa nyumba",
+      "tablet": {
+        "label": "Tablet yenye Realt AI Work katika mkutano na mteja: dalali anaandika anachotafuta mteja, Work inachagua nyumba tatu za ofisi zinazofaa zaidi na ripoti inatumwa kwa mteja.",
+        "office": "Ofisi yako ya udalali",
+        "nav": {
+          "meeting": "Mkutano na mteja",
+          "listings": "Nyumba zetu",
+          "reports": "Ripoti"
+        },
+        "onlyOurs": "Nyumba za ofisi pekee",
+        "placeholder": "Eleza anachotafuta mteja …",
+        "request": "Familia yenye mtoto mmoja. Nyumba au nyumba ya safu, milioni 3.2 zaidi, karibu na shule na mazingira asilia.",
+        "found": "Nyumba tatu za ofisi zinamfaa mteja huyu. Hizi hapa, bora kwanza.",
+        "listings": {
+          "one": {
+            "title": "Nyumba yenye bustani",
+            "facts": "Vyumba 5 · 142 m² · kr 2,950,000"
+          },
+          "two": {
+            "title": "Nyumba ya safu karibu na shule",
+            "facts": "Vyumba 4 · 104 m² · kr 2,450,000"
+          },
+          "three": {
+            "title": "Nyumba pacha angavu",
+            "facts": "Vyumba 4 · 118 m² · kr 3,150,000"
+          }
+        },
+        "send": "Tuma ripoti kwa mteja",
+        "sent": "Ripoti imetumwa kwa mteja"
+      },
+      "industries": {
+        "heading": "Jukwaa moja kwa sekta nzima",
+        "now": "Sasa",
+        "soon": "Inakuja hivi karibuni",
+        "agents": {
+          "title": "Madalali wa nyumba",
+          "text": "Msaada wa AI katika mkutano na mteja, unaomlinganisha mteja na nyumba za ofisi na kuandaa ripoti ya kwenda nayo nyumbani."
+        },
+        "property": {
+          "title": "Kampuni za mali na wasimamizi",
+          "text": "Msaada katika upangishaji, maswali ya wapangaji na makaratasi, ili muda zaidi ubaki kwa usimamizi wenyewe."
+        },
+        "build": {
+          "title": "Ujenzi",
+          "text": "Nyaraka nadhifu zaidi na kazi chache za kurudiwa kila siku, kuanzia mipango hadi makabidhiano."
+        }
+      },
+      "instagram": "Fuata Realt AI Work kwenye Instagram"
+    }
+  },
+  "nav": {
+    "primary": "Urambazaji mkuu",
+    "findMyHome": "Pata nyumba yangu"
+  },
+  "footer": {
+    "tagline": "Realt AI inakusaidia kuelewa vipaumbele vyako kabla ya kuangalia nyumba.",
+    "copyright": "© {year} Realt AI. Haki zote zimehifadhiwa.",
+    "privacyLink": "Sera ya faragha",
+    "termsLink": "Masharti ya matumizi",
+    "contactHeading": "Wasiliana nasi",
+    "contactIntro": "Wasiliana na Mkurugenzi Mtendaji na msanidi mkuu wetu kwa maswali, ushirikiano na zaidi.",
+    "followHeading": "Tufuate",
+    "legalNav": "Viungo vya kisheria"
+  },
+  "metadata": {
+    "title": "Realt AI – Fanya maamuzi bora ya makazi",
+    "description": "Realt AI ni msaidizi mahiri wa maamuzi anayekusaidia kuelewa vipaumbele vyako, kupima faida na hasara na kuchagua kwa ujasiri nyumba sahihi."
+  },
+  "common": {
+    "skipToContent": "Ruka hadi maudhui makuu"
+  },
+  "locale": {
+    "search": "Tafuta lugha",
+    "noResults": "Hakuna lugha iliyopatikana",
+    "label": "Lugha"
+  },
+  "accountMenu": {
+    "menuLabel": "Menyu ya akaunti",
+    "signIn": "Ingia",
+    "signInTitle": "Ingia",
+    "signInDescription": "Ingia ili kuhifadhi utafutaji na kuendelea ulipoishia.",
+    "profile": "Wasifu",
+    "settings": "Mipangilio",
+    "mySearches": "Utafutaji uliohifadhiwa",
+    "signOut": "Toka"
+  },
+  "welcome": {
+    "back": "Karibu tena, {name}",
+    "first": "Karibu, {name}",
+    "backNoName": "Karibu tena",
+    "firstNoName": "Karibu"
+  },
+  "notFound": {
+    "title": "Ukurasa huu haupo",
+    "text": "Huenda kiungo si sahihi, au ukurasa umehamishwa.",
+    "home": "Kwenda ukurasa wa mwanzo",
+    "search": "Pata nyumba yangu inayofuata"
+  },
+  "theme": {
+    "light": "angavu",
+    "dark": "giza",
+    "system": "mfumo",
+    "switchLabel": "Badilisha mandhari, sasa {theme}"
+  }
+}

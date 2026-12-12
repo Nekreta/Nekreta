@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Kumi ʻa e feituʻu ʻoku ke ongoʻi ko hoʻo",
+      "text": "Naʻe fokotuʻu ʻa Realt AI ʻi he tui ko e kumi ʻapi ʻoku totonu ke lahi ange ia ʻi he kumi pē ha feituʻu ke nofo ai. ʻOku totonu ke fekauʻaki ia mo hono maʻu ha feituʻu ʻe lava ai ʻo tupulaki moʻoni ʻa e moʻui.",
+      "scroll": "Sikolo hifo"
+    },
+    "hero": {
+      "heading": "ʻOku ke kumi ha ʻapi foʻou? ʻOku ke ʻi he feituʻu totonu.",
+      "paragraph1": "Neongo pe ʻoku ke fie lisi ha fale nofo, fakatau hoʻo ʻuluaki ʻapi pe kumi ha feituʻu ke kamata foʻou ai, ʻoku tokoni ʻa Realt AI kiate koe ʻi he fononga kotoa ʻo e kumi nofoʻanga. Fakatotolo ki he ngaahi faingamālie foʻou, kumi ʻa e ngaahi feituʻu ʻoku hoa mo hoʻo founga moʻui, pea maʻu ha tokoni ke kumi ha ʻapi ʻoku feʻunga moʻoni kiate koe – ʻikai pē ʻi he pepa, ka ʻi he moʻui fakaʻaho foki.",
+      "paragraph2": "Pea ko e meʻa lelei taha? ʻOku taʻetotongi kakato ʻa Realt AI ki he kau kumi ʻapi. ʻOku ʻikai ha totongi fufū, ʻikai ha fakalelei ʻoku totongi pea ʻikai ha fakamole lahi ange. ʻOku mau ʻi heni ke tokoni atu ke ke maʻu ʻa e feituʻu totonu – pea ʻoku ʻikai totonu ke ke totongi ha seniti ʻe taha.",
+      "cta": "Kumi hoku ʻapi hoko"
+    },
+    "showcase": {
+      "label": "Ko ha komipiuta toʻotoʻo mo ha telefoni ʻoku na fakahaaʻi ʻa e talanoa tatau ʻa Realt AI. ʻOku tohi ʻe ha taha ʻa e feituʻu ʻoku ne fie nofo ai, maʻu ha hoa ʻoku peseti ʻe 87 pea ʻilo ʻe hoko mai ʻa e polokalama Realt AI ʻi he ʻaho 15 Fēpueli 2027.",
+      "newSearch": "Kumi foʻou",
+      "history": "Ngaahi talanoa fakamuimui",
+      "syncedPhone": "Fakahoa mo e telefoni",
+      "syncedLaptop": "Fakahoa mo e komipiuta",
+      "placeholder": "Tohi kia Realt AI…",
+      "bestMatch": "Hoa lelei taha",
+      "home": "Fale maama loki mohe ʻe taha mo e lanai",
+      "homeFacts": "Södermalm · 54 m² · 3,950,000 kr",
+      "lines": {
+        "q1": "Ko fē ʻoku ke fie nofo ai? Tala mai ʻa e feituʻu mo e kolo.",
+        "q2": "Sai. ʻOku ke fie lisi pe fakatau?",
+        "a2": "Fakatau, loki mohe ʻe taha mo e lanai",
+        "found": "Kuo u sio ki he ngaahi ʻapi pea kuo u maʻu ʻa e taha ʻoku hoa lelei taha kiate koe.",
+        "app": "Ko ia, ko ha meʻa fufū: ʻe hoko mai ʻa Realt AI ko ha polokalama ki he iPhone mo e Android ʻi he ʻaho 15 Fēpueli 2027. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Fekauʻaki mo kimautolu",
+      "statement": "ʻOku mau langa ʻa e founga poto taha ke kumi ai ʻa e feituʻu ʻoku ke ongoʻi ko hoʻo.",
+      "cols": {
+        "what": {
+          "title": "Meʻa ʻoku mau fai",
+          "text": "ʻOku mahinoʻi ʻe Realt AI hoʻo ngaahi fiemaʻu, hoʻo patiseti mo hoʻo moʻui fakaʻaho, pea kumi ʻa e ngaahi ʻapi ʻoku hoa moʻoni kiate koe. ʻOku fakamatalaʻi ʻa e fale ʻaki kotoa pē koeʻuhi ke ke ʻilo ai ʻa e ʻuhinga."
+        },
+        "money": {
+          "title": "Founga ʻoku mau maʻu ai ʻa e paʻanga",
+          "text": "ʻOku taʻetotongi ʻa Realt AI pea ʻe hokohoko atu pehē ki he kau kumi ʻapi. ʻOku mau maʻu paʻanga ʻi he ngāue fakataha mo e kau ʻēsenisī ʻapi mo e ngaahi kautaha nofoʻanga, ʻikai ʻaupito meiate koe."
+        },
+        "vision": {
+          "title": "Ko ʻemau vīsone",
+          "text": "Naʻa mau kamata mo e kau ako mo e toʻutupu. Ko eni ʻoku mau langa ki he maketi nofoʻanga kotoa, ʻuluaki ʻi Suēteni pea toki ki he māmani kotoa."
+        }
+      },
+      "stats": {
+        "freeLabel": "Taʻetotongi ki he kau kumi ʻapi",
+        "launchLabel": "Fakalele ʻi Suēteni",
+        "aiLabel": "ʻA ia ʻoku ne fakamatalaʻi ʻa e fili kotoa pē"
+      }
+    },
+    "countdown": {
+      "date": "1 FĒP 2027 · 10:00",
+      "eyebrow": "Fakalele",
+      "heading": "Fakalele ʻi he ʻaho 1 Fēpueli 2027 ʻi he 10:00",
+      "sweden": "ʻOku mau kamata ʻi Suēteni.",
+      "days": "ʻaho",
+      "hours": "houa",
+      "minutes": "miniti",
+      "seconds": "sekoni",
+      "launched": "Kuo fakalele ʻa Realt AI.",
+      "waitlist": {
+        "heading": "Kau ki he lisi tatali",
+        "description": "Tohi hoʻo ʻīmeili pea te mau fekauʻi atu ha pōpoaki pē ʻe taha ʻi he taimi ʻe fakalele ai ʻa Realt AI.",
+        "placeholder": "Hoʻo tuasila ʻīmeili",
+        "button": "Kau mai",
+        "sending": "ʻOku kau mai…",
+        "success": "ʻOku ke ʻi he lisi. Te mau ʻīmeili atu ʻi he taimi ʻe fakalele ai ʻa Realt AI.",
+        "invalid": "Kātaki ʻo tohi ha tuasila ʻīmeili totonu.",
+        "error": "Naʻe ʻi ai ha meʻa naʻe hala. Toe feinga.",
+        "consent": "ʻOku mau ngāueʻaki pē hoʻo ʻīmeili ke fakahā atu ʻa e fakalele."
+      }
+    },
+    "how": {
+      "heading": "ʻOku founga fēfē ʻa e ngāue ʻa Realt AI?",
+      "subheading": "ʻOku fakahaaʻi pē ʻe he lahi taha ʻo e ngaahi sēvesi kumi ʻa e ngaahi ʻapi. ʻOku kamata ʻa Realt AI meiate koe: ako ʻa e meʻa mahuʻinga, fuofua ia ʻi he faitotonu pea fakamatalaʻi ʻa e fale ʻaki kotoa pē.",
+      "steps": {
+        "describe": {
+          "title": "ʻOku ne mahinoʻi koe ʻi he lea faingofua",
+          "description": "Tohi hangē ko hoʻo leá. ʻOku lau ʻe Realt AI hoʻo patiseti, fononga ki he ngāue, feituʻu, founga moʻui mo e ngaahi meʻa ʻoku ʻikai ʻaupito te ke tali mei hoʻo lea pē ʻaʻau, pea liliu ia ko ha fakamatala fokotuʻutuʻu."
+        },
+        "weights": {
+          "title": "ʻOku ne ako ʻa e meʻa mahuʻinga taha",
+          "description": "ʻOku ʻikai tatau ʻa e mamafa ʻo e ngaahi holi kotoa. ʻOku hoko hoʻo ngaahi meʻa ʻuluaki ko e mamafa, koeʻuhi ke fili ʻe he meʻa mahuʻinga taha kiate koe ʻa e ola."
+        },
+        "conflicts": {
+          "title": "ʻOku ne sio ki he ngaahi fepakipaki ki muʻa ʻiate koe",
+          "description": "ʻI he taimi ʻoku toho ai ʻa e holi ʻe ua ki he ngaahi hala kehekehe, ʻoku tala atu leva ʻe Realt AI pea tokoni ke ke fili, ʻikai ke loi ʻoku lava ke ke maʻu kotoa."
+        },
+        "score": {
+          "title": "ʻOku ne foaki ha maaka mahino ki he ʻapi kotoa pē",
+          "description": "ʻOku maʻu ʻe he ʻapi kotoa pē ha maaka hoa ʻoku makatuʻunga ʻi hoʻo ngaahi meʻa ʻuluaki kuo fuofua, mo e ngaahi ʻuhinga poupou mo fakafepaki, ʻikai ha puha ʻuliʻuli."
+        }
+      },
+      "visual": {
+        "message": "Ko kimaua ʻe toko ua, ko ha ʻapi loki ʻe 3 ʻi Stockholm, ʻi lalo ʻi he 4 miliona kr, miniti ʻe 30 ki he ngāue ʻi he lahi taha, feituʻu nonga.",
+        "chipBudget": "Patiseti ≤ 4,000,000 kr",
+        "chipCommute": "Fononga ≤ 30 min",
+        "chipSpace": "Loki ʻe 3",
+        "chipLifestyle": "Feituʻu nonga",
+        "weightBudget": "Patiseti",
+        "weightCommute": "Fononga",
+        "weightSpace": "Feituʻu",
+        "conflictTitle": "Fepakipaki ʻo e ngaahi meʻa ʻuluaki",
+        "conflictA": "Feituʻu nonga",
+        "conflictB": "Loto kolo moʻui",
+        "conflictHint": "ʻOku faʻa fepakipaki ʻa e ongo meʻa ni. Ko fē ʻoku mahuʻinga ange?",
+        "score": "87% hoa",
+        "reasonBudget": "ʻI loto ʻi hoʻo patiseti",
+        "reasonCommute": "24 min ki he ngāue",
+        "reasonTradeoff": "ʻOku ʻikai kau ai ʻa e feituʻu tauʻanga meʻalele",
+        "caption": "Ko ha sīpinga pē."
+      }
+    },
+    "features": {
+      "eyebrow": "Ngaahi meʻa",
+      "heading": "Lahi ange ʻi ha kumi angamaheni",
+      "caption": "Ko ha ngaahi sīpinga pē.",
+      "visual": {
+        "work": "Ngāue",
+        "gym": "Feituʻu fakamālohisino",
+        "friends": "Ngaahi kaumeʻa",
+        "minutes": "min"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Fakatotolo ki he moʻui ʻi he feituʻu ʻo e ʻapi",
+          "text": "Sio ki he mamaʻo ʻo e ngāue, feituʻu fakamālohisino mo e kaumeʻa, mo e meʻa ʻoku ofi: ngaahi falekoloa meʻakai, ngaahi paka mo e fefononga'aki fakapuleʻanga. Kotoa ʻi he mape pē ʻe taha, ki muʻa ke ke ʻalu ʻo sio.",
+          "label": "Ko ha mape ʻoku ʻi he lotomālie ʻa e ʻapi mo e taimi fononga ki he ngāue (22 min), feituʻu fakamālohisino (6 min) mo e kaumeʻa (15 min), fakataha mo e ngaahi falekoloa meʻakai, paka mo e fefononga'aki fakapuleʻanga ofi.",
+          "filters": {
+            "groceries": "Falekoloa meʻakai",
+            "parks": "Paka",
+            "transit": "Fefononga'aki"
+          }
+        },
+        "report": {
+          "title": "Hoʻo lipooti tuʻutuʻuni",
+          "text": "ʻI he taimi ʻoku ʻiloʻi ai koe ʻe Realt AI, te ke maʻu ha lipooti ʻo e ngaahi ʻapi ʻoku hoa lelei taha, ko e hā ʻoku nau hoa ai pea ko fē nai te ke fiemaʻu ke fakaʻatā ai. Tauhi pe vahevahe mo e tokotaha te mo nofo.",
+          "label": "Ko ha lipooti tuʻutuʻuni ʻa ia ko e hoa lelei taha ko ha fale maama loki mohe ʻe ua mo e lanai ʻi he 87%, mo e ngaahi ʻuhinga poupou mo fakafepaki, mo ha toe fili ʻe ua ʻi he 81% mo e 74%.",
+          "visual": {
+            "save": "Tauhi",
+            "share": "Vahevahe",
+            "title": "Hoʻo lipooti tuʻutuʻuni",
+            "bestMatch": "Hoa lelei taha",
+            "home": "Fale maama mo e lanai",
+            "facts": "Loki ʻe 3 · 74 m² · 3,950,000 kr",
+            "pro1": "ʻI loto ʻi hoʻo patiseti",
+            "pro2": "24 min ki he ngāue",
+            "pro3": "Hala nonga ofi ki ha paka",
+            "con1": "ʻIkai ha lifi",
+            "more": "Ngaahi fili lelei kehe",
+            "alt1": "ʻApi fehokotaki ʻi ha feituʻu nonga",
+            "alt2": "Fale mo e lanai lahi"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Ko ia, ko e hā ʻoku ke tatali ki ai? Kumi ʻa e ʻapi ʻo hoʻo misi.",
+      "text": "Ko e miniti siʻi pē ʻoku fiemaʻu ke tala ai kia Realt AI ʻa e meʻa ʻoku mahuʻinga kiate koe. Taʻetotongi kakato, ʻikai ha tauhele.",
+      "steps": {
+        "tell": "Tala mai ʻa e meʻa ʻoku ke fiemaʻu",
+        "report": "Maʻu hoʻo lipooti tuʻutuʻuni",
+        "home": "Kumi hoʻo ʻapi"
+      },
+      "button": "Kamata"
+    },
+    "work": {
+      "heading": "ʻOku ke ngāue ʻi he ngaahi ʻapi mo e kelekele? Sio kia Realt AI Work.",
+      "text": "AI ʻoku tokoni ki he ngaahi kautaha ʻapi mo e langa ʻi he ngāue fakaʻaho, mei he fakaʻotometiki ki he ngaahi meʻangāue poto ange. Koeʻuhi ke faingofua mo vave ange hoʻo ngāue.",
+      "text2": "Ko e lahi taha ʻo e ngāue ʻi he pisinisi ni ʻoku ʻalu ki he ngaahi ngāue tatau ʻo toe fai: tānaki fakamatala, teuteu tohi mo tali ʻa e ngaahi fehuʻi tatau. ʻOku toʻo ʻe Realt AI Work ʻa e ngaahi konga ko ia, koeʻuhi ke ke lava ʻo fakaʻaongaʻi hoʻo taimi ki he meʻa ʻoku fiemaʻu moʻoni koe.",
+      "status": "ʻOku fakalakalaka eni: Realt AI Work ki he kau ʻēsenisī ʻapi",
+      "tablet": {
+        "label": "Ko ha tāpileti mo e Realt AI Work ʻi ha fakataha mo ha kasitomaa: ʻoku tohi ʻe he ʻēsenisī ʻa e meʻa ʻoku kumi ʻe he kasitomaa, fili ʻe Work ʻa e koloa ʻe tolu ʻa e ʻōfisi ʻoku hoa lelei taha pea fekauʻi ʻa e lipooti ki he kasitomaa.",
+        "office": "Hoʻo ʻēsenisī",
+        "nav": {
+          "meeting": "Fakataha mo e kasitomaa",
+          "listings": "Ko ʻemau koloa",
+          "reports": "Ngaahi lipooti"
+        },
+        "onlyOurs": "Koloa pē ʻa e ʻōfisi",
+        "placeholder": "Fakamatalaʻi ʻa e meʻa ʻoku kumi ʻe he kasitomaa …",
+        "request": "Fāmili mo ha tamasiʻi ʻe taha. ʻApi pe ʻapi fehokotaki, 3.2 miliona ʻi he lahi taha, ofi ki he ngaahi ako mo e natula.",
+        "found": "ʻOku hoa ʻa e koloa ʻe tolu ʻa e ʻōfisi ki he kasitomaa ni. Ko eni ia, ko e lelei taha ʻi muʻa.",
+        "listings": {
+          "one": {
+            "title": "ʻApi mo e ngoue",
+            "facts": "Loki ʻe 5 · 142 m² · 2,950,000 kr"
+          },
+          "two": {
+            "title": "ʻApi fehokotaki ofi ki he ngaahi ako",
+            "facts": "Loki ʻe 4 · 104 m² · 2,450,000 kr"
+          },
+          "three": {
+            "title": "ʻApi māhanga maama",
+            "facts": "Loki ʻe 4 · 118 m² · 3,150,000 kr"
+          }
+        },
+        "send": "Fekauʻi ʻa e lipooti ki he kasitomaa",
+        "sent": "Kuo fekauʻi ʻa e lipooti ki he kasitomaa"
+      },
+      "industries": {
+        "heading": "Ko ha tuʻunga pē ʻe taha ki he pisinisi kotoa",
+        "now": "Ko eni",
+        "soon": "Vave ni",
+        "agents": {
+          "title": "Kau ʻēsenisī ʻapi",
+          "text": "Tokoni AI ʻi he fakataha mo e kasitomaa ʻoku ne fakahoa ʻa e kau kasitomaa ki he koloa pē ʻa e ʻōfisi pea teuteu ha lipooti ke ʻave ki ʻapi."
+        },
+        "property": {
+          "title": "Ngaahi kautaha koloa mo e kau pule",
+          "text": "Tokoni ki he lisi, ngaahi fehuʻi ʻa e kau lisi mo e ngaahi pepa, koeʻuhi ke lahi ange ʻa e taimi ki he pule moʻoni."
+        },
+        "build": {
+          "title": "Langa",
+          "text": "Tohi poto ange mo e siʻisiʻi ange ʻa e ngāue toe fai ʻi he ʻaho kotoa pē, mei he palani ki he foaki."
+        }
+      },
+      "instagram": "Muimui kia Realt AI Work ʻi he Instagram"
+    }
+  },
+  "nav": {
+    "primary": "Fakahinohino tefito",
+    "findMyHome": "Kumi hoku ʻapi"
+  },
+  "footer": {
+    "tagline": "ʻOku tokoni ʻa Realt AI ke ke mahinoʻi hoʻo ngaahi meʻa ʻuluaki ki muʻa ke ke sio ki he ngaahi ʻapi.",
+    "copyright": "© {year} Realt AI. Kuo maluʻi ʻa e ngaahi totonu kotoa.",
+    "privacyLink": "Tuʻutuʻuni fakafufū",
+    "termsLink": "Ngaahi tuʻutuʻuni ʻo e ngāueʻaki",
+    "contactHeading": "Fetuʻutaki mai",
+    "contactIntro": "Fetuʻutaki ki homau pule lahi mo e tokotaha fakalakalaka tefito ki he ngaahi fehuʻi, ngāue fakataha mo e meʻa kehe.",
+    "followHeading": "Muimui mai",
+    "legalNav": "Ngaahi fehokotaki fakalao"
+  },
+  "metadata": {
+    "title": "Realt AI – Fai ha ngaahi tuʻutuʻuni lelei ange ki he ʻapi",
+    "description": "Ko Realt AI ko ha tokoni tuʻutuʻuni poto ʻoku ne tokoni ke ke mahinoʻi hoʻo ngaahi meʻa ʻuluaki, fuofua ʻa e ngaahi lelei mo e kovi pea fili ʻa e ʻapi totonu ʻi he falala."
+  },
+  "common": {
+    "skipToContent": "Puna ki he kakano tefito"
+  },
+  "locale": {
+    "search": "Kumi lea",
+    "noResults": "ʻIkai ha lea naʻe maʻu",
+    "label": "Lea"
+  },
+  "accountMenu": {
+    "menuLabel": "Lisi ʻo e ʻakauni",
+    "signIn": "Hū ki loto",
+    "signInTitle": "Hū ki loto",
+    "signInDescription": "Hū ki loto ke tauhi ʻa e ngaahi kumi pea hokohoko atu mei he feituʻu naʻa ke tuʻu ai.",
+    "profile": "Fakamatala fakafoʻituitui",
+    "settings": "Ngaahi fokotuʻutuʻu",
+    "mySearches": "Ngaahi kumi kuo tauhi",
+    "signOut": "Hū ki tuʻa"
+  },
+  "welcome": {
+    "back": "Talitali lelei ʻi hoʻo foki mai, {name}",
+    "first": "Talitali lelei, {name}",
+    "backNoName": "Talitali lelei ʻi hoʻo foki mai",
+    "firstNoName": "Talitali lelei"
+  },
+  "notFound": {
+    "title": "ʻOku ʻikai ʻi ai ʻa e peesi ni",
+    "text": "Mahalo ʻoku hala ʻa e fehokotaki, pe kuo hiki ʻa e peesi.",
+    "home": "ʻAlu ki he peesi ʻuluaki",
+    "search": "Kumi hoku ʻapi hoko"
+  },
+  "theme": {
+    "light": "maama",
+    "dark": "fakapoʻuli",
+    "system": "sisitemi",
+    "switchLabel": "Liliu ʻa e kaveinga, ko eni {theme}"
+  }
+}

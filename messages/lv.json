@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Atrodi vietu, kur tu piederi",
+      "text": "Realt AI tika dibināts ar pārliecību, ka mājokļa meklēšanai jābūt kaut kam vairāk nekā tikai vietas atrašanai, kur dzīvot. Tai jābūt vietas atklāšanai, kur dzīve patiešām var uzplaukt.",
+      "scroll": "Ritini uz leju"
+    },
+    "hero": {
+      "heading": "Meklē jaunas mājas? Tu esi īstajā vietā.",
+      "paragraph1": "Neatkarīgi no tā, vai vēlies īrēt dzīvokli, nopirkt savu pirmo māju vai atrast vietu jaunam sākumam, Realt AI palīdz visā ceļā. Atklāj jaunas iespējas, atrodi apkaimes, kas atbilst tavam dzīvesveidam, un saņem palīdzību, lai atrastu mājas, kas tev patiešām der – ne tikai uz papīra, bet arī ikdienā.",
+      "paragraph2": "Un labākais? Realt AI mājokļa meklētājiem ir pilnīgi bez maksas. Nav slēptu maksu, maksas uzlabojumu vai papildu izmaksu. Mēs esam šeit, lai palīdzētu tev atrast īsto vietu – un tam nevajadzētu tev neko maksāt.",
+      "cta": "Atrodi manas nākamās mājas"
+    },
+    "showcase": {
+      "label": "Klēpjdators un telefons ar vienu un to pašu Realt AI sarunu. Kāds uzraksta, kur vēlas dzīvot, saņem 87 procentu atbilstību un uzzina, ka Realt AI lietotne iznāks 2027. gada 15. februārī.",
+      "newSearch": "Jauna meklēšana",
+      "history": "Nesenās sarunas",
+      "syncedPhone": "Sinhronizēts ar telefonu",
+      "syncedLaptop": "Sinhronizēts ar klēpjdatoru",
+      "placeholder": "Raksti Realt AI…",
+      "bestMatch": "Labākā atbilstība",
+      "home": "Gaišs vienistabas dzīvoklis ar balkonu",
+      "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
+      "lines": {
+        "q1": "Kur tu vēlies dzīvot? Pasaki apkaimi un pilsētu.",
+        "q2": "Lieliski. Vēlies īrēt vai pirkt?",
+        "a2": "Pirkt, vienistabas ar balkonu",
+        "found": "Es izskatīju mājokļus un atradu to, kas tev der vislabāk.",
+        "app": "Starp citu, noslēpums: Realt AI 2027. gada 15. februārī iznāks kā lietotne iPhone un Android ierīcēm. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Par mums",
+      "statement": "Mēs veidojam gudrāko veidu, kā atrast vietu, kur tu piederi.",
+      "cols": {
+        "what": {
+          "title": "Ko mēs darām",
+          "text": "Realt AI izprot tavas vajadzības, budžetu un ikdienu un atrod mājokļus, kas tev patiešām der. Katrs ieteikums ir izskaidrots, lai tu zinātu, kāpēc."
+        },
+        "money": {
+          "title": "Kā mēs pelnām",
+          "text": "Realt AI ir un paliks bez maksas mājokļa meklētājiem. Mēs pelnām no sadarbības ar nekustamo īpašumu aģentiem un mājokļu uzņēmumiem, nekad no tevis."
+        },
+        "vision": {
+          "title": "Mūsu vīzija",
+          "text": "Mēs sākām ar studentiem un jauniešiem. Tagad veidojam visam mājokļu tirgum – vispirms Zviedrijā, pēc tam pārējā pasaulē."
+        }
+      },
+      "stats": {
+        "freeLabel": "Bez maksas mājokļa meklētājiem",
+        "launchLabel": "Sākums Zviedrijā",
+        "aiLabel": "Kas izskaidro katru izvēli"
+      }
+    },
+    "countdown": {
+      "date": "2027. G. 1. FEB · 10:00",
+      "eyebrow": "Sākums",
+      "heading": "Sākums 2027. gada 1. februārī plkst. 10:00",
+      "sweden": "Mēs sākam Zviedrijā.",
+      "days": "dienas",
+      "hours": "stundas",
+      "minutes": "minūtes",
+      "seconds": "sekundes",
+      "launched": "Realt AI ir palaists.",
+      "waitlist": {
+        "heading": "Pievienojies gaidīšanas sarakstam",
+        "description": "Ievadi savu e-pastu, un mēs nosūtīsim vienu ziņu, kad Realt AI tiks palaists.",
+        "placeholder": "Tava e-pasta adrese",
+        "button": "Pievienoties",
+        "sending": "Pievieno…",
+        "success": "Tu esi sarakstā. Mēs tev uzrakstīsim, kad Realt AI tiks palaists.",
+        "invalid": "Ievadi derīgu e-pasta adresi.",
+        "error": "Kaut kas nogāja greizi. Mēģini vēlreiz.",
+        "consent": "Tavu e-pastu izmantojam tikai, lai paziņotu par palaišanu."
+      }
+    },
+    "how": {
+      "heading": "Kā darbojas Realt AI?",
+      "subheading": "Lielākā daļa meklēšanas rīku vienkārši rāda mājokļus. Realt AI sāk ar tevi: uzzina, kas ir svarīgs, godīgi to izvērtē un izskaidro katru ieteikumu.",
+      "steps": {
+        "describe": {
+          "title": "Saprot tevi vienkāršiem vārdiem",
+          "description": "Raksti tā, kā runā. Realt AI no taviem vārdiem nolasa budžetu, ceļu uz darbu, platību, dzīvesveidu un to, kas nekādā gadījumā neder, un izveido no tā strukturētu profilu."
+        },
+        "weights": {
+          "title": "Uzzina, kas ir vissvarīgākais",
+          "description": "Ne visas vēlmes sver vienādi. Tavas prioritātes kļūst par svariem, tāpēc rezultātu nosaka tas, kas tev ir vissvarīgākais."
+        },
+        "conflicts": {
+          "title": "Pamana pretrunas pirms tevis",
+          "description": "Kad divas vēlmes velk pretējos virzienos, Realt AI to uzreiz pasaka un palīdz izvēlēties, nevis izliekas, ka vari dabūt visu."
+        },
+        "score": {
+          "title": "Novērtē katru mājokli caurskatāmi",
+          "description": "Katrs mājoklis saņem atbilstības punktus, kas balstīti uz tavām svērtajām prioritātēm, ar iemesliem par un pret, bez melnajām kastēm."
+        }
+      },
+      "visual": {
+        "message": "Mēs esam divi, trīsistabu dzīvoklis Stokholmā, līdz 4 miljoniem kr, ne vairāk kā 30 minūtes līdz darbam, klusa apkaime.",
+        "chipBudget": "Budžets ≤ 4 000 000 kr",
+        "chipCommute": "Ceļš ≤ 30 min",
+        "chipSpace": "3 istabas",
+        "chipLifestyle": "Klusa apkaime",
+        "weightBudget": "Budžets",
+        "weightCommute": "Ceļš uz darbu",
+        "weightSpace": "Platība",
+        "conflictTitle": "Prioritāšu konflikts",
+        "conflictA": "Klusa apkaime",
+        "conflictB": "Rosīgs centrs",
+        "conflictHint": "Šīs lietas bieži velk pretējos virzienos. Kas ir svarīgāks?",
+        "score": "Atbilstība 87 %",
+        "reasonBudget": "Iekļaujas budžetā",
+        "reasonCommute": "24 min līdz darbam",
+        "reasonTradeoff": "Bez stāvvietas",
+        "caption": "Ilustratīvs piemērs."
+      }
+    },
+    "features": {
+      "eyebrow": "Funkcijas",
+      "heading": "Vairāk nekā parasta meklēšana",
+      "caption": "Ilustratīvi piemēri.",
+      "visual": {
+        "work": "Darbs",
+        "gym": "Sporta zāle",
+        "friends": "Draugi",
+        "minutes": "min"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Atklāj dzīvi ap mājokli",
+          "text": "Redzi, cik tālu ir darbs, sporta zāle un draugi un kas ir aiz stūra: pārtikas veikali, parki un sabiedriskais transports. Viss vienā kartē, vēl pirms apskates.",
+          "label": "Karte ar mājokli centrā un ceļa laiku līdz darbam (22 min), sporta zālei (6 min) un draugiem (15 min), kā arī tuvumā esošajiem veikaliem, parkiem un sabiedrisko transportu.",
+          "filters": {
+            "groceries": "Veikali",
+            "parks": "Parki",
+            "transit": "Transports"
+          }
+        },
+        "report": {
+          "title": "Tavs lēmuma pārskats",
+          "text": "Kad Realt AI tevi iepazīst, tu saņem pārskatu ar mājokļiem, kas tev der vislabāk, kāpēc tie der un kur, iespējams, būs jāpiekāpjas. Saglabā to vai kopīgo ar cilvēku, ar kuru dzīvosi.",
+          "label": "Lēmuma pārskats, kurā labākā atbilstība ir gaišs divu guļamistabu dzīvoklis ar balkonu ar 87 %, ar iemesliem par un pret, un vēl divas iespējas ar 81 % un 74 %.",
+          "visual": {
+            "save": "Saglabāt",
+            "share": "Kopīgot",
+            "title": "Tavs lēmuma pārskats",
+            "bestMatch": "Labākā atbilstība",
+            "home": "Gaišs dzīvoklis ar balkonu",
+            "facts": "3 istabas · 74 m² · 3 950 000 kr",
+            "pro1": "Iekļaujas budžetā",
+            "pro2": "24 min līdz darbam",
+            "pro3": "Klusa iela pie parka",
+            "con1": "Nav lifta",
+            "more": "Vēl labas iespējas",
+            "alt1": "Rindu māja klusā apkaimē",
+            "alt2": "Dzīvoklis ar lielu balkonu"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Ko tad tu gaidi? Atrodi savu sapņu māju.",
+      "text": "Pāris minūtēs vari pastāstīt Realt AI, kas tev ir svarīgs. Pilnīgi bez maksas, bez āķa.",
+      "steps": {
+        "tell": "Pastāsti, ko vēlies",
+        "report": "Saņem lēmuma pārskatu",
+        "home": "Atrodi savas mājas"
+      },
+      "button": "Sākt"
+    },
+    "work": {
+      "heading": "Strādā nekustamo īpašumu jomā? Iepazīsties ar Realt AI Work.",
+      "text": "MI, kas palīdz nekustamo īpašumu un būvniecības uzņēmumiem ikdienas darbā – no automatizācijas līdz gudrākiem rīkiem. Lai tavs darbs būtu vieglāks un ātrāks.",
+      "text2": "Liela daļa darba nozarē aiziet vieniem un tiem pašiem uzdevumiem atkal un atkal: informācijas vākšanai, dokumentu sagatavošanai un atbildēm uz tiem pašiem jautājumiem. Realt AI Work pārņem šīs daļas, lai tu varētu veltīt laiku tam, kam patiešām vajag tevi.",
+      "status": "Pašlaik izstrādē: Realt AI Work nekustamo īpašumu aģentiem",
+      "tablet": {
+        "label": "Planšete ar Realt AI Work tikšanās laikā ar klientu: aģents ieraksta, ko klients meklē, Work izvēlas trīs piemērotākos aģentūras mājokļus, un pārskats tiek nosūtīts klientam.",
+        "office": "Tava aģentūra",
+        "nav": {
+          "meeting": "Tikšanās ar klientu",
+          "listings": "Mūsu mājokļi",
+          "reports": "Pārskati"
+        },
+        "onlyOurs": "Tikai aģentūras mājokļi",
+        "placeholder": "Apraksti, ko klients meklē …",
+        "request": "Ģimene ar vienu bērnu. Māja vai rindu māja, līdz 3,2 miljoniem, pie skolas un dabas.",
+        "found": "Šim klientam der trīs aģentūras mājokļi. Lūk, tie, labākais pirmais.",
+        "listings": {
+          "one": {
+            "title": "Māja ar dārzu",
+            "facts": "5 istabas · 142 m² · 2 950 000 kr"
+          },
+          "two": {
+            "title": "Rindu māja pie skolas",
+            "facts": "4 istabas · 104 m² · 2 450 000 kr"
+          },
+          "three": {
+            "title": "Gaiša dvīņu māja",
+            "facts": "4 istabas · 118 m² · 3 150 000 kr"
+          }
+        },
+        "send": "Sūtīt pārskatu klientam",
+        "sent": "Pārskats nosūtīts klientam"
+      },
+      "industries": {
+        "heading": "Viena platforma visai nozarei",
+        "now": "Tagad",
+        "soon": "Drīzumā",
+        "agents": {
+          "title": "Nekustamo īpašumu aģenti",
+          "text": "MI atbalsts tikšanās laikā ar klientu, kas savieno klientu ar aģentūras mājokļiem un sagatavo pārskatu, ko paņemt līdzi."
+        },
+        "property": {
+          "title": "Nekustamo īpašumu uzņēmumi un pārvaldnieki",
+          "text": "Palīdzība ar izīrēšanu, īrnieku jautājumiem un dokumentiem, lai vairāk laika paliktu pašai pārvaldīšanai."
+        },
+        "build": {
+          "title": "Būvniecība",
+          "text": "Gudrāki dokumenti un mazāk atkārtotu uzdevumu ikdienā – no plānošanas līdz nodošanai."
+        }
+      },
+      "instagram": "Seko Realt AI Work Instagram"
+    }
+  },
+  "nav": {
+    "primary": "Galvenā navigācija",
+    "findMyHome": "Atrodi manas mājas"
+  },
+  "footer": {
+    "tagline": "Realt AI palīdz izprast tavas prioritātes vēl pirms mājokļu apskates.",
+    "copyright": "© {year} Realt AI. Visas tiesības aizsargātas.",
+    "privacyLink": "Privātuma politika",
+    "termsLink": "Lietošanas noteikumi",
+    "contactHeading": "Sazinies ar mums",
+    "contactIntro": "Sazinies ar mūsu izpilddirektoru un vadošo izstrādātāju par jautājumiem, sadarbību un citu.",
+    "followHeading": "Seko mums",
+    "legalNav": "Juridiskās saites"
+  },
+  "metadata": {
+    "title": "Realt AI – Pieņem labākus mājokļa lēmumus",
+    "description": "Realt AI ir gudrs lēmumu palīgs, kas palīdz izprast tavas prioritātes, izsvērt plusus un mīnusus un pārliecināti izvēlēties īsto mājokli."
+  },
+  "common": {
+    "skipToContent": "Pāriet uz galveno saturu"
+  },
+  "locale": {
+    "search": "Meklēt valodu",
+    "noResults": "Valoda nav atrasta",
+    "label": "Valoda"
+  },
+  "accountMenu": {
+    "menuLabel": "Konta izvēlne",
+    "signIn": "Pierakstīties",
+    "signInTitle": "Pierakstīties",
+    "signInDescription": "Pierakstieties, lai saglabātu meklējumus un turpinātu no vietas, kur apstājāties.",
+    "profile": "Profils",
+    "settings": "Iestatījumi",
+    "mySearches": "Saglabātie meklējumi",
+    "signOut": "Izrakstīties"
+  },
+  "welcome": {
+    "back": "Laipni lūgts atpakaļ, {name}",
+    "first": "Laipni lūgts, {name}",
+    "backNoName": "Laipni lūgts atpakaļ",
+    "firstNoName": "Laipni lūgts"
+  },
+  "notFound": {
+    "title": "Šī lapa neeksistē",
+    "text": "Saite var būt nepareiza, vai lapa ir pārvietota.",
+    "home": "Uz sākumlapu",
+    "search": "Atrodi manas nākamās mājas"
+  },
+  "theme": {
+    "light": "gaišs",
+    "dark": "tumšs",
+    "system": "sistēmas",
+    "switchLabel": "Mainīt motīvu, pašlaik {theme}"
+  }
+}

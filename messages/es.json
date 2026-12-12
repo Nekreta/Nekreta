@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Encuentra el lugar al que perteneces",
+      "text": "Realt AI nació de la convicción de que encontrar un hogar debería ser mucho más que encontrar un sitio donde vivir. Debería ser descubrir un lugar donde la vida pueda desarrollarse de verdad.",
+      "scroll": "Desplázate hacia abajo"
+    },
+    "hero": {
+      "heading": "¿Buscas un nuevo hogar? Has llegado al lugar indicado.",
+      "paragraph1": "Tanto si quieres alquilar un piso, comprar tu primera casa o encontrar un lugar para empezar de nuevo, Realt AI te acompaña durante todo el proceso. Explora nuevas posibilidades, descubre zonas que encajan con tu estilo de vida y recibe ayuda para encontrar un hogar que sientas tuyo, no solo sobre el papel, sino en el día a día.",
+      "paragraph2": "¿Y lo mejor? Realt AI es completamente gratis para quienes buscan vivienda. Sin comisiones ocultas, sin mejoras de pago y sin costes adicionales. Estamos aquí para ayudarte a encontrar el lugar adecuado, y no debería costarte nada.",
+      "cta": "Encontrar mi próximo hogar"
+    },
+    "showcase": {
+      "label": "Un portátil y un móvil con el mismo chat de Realt AI. Alguien escribe dónde quiere vivir, obtiene una coincidencia del 87 % y descubre que la app de Realt AI llega el 15 de febrero de 2027.",
+      "newSearch": "Nueva búsqueda",
+      "history": "Chats recientes",
+      "syncedPhone": "Sincronizado con el móvil",
+      "syncedLaptop": "Sincronizado con el portátil",
+      "placeholder": "Escribe a Realt AI…",
+      "bestMatch": "Mejor coincidencia",
+      "home": "Piso luminoso de un dormitorio con balcón",
+      "homeFacts": "Södermalm · 54 m² · 3.950.000 kr",
+      "lines": {
+        "q1": "¿Dónde quieres vivir? Dime el barrio y la ciudad.",
+        "q2": "Genial. ¿Quieres alquilar o comprar?",
+        "a2": "Comprar, un piso de un dormitorio con balcón",
+        "found": "He revisado las viviendas y he encontrado la que mejor encaja contigo.",
+        "app": "Por cierto, un secreto: Realt AI llega como app para iPhone y Android el 15 de febrero de 2027. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Sobre nosotros",
+      "statement": "Estamos creando la forma más inteligente de encontrar el lugar al que perteneces.",
+      "cols": {
+        "what": {
+          "title": "Qué hacemos",
+          "text": "Realt AI entiende tus necesidades, tu presupuesto y tu día a día, y encuentra las viviendas que de verdad encajan contigo. Cada recomendación se explica, para que sepas por qué."
+        },
+        "money": {
+          "title": "Cómo ganamos dinero",
+          "text": "Realt AI es y seguirá siendo gratis para quienes buscan vivienda. Ganamos dinero con acuerdos con agentes inmobiliarios y empresas de vivienda, nunca contigo."
+        },
+        "vision": {
+          "title": "Nuestra visión",
+          "text": "Empezamos con estudiantes y jóvenes. Ahora construimos para todo el mercado de la vivienda, primero en Suecia y después en el resto del mundo."
+        }
+      },
+      "stats": {
+        "freeLabel": "Gratis para quienes buscan vivienda",
+        "launchLabel": "Lanzamiento en Suecia",
+        "aiLabel": "Que explica cada decisión"
+      }
+    },
+    "countdown": {
+      "date": "1 FEB 2027 · 10:00",
+      "eyebrow": "Lanzamiento",
+      "heading": "Lanzamiento el 1 de febrero de 2027 a las 10:00",
+      "sweden": "Empezamos en Suecia.",
+      "days": "días",
+      "hours": "horas",
+      "minutes": "minutos",
+      "seconds": "segundos",
+      "launched": "Realt AI ya está disponible.",
+      "waitlist": {
+        "heading": "Únete a la lista de espera",
+        "description": "Introduce tu correo electrónico y te enviaremos un único mensaje cuando Realt AI se lance.",
+        "placeholder": "Tu correo electrónico",
+        "button": "Unirme",
+        "sending": "Uniéndote…",
+        "success": "Ya estás en la lista. Te escribiremos cuando Realt AI se lance.",
+        "invalid": "Introduce un correo electrónico válido.",
+        "error": "Algo ha salido mal. Inténtalo de nuevo.",
+        "consent": "Solo usamos tu correo para avisarte del lanzamiento."
+      }
+    },
+    "how": {
+      "heading": "¿Cómo funciona Realt AI?",
+      "subheading": "La mayoría de los buscadores te muestran viviendas. Realt AI empieza por ti: aprende lo que importa, lo pondera con honestidad y explica cada recomendación.",
+      "steps": {
+        "describe": {
+          "title": "Te entiende con tus propias palabras",
+          "description": "Escribe como hablas. Realt AI extrae de tus palabras el presupuesto, el trayecto, el espacio, el estilo de vida y lo que descartas, y lo convierte en un perfil estructurado."
+        },
+        "weights": {
+          "title": "Aprende lo que más importa",
+          "description": "No todos los deseos pesan lo mismo. Tus prioridades se convierten en pesos, para que lo que más te importa guíe el resultado."
+        },
+        "conflicts": {
+          "title": "Detecta conflictos antes que tú",
+          "description": "Cuando dos deseos tiran en direcciones opuestas, Realt AI te lo dice desde el principio y te ayuda a elegir, en lugar de fingir que puedes tenerlo todo."
+        },
+        "score": {
+          "title": "Puntúa cada vivienda con transparencia",
+          "description": "Cada vivienda recibe una puntuación de coincidencia basada en tus prioridades ponderadas, con los motivos a favor y en contra, sin cajas negras."
+        }
+      },
+      "visual": {
+        "message": "Somos dos, un piso de 3 habitaciones en Estocolmo, menos de 4 millones de kr, máximo 30 minutos al trabajo, zona tranquila.",
+        "chipBudget": "Presupuesto ≤ 4.000.000 kr",
+        "chipCommute": "Trayecto ≤ 30 min",
+        "chipSpace": "3 habitaciones",
+        "chipLifestyle": "Zona tranquila",
+        "weightBudget": "Presupuesto",
+        "weightCommute": "Trayecto",
+        "weightSpace": "Espacio",
+        "conflictTitle": "Conflicto de prioridades",
+        "conflictA": "Zona tranquila",
+        "conflictB": "Centro animado",
+        "conflictHint": "Suelen tirar en direcciones opuestas. ¿Qué importa más?",
+        "score": "Coincidencia 87 %",
+        "reasonBudget": "Dentro de tu presupuesto",
+        "reasonCommute": "24 min al trabajo",
+        "reasonTradeoff": "Sin plaza de aparcamiento",
+        "caption": "Ejemplo ilustrativo."
+      }
+    },
+    "features": {
+      "eyebrow": "Funciones",
+      "heading": "Más que una búsqueda cualquiera",
+      "caption": "Ejemplos ilustrativos.",
+      "visual": {
+        "work": "Trabajo",
+        "gym": "Gimnasio",
+        "friends": "Amigos",
+        "minutes": "min"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Explora la vida alrededor de la vivienda",
+          "text": "Mira a qué distancia están el trabajo, el gimnasio y tus amigos, y qué hay a la vuelta de la esquina: supermercados, parques y transporte público. Todo en un mapa, antes de ir a la visita.",
+          "label": "Un mapa con una vivienda en el centro y los tiempos de trayecto al trabajo (22 min), al gimnasio (6 min) y a casa de amigos (15 min), además de supermercados, parques y transporte público cercanos.",
+          "filters": {
+            "groceries": "Supermercados",
+            "parks": "Parques",
+            "transit": "Transporte"
+          }
+        },
+        "report": {
+          "title": "Tu informe de decisión",
+          "text": "Cuando Realt AI te conoce, recibes un informe con las viviendas que mejor te encajan, por qué encajan y en qué quizá tengas que ceder. Guárdalo o compártelo con la persona con la que vas a vivir.",
+          "label": "Un informe de decisión en el que la mejor coincidencia es un piso luminoso de dos dormitorios con balcón al 87 %, con los motivos a favor y en contra, y dos opciones más al 81 % y al 74 %.",
+          "visual": {
+            "save": "Guardar",
+            "share": "Compartir",
+            "title": "Tu informe de decisión",
+            "bestMatch": "Mejor coincidencia",
+            "home": "Piso luminoso con balcón",
+            "facts": "3 habitaciones · 74 m² · 3.950.000 kr",
+            "pro1": "Dentro de tu presupuesto",
+            "pro2": "24 min al trabajo",
+            "pro3": "Calle tranquila junto al parque",
+            "con1": "Sin ascensor",
+            "more": "Más buenas opciones",
+            "alt1": "Adosado en una zona tranquila",
+            "alt2": "Piso con un gran balcón"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Entonces, ¿a qué esperas? Encuentra la casa de tus sueños.",
+      "text": "En unos minutos le cuentas a Realt AI lo que te importa. Totalmente gratis, sin trampa.",
+      "steps": {
+        "tell": "Cuéntanos qué quieres",
+        "report": "Recibe tu informe de decisión",
+        "home": "Encuentra tu hogar"
+      },
+      "button": "Empezar"
+    },
+    "work": {
+      "heading": "¿Trabajas en el sector inmobiliario? Echa un vistazo a Realt AI Work.",
+      "text": "IA que ayuda a las empresas inmobiliarias y de construcción en su trabajo diario, desde la automatización hasta herramientas más inteligentes. Para que tu trabajo sea más fácil y rápido.",
+      "text2": "Gran parte del trabajo en el sector consiste en repetir las mismas tareas una y otra vez: reunir información, preparar documentación y responder a las mismas preguntas. Realt AI Work se encarga de esas partes, para que dediques tu tiempo a lo que realmente te necesita.",
+      "status": "En desarrollo ahora mismo: Realt AI Work para agentes inmobiliarios",
+      "tablet": {
+        "label": "Una tableta con Realt AI Work en una reunión con un cliente: el agente escribe lo que busca el cliente, Work elige las tres viviendas de la agencia que mejor encajan y el informe se envía al cliente.",
+        "office": "Tu agencia",
+        "nav": {
+          "meeting": "Reunión con el cliente",
+          "listings": "Nuestras viviendas",
+          "reports": "Informes"
+        },
+        "onlyOurs": "Solo viviendas de la agencia",
+        "placeholder": "Describe lo que busca el cliente …",
+        "request": "Familia con un hijo. Casa o adosado, máximo 3,2 millones, cerca de un colegio y de la naturaleza.",
+        "found": "Tres viviendas de la agencia encajan con este cliente. Aquí están, de mejor a peor.",
+        "listings": {
+          "one": {
+            "title": "Casa con jardín",
+            "facts": "5 habitaciones · 142 m² · 2.950.000 kr"
+          },
+          "two": {
+            "title": "Adosado cerca del colegio",
+            "facts": "4 habitaciones · 104 m² · 2.450.000 kr"
+          },
+          "three": {
+            "title": "Pareado luminoso",
+            "facts": "4 habitaciones · 118 m² · 3.150.000 kr"
+          }
+        },
+        "send": "Enviar el informe al cliente",
+        "sent": "El informe se ha enviado al cliente"
+      },
+      "industries": {
+        "heading": "Una plataforma para todo el sector",
+        "now": "Ahora",
+        "soon": "Próximamente",
+        "agents": {
+          "title": "Agentes inmobiliarios",
+          "text": "Apoyo de IA en la reunión con el cliente, que lo relaciona con las viviendas de la agencia y prepara un informe para llevar a casa."
+        },
+        "property": {
+          "title": "Empresas inmobiliarias y gestores",
+          "text": "Ayuda con el alquiler, las preguntas de los inquilinos y el papeleo, para dedicar más tiempo a la gestión en sí."
+        },
+        "build": {
+          "title": "Construcción",
+          "text": "Documentación más inteligente y menos tareas repetitivas en el día a día, desde la planificación hasta la entrega."
+        }
+      },
+      "instagram": "Sigue a Realt AI Work en Instagram"
+    }
+  },
+  "nav": {
+    "primary": "Navegación principal",
+    "findMyHome": "Encontrar mi hogar"
+  },
+  "footer": {
+    "tagline": "Realt AI te ayuda a entender tus prioridades antes de mirar viviendas.",
+    "copyright": "© {year} Realt AI. Todos los derechos reservados.",
+    "privacyLink": "Política de privacidad",
+    "termsLink": "Condiciones de uso",
+    "contactHeading": "Contacto",
+    "contactIntro": "Contacta con nuestro CEO y desarrollador principal para preguntas, colaboraciones y más.",
+    "followHeading": "Síguenos",
+    "legalNav": "Enlaces legales"
+  },
+  "metadata": {
+    "title": "Realt AI: toma mejores decisiones sobre tu vivienda",
+    "description": "Realt AI es un asistente de decisión inteligente que te ayuda a entender tus prioridades, sopesar ventajas e inconvenientes y elegir con confianza la vivienda adecuada."
+  },
+  "common": {
+    "skipToContent": "Ir al contenido principal"
+  },
+  "locale": {
+    "search": "Buscar idioma",
+    "noResults": "No se ha encontrado ningún idioma",
+    "label": "Idioma"
+  },
+  "accountMenu": {
+    "menuLabel": "Menú de la cuenta",
+    "signIn": "Iniciar sesión",
+    "signInTitle": "Iniciar sesión",
+    "signInDescription": "Inicia sesión para guardar búsquedas y seguir donde lo dejaste.",
+    "profile": "Perfil",
+    "settings": "Ajustes",
+    "mySearches": "Búsquedas guardadas",
+    "signOut": "Cerrar sesión"
+  },
+  "welcome": {
+    "back": "Hola de nuevo, {name}",
+    "first": "Te damos la bienvenida, {name}",
+    "backNoName": "Hola de nuevo",
+    "firstNoName": "Te damos la bienvenida"
+  },
+  "notFound": {
+    "title": "Esta página no existe",
+    "text": "Puede que el enlace sea incorrecto o que la página se haya movido.",
+    "home": "Ir a la página de inicio",
+    "search": "Encontrar mi próximo hogar"
+  },
+  "theme": {
+    "light": "claro",
+    "dark": "oscuro",
+    "system": "sistema",
+    "switchLabel": "Cambiar tema, ahora {theme}"
+  }
+}

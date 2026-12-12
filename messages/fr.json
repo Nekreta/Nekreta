@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Trouvez l'endroit où vous vous sentez chez vous",
+      "text": "Realt AI est né de la conviction que trouver un logement, c'est bien plus que trouver un endroit où vivre. C'est découvrir un lieu où la vie peut vraiment s'épanouir.",
+      "scroll": "Faire défiler"
+    },
+    "hero": {
+      "heading": "Vous cherchez un nouveau logement ? Vous êtes au bon endroit.",
+      "paragraph1": "Que vous souhaitiez louer un appartement, acheter votre première maison ou trouver un endroit pour repartir de zéro, Realt AI vous accompagne tout au long de votre parcours. Explorez de nouvelles possibilités, découvrez des quartiers adaptés à votre mode de vie et trouvez un logement qui vous correspond vraiment – pas seulement sur le papier, mais au quotidien.",
+      "paragraph2": "Et le meilleur ? Realt AI est entièrement gratuit pour les personnes qui cherchent un logement. Pas de frais cachés, pas d'options payantes, aucun coût supplémentaire. Nous sommes là pour vous aider à trouver le bon endroit – et cela ne doit rien vous coûter.",
+      "cta": "Trouver mon prochain logement"
+    },
+    "showcase": {
+      "label": "Un ordinateur portable et un téléphone affichant la même conversation Realt AI. Une personne indique où elle veut vivre, obtient une correspondance de 87 % et apprend que l'application Realt AI arrive le 15 février 2027.",
+      "newSearch": "Nouvelle recherche",
+      "history": "Conversations récentes",
+      "syncedPhone": "Synchronisé avec le téléphone",
+      "syncedLaptop": "Synchronisé avec l'ordinateur",
+      "placeholder": "Écrire à Realt AI…",
+      "bestMatch": "Meilleure correspondance",
+      "home": "T2 lumineux avec balcon",
+      "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
+      "lines": {
+        "q1": "Où souhaitez-vous vivre ? Indiquez-moi le quartier et la ville.",
+        "q2": "Parfait. Vous voulez louer ou acheter ?",
+        "a2": "Acheter, un T2 avec balcon",
+        "found": "J'ai parcouru les logements et trouvé celui qui vous correspond le mieux.",
+        "app": "Au fait, un secret : Realt AI arrive en application pour iPhone et Android le 15 février 2027. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "À propos",
+      "statement": "Nous créons la façon la plus intelligente de trouver l'endroit où vous vous sentez chez vous.",
+      "cols": {
+        "what": {
+          "title": "Ce que nous faisons",
+          "text": "Realt AI comprend vos besoins, votre budget et votre quotidien, et trouve les logements qui vous correspondent vraiment. Chaque recommandation est expliquée, pour que vous sachiez pourquoi."
+        },
+        "money": {
+          "title": "Notre modèle économique",
+          "text": "Realt AI est et restera gratuit pour les personnes qui cherchent un logement. Nous gagnons de l'argent grâce à des partenariats avec des agents immobiliers et des bailleurs, jamais grâce à vous."
+        },
+        "vision": {
+          "title": "Notre vision",
+          "text": "Nous avons commencé avec les étudiants et les jeunes adultes. Aujourd'hui, nous construisons pour tout le marché du logement, d'abord en Suède, puis dans le reste du monde."
+        }
+      },
+      "stats": {
+        "freeLabel": "Gratuit pour les chercheurs de logement",
+        "launchLabel": "Lancement en Suède",
+        "aiLabel": "Qui explique chaque choix"
+      }
+    },
+    "countdown": {
+      "date": "1 FÉV 2027 · 10 H 00",
+      "eyebrow": "Lancement",
+      "heading": "Lancement le 1er février 2027 à 10 h 00",
+      "sweden": "Nous commençons en Suède.",
+      "days": "jours",
+      "hours": "heures",
+      "minutes": "minutes",
+      "seconds": "secondes",
+      "launched": "Realt AI est lancé.",
+      "waitlist": {
+        "heading": "Rejoindre la liste d'attente",
+        "description": "Saisissez votre adresse e-mail et nous vous enverrons un seul message lors du lancement de Realt AI.",
+        "placeholder": "Votre adresse e-mail",
+        "button": "Rejoindre",
+        "sending": "Inscription…",
+        "success": "Vous êtes sur la liste. Nous vous écrirons au lancement de Realt AI.",
+        "invalid": "Veuillez saisir une adresse e-mail valide.",
+        "error": "Une erreur s'est produite. Veuillez réessayer.",
+        "consent": "Nous utilisons votre adresse e-mail uniquement pour vous informer du lancement."
+      }
+    },
+    "how": {
+      "heading": "Comment fonctionne Realt AI ?",
+      "subheading": "La plupart des sites vous montrent des logements. Realt AI commence par vous : il apprend ce qui compte, le pondère honnêtement et explique chaque recommandation.",
+      "steps": {
+        "describe": {
+          "title": "Vous comprend avec des mots simples",
+          "description": "Écrivez comme vous parlez. Realt AI repère dans vos propres mots le budget, le trajet, l'espace, le mode de vie et les critères éliminatoires, et en fait un profil structuré."
+        },
+        "weights": {
+          "title": "Apprend ce qui compte le plus",
+          "description": "Tous les souhaits n'ont pas le même poids. Vos priorités deviennent des pondérations, pour que ce qui compte le plus pour vous oriente le résultat."
+        },
+        "conflicts": {
+          "title": "Repère les conflits avant vous",
+          "description": "Quand deux souhaits tirent dans des directions opposées, Realt AI vous le dit d'emblée et vous aide à choisir, au lieu de prétendre que vous pouvez tout avoir."
+        },
+        "score": {
+          "title": "Note chaque logement, en toute transparence",
+          "description": "Chaque logement reçoit un score de correspondance fondé sur vos priorités pondérées, avec les raisons pour et contre, sans boîte noire."
+        }
+      },
+      "visual": {
+        "message": "Nous sommes deux, un 3 pièces à Stockholm, moins de 4 millions de kr, 30 minutes max jusqu'au travail, quartier calme.",
+        "chipBudget": "Budget ≤ 4 000 000 kr",
+        "chipCommute": "Trajet ≤ 30 min",
+        "chipSpace": "3 pièces",
+        "chipLifestyle": "Quartier calme",
+        "weightBudget": "Budget",
+        "weightCommute": "Trajet",
+        "weightSpace": "Espace",
+        "conflictTitle": "Conflit de priorités",
+        "conflictA": "Quartier calme",
+        "conflictB": "Centre-ville animé",
+        "conflictHint": "Ces deux critères s'opposent souvent. Lequel compte le plus ?",
+        "score": "Correspondance 87 %",
+        "reasonBudget": "Dans votre budget",
+        "reasonCommute": "24 min jusqu'au travail",
+        "reasonTradeoff": "Parking non inclus",
+        "caption": "Exemple à titre indicatif."
+      }
+    },
+    "features": {
+      "eyebrow": "Fonctionnalités",
+      "heading": "Bien plus qu'une simple recherche",
+      "caption": "Exemples à titre indicatif.",
+      "visual": {
+        "work": "Travail",
+        "gym": "Salle de sport",
+        "friends": "Amis",
+        "minutes": "min"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Découvrez la vie autour du logement",
+          "text": "Voyez à quelle distance se trouvent votre travail, votre salle de sport et vos amis, et ce qu'il y a au coin de la rue : commerces, parcs et transports en commun. Le tout sur une seule carte, avant même la visite.",
+          "label": "Une carte avec un logement au centre et les temps de trajet jusqu'au travail (22 min), à la salle de sport (6 min) et chez des amis (15 min), ainsi que les commerces, parcs et transports en commun à proximité.",
+          "filters": {
+            "groceries": "Commerces",
+            "parks": "Parcs",
+            "transit": "Transports"
+          }
+        },
+        "report": {
+          "title": "Votre rapport de décision",
+          "text": "Une fois que Realt AI vous connaît, vous recevez un rapport avec les logements qui vous conviennent le mieux, les raisons pour lesquelles ils vous correspondent et les compromis éventuels. Enregistrez-le ou partagez-le avec la personne avec qui vous allez vivre.",
+          "label": "Un rapport de décision dont la meilleure correspondance est un 3 pièces lumineux avec balcon à 87 %, avec les raisons pour et contre, et deux autres options à 81 % et 74 %.",
+          "visual": {
+            "save": "Enregistrer",
+            "share": "Partager",
+            "title": "Votre rapport de décision",
+            "bestMatch": "Meilleure correspondance",
+            "home": "Appartement lumineux avec balcon",
+            "facts": "3 pièces · 74 m² · 3 950 000 kr",
+            "pro1": "Dans votre budget",
+            "pro2": "24 min jusqu'au travail",
+            "pro3": "Rue calme près du parc",
+            "con1": "Pas d'ascenseur",
+            "more": "Autres bonnes options",
+            "alt1": "Maison mitoyenne dans un quartier calme",
+            "alt2": "Appartement avec grand balcon"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Alors, qu'attendez-vous ? Trouvez le logement de vos rêves.",
+      "text": "Il suffit de quelques minutes pour dire à Realt AI ce qui compte pour vous. Entièrement gratuit, sans piège.",
+      "steps": {
+        "tell": "Dites-nous ce que vous voulez",
+        "report": "Recevez votre rapport de décision",
+        "home": "Trouvez votre logement"
+      },
+      "button": "Commencer"
+    },
+    "work": {
+      "heading": "Vous travaillez dans l'immobilier ? Découvrez Realt AI Work.",
+      "text": "Une IA qui aide les entreprises de l'immobilier et de la construction dans leur travail quotidien, de l'automatisation à des outils plus intelligents. Pour un travail plus simple et plus rapide.",
+      "text2": "Une grande partie du travail dans le secteur consiste à refaire sans cesse les mêmes tâches : rassembler des informations, constituer des dossiers et répondre aux mêmes questions. Realt AI Work s'en charge, pour que vous puissiez consacrer votre temps à ce qui a vraiment besoin de vous.",
+      "status": "En cours de développement : Realt AI Work pour les agents immobiliers",
+      "tablet": {
+        "label": "Une tablette avec Realt AI Work lors d'un rendez-vous client : l'agent saisit ce que recherche le client, Work sélectionne les trois biens de l'agence les plus adaptés et le rapport est envoyé au client.",
+        "office": "Votre agence",
+        "nav": {
+          "meeting": "Rendez-vous client",
+          "listings": "Nos biens",
+          "reports": "Rapports"
+        },
+        "onlyOurs": "Uniquement les biens de l'agence",
+        "placeholder": "Décrivez ce que recherche le client …",
+        "request": "Famille avec un enfant. Maison ou maison mitoyenne, 3,2 millions max, près d'une école et de la nature.",
+        "found": "Trois biens de l'agence correspondent à ce client. Les voici, du meilleur au moins bon.",
+        "listings": {
+          "one": {
+            "title": "Maison avec jardin",
+            "facts": "5 pièces · 142 m² · 2 950 000 kr"
+          },
+          "two": {
+            "title": "Maison mitoyenne près de l'école",
+            "facts": "4 pièces · 104 m² · 2 450 000 kr"
+          },
+          "three": {
+            "title": "Maison jumelée lumineuse",
+            "facts": "4 pièces · 118 m² · 3 150 000 kr"
+          }
+        },
+        "send": "Envoyer le rapport au client",
+        "sent": "Le rapport a été envoyé au client"
+      },
+      "industries": {
+        "heading": "Une plateforme pour tout le secteur",
+        "now": "Maintenant",
+        "soon": "Bientôt",
+        "agents": {
+          "title": "Agents immobiliers",
+          "text": "Une aide IA pendant le rendez-vous client, qui associe le client aux biens de l'agence et prépare un rapport à emporter."
+        },
+        "property": {
+          "title": "Sociétés immobilières et gestionnaires",
+          "text": "De l'aide pour la location, les questions des locataires et la paperasse, pour consacrer plus de temps à la gestion elle-même."
+        },
+        "build": {
+          "title": "Construction",
+          "text": "Des documents plus intelligents et moins de tâches répétitives au quotidien, de la planification à la livraison."
+        }
+      },
+      "instagram": "Suivez Realt AI Work sur Instagram"
+    }
+  },
+  "nav": {
+    "primary": "Navigation principale",
+    "findMyHome": "Trouver mon logement"
+  },
+  "footer": {
+    "tagline": "Realt AI vous aide à comprendre vos priorités avant de regarder des logements.",
+    "copyright": "© {year} Realt AI. Tous droits réservés.",
+    "privacyLink": "Politique de confidentialité",
+    "termsLink": "Conditions d'utilisation",
+    "contactHeading": "Nous contacter",
+    "contactIntro": "Contactez notre PDG et développeur principal pour toute question, tout partenariat ou autre.",
+    "followHeading": "Suivez-nous",
+    "legalNav": "Liens juridiques"
+  },
+  "metadata": {
+    "title": "Realt AI – Prenez de meilleures décisions de logement",
+    "description": "Realt AI est un assistant de décision intelligent qui vous aide à comprendre vos priorités, à peser le pour et le contre et à choisir sereinement le bon logement."
+  },
+  "common": {
+    "skipToContent": "Aller au contenu principal"
+  },
+  "locale": {
+    "search": "Rechercher une langue",
+    "noResults": "Aucune langue trouvée",
+    "label": "Langue"
+  },
+  "accountMenu": {
+    "menuLabel": "Menu du compte",
+    "signIn": "Se connecter",
+    "signInTitle": "Se connecter",
+    "signInDescription": "Connectez-vous pour enregistrer vos recherches et reprendre là où vous vous étiez arrêté.",
+    "profile": "Profil",
+    "settings": "Paramètres",
+    "mySearches": "Recherches enregistrées",
+    "signOut": "Se déconnecter"
+  },
+  "welcome": {
+    "back": "Bon retour, {name}",
+    "first": "Bienvenue, {name}",
+    "backNoName": "Bon retour",
+    "firstNoName": "Bienvenue"
+  },
+  "notFound": {
+    "title": "Cette page n'existe pas",
+    "text": "Le lien est peut-être erroné, ou la page a été déplacée.",
+    "home": "Vers l'accueil",
+    "search": "Trouver mon prochain logement"
+  },
+  "theme": {
+    "light": "clair",
+    "dark": "sombre",
+    "system": "système",
+    "switchLabel": "Changer de thème, actuellement {theme}"
+  }
+}

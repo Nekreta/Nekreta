@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "找到屬於你的地方",
+      "text": "Realt AI 的創立源於一個信念：找房子不應只是找一個住的地方，而應該是發現一個讓生活真正綻放的地方。",
+      "scroll": "向下滾動"
+    },
+    "hero": {
+      "heading": "在找新家？你來對地方了。",
+      "paragraph1": "無論你想租一套公寓、買下人生第一套房，還是找個地方重新開始，Realt AI 都會陪你走完整個找房之路。探索新的可能，發現適合你生活方式的街區，並獲得幫助，找到一個真正適合你的家——不只是紙面上合適，更是在日常生活中合適。",
+      "paragraph2": "最棒的是什麼？Realt AI 對找房的人完全免費。沒有隱藏費用，沒有付費升級，也沒有額外開銷。我們在這裡幫助你找到合適的地方——這不應該花你一分錢。",
+      "cta": "找到我的下一個家"
+    },
+    "showcase": {
+      "label": "一台筆電和一部手機顯示著同一段 Realt AI 對話。有人輸入想住的地方，得到 87% 的匹配度，並得知 Realt AI App 將於 2027 年 2 月 15 日推出。",
+      "newSearch": "新搜索",
+      "history": "最近的對話",
+      "syncedPhone": "已與手機同步",
+      "syncedLaptop": "已與電腦同步",
+      "placeholder": "給 Realt AI 傳訊息…",
+      "bestMatch": "最佳匹配",
+      "home": "帶陽台的明亮一居室",
+      "homeFacts": "Södermalm · 54 平方米 · 3,950,000 克朗",
+      "lines": {
+        "q1": "你想住在哪裡？告訴我區域和城市。",
+        "q2": "好的。你想租還是買？",
+        "a2": "買，一套帶陽台的一居室",
+        "found": "我看過了所有房源，找到了最適合你的那一套。",
+        "app": "順便透露個秘密：Realt AI 將於 2027 年 2 月 15 日推出 iPhone 和 Android App。📱"
+      }
+    },
+    "about": {
+      "eyebrow": "關於我們",
+      "statement": "我們正在打造找到歸屬之地的最聰明方式。",
+      "cols": {
+        "what": {
+          "title": "我們做什麼",
+          "text": "Realt AI 了解你的需求、預算和日常生活，找到真正適合你的房子。每條推薦都有解釋，讓你知道為什麼。"
+        },
+        "money": {
+          "title": "我們如何盈利",
+          "text": "Realt AI 對找房的人現在免費，將來也免費。我們的收入來自與房產經紀人和住房公司的合作，絕不來自你。"
+        },
+        "vision": {
+          "title": "我們的願景",
+          "text": "我們從學生和年輕人開始。現在我們正為整個住房市場打造服務，先從瑞典開始，再走向全世界。"
+        }
+      },
+      "stats": {
+        "freeLabel": "對找房者免費",
+        "launchLabel": "在瑞典上線",
+        "aiLabel": "解釋每一個選擇"
+      }
+    },
+    "countdown": {
+      "date": "2027 年 2 月 1 日 · 10:00",
+      "eyebrow": "上線",
+      "heading": "2027 年 2 月 1 日 10:00 上線",
+      "sweden": "我們從瑞典開始。",
+      "days": "天",
+      "hours": "小時",
+      "minutes": "分鐘",
+      "seconds": "秒",
+      "launched": "Realt AI 已上線。",
+      "waitlist": {
+        "heading": "加入候補名單",
+        "description": "輸入你的電子郵件，Realt AI 上線時我們會給你發一條消息。",
+        "placeholder": "你的電子郵件地址",
+        "button": "加入",
+        "sending": "正在加入…",
+        "success": "你已在名單上。Realt AI 上線時我們會發郵件通知你。",
+        "invalid": "請輸入有效的電子郵件地址。",
+        "error": "出了點問題，請重試。",
+        "consent": "我們只會用你的電子郵件通知你上線消息。"
+      }
+    },
+    "how": {
+      "heading": "Realt AI 是如何工作的？",
+      "subheading": "大多數搜索工具只是給你看房源。Realt AI 從你開始：了解什麼對你重要，誠實地權衡，並解釋每一條推薦。",
+      "steps": {
+        "describe": {
+          "title": "用日常語言理解你",
+          "description": "像說話一樣寫下來。Realt AI 會從你的話裡讀出預算、通勤、面積、生活方式和絕對不能接受的條件，並整理成一份結構化的檔案。"
+        },
+        "weights": {
+          "title": "了解什麼最重要",
+          "description": "並不是每個願望都同樣重要。你的優先級會變成權重，讓你最在意的事情決定結果。"
+        },
+        "conflicts": {
+          "title": "比你更早發現衝突",
+          "description": "當兩個願望相互矛盾時，Realt AI 會立刻告訴你並幫你做出選擇，而不是假裝你可以全都要。"
+        },
+        "score": {
+          "title": "透明地為每套房子打分",
+          "description": "每套房子都會根據你加權後的優先級獲得匹配分數，並列出利弊理由，沒有黑箱。"
+        }
+      },
+      "visual": {
+        "message": "我們兩個人，想在斯德哥爾摩找一套三居室，400 萬克朗以内，到公司最多 30 分鐘，安靜的街區。",
+        "chipBudget": "預算 ≤ 4,000,000 克朗",
+        "chipCommute": "通勤 ≤ 30 分鐘",
+        "chipSpace": "3 個房間",
+        "chipLifestyle": "安靜街區",
+        "weightBudget": "預算",
+        "weightCommute": "通勤",
+        "weightSpace": "面積",
+        "conflictTitle": "優先級衝突",
+        "conflictA": "安靜街區",
+        "conflictB": "熱鬧的市中心",
+        "conflictHint": "這兩者常常相互矛盾。哪個更重要？",
+        "score": "匹配度 87%",
+        "reasonBudget": "符合你的預算",
+        "reasonCommute": "到公司 24 分鐘",
+        "reasonTradeoff": "不含停車位",
+        "caption": "示例僅供說明。"
+      }
+    },
+    "features": {
+      "eyebrow": "功能",
+      "heading": "不只是一次普通的搜索",
+      "caption": "示例僅供說明。",
+      "visual": {
+        "work": "公司",
+        "gym": "健身房",
+        "friends": "朋友",
+        "minutes": "分鐘"
+      },
+      "spotlight": {
+        "area": {
+          "title": "探索房子周圍的生活",
+          "text": "看看到公司、健身房和朋友家有多遠，以及附近有什麼：超市、公園和公共交通。全部顯示在一張地圖上，看房之前就能了解。",
+          "label": "一張地圖，中間是一套房子，顯示到公司（22 分鐘）、健身房（6 分鐘）和朋友家（15 分鐘）的通勤時間，以及附近的超市、公園和公共交通。",
+          "filters": {
+            "groceries": "超市",
+            "parks": "公園",
+            "transit": "公共交通"
+          }
+        },
+        "report": {
+          "title": "你的決策報告",
+          "text": "當 Realt AI 了解你之後，你會收到一份報告，列出最適合你的房子、為什麼適合，以及你可能需要妥協的地方。保存下來，或分享給將要和你一起住的人。",
+          "label": "一份決策報告：最佳匹配是一套帶陽台的明亮兩居室，匹配度 87%，附有利弊理由，另外還有兩個匹配度分別為 81% 和 74% 的選擇。",
+          "visual": {
+            "save": "保存",
+            "share": "分享",
+            "title": "你的決策報告",
+            "bestMatch": "最佳匹配",
+            "home": "帶陽台的明亮公寓",
+            "facts": "3 個房間 · 74 平方米 · 3,950,000 克朗",
+            "pro1": "在預算之内",
+            "pro2": "到公司 24 分鐘",
+            "pro3": "公園旁的安靜街道",
+            "con1": "沒有電梯",
+            "more": "更多好選擇",
+            "alt1": "安靜街區的聯排別墅",
+            "alt2": "帶大陽台的公寓"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "那你還在等什麼？找到你的夢想之家吧。",
+      "text": "只需幾分鐘，就能告訴 Realt AI 什麼對你最重要。完全免費，沒有套路。",
+      "steps": {
+        "tell": "告訴我們你想要什麼",
+        "report": "獲取你的決策報告",
+        "home": "找到你的家"
+      },
+      "button": "開始使用"
+    },
+    "work": {
+      "heading": "從事房地產行業？了解一下 Realt AI Work。",
+      "text": "幫助房地產和建築公司處理日常工作的 AI，從自動化到更智能的工具，讓你的工作更輕鬆、更高效。",
+      "text2": "行業裡大量工作都在重複同樣的任務：收集資訊、整理文件、回答同樣的問題。Realt AI Work 會接手這些部分，讓你把時間花在真正需要你的事情上。",
+      "status": "正在開發中：面向房產經紀人的 Realt AI Work",
+      "tablet": {
+        "label": "客戶會面中使用 Realt AI Work 的平板電腦：經紀人輸入客戶的需求，Work 挑選出公司最合適的三套房源，並把報告發送給客戶。",
+        "office": "你的經紀公司",
+        "nav": {
+          "meeting": "客戶會面",
+          "listings": "我們的房源",
+          "reports": "報告"
+        },
+        "onlyOurs": "僅限本公司房源",
+        "placeholder": "描述客戶在找什麼 …",
+        "request": "有一個孩子的家庭。獨棟或聯排別墅，最多 320 萬，靠近學校和大自然。",
+        "found": "本公司有三套房源適合這位客戶。按匹配度從高到低排列如下。",
+        "listings": {
+          "one": {
+            "title": "帶花園的獨棟別墅",
+            "facts": "5 個房間 · 142 平方米 · 2,950,000 克朗"
+          },
+          "two": {
+            "title": "學校附近的聯排別墅",
+            "facts": "4 個房間 · 104 平方米 · 2,450,000 克朗"
+          },
+          "three": {
+            "title": "明亮的雙拼別墅",
+            "facts": "4 個房間 · 118 平方米 · 3,150,000 克朗"
+          }
+        },
+        "send": "把報告發送給客戶",
+        "sent": "報告已發送給客戶"
+      },
+      "industries": {
+        "heading": "一個平台，服務整個行業",
+        "now": "現在",
+        "soon": "即將推出",
+        "agents": {
+          "title": "房產經紀人",
+          "text": "在客戶會面中提供 AI 支持，把客戶與公司自己的房源進行匹配，並生成一份可以帶回家的報告。"
+        },
+        "property": {
+          "title": "房地產公司和物業管理方",
+          "text": "協助出租、回答租戶問題和處理文書，讓更多時間用於真正的管理工作。"
+        },
+        "build": {
+          "title": "建築",
+          "text": "更智能的文件，更少的重複任務，從規劃到交付。"
+        }
+      },
+      "instagram": "在 Instagram 上關注 Realt AI Work"
+    }
+  },
+  "nav": {
+    "primary": "主導航",
+    "findMyHome": "找到我的家"
+  },
+  "footer": {
+    "tagline": "Realt AI 幫你在看房之前先理清自己的優先級。",
+    "copyright": "© {year} Realt AI。保留所有權利。",
+    "privacyLink": "隱私政策",
+    "termsLink": "使用條款",
+    "contactHeading": "聯繫我們",
+    "contactIntro": "如有問題、合作或其他事宜，請聯繫我們的首席執行官兼首席開發者。",
+    "followHeading": "關注我們",
+    "legalNav": "法律連結"
+  },
+  "metadata": {
+    "title": "Realt AI——做出更好的住房決策",
+    "description": "Realt AI 是一個智能決策助手，幫助你了解自己的優先級、權衡利弊，並自信地選擇合適的家。"
+  },
+  "common": {
+    "skipToContent": "跳到主要内容"
+  },
+  "locale": {
+    "search": "搜索語言",
+    "noResults": "未找到語言",
+    "label": "語言"
+  },
+  "accountMenu": {
+    "menuLabel": "帳戶菜單",
+    "signIn": "登入",
+    "signInTitle": "登入",
+    "signInDescription": "登入後即可保存搜索，並從上次離開的地方繼續。",
+    "profile": "個人資料",
+    "settings": "設置",
+    "mySearches": "已保存的搜索",
+    "signOut": "登出"
+  },
+  "welcome": {
+    "back": "歡迎回來，{name}",
+    "first": "歡迎，{name}",
+    "backNoName": "歡迎回來",
+    "firstNoName": "歡迎"
+  },
+  "notFound": {
+    "title": "此頁面不存在",
+    "text": "連結可能有誤，或頁面已被移動。",
+    "home": "返回首頁",
+    "search": "找到我的下一個家"
+  },
+  "theme": {
+    "light": "淺色",
+    "dark": "深色",
+    "system": "跟隨系統",
+    "switchLabel": "切換主題，目前為{theme}"
+  }
+}

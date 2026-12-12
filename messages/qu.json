@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Maskay chay kitita, maypichus qampa kasqaykita yachanki",
+      "text": "Realt AI nisqaqa kay iñiywan paqarirqa: wasi maskayqa manam tiyanapaq kitita tariyllachu kanan. Kawsay chiqaqpi wiñananpaq kitita tariymi kanan.",
+      "scroll": "Uraman kuyuchiy"
+    },
+    "hero": {
+      "heading": "Musuq wasitachu maskachkanki? Allin kitipim kachkanki.",
+      "paragraph1": "Apartamentota alquilayta munaspapas, ñawpaq wasiykita rantiyta munaspapas utaq musuqmanta qallarinapaq kitita maskaspapas, Realt AI yanapasunki wasi maskay ñan llapanpi. Musuq atiykunata maskay, kawsayniykiman tupaq llaqtakunata tariy, chiqaqpi qampaq allin wasita tarinaykipaq yanapayta chaskiy – mana rapillapichu, sapa punchaw kawsaypipas.",
+      "paragraph2": "Aswan allinqa? Realt AI llapanpi mana qullqiyuqmi wasi maskaqkunapaq. Mana pakasqa qullqikuna kanchu, mana pagana allinchaykuna kanchu, mana yapa qullqi kanchu. Kaypim kachkaniku allin kitita tarinaykipaq yanapanaykupaq – chaypaqqa manam huk centavotapas qunaykichu.",
+      "cta": "Hamuq wasiyta maskay"
+    },
+    "showcase": {
+      "label": "Huk laptop huk telefonopiwan Realt AI kaqlla rimanakuyta rikuchinku. Huk runa maypi tiyayta munasqanta qillqan, 87 pachakmanta tupayta tarin, Realt AI app 15 febrero 2027 punchawpi hamunanta yachan.",
+      "newSearch": "Musuq maskay",
+      "history": "Qayninpa rimanakuykuna",
+      "syncedPhone": "Telefonowan tinkichisqa",
+      "syncedLaptop": "Laptopwan tinkichisqa",
+      "placeholder": "Realt AI man qillqay…",
+      "bestMatch": "Aswan tupaq",
+      "home": "K'anchaq huk puñuna wasiyuq apartamento balconniyuq",
+      "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
+      "lines": {
+        "q1": "Maypitaq tiyayta munanki? Llaqtata hatun llaqtatapas niway.",
+        "q2": "Allinmi. Alquilayta munankichu utaq rantiyta?",
+        "a2": "Rantiy, huk puñuna wasi balconniyuq",
+        "found": "Wasikunata qawarqani, qampaq aswan tupaqta tarirqani.",
+        "app": "Hinallataq, huk pakasqa: Realt AI iPhonepaq Androidpaqpas app hina hamunqa 15 febrero 2027 punchawpi. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Ñuqaykumanta",
+      "statement": "Aswan yachaysapa ñanta ruwachkaniku, qampa kasqaykita yachanki chay kitita tarinaykipaq.",
+      "cols": {
+        "what": {
+          "title": "Ima ruwasqayku",
+          "text": "Realt AI munasqaykikunata, qullqiykita, sapa punchaw kawsayniykitapas entiendenmi, chiqaqpi qampaq tupaq wasikunatam tarin. Sapa yuyaychaytam sut'inchakun, imarayku kasqanta yachanaykipaq."
+        },
+        "money": {
+          "title": "Imaynatam qullqita tarinchik",
+          "text": "Realt AI mana qullqiyuqmi, mana qullqiyuqllataqmi kanqa wasi maskaqkunapaq. Wasi rantiqkunawan wasi empresakunawan kuska llamk'aspam qullqita tarinchik, manam hayk'appas qammantachu."
+        },
+        "vision": {
+          "title": "Qawariyniyku",
+          "text": "Yachaqaqkunawan waynakunawanmi qallarirqayku. Kunanqa llapan wasi qhatupaqmi ruwachkaniku, ñawpaqta Suecia suyupi, chaymanta llapan pachapi."
+        }
+      },
+      "stats": {
+        "freeLabel": "Wasi maskaqkunapaq mana qullqiyuq",
+        "launchLabel": "Suecia suyupi qallariy",
+        "aiLabel": "Sapa akllayta sut'inchaq"
+      }
+    },
+    "countdown": {
+      "date": "1 FEB 2027 · 10:00",
+      "eyebrow": "Qallariy",
+      "heading": "Qallariy 1 febrero 2027 punchawpi 10:00 horapi",
+      "sweden": "Suecia suyupim qallarichkaniku.",
+      "days": "punchawkuna",
+      "hours": "horakuna",
+      "minutes": "minutokuna",
+      "seconds": "segundokuna",
+      "launched": "Realt AI qallarirqanña.",
+      "waitlist": {
+        "heading": "Suyana listaman yaykuy",
+        "description": "Correoykita churay, Realt AI qallariptin huk willakuyllata apachimusqayku.",
+        "placeholder": "Correo direccionniyki",
+        "button": "Yaykuy",
+        "sending": "Yaykuchkan…",
+        "success": "Listapim kachkanki. Realt AI qallariptin correota apachimusqayku.",
+        "invalid": "Ama hina kaspa allin correo direccionta churay.",
+        "error": "Imapas mana allinchu karqa. Hukmanta kallpachakuy.",
+        "consent": "Correoykitaqa qallariymanta willanaykupaqllam llamk'achiyku."
+      }
+    },
+    "how": {
+      "heading": "Imaynatam Realt AI llamk'an?",
+      "subheading": "Achka maskay yanapakuykunaqa wasikunallatam rikuchin. Realt AI qammantam qallarin: ima chaniyuq kasqanta yachan, chiqaqpi tupun, sapa yuyaychaytam sut'inchan.",
+      "steps": {
+        "describe": {
+          "title": "Facil simipi entiendesunki",
+          "description": "Rimasqayki hina qillqay. Realt AI kikiykipa simiykimanta qullqiykita, llamk'anaman ñanta, kitita, kawsayniykita, manapuni chaskisqaykikunatapas leen, chaymanta allin churasqa perfilman tikran."
+        },
+        "weights": {
+          "title": "Aswan chaniyuqta yachan",
+          "description": "Llapan munaykunaqa manam kaqlla llasaqchu. Ñawpaqman churasqaykikuna llasaqman tukun, qampaq aswan chaniyuq kaq tukukuyta akllananpaq."
+        },
+        "conflicts": {
+          "title": "Qammanta ñawpaqta ch'aqwakunata rikun",
+          "description": "Iskay munaykuna chimpa ñanman aysaptinku, Realt AI chaypachallam willasunki, akllanaykipaq yanapasunki, llapanta hap'iyta atinki nispa yanqa ruwakunanmantaqa."
+        },
+        "score": {
+          "title": "Sapa wasiman sut'i puntota qun",
+          "description": "Sapa wasim tupay puntota chaskin llasaqchasqa ñawpaqman churasqaykikunapi hapipakuspa, allin mana allin imaraykukunawan, mana yana cajayuq."
+        }
+      },
+      "visual": {
+        "message": "Iskaymi kayku, Stockholm llaqtapi 3 cuartoyuq wasi, 4 millón kr uranpi, llamk'anaman aswan 30 minuto, ch'in llaqta.",
+        "chipBudget": "Qullqi ≤ 4 000 000 kr",
+        "chipCommute": "Ñan ≤ 30 min",
+        "chipSpace": "3 cuarto",
+        "chipLifestyle": "Ch'in llaqta",
+        "weightBudget": "Qullqi",
+        "weightCommute": "Ñan",
+        "weightSpace": "Kiti",
+        "conflictTitle": "Ñawpaqman churasqakuna ch'aqway",
+        "conflictA": "Ch'in llaqta",
+        "conflictB": "Kawsaq hatun llaqta chawpi",
+        "conflictHint": "Kay iskayqa sapa kuti ch'aqwanku. Mayqintaq aswan chaniyuq?",
+        "score": "87% tupay",
+        "reasonBudget": "Qullqiyki ukhupi",
+        "reasonCommute": "Llamk'anaman 24 min",
+        "reasonTradeoff": "Carro sayachina mana yapasqachu",
+        "caption": "Rikuchinapaq ejemplo."
+      }
+    },
+    "features": {
+      "eyebrow": "Kaqninkuna",
+      "heading": "Sapa kuti maskaymanta aswan",
+      "caption": "Rikuchinapaq ejemplokuna.",
+      "visual": {
+        "work": "Llamk'ay",
+        "gym": "Gimnasio",
+        "friends": "Masikuna",
+        "minutes": "min"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Wasi muyuriqpi kawsayta maskay",
+          "text": "Qhaway hayk'a karupi llamk'ay, gimnasio masikunapas kasqanta, hinallataq qayllapi imakuna kasqanta: mikhuy tiendakuna, parquekuna, llaqta carrokuna. Llapan huk mapallapi, qawaq rinaykimanta ñawpaqta.",
+          "label": "Huk mapa, wasi chawpinpi, llamk'anaman (22 min), gimnasioman (6 min) masikunamanpas (15 min) ñan pachakunawan, hinallataq qayllapi mikhuy tiendakuna, parquekuna llaqta carrokunapas.",
+          "filters": {
+            "groceries": "Mikhuy tiendakuna",
+            "parks": "Parque",
+            "transit": "Carrokuna"
+          }
+        },
+        "report": {
+          "title": "Akllay willakuyniyki",
+          "text": "Realt AI riqsisuptinkiqa, aswan tupaq wasikunamanta willakuyta chaskinki, imarayku tupasqanta, maypi pisiyachinaykipas kanman chayta. Waqaychay utaq kuska tiyanaykiwan rakinakuy.",
+          "label": "Huk akllay willakuy, aswan tupaqqa k'anchaq iskay puñuna wasiyuq apartamento balconniyuq 87% nisqapi, allin mana allin imaraykukunawan, hinallataq iskay huk akllaykuna 81% 74% nisqapi.",
+          "visual": {
+            "save": "Waqaychay",
+            "share": "Rakinakuy",
+            "title": "Akllay willakuyniyki",
+            "bestMatch": "Aswan tupaq",
+            "home": "K'anchaq apartamento balconniyuq",
+            "facts": "3 cuarto · 74 m² · 3 950 000 kr",
+            "pro1": "Qullqiyki ukhupi",
+            "pro2": "Llamk'anaman 24 min",
+            "pro3": "Ch'in ñan parque qayllapi",
+            "con1": "Mana ascensor kanchu",
+            "more": "Huk allin akllaykuna",
+            "alt1": "Tinkisqa wasi ch'in llaqtapi",
+            "alt2": "Hatun balconniyuq apartamento"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Chaypas, imatataq suyachkanki? Musqusqayki wasita tariy.",
+      "text": "Realt AI man ima chaniyuq kasqanta niypaqqa pisi minutollam. Llapanpi mana qullqiyuq, mana pakasqa.",
+      "steps": {
+        "tell": "Ima munasqaykita niwayku",
+        "report": "Akllay willakuyniykita chaskiy",
+        "home": "Wasiykita tariy"
+      },
+      "button": "Qallariy"
+    },
+    "work": {
+      "heading": "Wasi rantinapichu llamk'anki? Realt AI Work qhaway.",
+      "text": "AI wasi empresakunata, wasi ruwaq empresakunatapas sapa punchaw llamk'aypi yanapan, kikinmanta ruwakuymanta aswan yachaysapa llamk'anakunakama. Llamk'ayniyki aswan facil utqaypas kananpaq.",
+      "text2": "Kay llamk'aypi achka llamk'ayqa kaq ruwaykunapi kutin kutin tukukun: willakuykunata huñuy, qillqakunata wakichiy, kaq tapukuykunata kutichiy. Realt AI Work chay partekunata hap'in, chiqaqpi qamta munaq ruwaykunapi pachaykita churanaykipaq.",
+      "status": "Kunan ruwakuchkan: Realt AI Work wasi rantiqkunapaq",
+      "tablet": {
+        "label": "Huk tableta Realt AI Workniyuq rantiqwan tantanakuypi: wasi rantiq qillqan rantiq ima maskasqanta, Work oficinapa kimsa aswan tupaq kaqninkunata akllan, willakuytam rantiqman apachin.",
+        "office": "Agenciayki",
+        "nav": {
+          "meeting": "Rantiqwan tantanakuy",
+          "listings": "Kaqniyku",
+          "reports": "Willakuykuna"
+        },
+        "onlyOurs": "Oficinapa kaqninkunallam",
+        "placeholder": "Rantiq ima maskasqanta willay …",
+        "request": "Huk wawayuq ayllu. Wasi utaq tinkisqa wasi, aswan 3,2 millón, yachaywasikuna pachamamapas qayllapi.",
+        "found": "Oficinapa kimsa kaqninkuna kay rantiqman tupan. Kaymi kanku, aswan allinqa ñawpaqta.",
+        "listings": {
+          "one": {
+            "title": "Huertayuq wasi",
+            "facts": "5 cuarto · 142 m² · 2 950 000 kr"
+          },
+          "two": {
+            "title": "Yachaywasikuna qayllapi tinkisqa wasi",
+            "facts": "4 cuarto · 104 m² · 2 450 000 kr"
+          },
+          "three": {
+            "title": "K'anchaq iskay wasi",
+            "facts": "4 cuarto · 118 m² · 3 150 000 kr"
+          }
+        },
+        "send": "Willakuyta rantiqman apachiy",
+        "sent": "Willakuyqa rantiqmanmi apachisqa"
+      },
+      "industries": {
+        "heading": "Huk plataforma llapan llamk'aypaq",
+        "now": "Kunan",
+        "soon": "Qayllapiña",
+        "agents": {
+          "title": "Wasi rantiqkuna",
+          "text": "Rantiqwan tantanakuypi AI yanapay, rantiqkunata oficinapa kikin kaqninkunawan tupachin, wasiman apanapaq willakuyta wakichin."
+        },
+        "property": {
+          "title": "Kaq empresakuna kamachiqkunapas",
+          "text": "Alquilaypi, alquilaqkunapa tapukuyninkunapi, qillqakunapipas yanapay, chiqap kamachiypaq aswan pacha kananpaq."
+        },
+        "build": {
+          "title": "Wasi ruway",
+          "text": "Aswan yachaysapa qillqakuna, sapa punchaw pisi kutichisqa ruwaykuna, yuyaykusqamanta qunakama."
+        }
+      },
+      "instagram": "Realt AI Workta Instagrampi qatipay"
+    }
+  },
+  "nav": {
+    "primary": "Hatun puriy",
+    "findMyHome": "Wasiyta maskay"
+  },
+  "footer": {
+    "tagline": "Realt AI yanapasunki wasikunata manaraq qawaspa ñawpaqman churasqaykikunata entiendenaykipaq.",
+    "copyright": "© {year} Realt AI. Llapan derechokuna waqaychasqa.",
+    "privacyLink": "Pakasqa kamachiy",
+    "termsLink": "Llamk'achiy kamachikuykuna",
+    "contactHeading": "Ñuqaykuwan rimay",
+    "contactIntro": "Tapukuykunapaq, kuska llamk'aykunapaq hukkunapaqpas hatun umalliqniykuwan, umalliq ruwaqniykuwan rimay.",
+    "followHeading": "Qatipawayku",
+    "legalNav": "Kamachiy tinkikuykuna"
+  },
+  "metadata": {
+    "title": "Realt AI – Wasimanta aswan allin akllaykunata ruway",
+    "description": "Realt AI yachaysapa akllay yanapaqmi, ñawpaqman churasqaykikunata entiendenaykipaq, allin mana allintapas tupunaykipaq, allin wasita sunqu tiyasqa akllanaykipaqpas yanapasunki."
+  },
+  "common": {
+    "skipToContent": "Hatun kaqman phinkiy"
+  },
+  "locale": {
+    "search": "Simita maskay",
+    "noResults": "Mana ima simipas tarikunchu",
+    "label": "Simi"
+  },
+  "accountMenu": {
+    "menuLabel": "Cuenta menu",
+    "signIn": "Yaykuy",
+    "signInTitle": "Yaykuy",
+    "signInDescription": "Maskaykunata waqaychanaykipaq, sayasqaykimanta qatipanaykipaq yaykuy.",
+    "profile": "Perfil",
+    "settings": "Allichaykuna",
+    "mySearches": "Waqaychasqa maskaykuna",
+    "signOut": "Lluqsiy"
+  },
+  "welcome": {
+    "back": "Kutimusqaykimanta allin hamusqayki, {name}",
+    "first": "Allin hamusqayki, {name}",
+    "backNoName": "Kutimusqaykimanta allin hamusqayki",
+    "firstNoName": "Allin hamusqayki"
+  },
+  "notFound": {
+    "title": "Kay p'anqaqa manam kanchu",
+    "text": "Tinkiyqa pantasqa kanman, utaq p'anqa astasqa kanman.",
+    "home": "Qallariy p'anqaman riy",
+    "search": "Hamuq wasiyta maskay"
+  },
+  "theme": {
+    "light": "k'anchaq",
+    "dark": "tutayaq",
+    "system": "sistema",
+    "switchLabel": "Rikch'ayta tikray, kunan {theme}"
+  }
+}

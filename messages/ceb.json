@@ -1,0 +1,279 @@
+{
+  "home": {
+    "intro": {
+      "heading": "Pangitaa ang lugar diin imong gibati nga imo",
+      "text": "Ang Realt AI natukod sa pagtuo nga ang pagpangita og balay kinahanglan labaw pa sa pagkaplag lang og lugar nga puy-an. Kinahanglan kini mahitungod sa pagkaplag og lugar diin ang kinabuhi tinuod nga molambo.",
+      "scroll": "I-scroll paubos"
+    },
+    "hero": {
+      "heading": "Nangita og bag-ong balay? Ania ka sa husto nga lugar.",
+      "paragraph1": "Gusto ka man nga mag-abang og apartment, mopalit sa imong unang balay o mangita og lugar aron magsugod pag-usab, ang Realt AI motabang kanimo sa tibuok panaw sa pagpangita og puy-anan. Susiha ang bag-ong mga posibilidad, pangitaa ang mga lugar nga mohaom sa imong estilo sa kinabuhi ug pagkuha og tabang sa pagpangita og balay nga tinuod nga haom kanimo – dili lang sa papel, kondili usab sa adlaw-adlaw nga kinabuhi.",
+      "paragraph2": "Ug ang labing maayo? Ang Realt AI hingpit nga libre alang sa mga nangitag balay. Walay tinagong bayad, walay bayad nga upgrade ug walay dugang gasto. Ania kami aron tabangan ka nga makakaplag sa husto nga lugar – ug dili kini angay nga magkantidad kanimo bisan usa ka sentimo.",
+      "cta": "Pangitaa ang akong sunod nga balay"
+    },
+    "showcase": {
+      "label": "Usa ka laptop ug telepono nga nagpakita sa samang chat sa Realt AI. Usa ka tawo nag-type kung asa siya gustong mopuyo, nakakuha og 87 porsyento nga pagkahaom ug nahibalo nga ang app sa Realt AI moabot sa Pebrero 15, 2027.",
+      "newSearch": "Bag-ong pagpangita",
+      "history": "Bag-ong mga chat",
+      "syncedPhone": "Na-sync sa telepono",
+      "syncedLaptop": "Na-sync sa laptop",
+      "placeholder": "Pagsulat sa Realt AI…",
+      "bestMatch": "Labing haom",
+      "home": "Hayag nga apartment nga usa ka kwarto nga adunay balkonahe",
+      "homeFacts": "Södermalm · 54 m² · 3,950,000 kr",
+      "lines": {
+        "q1": "Asa ka gustong mopuyo? Isulti kanako ang lugar ug ang siyudad.",
+        "q2": "Nindot. Gusto ka bang mag-abang o mopalit?",
+        "a2": "Mopalit, usa ka kwarto nga adunay balkonahe",
+        "found": "Akong gitan-aw ang mga balay ug nakit-an nako ang labing haom kanimo.",
+        "app": "Sa laing bahin, usa ka sekreto: ang Realt AI moabot isip app para sa iPhone ug Android sa Pebrero 15, 2027. 📱"
+      }
+    },
+    "about": {
+      "eyebrow": "Mahitungod kanamo",
+      "statement": "Nagtukod kami sa labing maalamon nga paagi sa pagpangita sa lugar diin imong gibati nga imo.",
+      "cols": {
+        "what": {
+          "title": "Unsay among gibuhat",
+          "text": "Ang Realt AI nakasabot sa imong panginahanglan, badyet ug adlaw-adlaw nga kinabuhi, ug nangita og mga balay nga tinuod nga haom kanimo. Ang matag rekomendasyon gipatin-aw aron mahibal-an nimo ngano."
+        },
+        "money": {
+          "title": "Unsaon namo pagkita og kwarta",
+          "text": "Ang Realt AI libre ug magpabiling libre alang sa mga nangitag balay. Nakakita kami og kwarta pinaagi sa pakigtambayayong sa mga ahente sa real estate ug mga kompanya sa pabalay, dili gayod gikan kanimo."
+        },
+        "vision": {
+          "title": "Among panan-awon",
+          "text": "Nagsugod kami sa mga estudyante ug batan-on. Karon nagtukod kami alang sa tibuok merkado sa pabalay, una sa Sweden ug dayon sa tibuok kalibutan."
+        }
+      },
+      "stats": {
+        "freeLabel": "Libre alang sa mga nangitag balay",
+        "launchLabel": "Paglansad sa Sweden",
+        "aiLabel": "Nga nagpatin-aw sa matag pagpili"
+      }
+    },
+    "countdown": {
+      "date": "1 PEB 2027 · 10:00",
+      "eyebrow": "Paglansad",
+      "heading": "Paglansad sa Pebrero 1, 2027 alas 10:00",
+      "sweden": "Nagsugod kami sa Sweden.",
+      "days": "adlaw",
+      "hours": "oras",
+      "minutes": "minuto",
+      "seconds": "segundo",
+      "launched": "Nalansad na ang Realt AI.",
+      "waitlist": {
+        "heading": "Apil sa listahan sa paghulat",
+        "description": "Isulod ang imong email ug magpadala kami og usa lang ka mensahe inig lansad sa Realt AI.",
+        "placeholder": "Imong email address",
+        "button": "Apil",
+        "sending": "Nag-apil…",
+        "success": "Naa ka na sa listahan. Mag-email kami kanimo inig lansad sa Realt AI.",
+        "invalid": "Palihog isulod ang husto nga email address.",
+        "error": "Adunay sayop. Sulayi pag-usab.",
+        "consent": "Gigamit lang namo ang imong email aron pahibal-on ka bahin sa paglansad."
+      }
+    },
+    "how": {
+      "heading": "Giunsa pagtrabaho sa Realt AI?",
+      "subheading": "Kadaghanan sa mga serbisyo sa pagpangita nagpakita lang og mga balay. Ang Realt AI nagsugod kanimo: nakakat-on kung unsay importante, timbangon kini nga matinud-anon ug ipatin-aw ang matag rekomendasyon.",
+      "steps": {
+        "describe": {
+          "title": "Nakasabot kanimo sa yanong pinulongan",
+          "description": "Pagsulat sama sa imong pagsulti. Gibasa sa Realt AI ang badyet, biyahe paingon sa trabaho, luna, estilo sa kinabuhi ug ang mga butang nga dili gyud nimo dawaton gikan sa imong kaugalingong mga pulong, ug gihimo kini nga organisado nga profile."
+        },
+        "weights": {
+          "title": "Nakakat-on kung unsay labing importante",
+          "description": "Dili tanang gusto adunay parehas nga gibug-aton. Ang imong mga prayoridad nahimong gibug-aton, aron ang labing importante kanimo maoy motino sa resulta."
+        },
+        "conflicts": {
+          "title": "Makakita sa mga panagsumpaki una kanimo",
+          "description": "Kung ang duha ka gusto mobira sa magkaatbang nga direksyon, ang Realt AI dayon mosulti kanimo ug motabang nimo sa pagpili, imbes nga magpakaaron-ingnon nga makuha nimo ang tanan."
+        },
+        "score": {
+          "title": "Mohatag og iskor sa matag balay nga klaro",
+          "description": "Ang matag balay makakuha og iskor sa pagkahaom base sa imong gitimbang nga mga prayoridad, uban ang mga rason pabor ug batok, walay itom nga kahon."
+        }
+      },
+      "visual": {
+        "message": "Duha mi, balay nga 3 ka kwarto sa Stockholm, ubos sa 4 milyon kr, labing taas 30 minuto paingon sa trabaho, hilom nga lugar.",
+        "chipBudget": "Badyet ≤ 4,000,000 kr",
+        "chipCommute": "Biyahe ≤ 30 min",
+        "chipSpace": "3 ka kwarto",
+        "chipLifestyle": "Hilom nga lugar",
+        "weightBudget": "Badyet",
+        "weightCommute": "Biyahe",
+        "weightSpace": "Luna",
+        "conflictTitle": "Panagsumpaki sa prayoridad",
+        "conflictA": "Hilom nga lugar",
+        "conflictB": "Buhi nga sentro sa siyudad",
+        "conflictHint": "Kining duha kasagaran magsumpaki. Hain ang mas importante?",
+        "score": "87% haom",
+        "reasonBudget": "Sulod sa imong badyet",
+        "reasonCommute": "24 min paingon sa trabaho",
+        "reasonTradeoff": "Wala apil ang parkingan",
+        "caption": "Pananglitan lang."
+      }
+    },
+    "features": {
+      "eyebrow": "Mga bahin",
+      "heading": "Labaw pa sa ordinaryong pagpangita",
+      "caption": "Mga pananglitan lang.",
+      "visual": {
+        "work": "Trabaho",
+        "gym": "Gym",
+        "friends": "Mga higala",
+        "minutes": "min"
+      },
+      "spotlight": {
+        "area": {
+          "title": "Susiha ang kinabuhi palibot sa balay",
+          "text": "Tan-awa kung unsa ka layo ang trabaho, gym ug mga higala, ug unsay duol: mga tindahan sa pagkaon, parke ug pampublikong transportasyon. Tanan sa usa ka mapa, sa dili pa ka moadto sa pagtan-aw.",
+          "label": "Usa ka mapa nga ang balay anaa sa tunga ug ang oras sa biyahe paingon sa trabaho (22 min), gym (6 min) ug mga higala (15 min), lakip ang duol nga mga tindahan sa pagkaon, parke ug pampublikong transportasyon.",
+          "filters": {
+            "groceries": "Tindahan sa pagkaon",
+            "parks": "Parke",
+            "transit": "Transportasyon"
+          }
+        },
+        "report": {
+          "title": "Imong report sa desisyon",
+          "text": "Kung mailhan ka na sa Realt AI, makakuha ka og report sa labing haom nga mga balay, nganong haom kini ug asa tingali kinahanglan kang mohatag. Tipigi kini o ipaambit sa tawo nga imong makauban sa pagpuyo.",
+          "label": "Usa ka report sa desisyon diin ang labing haom kay hayag nga apartment nga duha ka kwarto nga adunay balkonahe sa 87%, uban ang mga rason pabor ug batok, ug duha pa ka kapilian sa 81% ug 74%.",
+          "visual": {
+            "save": "Tipigi",
+            "share": "Ipaambit",
+            "title": "Imong report sa desisyon",
+            "bestMatch": "Labing haom",
+            "home": "Hayag nga apartment nga adunay balkonahe",
+            "facts": "3 ka kwarto · 74 m² · 3,950,000 kr",
+            "pro1": "Sulod sa imong badyet",
+            "pro2": "24 min paingon sa trabaho",
+            "pro3": "Hilom nga kalye duol sa parke",
+            "con1": "Walay elevator",
+            "more": "Ubang maayong kapilian",
+            "alt1": "Townhouse sa hilom nga lugar",
+            "alt2": "Apartment nga adunay dakong balkonahe"
+          }
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Busa, unsay imong gihulat? Pangitaa ang balay sa imong damgo.",
+      "text": "Pipila lang ka minuto aron isulti sa Realt AI kung unsay importante kanimo. Hingpit nga libre, walay lit-ag.",
+      "steps": {
+        "tell": "Isulti kanamo kung unsay imong gusto",
+        "report": "Kuhaa ang imong report sa desisyon",
+        "home": "Pangitaa ang imong balay"
+      },
+      "button": "Sugdi"
+    },
+    "work": {
+      "heading": "Nagtrabaho sa real estate? Tan-awa ang Realt AI Work.",
+      "text": "AI nga motabang sa mga kompanya sa real estate ug konstruksyon sa adlaw-adlaw nga trabaho, gikan sa automation hangtod sa mas maalamon nga mga himan. Aron ang imong trabaho mahimong sayon ug paspas.",
+      "text2": "Kadaghanan sa trabaho niini nga industriya mahurot sa samang mga buluhaton balik-balik: pagkolekta og impormasyon, pag-andam og mga dokumento ug pagtubag sa samang mga pangutana. Ang Realt AI Work mokuha niadtong mga bahina, aron magamit nimo ang imong oras sa mga butang nga tinuod nga nanginahanglan kanimo.",
+      "status": "Gihimo karon: Realt AI Work para sa mga ahente sa real estate",
+      "tablet": {
+        "label": "Usa ka tablet nga adunay Realt AI Work sa miting sa kliyente: ang ahente nag-type kung unsay gipangita sa kliyente, ang Work mopili sa tulo ka labing haom nga propyedad sa opisina ug ang report ipadala sa kliyente.",
+        "office": "Imong ahensya",
+        "nav": {
+          "meeting": "Miting sa kliyente",
+          "listings": "Among mga propyedad",
+          "reports": "Mga report"
+        },
+        "onlyOurs": "Mga propyedad lang sa opisina",
+        "placeholder": "Ihulagway kung unsay gipangita sa kliyente …",
+        "request": "Pamilya nga adunay usa ka anak. Balay o townhouse, labing taas 3.2 milyon, duol sa eskwelahan ug kinaiyahan.",
+        "found": "Tulo ka propyedad sa opisina ang haom niining kliyente. Ania sila, ang labing maayo una.",
+        "listings": {
+          "one": {
+            "title": "Balay nga adunay tanaman",
+            "facts": "5 ka kwarto · 142 m² · 2,950,000 kr"
+          },
+          "two": {
+            "title": "Townhouse duol sa mga eskwelahan",
+            "facts": "4 ka kwarto · 104 m² · 2,450,000 kr"
+          },
+          "three": {
+            "title": "Hayag nga kambal nga balay",
+            "facts": "4 ka kwarto · 118 m² · 3,150,000 kr"
+          }
+        },
+        "send": "Ipadala ang report sa kliyente",
+        "sent": "Napadala na ang report sa kliyente"
+      },
+      "industries": {
+        "heading": "Usa ka plataporma alang sa tibuok industriya",
+        "now": "Karon",
+        "soon": "Hapit na",
+        "agents": {
+          "title": "Mga ahente sa real estate",
+          "text": "Suporta sa AI sa miting sa kliyente nga mohaom sa mga kliyente sa kaugalingong mga propyedad sa opisina ug moandam og report nga dad-on sa balay."
+        },
+        "property": {
+          "title": "Mga kompanya sa propyedad ug mga tigdumala",
+          "text": "Tabang sa pagpaabang, mga pangutana sa mga nag-abang ug mga papeles, aron adunay dugang oras alang sa tinuod nga pagdumala."
+        },
+        "build": {
+          "title": "Konstruksyon",
+          "text": "Mas maalamon nga dokumentasyon ug mas gamay nga balik-balik nga buluhaton matag adlaw, gikan sa pagplano hangtod sa pagtugyan."
+        }
+      },
+      "instagram": "Sunda ang Realt AI Work sa Instagram"
+    }
+  },
+  "nav": {
+    "primary": "Pangunang nabigasyon",
+    "findMyHome": "Pangitaa ang akong balay"
+  },
+  "footer": {
+    "tagline": "Ang Realt AI motabang kanimo nga masabtan ang imong mga prayoridad sa dili pa ka motan-aw og mga balay.",
+    "copyright": "© {year} Realt AI. Tanang katungod gireserba.",
+    "privacyLink": "Palisiya sa privacy",
+    "termsLink": "Mga termino sa paggamit",
+    "contactHeading": "Kontaka kami",
+    "contactIntro": "Kontaka ang among CEO ug lead developer para sa mga pangutana, pakigtambayayong ug uban pa.",
+    "followHeading": "Sunda kami",
+    "legalNav": "Mga legal nga link"
+  },
+  "metadata": {
+    "title": "Realt AI – Paghimo og mas maayong mga desisyon sa balay",
+    "description": "Ang Realt AI usa ka maalamon nga katabang sa desisyon nga motabang kanimo nga masabtan ang imong mga prayoridad, timbangon ang mga maayo ug dili maayo ug mopili sa husto nga balay nga masaligon."
+  },
+  "common": {
+    "skipToContent": "Laktaw ngadto sa pangunang sulod"
+  },
+  "locale": {
+    "search": "Pangitaa ang pinulongan",
+    "noResults": "Walay pinulongan nga nakit-an",
+    "label": "Pinulongan"
+  },
+  "accountMenu": {
+    "menuLabel": "Menu sa account",
+    "signIn": "Sulod",
+    "signInTitle": "Sulod",
+    "signInDescription": "Sulod aron tipigan ang mga pagpangita ug ipadayon gikan sa imong gihunongan.",
+    "profile": "Profile",
+    "settings": "Mga setting",
+    "mySearches": "Gitipigan nga mga pagpangita",
+    "signOut": "Gawas"
+  },
+  "welcome": {
+    "back": "Maayong pagbalik, {name}",
+    "first": "Maayong pag-abot, {name}",
+    "backNoName": "Maayong pagbalik",
+    "firstNoName": "Maayong pag-abot"
+  },
+  "notFound": {
+    "title": "Kini nga panid wala",
+    "text": "Mahimong sayop ang link, o ang panid gibalhin na.",
+    "home": "Adto sa homepage",
+    "search": "Pangitaa ang akong sunod nga balay"
+  },
+  "theme": {
+    "light": "hayag",
+    "dark": "ngitngit",
+    "system": "sistema",
+    "switchLabel": "Ilisan ang tema, karon {theme}"
+  }
+}
