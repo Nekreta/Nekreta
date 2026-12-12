@@ -1,22 +1,18 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { Check, ChevronDown, Globe } from "lucide-react";
+import { ChevronDown, Globe } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 
-import { usePathname, useRouter } from "@/i18n/navigation";
-import { routing, type AppLocale } from "@/i18n/routing";
+import { LanguageList } from "@/components/language-list";
 import { Button } from "@/components/ui/button";
+import { getLanguage } from "@/i18n/languages";
+import { usePathname, useRouter } from "@/i18n/navigation";
 
-/** Add a language name here whenever a locale is added to i18n/routing.ts. */
-const LANGUAGE_NAMES: Record<AppLocale, string> = {
-  en: "English",
-  sv: "Svenska",
-};
-
+/** The language button in the header: opens a searchable list of every language. */
 export function LanguageMenu() {
   const t = useTranslations("locale");
-  const locale = useLocale() as AppLocale;
+  const locale = useLocale();
   const router = useRouter();
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
@@ -43,38 +39,30 @@ export function LanguageMenu() {
       <Button
         type="button"
         size="sm"
-        aria-haspopup="menu"
+        aria-haspopup="dialog"
         aria-expanded={open}
         aria-label={t("label")}
         onClick={() => setOpen((value) => !value)}
       >
         <Globe className="h-4 w-4" aria-hidden="true" />
-        <span className="hidden sm:inline">{LANGUAGE_NAMES[locale]}</span>
+        <span className="hidden max-w-36 truncate sm:inline">{getLanguage(locale)?.name ?? locale}</span>
         <ChevronDown className="h-3.5 w-3.5" aria-hidden="true" />
       </Button>
 
       {open && (
         <div
-          role="menu"
+          role="dialog"
           aria-label={t("label")}
-          className="absolute right-0 top-full z-50 mt-2 min-w-40 rounded-xl border border-border bg-popover p-1.5 shadow-lg"
+          className="absolute right-0 top-full z-50 mt-2 w-[min(20rem,calc(100vw-2rem))] rounded-xl border border-border bg-popover p-2 shadow-lg"
         >
-          {routing.locales.map((value) => (
-            <button
-              key={value}
-              type="button"
-              role="menuitemradio"
-              aria-checked={value === locale}
-              onClick={() => {
-                setOpen(false);
-                router.replace(pathname, { locale: value });
-              }}
-              className="flex w-full items-center justify-between gap-4 rounded-lg px-3 py-2 text-left text-sm hover:bg-muted focus-visible:bg-muted focus-visible:outline-none"
-            >
-              {LANGUAGE_NAMES[value]}
-              {value === locale && <Check className="h-4 w-4" aria-hidden="true" />}
-            </button>
-          ))}
+          <LanguageList
+            autoFocus
+            listClassName="max-h-[min(60vh,24rem)]"
+            onSelect={(code) => {
+              setOpen(false);
+              router.replace(pathname, { locale: code });
+            }}
+          />
         </div>
       )}
     </div>
