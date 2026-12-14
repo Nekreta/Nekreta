@@ -10,18 +10,22 @@
   },
   "nav": {
     "primary": "Main navigation",
-    "findMyHome": "Find my home"
+    "findMyHome": "Find my home",
+    "partner": "Partnerships"
   },
   "footer": {
     "tagline": "Realt AI helps you understand your priorities before you look at properties.",
     "copyright": "© {year} Realt AI. All rights reserved.",
     "privacyLink": "Privacy policy",
+    "partnerLink": "Partnerships",
     "termsLink": "Terms of service",
     "contactHeading": "Contact us",
     "contactIntro": "Reach our CEO and lead developer for questions, partnerships and more.",
     "followHeading": "Follow us",
     "instagram": "Instagram",
     "tiktok": "TikTok",
+    "linkedin": "LinkedIn",
+    "x": "X",
     "legalNav": "Legal links"
   },
   "theme": {
@@ -45,6 +49,9 @@
       "syncedPhone": "Synced with phone",
       "syncedLaptop": "Synced with laptop",
       "placeholder": "Message Realt AI…",
+      "today": "Today",
+      "report": "See report",
+      "waitlist": "Join the waitlist",
       "bestMatch": "Best match",
       "home": "Bright one-bed with balcony",
       "homeFacts": "Södermalm · 54 m² · 3,950,000 kr",
@@ -317,6 +324,21 @@
         "title": "Open your best matches",
         "description": "See your best options in the decision report and continue to the listing, where you find estate agents, landlords and other housing providers."
       }
+    },
+    "partner": {
+      "eyebrow": "Partnerships",
+      "heading": "Want to work with Realt AI?",
+      "text": "Are you an estate agent, a property company, a housing platform or another business in the housing sector? Tell us who you are, and we'll get back to you.",
+      "name": "Your name",
+      "company": "Company",
+      "email": "Email",
+      "emailPlaceholder": "name@company.com",
+      "message": "What would you like to work on together?",
+      "submit": "Send",
+      "sending": "Sending…",
+      "success": "Thanks! We've received your message and will get back to you.",
+      "invalid": "Check the fields and try again.",
+      "error": "Something went wrong. Please try again."
     },
     "work": {
       "heading": "In the property business? Take a look at Realt AI Work."

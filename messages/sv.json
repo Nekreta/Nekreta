@@ -10,18 +10,22 @@
   },
   "nav": {
     "primary": "Huvudnavigering",
-    "findMyHome": "Hitta mitt hem"
+    "findMyHome": "Hitta mitt hem",
+    "partner": "Samarbete"
   },
   "footer": {
     "tagline": "Realt AI hjälper dig förstå dina prioriteringar innan du tittar på bostäder.",
     "copyright": "© {year} Realt AI. Alla rättigheter förbehållna.",
     "privacyLink": "Integritetspolicy",
+    "partnerLink": "Samarbete",
     "termsLink": "Användarvillkor",
     "contactHeading": "Kontakta oss",
     "contactIntro": "Kontakta vår vd och huvudutvecklare för frågor, partnerskap och annat.",
     "followHeading": "Följ oss",
     "instagram": "Instagram",
     "tiktok": "TikTok",
+    "linkedin": "LinkedIn",
+    "x": "X",
     "legalNav": "Juridiska länkar"
   },
   "theme": {
@@ -45,6 +49,9 @@
       "syncedPhone": "Synkad med mobilen",
       "syncedLaptop": "Synkad med datorn",
       "placeholder": "Skriv till Realt AI…",
+      "today": "Idag",
+      "report": "Se rapport",
+      "waitlist": "Anmäl dig till väntelistan",
       "bestMatch": "Bästa matchningen",
       "home": "Ljus tvåa med balkong",
       "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
@@ -298,6 +305,21 @@
         "title": "Öppna dina bästa träffar",
         "description": "Se dina bästa alternativ i beslutsrapporten och gå vidare till annonsen, där du hittar mäklare, hyresvärdar och andra bostadsaktörer."
       }
+    },
+    "partner": {
+      "eyebrow": "Samarbete",
+      "heading": "Vill ni samarbeta med Realt AI?",
+      "text": "Är ni mäklare, fastighetsbolag, bostadsplattform eller något annat företag i bostadsbranschen? Berätta vem ni är, så hör vi av oss.",
+      "name": "Ditt namn",
+      "company": "Företag",
+      "email": "E-post",
+      "emailPlaceholder": "namn@foretag.se",
+      "message": "Vad vill ni samarbeta kring?",
+      "submit": "Skicka",
+      "sending": "Skickar…",
+      "success": "Tack! Vi har tagit emot ditt meddelande och hör av oss.",
+      "invalid": "Kontrollera fälten och försök igen.",
+      "error": "Något gick fel. Försök igen."
     },
     "finalCta": {
       "heading": "Så vad väntar du på? Hitta ditt drömboende.",

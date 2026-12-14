@@ -13,7 +13,7 @@ export function SiteHeader() {
     // The fade behind the floating bar hides page content scrolling past above it.
     // The bar always reads left to right (logo left, language menu right), also on right-to-left pages.
     <header className="sticky top-0 z-40 bg-gradient-to-b from-background via-background/90 to-transparent px-4 pb-3 pt-3 sm:px-6 sm:pt-4 print:hidden">
-      <div dir="ltr" className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-2 rounded-full border border-border bg-card/90 px-3 shadow-sm backdrop-blur sm:grid sm:grid-cols-[1fr_auto_1fr] sm:px-5">
+      <div dir="ltr" className="mx-auto grid h-14 max-w-6xl grid-cols-[1fr_auto_1fr] items-center gap-2 rounded-full border border-border bg-card/90 px-3 shadow-sm backdrop-blur sm:px-5">
         <Link href="/" aria-label="Realt AI" className="flex shrink-0 items-center justify-self-start">
           {/* On phones the full wordmark collides with the button, so show the mark. */}
           <LogoMark className="h-6 w-6 shrink-0 sm:hidden" />
@@ -27,7 +27,14 @@ export function SiteHeader() {
             <Link href="/assistant">{t("home.hero.cta")}</Link>
           </Button>
         </nav>
-        <div className="justify-self-end">
+        <div className="flex items-center gap-4 justify-self-end">
+          {/* Only on wider screens: on phones the middle button has the room. */}
+          <Link
+            href="/#partner"
+            className="hidden text-sm font-medium text-muted-foreground transition-colors hover:text-foreground sm:inline"
+          >
+            {t("nav.partner")}
+          </Link>
           <LanguageMenu />
         </div>
       </div>
