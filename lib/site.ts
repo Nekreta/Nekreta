@@ -4,6 +4,8 @@ export const CONTACT_EMAIL = "filip@realtai.tech";
 export const SOCIAL_LINKS = [
   { key: "instagram", handle: "@realtaihq", href: "https://www.instagram.com/realtaihq" },
   { key: "tiktok", handle: "@realtaihq", href: "https://www.tiktok.com/@realtaihq" },
+  { key: "linkedin", handle: "Realt AI", href: "https://www.linkedin.com/in/realt-ai-5b9745438/" },
+  { key: "x", handle: "@Realtaihq", href: "https://x.com/Realtaihq" },
 ] as const;
 
 /**
