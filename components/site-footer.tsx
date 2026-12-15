@@ -2,6 +2,7 @@ import { useTranslations } from "next-intl";
 
 import { Link } from "@/i18n/navigation";
 import { SOCIAL_LINKS } from "@/lib/site";
+import { introFont } from "@/features/home/intro-font";
 
 /**
  * A quiet, centred footer: the logo on top, the social media names as text
@@ -16,7 +17,7 @@ export function SiteFooter() {
   return (
     <footer className="print:hidden">
       <div className="mx-auto flex max-w-6xl flex-col items-center px-4 pt-24 pb-12 text-center sm:px-6">
-        <Link href="/" className="inline-flex" aria-label="Realt AI">
+        <Link href="/" className="inline-flex" aria-label="Nekreta">
           {/* The roof-shaped mark: black for light mode, white for dark mode. */}
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/images/brand/realt-mark-footer-light-mode.png" alt="" className="block h-20 w-auto dark:hidden sm:h-24" />
@@ -33,14 +34,24 @@ export function SiteFooter() {
             </li>
           ))}
         </ul>
+
+        <ul className={`${introFont.className} mt-6 flex flex-wrap items-center justify-center gap-x-8 gap-y-4 text-sm tracking-[0.12em] uppercase text-foreground sm:text-base`}>
+          <li>
+            <Link href="/#partner" className="underline-offset-4 transition-opacity hover:opacity-70 hover:underline">
+              {t("partnerLink")}
+            </Link>
+          </li>
+          <li>
+            <a href="mailto:support@nekreta.com" className="underline-offset-4 transition-opacity hover:opacity-70 hover:underline">
+              {t("supportLink")}
+            </a>
+          </li>
+        </ul>
       </div>
 
       <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-4 py-6 text-sm text-muted-foreground sm:px-6">
         <p>{t("copyright", { year: new Date().getFullYear() })}</p>
         <nav aria-label={t("legalNav")} className="flex flex-wrap gap-5">
-          <Link href="/#partner" className="underline-offset-4 hover:text-foreground hover:underline">
-            {t("partnerLink")}
-          </Link>
           <Link href="/privacy" className="underline-offset-4 hover:text-foreground hover:underline">
             {t("privacyLink")}
           </Link>

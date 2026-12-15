@@ -17,5 +17,9 @@ export async function generateMetadata({
 }
 
 export default function Page() {
-  return <ProfilePage />;
+  return (
+    <div className="page-slide">
+      <ProfilePage />
+    </div>
+  );
 }

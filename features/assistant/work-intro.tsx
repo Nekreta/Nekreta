@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
 
 import { Logo } from "@/components/logo";
@@ -16,6 +16,9 @@ const CONTENT_FADE_MS = 700;
 const REVEAL_MS = 1100;
 
 type Phase = "in" | "out" | "reveal" | "done";
+
+/** sessionStorage key prefix; the intro is marked seen per audience for the browser tab. */
+const INTRO_SEEN_PREFIX = "realtai.chatIntro.";
 
 const STROKE = { fill: "none", stroke: "currentColor", strokeWidth: 6 } as const;
 
@@ -53,7 +56,7 @@ function WorkWordmark({ className, animated = true }: { className?: string; anim
 }
 
 /**
- * Small, still version of the Realt AI Work intro (REALT AI, then WORK and
+ * Small, still version of the Nekreta Work intro (REALT AI, then WORK and
  * "For estate agents" under it), used at the top of the agents' chat menu.
  */
 export function WorkLockup({ className, size = "sm" }: { className?: string; size?: "sm" | "md" }) {
@@ -76,7 +79,7 @@ export function WorkLockup({ className, size = "sm" }: { className?: string; siz
 
 /**
  * Full-screen intro shown when someone opens the chat. Home seekers see
- * REALT AI; estate agents (Realt AI Work) see REALT AI, then WORK under it,
+ * REALT AI; estate agents (Nekreta Work) see REALT AI, then WORK under it,
  * then "For estate agents" next to WORK. Black with a white logo in dark
  * mode, white with a black logo in light mode. Click anywhere to skip.
  */
@@ -84,8 +87,28 @@ export function ChatIntro({ audience }: { audience: ChatAudience }) {
   const t = useTranslations("assistant");
   const [phase, setPhase] = useState<Phase>("in");
   const work = audience === "broker";
+  const decision = useRef<"show" | "skip" | null>(null);
+
+  // Decided before the first paint: the intro plays once per browser tab and audience.
+  // Going to settings and back to the chat doesn't play it again. Reading the flag
+  // in a ref keeps this correct under React's double-running of effects in development.
+  useLayoutEffect(() => {
+    if (decision.current === null) {
+      const key = `${INTRO_SEEN_PREFIX}${audience}`;
+      let seen = false;
+      try {
+        seen = window.sessionStorage.getItem(key) !== null;
+        window.sessionStorage.setItem(key, "1");
+      } catch {
+        seen = false;
+      }
+      decision.current = seen ? "skip" : "show";
+    }
+    if (decision.current === "skip") setPhase("done");
+  }, [audience]);
 
   useEffect(() => {
+    if (decision.current !== "show") return;
     const hold = work ? HOLD_MS : SEEKER_HOLD_MS;
     const out = window.setTimeout(() => setPhase("out"), hold);
     const reveal = window.setTimeout(() => setPhase("reveal"), hold + CONTENT_FADE_MS);
@@ -103,7 +126,7 @@ export function ChatIntro({ audience }: { audience: ChatAudience }) {
     <div
       role="status"
       aria-live="polite"
-      aria-label={work ? `Realt AI Work – ${t("workTagline")}` : "Realt AI"}
+      aria-label={work ? `Nekreta Work – ${t("workTagline")}` : "Nekreta"}
       onClick={() => setPhase("reveal")}
       className={`motion-ok welcome-overlay fixed inset-0 z-[100] flex cursor-pointer items-center justify-center bg-background px-6 text-foreground ${
         phase === "reveal" ? "welcome-reveal" : ""

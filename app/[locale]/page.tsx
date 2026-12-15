@@ -186,6 +186,21 @@ export default function Home() {
         </div>
       </section>
 
+      {/* For companies: a short form to start a conversation about working together. */}
+      <section id="partner" aria-labelledby="partner-heading" className="scroll-mt-24">
+        <div className="mx-auto max-w-3xl px-4 py-24 text-center sm:px-6 sm:py-32">
+          <h2
+            id="partner-heading"
+            className={`${introFont.className} mt-4 text-3xl font-normal leading-[1.2] tracking-[0.06em] text-balance sm:text-4xl`}
+          >
+            {t("partner.heading")}
+          </h2>
+          <p className="mx-auto mt-5 max-w-xl text-lg leading-relaxed text-muted-foreground">{t("partner.text")}</p>
+          <div className="mt-12">
+            <PartnerForm />
+          </div>
+        </div>
+      </section>
       <HowItWorks />
 
       <KeyFeatures />
@@ -244,21 +259,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* For companies: a short form to start a conversation about working together. */}
-      <section id="partner" aria-labelledby="partner-heading" className="scroll-mt-24">
-        <div className="mx-auto max-w-3xl px-4 py-24 text-center sm:px-6 sm:py-32">
-          <h2
-            id="partner-heading"
-            className={`${introFont.className} mt-4 text-3xl font-normal leading-[1.2] tracking-[0.06em] text-balance sm:text-4xl`}
-          >
-            {t("partner.heading")}
-          </h2>
-          <p className="mx-auto mt-5 max-w-xl text-lg leading-relaxed text-muted-foreground">{t("partner.text")}</p>
-          <div className="mt-12">
-            <PartnerForm />
-          </div>
-        </div>
-      </section>
     </div>
   );
 }

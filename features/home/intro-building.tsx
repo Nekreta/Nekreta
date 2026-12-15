@@ -1,44 +1,48 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { useTheme } from "next-themes";
 
 import { cn } from "@/lib/utils";
 
 /**
  * The intro scene: a real photo of a glass apartment building by the water
- * (Pexels, free to use), graded to blue hour. The flats light up one by one
- * from inside, with people moving behind the glass.
+ * (Pexels, free to use). It starts at sunset, the sky slowly turns to dusk and
+ * the flats light up one by one from inside, with people moving behind the glass.
  *
  * Each flat is lit by copying it from a lit version of the same photo, so the
  * light keeps the real interiors, curtains and window frames. People who
- * prefer less motion still see the lights come on (a slow fade), but nobody
- * moves.
+ * prefer less motion see the final dusk scene with the lights on, but nobody moves.
  */
 
-/**
- * Two moods: a late sunset turning to dusk for dark mode, an early sunset for light mode. Each has the
- * building with every flat dark, and the same photo with every flat lit from
- * inside; each room is copied from the lit one as it lights up.
- */
-const MOODS = {
-  night: {
-    photo: "/images/intro/building-dusk.jpg",
-    lit: "/images/intro/building-dusk-lit.jpg",
-    /** Share of flats that light up, and how strong the light gets. */
-    share: 0.62,
-    strength: 1,
-    glow: 0.35,
-  },
-  sunset: {
-    photo: "/images/intro/building-sunset.jpg",
-    lit: "/images/intro/building-sunset-lit.jpg",
-    share: 0.4,
-    strength: 0.75,
-    glow: 0.2,
-  },
-} as const;
-type Mood = keyof typeof MOODS;
+/** The sunset: the building in sunset colours. */
+const SUNSET = {
+  photo: "/images/intro/building-sunset.jpg",
+  sky: [
+    [0, "rgb(58, 72, 128)"],
+    [0.45, "rgb(196, 128, 150)"],
+    [0.75, "rgb(246, 164, 118)"],
+    [1, "rgb(255, 200, 130)"],
+  ] as [number, string][],
+  ground: "rgb(48, 36, 34)",
+};
+
+/** The night: the same building at dusk, every flat dark, and the same photo with every flat lit. */
+const NIGHT = {
+  photo: "/images/intro/building-dusk.jpg",
+  lit: "/images/intro/building-dusk-lit.jpg",
+  sky: [
+    [0, "rgb(10, 12, 26)"],
+    [0.45, "rgb(40, 30, 58)"],
+    [0.78, "rgb(150, 72, 58)"],
+    [1, "rgb(235, 128, 70)"],
+  ] as [number, string][],
+  ground: "rgb(6, 7, 11)",
+  /** Share of flats that light up, and how strong the light gets. */
+  share: 0.62,
+  strength: 1,
+  glow: 0.35,
+};
+
 /** The glow around lit windows is drawn small and blurred, then stretched over the photo. */
 const GLOW_SCALE = 8;
 const PHOTO_WIDTH = 1932;
@@ -49,28 +53,11 @@ const BASE_Y = 1850;
 const CENTRE_X = 800;
 /** Where the sky meets the land in the photo, as a share of its height. */
 const HORIZON = 0.42;
-/** What the photo's edges fade into: the sky's colours from top to horizon, then the ground. */
-const SURROUNDINGS: Record<Mood, { sky: [number, string][]; ground: string }> = {
-  night: {
-    sky: [
-      [0, "rgb(10, 12, 26)"],
-      [0.45, "rgb(40, 30, 58)"],
-      [0.78, "rgb(150, 72, 58)"],
-      [1, "rgb(235, 128, 70)"],
-    ],
-    ground: "rgb(6, 7, 11)",
-  },
-  sunset: {
-    sky: [
-      [0, "rgb(58, 72, 128)"],
-      [0.45, "rgb(196, 128, 150)"],
-      [0.75, "rgb(246, 164, 118)"],
-      [1, "rgb(255, 200, 130)"],
-    ],
-    ground: "rgb(48, 36, 34)",
-  },
-};
 
+/** Seconds for the sky to turn from sunset to night. */
+const DUSK_SECONDS = 9;
+/** Seconds after the start before the first flat lights up, so the lights come on as it gets dark. */
+const LIGHTS_START = 6;
 const LIGHT_IN_SECONDS = 10;
 
 type RoomKind = "tv" | "walk" | "dinner" | "kitchen" | "reading" | "empty";
@@ -99,7 +86,6 @@ function random(seed: number) {
     return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
   };
 }
-
 
 /** Narrow windows on the side of the building: per floor, groups of window slits. */
 const SIDE_FLOORS = [660, 840, 1020, 1180, 1345, 1500, 1670];
@@ -201,6 +187,12 @@ function roomLight(room: Room, time: number, motion: number) {
   return light;
 }
 
+/** How far the evening has got, from 0 (sunset) to 1 (night). */
+function duskAt(time: number) {
+  const t = Math.min(1, Math.max(0, time / DUSK_SECONDS));
+  return t * t * (3 - 2 * t);
+}
+
 function loadImage(src: string) {
   return new Promise<HTMLImageElement>((resolve, reject) => {
     const image = new Image();
@@ -212,8 +204,6 @@ function loadImage(src: string) {
 
 export function IntroBuilding({ className }: { className?: string }) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
-  const { resolvedTheme } = useTheme();
-  const mood: Mood = resolvedTheme === "light" ? "sunset" : "night";
 
   useEffect(() => {
     const canvas = canvasRef.current;
@@ -221,12 +211,11 @@ export function IntroBuilding({ className }: { className?: string }) {
     if (!canvas || !ctx) return;
 
     const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const settings = MOODS[mood];
-    const surroundings = SURROUNDINGS[mood];
-    const rooms = makeRooms(settings.share);
+    const rooms = makeRooms(NIGHT.share);
     const layer = document.createElement("canvas");
     const layerCtx = layer.getContext("2d");
-    let photo: HTMLImageElement | null = null;
+    let sunset: HTMLImageElement | null = null;
+    let night: HTMLImageElement | null = null;
     let lit: HTMLImageElement | null = null;
     const glowSharp = document.createElement("canvas");
     const glowSoft = document.createElement("canvas");
@@ -241,7 +230,7 @@ export function IntroBuilding({ className }: { className?: string }) {
     let alive = true;
 
     const draw = (time: number, motion: number) => {
-      if (!photo || !lit || !sharpCtx || !softCtx || !layerCtx) return;
+      if (!sunset || !night || !lit || !sharpCtx || !softCtx || !layerCtx) return;
       const dpr = Math.min(window.devicePixelRatio || 1, 2);
       const width = canvas.clientWidth;
       const height = canvas.clientHeight;
@@ -255,6 +244,10 @@ export function IntroBuilding({ className }: { className?: string }) {
         layer.height = canvas.height;
       }
 
+      // How dark it is now: 0 at sunset, 1 at night. The lights follow a little later.
+      const dusk = duskAt(time);
+      const lightTime = time - LIGHTS_START;
+
       // Place the building: roof near the top, base about three quarters down,
       // to the right on wide screens and in the middle on phones.
       const scale = (height * 0.64) / (BASE_Y - ROOF_Y);
@@ -264,17 +257,25 @@ export function IntroBuilding({ className }: { className?: string }) {
       const photoWidth = PHOTO_WIDTH * scale;
       const photoHeight = PHOTO_HEIGHT * scale;
 
-      // The surroundings: the photo's own sky colours, then the ground.
-      // One gradient down the whole screen: the sky's stops, then a soft slide into the ground.
+      // The surroundings: one gradient down the whole screen. The sunset comes first,
+      // and the night sky fades in over it as the evening gets darker.
       const horizonY = top + HORIZON * photoHeight;
       const span = Math.max(1, horizonY + photoHeight * 0.3 - top);
-      const sky = ctx.createLinearGradient(0, top, 0, top + span);
-      for (const [at, colour] of surroundings.sky) sky.addColorStop((at * (horizonY - top)) / span, colour);
-      sky.addColorStop(1, surroundings.ground);
+      const paintSky = (stops: [number, string][], ground: string) => {
+        const sky = ctx.createLinearGradient(0, top, 0, top + span);
+        for (const [at, colour] of stops) sky.addColorStop((at * (horizonY - top)) / span, colour);
+        sky.addColorStop(1, ground);
+        ctx.fillStyle = sky;
+        ctx.fillRect(0, 0, width, height);
+      };
       ctx.globalAlpha = 1;
       ctx.globalCompositeOperation = "source-over";
-      ctx.fillStyle = sky;
-      ctx.fillRect(0, 0, width, height);
+      paintSky(SUNSET.sky, SUNSET.ground);
+      if (dusk > 0) {
+        ctx.globalAlpha = dusk;
+        paintSky(NIGHT.sky, NIGHT.ground);
+        ctx.globalAlpha = 1;
+      }
 
       // The photo and its lights are drawn on their own layer, so its edges can fade out.
       const c = layerCtx;
@@ -283,11 +284,16 @@ export function IntroBuilding({ className }: { className?: string }) {
       c.globalCompositeOperation = "source-over";
       c.clearRect(0, 0, width, height);
       c.imageSmoothingQuality = "high";
-      c.drawImage(photo, left, top, photoWidth, photoHeight);
+      c.drawImage(sunset, left, top, photoWidth, photoHeight);
+      if (dusk > 0) {
+        c.globalAlpha = dusk;
+        c.drawImage(night, left, top, photoWidth, photoHeight);
+        c.globalAlpha = 1;
+      }
 
       // Flats lighting up: copied from the lit photo, room by room.
       for (const room of rooms) {
-        const light = roomLight(room, time, motion) * settings.strength;
+        const light = roomLight(room, lightTime, motion) * NIGHT.strength;
         if (!light) continue;
         c.globalAlpha = light;
         c.drawImage(
@@ -316,7 +322,7 @@ export function IntroBuilding({ className }: { className?: string }) {
       // A soft glow around the lit windows, like a camera's halation.
       sharpCtx.clearRect(0, 0, glowSharp.width, glowSharp.height);
       for (const room of rooms) {
-        const light = roomLight(room, time, motion) * settings.strength;
+        const light = roomLight(room, lightTime, motion) * NIGHT.strength;
         if (!light) continue;
         sharpCtx.globalAlpha = light;
         sharpCtx.drawImage(
@@ -337,7 +343,7 @@ export function IntroBuilding({ className }: { className?: string }) {
       softCtx.drawImage(glowSharp, 0, 0);
       softCtx.filter = "none";
       c.globalCompositeOperation = "lighter";
-      c.globalAlpha = settings.glow;
+      c.globalAlpha = NIGHT.glow;
       c.drawImage(glowSoft, left, top, photoWidth, photoHeight);
 
       // Fade the photo's edges out: wide on the left, narrow on the right, and at the top.
@@ -368,14 +374,14 @@ export function IntroBuilding({ className }: { className?: string }) {
       if (!started) started = now;
       const time = (now - started) / 1000;
       draw(time, still ? 0 : time);
-      if (still && time > LIGHT_IN_SECONDS + 3) {
+      if (still && time > LIGHTS_START + LIGHT_IN_SECONDS + 3) {
         frame = 0;
         return;
       }
       frame = requestAnimationFrame(tick);
     };
     const start = () => {
-      if (!alive || !visible || frame || !photo) return;
+      if (!alive || !visible || frame || !sunset) return;
       frame = requestAnimationFrame(tick);
     };
     const stop = () => {
@@ -383,10 +389,11 @@ export function IntroBuilding({ className }: { className?: string }) {
       frame = 0;
     };
 
-    void Promise.all([loadImage(settings.photo), loadImage(settings.lit)])
-      .then(([photoImage, litImage]) => {
+    void Promise.all([loadImage(SUNSET.photo), loadImage(NIGHT.photo), loadImage(NIGHT.lit)])
+      .then(([sunsetImage, nightImage, litImage]) => {
         if (!alive) return;
-        photo = photoImage;
+        sunset = sunsetImage;
+        night = nightImage;
         lit = litImage;
         start();
       })
@@ -395,7 +402,7 @@ export function IntroBuilding({ className }: { className?: string }) {
       });
 
     const resized = new ResizeObserver(() => {
-      if (!frame && photo) {
+      if (!frame && sunset) {
         const time = started ? (performance.now() - started) / 1000 : 0;
         draw(time, still ? 0 : time);
       }
@@ -414,7 +421,7 @@ export function IntroBuilding({ className }: { className?: string }) {
       resized.disconnect();
       seen.disconnect();
     };
-  }, [mood]);
+  }, []);
 
   return <canvas ref={canvasRef} aria-hidden="true" className={cn("pointer-events-none block", className)} />;
 }

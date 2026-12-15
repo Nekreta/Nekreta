@@ -2,22 +2,22 @@
   "home": {
     "intro": {
       "heading": "Ait olduğun yeri bul",
-      "text": "Realt AI, ev bulmanın yaşayacak bir yer bulmaktan daha fazlası olması gerektiği inancıyla kuruldu. Hayatın gerçekten yeşerebileceği bir yeri keşfetmek olmalı.",
+      "text": "Nekreta, ev bulmanın yaşayacak bir yer bulmaktan daha fazlası olması gerektiği inancıyla kuruldu. Hayatın gerçekten yeşerebileceği bir yeri keşfetmek olmalı.",
       "scroll": "Aşağı kaydır"
     },
     "hero": {
       "heading": "Yeni bir ev mi arıyorsun? Doğru yerdesin.",
-      "paragraph1": "İster bir daire kiralamak, ister ilk evini satın almak, ister yeniden başlayacak bir yer bulmak iste, Realt AI tüm ev arama yolculuğunda yanında. Yeni olasılıkları keşfet, yaşam tarzına uyan bölgeleri bul ve sana gerçekten doğru gelen bir ev bulmak için yardım al – sadece kâğıt üzerinde değil, günlük hayatta da.",
-      "paragraph2": "En güzel yanı mı? Realt AI ev arayanlar için tamamen ücretsiz. Gizli ücret yok, ücretli yükseltme yok, ek maliyet yok. Doğru yeri bulmana yardım etmek için buradayız – ve bu sana hiçbir şeye mal olmamalı.",
+      "paragraph1": "İster bir daire kiralamak, ister ilk evini satın almak, ister yeniden başlayacak bir yer bulmak iste, Nekreta tüm ev arama yolculuğunda yanında. Yeni olasılıkları keşfet, yaşam tarzına uyan bölgeleri bul ve sana gerçekten doğru gelen bir ev bulmak için yardım al – sadece kâğıt üzerinde değil, günlük hayatta da.",
+      "paragraph2": "En güzel yanı mı? Nekreta ev arayanlar için tamamen ücretsiz. Gizli ücret yok, ücretli yükseltme yok, ek maliyet yok. Doğru yeri bulmana yardım etmek için buradayız – ve bu sana hiçbir şeye mal olmamalı.",
       "cta": "Sıradaki evimi bul"
     },
     "showcase": {
-      "label": "Aynı Realt AI sohbetini gösteren bir dizüstü bilgisayar ve bir telefon. Biri nerede yaşamak istediğini yazıyor, yüzde 87 eşleşme alıyor ve Realt AI uygulamasının 15 Şubat 2027'de çıkacağını öğreniyor.",
+      "label": "Aynı Nekreta sohbetini gösteren bir dizüstü bilgisayar ve bir telefon. Biri nerede yaşamak istediğini yazıyor, yüzde 87 eşleşme alıyor ve Nekreta uygulamasının 15 Şubat 2027'de çıkacağını öğreniyor.",
       "newSearch": "Yeni arama",
       "history": "Son sohbetler",
       "syncedPhone": "Telefonla senkronize",
       "syncedLaptop": "Bilgisayarla senkronize",
-      "placeholder": "Realt AI'ye mesaj yaz…",
+      "placeholder": "Nekreta'ye mesaj yaz…",
       "bestMatch": "En iyi eşleşme",
       "home": "Balkonlu, aydınlık 1+1",
       "homeFacts": "Södermalm · 54 m² · 3.950.000 kr",
@@ -26,7 +26,7 @@
         "q2": "Harika. Kiralamak mı istiyorsun, satın almak mı?",
         "a2": "Satın almak, balkonlu bir 1+1",
         "found": "Evleri inceledim ve sana en uygun olanı buldum.",
-        "app": "Bu arada bir sır: Realt AI, 15 Şubat 2027'de iPhone ve Android için uygulama olarak geliyor. 📱"
+        "app": "Bu arada bir sır: Nekreta, 15 Şubat 2027'de iPhone ve Android için uygulama olarak geliyor. 📱"
       }
     },
     "about": {
@@ -35,11 +35,11 @@
       "cols": {
         "what": {
           "title": "Ne yapıyoruz",
-          "text": "Realt AI ihtiyaçlarını, bütçeni ve günlük hayatını anlar ve sana gerçekten uyan evleri bulur. Her öneri açıklanır, böylece nedenini bilirsin."
+          "text": "Nekreta ihtiyaçlarını, bütçeni ve günlük hayatını anlar ve sana gerçekten uyan evleri bulur. Her öneri açıklanır, böylece nedenini bilirsin."
         },
         "money": {
           "title": "Nasıl para kazanıyoruz",
-          "text": "Realt AI ev arayanlar için ücretsizdir ve öyle kalacak. Gelirimizi emlakçılar ve konut şirketleriyle ortaklıklardan elde ederiz, asla senden değil."
+          "text": "Nekreta ev arayanlar için ücretsizdir ve öyle kalacak. Gelirimizi emlakçılar ve konut şirketleriyle ortaklıklardan elde ederiz, asla senden değil."
         },
         "vision": {
           "title": "Vizyonumuz",
@@ -61,26 +61,26 @@
       "hours": "saat",
       "minutes": "dakika",
       "seconds": "saniye",
-      "launched": "Realt AI yayında.",
+      "launched": "Nekreta yayında.",
       "waitlist": {
         "heading": "Bekleme listesine katıl",
-        "description": "E-posta adresini gir, Realt AI yayına girdiğinde sana tek bir mesaj gönderelim.",
+        "description": "E-posta adresini gir, Nekreta yayına girdiğinde sana tek bir mesaj gönderelim.",
         "placeholder": "E-posta adresin",
         "button": "Katıl",
         "sending": "Katılıyor…",
-        "success": "Listedesin. Realt AI yayına girdiğinde sana e-posta göndereceğiz.",
+        "success": "Listedesin. Nekreta yayına girdiğinde sana e-posta göndereceğiz.",
         "invalid": "Lütfen geçerli bir e-posta adresi gir.",
         "error": "Bir şeyler ters gitti. Lütfen tekrar dene.",
         "consent": "E-posta adresini yalnızca lansmanı haber vermek için kullanıyoruz."
       }
     },
     "how": {
-      "heading": "Realt AI nasıl çalışır?",
-      "subheading": "Çoğu arama aracı sana evleri gösterir. Realt AI ise senden başlar: neyin önemli olduğunu öğrenir, bunu dürüstçe tartar ve her öneriyi açıklar.",
+      "heading": "Nekreta nasıl çalışır?",
+      "subheading": "Çoğu arama aracı sana evleri gösterir. Nekreta ise senden başlar: neyin önemli olduğunu öğrenir, bunu dürüstçe tartar ve her öneriyi açıklar.",
       "steps": {
         "describe": {
           "title": "Seni sade bir dille anlar",
-          "description": "Konuştuğun gibi yaz. Realt AI bütçeyi, işe ulaşımı, alanı, yaşam tarzını ve asla kabul etmeyeceklerini kendi sözlerinden okur ve bunları düzenli bir profile dönüştürür."
+          "description": "Konuştuğun gibi yaz. Nekreta bütçeyi, işe ulaşımı, alanı, yaşam tarzını ve asla kabul etmeyeceklerini kendi sözlerinden okur ve bunları düzenli bir profile dönüştürür."
         },
         "weights": {
           "title": "En önemli olanı öğrenir",
@@ -88,7 +88,7 @@
         },
         "conflicts": {
           "title": "Çelişkileri senden önce fark eder",
-          "description": "İki istek ters yönlere çektiğinde Realt AI bunu sana hemen söyler ve her şeye sahip olabileceğini iddia etmek yerine seçim yapmana yardım eder."
+          "description": "İki istek ters yönlere çektiğinde Nekreta bunu sana hemen söyler ve her şeye sahip olabileceğini iddia etmek yerine seçim yapmana yardım eder."
         },
         "score": {
           "title": "Her evi şeffaf şekilde puanlar",
@@ -138,7 +138,7 @@
         },
         "report": {
           "title": "Karar raporun",
-          "text": "Realt AI seni tanıdıktan sonra, sana en uygun evleri, neden uyduklarını ve nelerden ödün vermen gerekebileceğini gösteren bir rapor alırsın. Kaydet ya da birlikte yaşayacağın kişiyle paylaş.",
+          "text": "Nekreta seni tanıdıktan sonra, sana en uygun evleri, neden uyduklarını ve nelerden ödün vermen gerekebileceğini gösteren bir rapor alırsın. Kaydet ya da birlikte yaşayacağın kişiyle paylaş.",
           "label": "En iyi eşleşmenin %87 ile balkonlu, aydınlık 2+1 bir daire olduğu, lehte ve aleyhte nedenlerin ve %81 ile %74'lük iki seçeneğin daha yer aldığı bir karar raporu.",
           "visual": {
             "save": "Kaydet",
@@ -160,7 +160,7 @@
     },
     "finalCta": {
       "heading": "Peki ne bekliyorsun? Hayalindeki evi bul.",
-      "text": "Realt AI'ye senin için neyin önemli olduğunu anlatmak birkaç dakika sürer. Tamamen ücretsiz, gizli şartı yok.",
+      "text": "Nekreta'ye senin için neyin önemli olduğunu anlatmak birkaç dakika sürer. Tamamen ücretsiz, gizli şartı yok.",
       "steps": {
         "tell": "Ne istediğini anlat",
         "report": "Karar raporunu al",
@@ -169,12 +169,12 @@
       "button": "Başla"
     },
     "work": {
-      "heading": "Emlak sektöründe misin? Realt AI Work'e bir göz at.",
+      "heading": "Emlak sektöründe misin? Nekreta Work'e bir göz at.",
       "text": "Emlak ve inşaat şirketlerine günlük işlerinde yardımcı olan yapay zekâ; otomasyondan daha akıllı araçlara kadar. İşin daha kolay ve hızlı olsun diye.",
-      "text2": "Sektördeki işin büyük kısmı aynı görevlere tekrar tekrar gider: bilgi toplamak, evrak hazırlamak ve aynı sorulara cevap vermek. Realt AI Work bu kısımları üstlenir, böylece zamanını gerçekten sana ihtiyaç duyan işlere ayırabilirsin.",
-      "status": "Şu anda geliştiriliyor: emlakçılar için Realt AI Work",
+      "text2": "Sektördeki işin büyük kısmı aynı görevlere tekrar tekrar gider: bilgi toplamak, evrak hazırlamak ve aynı sorulara cevap vermek. Nekreta Work bu kısımları üstlenir, böylece zamanını gerçekten sana ihtiyaç duyan işlere ayırabilirsin.",
+      "status": "Şu anda geliştiriliyor: emlakçılar için Nekreta Work",
       "tablet": {
-        "label": "Müşteri görüşmesinde Realt AI Work'ün açık olduğu bir tablet: emlakçı müşterinin ne aradığını yazar, Work ofisin en uygun üç evini seçer ve rapor müşteriye gönderilir.",
+        "label": "Müşteri görüşmesinde Nekreta Work'ün açık olduğu bir tablet: emlakçı müşterinin ne aradığını yazar, Work ofisin en uygun üç evini seçer ve rapor müşteriye gönderilir.",
         "office": "Emlak ofisin",
         "nav": {
           "meeting": "Müşteri görüşmesi",
@@ -219,7 +219,7 @@
           "text": "Günlük işte daha akıllı evraklar ve daha az tekrarlanan görev; planlamadan teslime kadar."
         }
       },
-      "instagram": "Realt AI Work'ü Instagram'da takip et"
+      "instagram": "Nekreta Work'ü Instagram'da takip et"
     }
   },
   "nav": {
@@ -227,8 +227,8 @@
     "findMyHome": "Evimi bul"
   },
   "footer": {
-    "tagline": "Realt AI, evlere bakmadan önce önceliklerini anlamana yardım eder.",
-    "copyright": "© {year} Realt AI. Tüm hakları saklıdır.",
+    "tagline": "Nekreta, evlere bakmadan önce önceliklerini anlamana yardım eder.",
+    "copyright": "© {year} Nekreta. Tüm hakları saklıdır.",
     "privacyLink": "Gizlilik politikası",
     "termsLink": "Kullanım koşulları",
     "contactHeading": "Bize ulaşın",
@@ -237,8 +237,8 @@
     "legalNav": "Yasal bağlantılar"
   },
   "metadata": {
-    "title": "Realt AI – Daha iyi konut kararları ver",
-    "description": "Realt AI, önceliklerini anlamana, artıları ve eksileri tartmana ve doğru evi güvenle seçmene yardım eden akıllı bir karar asistanıdır."
+    "title": "Nekreta – Daha iyi konut kararları ver",
+    "description": "Nekreta, önceliklerini anlamana, artıları ve eksileri tartmana ve doğru evi güvenle seçmene yardım eden akıllı bir karar asistanıdır."
   },
   "common": {
     "skipToContent": "Ana içeriğe geç"
@@ -278,20 +278,20 @@
   },
   "onboarding": {
     "metaTitle": "Ne aradığınızı bize anlatın",
-    "metaDescription": "Realt AI'ın sizin için neyin önemli olduğunu anlaması için önceliklerinizi anlatın.",
+    "metaDescription": "Nekreta'ın sizin için neyin önemli olduğunu anlaması için önceliklerinizi anlatın.",
     "progressLabel": "Başlangıç ilerlemesi",
     "describe": {
       "heading": "Ne aradığınızı bize anlatın",
       "description": "İdeal evinizi kendi sözlerinizle anlatın. En önemli şeyleri ekleyin — bütçe, işe ulaşım, alan, güvenlik, okullar veya yaşam tarzı.",
       "label": "Öncelikleriniz",
       "placeholder": "Dört kişilik bir aileyiz ve 6 000 000 kr altında, 3–4 yatak odalı bir ev arıyoruz; tercihen merkeze arabayla en fazla 30 dakika, iyi okulları olan sakin ve aile dostu bir mahallede. Bahçe güzel olurdu, otoparkı olmayan her şey ise elenir.",
-      "hint": "Realt AI yalnızca buraya yazdıklarınızı kullanır — söylemediğiniz ayrıntıları uydurmaz.",
+      "hint": "Nekreta yalnızca buraya yazdıklarınızı kullanır — söylemediğiniz ayrıntıları uydurmaz.",
       "submit": "Devam",
       "submitting": "Öncelikleriniz anlaşılıyor…"
     },
     "review": {
       "heading": "Önceliklerinizi gözden geçirin",
-      "description": "Realt AI'ın anladığı bu. Size uygun evleri aramadan önce istediğiniz her şeyi değiştirin.",
+      "description": "Nekreta'ın anladığı bu. Size uygun evleri aramadan önce istediğiniz her şeyi değiştirin.",
       "offlineTitle": "Çevrimdışı modda çalışıyor",
       "offlineDescription": "Yapılandırılmış bir AI modeli yok, bu yüzden öncelikler daha basit, kurala dayalı bir okuyucuyla çıkarıldı. Aşağıdaki alanları dikkatlice gözden geçirin.",
       "back": "Geri",
@@ -327,7 +327,7 @@
     },
     "summary": {
       "heading": "Anladığımız bu",
-      "description": "Realt AI size uygun evleri bulmak ve puanlamak için bunu kullanacak.",
+      "description": "Nekreta size uygun evleri bulmak ve puanlamak için bunu kullanacak.",
       "budget": "Bütçe",
       "commute": "Ulaşım",
       "commuteValue": "{mode}, en fazla {minutes} dk",
@@ -439,7 +439,7 @@
       "headlineBest": "Size en uygun olan {title}.",
       "basis1": "Kendi yanıtlarınıza dayanır.",
       "basis2": "{date} tarihinde oluşturuldu.",
-      "basis3": "Realt AI sizin yerinize seçmez, lehte ve aleyhte olanı gösterir.",
+      "basis3": "Nekreta sizin yerinize seçmez, lehte ve aleyhte olanı gösterir.",
       "nextStep": "Sonraki adım",
       "agent": {
         "shownBy": "Sunan: {name}.",
@@ -549,7 +549,7 @@
       "headlineWithChecks": "Size en uygun olan {title} – ama önce {count, plural, one {bir şeyi} other {# şeyi}} kontrol edin.",
       "headlineClean": "Size en uygun olan {title} ve önünde büyük bir engel yok.",
       "headlineNone": "Henüz iyi uyan bir seçenek yok – bunu değiştirebilecek şeyler şunlar.",
-      "basis": "Kendi yanıtlarınıza dayanır. {date} tarihinde oluşturuldu. Realt AI sizin yerinize seçmez, lehte ve aleyhte olanı gösterir.",
+      "basis": "Kendi yanıtlarınıza dayanır. {date} tarihinde oluşturuldu. Nekreta sizin yerinize seçmez, lehte ve aleyhte olanı gösterir.",
       "bestMatch": "EN İYİ EŞLEŞME",
       "ofCount": "{count} evden 1'i",
       "compareLink": "Nedenini görün ve diğerleriyle karşılaştırın →",
@@ -616,10 +616,10 @@
       "checkHeadingFor": "{title} için kontrol listesi",
       "checkProgress": "{total} maddeden {done} tanesi tamam · işaretler bu cihazda kaydedilir",
       "openQuestions": "Yalnızca sizin yanıtlayabileceğiniz sorular",
-      "askHeading": "Rapor hakkında Realt AI'a sorun",
+      "askHeading": "Rapor hakkında Nekreta'a sorun",
       "askHint": "Örneğin: «Bütçeyi biraz artırırsak ne olur?»",
       "askCta": "Sohbeti aç",
-      "disclaimer": "Realt AI bir karar yardımcısıdır, finansal veya hukuki danışmanlık değildir. Gösterilen ilanlar, gerçek ilanlar bağlanana kadar örnektir. Karar vermeden önce önemli ayrıntıları kontrol edin.",
+      "disclaimer": "Nekreta bir karar yardımcısıdır, finansal veya hukuki danışmanlık değildir. Gösterilen ilanlar, gerçek ilanlar bağlanana kadar örnektir. Karar vermeden önce önemli ayrıntıları kontrol edin.",
       "photos": {
         "gallery": "slayt gösterisi",
         "alt": "{title}, fotoğraf {number}/{total}",
@@ -652,9 +652,9 @@
       "sharedFrom": "{office} tarafından hazırlanan rapor. Bağlantı {date} tarihine kadar geçerli.",
       "sharedPrivacy": {
         "title": "Verileriniz hakkında",
-        "text": "Bu rapor, emlakçıya anlattıklarınıza dayanarak {office} tarafından Realt AI ile hazırlandı. Verilerinizden {office} sorumludur; Realt AI bunları yalnızca size bu raporu göstermek için işler. Yalnızca bu bağlantıyla açılabilir ve 30 gün sonra silinir. Daha erken silinmesini istiyorsanız veya verilerinizle ilgili sorularınız varsa emlakçınızla iletişime geçin."
+        "text": "Bu rapor, emlakçıya anlattıklarınıza dayanarak {office} tarafından Nekreta ile hazırlandı. Verilerinizden {office} sorumludur; Nekreta bunları yalnızca size bu raporu göstermek için işler. Yalnızca bu bağlantıyla açılabilir ve 30 gün sonra silinir. Daha erken silinmesini istiyorsanız veya verilerinizle ilgili sorularınız varsa emlakçınızla iletişime geçin."
       },
-      "disclaimerBroker": "Realt AI bir karar desteğidir, finansal veya hukuki danışmanlık değildir. Karar vermeden önce önemli ayrıntıları emlakçıyla kontrol edin.",
+      "disclaimerBroker": "Nekreta bir karar desteğidir, finansal veya hukuki danışmanlık değildir. Karar vermeden önce önemli ayrıntıları emlakçıyla kontrol edin.",
       "perMonth": "Aylık {price}",
       "commuteNoWorkplace": "İş yeri veya okul belirtilmedi, bu yüzden ulaşım hesaba katılmadı",
       "question": {
@@ -683,11 +683,11 @@
         }
       },
       "empty": {
-        "noneInArea": "Realt AI'da henüz {place} bölgesinde ev yok. Daha geniş bir bölge veya başka bir yer deneyin.",
-        "noneForRent": "Realt AI'da henüz uygun kiralık ev yok. Satın alma aramayı deneyin veya daha fazla ev sahibi katıldığında tekrar gelin.",
+        "noneInArea": "Nekreta'da henüz {place} bölgesinde ev yok. Daha geniş bir bölge veya başka bir yer deneyin.",
+        "noneForRent": "Nekreta'da henüz uygun kiralık ev yok. Satın alma aramayı deneyin veya daha fazla ev sahibi katıldığında tekrar gelin.",
         "noneForSale": "Henüz uygun satılık ev yok. Kiralık aramayı deneyin.",
         "allExcluded": "Şu anda gereksinimlerinizi karşılayan bir ev yok, genellikle bütçe veya bir eleme nedeni yüzünden. Bunlardan birini sohbette değiştirmeyi deneyin.",
-        "brokerNoListings": "Ajansın henüz Realt AI'da evi yok.",
+        "brokerNoListings": "Ajansın henüz Nekreta'da evi yok.",
         "cta": "Aramayı sohbette değiştirin"
       },
       "conflict": {
@@ -947,7 +947,7 @@
     },
     "openQuestions": {
       "heading": "Yanıtlanmamış önemli sorular",
-      "description": "Realt AI sizin yerinize seçmez — bunlar bu rapora tamamen güvenmeden önce kendiniz çözmeye değer boşluklardır.",
+      "description": "Nekreta sizin yerinize seçmez — bunlar bu rapora tamamen güvenmeden önce kendiniz çözmeye değer boşluklardır.",
       "empty": "Çözülmemiş önemli bir şey kalmadı — bu rapor eksiksiz bir tabloya dayanıyor."
     },
     "matches": {
@@ -1010,7 +1010,7 @@
       "error": "Bir şeyler ters gitti. Lütfen tekrar deneyin.",
       "firstNameLabel": "Ad",
       "lastNameLabel": "Soyad",
-      "displayNameLabel": "Realt AI size nasıl hitap etsin?",
+      "displayNameLabel": "Nekreta size nasıl hitap etsin?",
       "displayNamePlaceholder": "Takma adınız",
       "ageConfirm": "13 yaşında veya daha büyük olduğumu onaylıyorum.",
       "namesRequired": "Lütfen adınızı ve soyadınızı girin.",
@@ -1019,7 +1019,7 @@
   },
   "resetPassword": {
     "metaTitle": "Şifrenizi sıfırlayın",
-    "metaDescription": "Realt AI hesabınız için yeni bir şifre belirleyin.",
+    "metaDescription": "Nekreta hesabınız için yeni bir şifre belirleyin.",
     "heading": "Yeni şifre belirleyin",
     "subheading": "Hesabınız için yeni bir şifre seçin.",
     "notConfigured": "Şifre sıfırlama henüz yapılandırılmadı.",
@@ -1069,10 +1069,10 @@
     "upTo": "en fazla {max}"
   },
   "assistant": {
-    "name": "Realt AI Asistanı",
-    "metaTitle": "Realt AI Asistanı",
-    "metaDescription": "Aradığınız ev hakkında Realt AI Asistanı ile sohbet edin.",
-    "greeting": "Merhaba! Ben Realt AI Asistanı. Aradığınız evi kendi sözlerinizle anlatın — bütçe, ulaşım, alan, güvenlik, okullar veya yaşam tarzı.",
+    "name": "Nekreta Asistanı",
+    "metaTitle": "Nekreta Asistanı",
+    "metaDescription": "Aradığınız ev hakkında Nekreta Asistanı ile sohbet edin.",
+    "greeting": "Merhaba! Ben Nekreta Asistanı. Aradığınız evi kendi sözlerinizle anlatın — bütçe, ulaşım, alan, güvenlik, okullar veya yaşam tarzı.",
     "placeholder": "İdeal evinizi anlatın…",
     "inputLabel": "Mesajınız",
     "send": "Gönder",
@@ -1107,11 +1107,11 @@
     "composerMenu": "Diğer seçenekler",
     "forBrokers": "Emlakçılar için",
     "workTagline": "Emlakçılar için",
-    "forBrokersText": "Emlakçılar için Realt AI'ı ayrı bir sohbette açın.",
+    "forBrokersText": "Emlakçılar için Nekreta'ı ayrı bir sohbette açın.",
     "forSeekers": "Ev arayanlar için",
     "forSeekersText": "Ev arayanlara yönelik sohbete dön.",
-    "metaTitleBroker": "Emlakçılar için Realt AI",
-    "metaDescriptionBroker": "İlanlarınız ve alıcılarınız hakkında Realt AI ile sohbet edin.",
+    "metaTitleBroker": "Emlakçılar için Nekreta",
+    "metaDescriptionBroker": "İlanlarınız ve alıcılarınız hakkında Nekreta ile sohbet edin.",
     "tenureAckRentArea": "Anladım, {city} şehrinin {area} bölgesinde kiralamak istiyorsunuz. Aramamızı oraya ayarlıyorum.",
     "tenureAckBuyArea": "Anladım, {city} şehrinin {area} bölgesinde satın almak istiyorsunuz. Aramamızı oraya ayarlıyorum.",
     "firstQuestion": "Nerede yaşamak istiyorsunuz? Yeri ve şehri söyleyin.",
@@ -1127,7 +1127,7 @@
     "startLate": "Bir sonraki evinizi bulalım, {name}.",
     "startLateNoName": "Bir sonraki evinizi bulalım.",
     "you": "Siz",
-    "disclaimer": "Realt AI hata yapabilir. Konut kararınızı vermeden önce önemli ayrıntıları tekrar kontrol edin.",
+    "disclaimer": "Nekreta hata yapabilir. Konut kararınızı vermeden önce önemli ayrıntıları tekrar kontrol edin.",
     "tenureAckRent": "Anladım, {place} bölgesinde kiralamak istiyorsunuz. Aramamızı {place} olarak ayarlıyorum.",
     "tenureAckBuy": "Anladım, {place} bölgesinde satın almak istiyorsunuz. Aramamızı {place} olarak ayarlıyorum.",
     "scopeAsk": "Yalnızca {area} bölgesinde mi arayayım, yoksa yanındaki bölgelerde ve belki biraz daha genişte de mi? Siz karar verin, daha sonra değiştirebilirsiniz.",
@@ -1489,11 +1489,11 @@
   },
   "settings": {
     "metaTitle": "Ayarlar",
-    "metaDescription": "Realt AI'ın görünümünü ve dilini değiştirin.",
+    "metaDescription": "Nekreta'ın görünümünü ve dilini değiştirin.",
     "title": "Ayarlar",
     "back": "Sohbete dön",
     "appearance": "Görünüm",
-    "appearanceDescription": "Realt AI'ın nasıl görüneceğini seçin. «Sistem» cihazınızı izler.",
+    "appearanceDescription": "Nekreta'ın nasıl görüneceğini seçin. «Sistem» cihazınızı izler.",
     "language": "Dil",
     "languageDescription": "Uygulamanın gösterileceği dili seçin.",
     "moreSoon": "Daha fazla ayar geliyor.",
@@ -1519,7 +1519,7 @@
   },
   "profile": {
     "metaTitle": "Profil",
-    "metaDescription": "Realt AI hesabınız.",
+    "metaDescription": "Nekreta hesabınız.",
     "title": "Profil",
     "back": "Sohbete dön",
     "email": "E-posta",
@@ -1531,10 +1531,10 @@
     "name": "Ad",
     "nameDescription": "Hesabınıza bağlı ad",
     "displayName": "Takma ad",
-    "displayNameDescription": "Realt AI'ın size hitap şekli",
+    "displayNameDescription": "Nekreta'ın size hitap şekli",
     "emailDescription": "Hesabınıza bağlı e-posta adresi",
     "plan": "Plan",
-    "planDescription": "Realt AI ev arayan herkes için ücretsiz",
+    "planDescription": "Nekreta ev arayan herkes için ücretsiz",
     "planValue": "Ücretsiz"
   }
 }

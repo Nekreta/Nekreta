@@ -1,12 +1,12 @@
 {
   "metadata": {
-    "siteName": "Realt AI",
-    "title": "Realt AI — Fatta bättre bostadsbeslut",
-    "description": "Realt AI är en intelligent beslutsassistent som hjälper dig förstå dina prioriteringar, väga för- och nackdelar och tryggt välja rätt bostad."
+    "siteName": "Nekreta",
+    "title": "Nekreta — Fatta bättre bostadsbeslut",
+    "description": "Nekreta är en intelligent beslutsassistent som hjälper dig förstå dina prioriteringar, väga för- och nackdelar och tryggt välja rätt bostad."
   },
   "common": {
     "skipToContent": "Hoppa till huvudinnehållet",
-    "brand": "Realt AI"
+    "brand": "Nekreta"
   },
   "nav": {
     "primary": "Huvudnavigering",
@@ -14,10 +14,11 @@
     "partner": "Samarbete"
   },
   "footer": {
-    "tagline": "Realt AI hjälper dig förstå dina prioriteringar innan du tittar på bostäder.",
-    "copyright": "© {year} Realt AI. Alla rättigheter förbehållna.",
+    "tagline": "Nekreta hjälper dig förstå dina prioriteringar innan du tittar på bostäder.",
+    "copyright": "© {year} Nekreta. Alla rättigheter förbehållna.",
     "privacyLink": "Integritetspolicy",
     "partnerLink": "Samarbete",
+    "supportLink": "Support",
     "termsLink": "Användarvillkor",
     "contactHeading": "Kontakta oss",
     "contactIntro": "Kontakta vår vd och huvudutvecklare för frågor, partnerskap och annat.",
@@ -43,12 +44,12 @@
   },
   "home": {
     "showcase": {
-      "label": "En dator och en mobil som visar samma Realt AI-chatt. Någon skriver var de vill bo, får en matchning på 87 procent och får veta att Realt AI-appen kommer den 15 februari 2027.",
+      "label": "En dator och en mobil som visar samma Nekreta-chatt. Någon skriver var de vill bo, får en matchning på 87 procent och får veta att Nekreta-appen kommer den 15 februari 2027.",
       "newSearch": "Ny sökning",
       "history": "Tidigare chattar",
       "syncedPhone": "Synkad med mobilen",
       "syncedLaptop": "Synkad med datorn",
-      "placeholder": "Skriv till Realt AI…",
+      "placeholder": "Skriv till Nekreta…",
       "today": "Idag",
       "report": "Se rapport",
       "waitlist": "Anmäl dig till väntelistan",
@@ -61,19 +62,19 @@
         "q2": "Bra. Vill du hyra eller köpa?",
         "a2": "Köpa, en tvåa med balkong",
         "found": "Jag har gått igenom bostäderna och hittat det som passar dig bäst.",
-        "app": "Förresten, en hemlighet: Realt AI kommer som app till iPhone och Android den 15 februari 2027. 📱"
+        "app": "Förresten, en hemlighet: Nekreta kommer som app till iPhone och Android den 15 februari 2027. 📱"
       }
     },
     "intro": {
       "heading": "Hitta dit du hör hemma",
-      "text": "Realt AI grundades i tron att det att hitta ett hem ska handla om mer än att hitta någonstans att bo. Det ska handla om att upptäcka en plats där livet verkligen kan ta form.",
+      "text": "Nekreta grundades i tron att det att hitta ett hem ska handla om mer än att hitta någonstans att bo. Det ska handla om att upptäcka en plats där livet verkligen kan ta form.",
       "scroll": "Scrolla ner"
     },
     "badge": "En AI-first beslutsassistent",
     "hero": {
       "heading": "Letar du efter ett nytt hem? Du har hittat rätt.",
-      "paragraph1": "Oavsett om du vill hyra en lägenhet, köpa ditt första hus eller hitta en plats att börja om på, hjälper Realt AI dig genom hela bostadsresan. Utforska nya möjligheter, upptäck områden som passar din livsstil och få hjälp att hitta ett boende som känns rätt för dig — inte bara på papper, utan i vardagen.",
-      "paragraph2": "Och det bästa av allt? Realt AI är helt gratis för dig som söker boende. Inga dolda avgifter, inga betalda uppgraderingar eller extra kostnader. Vi är här för att hjälpa dig hitta rätt — och det ska inte behöva kosta dig någonting.",
+      "paragraph1": "Oavsett om du vill hyra en lägenhet, köpa ditt första hus eller hitta en plats att börja om på, hjälper Nekreta dig genom hela bostadsresan. Utforska nya möjligheter, upptäck områden som passar din livsstil och få hjälp att hitta ett boende som känns rätt för dig — inte bara på papper, utan i vardagen.",
+      "paragraph2": "Och det bästa av allt? Nekreta är helt gratis för dig som söker boende. Inga dolda avgifter, inga betalda uppgraderingar eller extra kostnader. Vi är här för att hjälpa dig hitta rätt — och det ska inte behöva kosta dig någonting.",
       "cta": "Hitta mitt nästa hem",
       "images": {
         "apartment": "Modernt flerbostadshus mot blå himmel",
@@ -96,11 +97,11 @@
       "cols": {
         "what": {
           "title": "Vad vi gör",
-          "text": "Realt AI förstår dina behov, din ekonomi och din vardag, och hittar bostäderna som verkligen passar dig. Varje rekommendation förklaras, så att du vet varför."
+          "text": "Nekreta förstår dina behov, din ekonomi och din vardag, och hittar bostäderna som verkligen passar dig. Varje rekommendation förklaras, så att du vet varför."
         },
         "money": {
           "title": "Hur vi tjänar pengar",
-          "text": "Realt AI är och förblir gratis för dig som söker bostad. Vi tjänar pengar på samarbeten med mäklare och bostadsföretag, aldrig på dig."
+          "text": "Nekreta är och förblir gratis för dig som söker bostad. Vi tjänar pengar på samarbeten med mäklare och bostadsföretag, aldrig på dig."
         },
         "vision": {
           "title": "Vår vision",
@@ -110,12 +111,12 @@
       "statement": "Vi bygger det smartaste sättet att hitta dit du hör hemma.",
       "eyebrow": "Om oss",
       "heading": "Om oss",
-      "p1": "Realt AI är ett AI-drivet bostadsintelligensbolag som skapats för att förändra hur människor upptäcker, utvärderar och väljer sitt nästa hem.",
-      "p2": "Realt AI skapades först för att hjälpa studenter och unga vuxna att hitta bostäder som passar deras ekonomi, utbildning och livsstil. Sedan insåg vi att samma utmaningar finns på hela bostadsmarknaden.",
+      "p1": "Nekreta är ett AI-drivet bostadsintelligensbolag som skapats för att förändra hur människor upptäcker, utvärderar och väljer sitt nästa hem.",
+      "p2": "Nekreta skapades först för att hjälpa studenter och unga vuxna att hitta bostäder som passar deras ekonomi, utbildning och livsstil. Sedan insåg vi att samma utmaningar finns på hela bostadsmarknaden.",
       "p3": "Vår plattform använder AI för att förstå individuella behov, analysera bostadsmöjligheter och koppla ihop människor med relevanta bostadsaktörer, bland annat mäklarbyråer, fastighetsbolag och bostadsplattformar.",
       "p4": "Vi är en gratis B2B2C Agentic SaaS (Software as a Service). Vår tjänst är och förblir 100 % gratis för användarna. Vi tjänar pengar genom affärspartnerskap och företag som vill ha relevant synlighet, aldrig genom att ta betalt av människor för att hitta ett hem.",
       "p5": "Vår vision är global: att göra smartare bostadsbeslut tillgängliga för alla, överallt.",
-      "tagline": "Realt AI — Ett smartare sätt att hitta dit du hör hemma."
+      "tagline": "Nekreta — Ett smartare sätt att hitta dit du hör hemma."
     },
     "countdown": {
       "date": "1 FEB 2027 · KL. 10:00",
@@ -126,26 +127,26 @@
       "hours": "timmar",
       "minutes": "minuter",
       "seconds": "sekunder",
-      "launched": "Realt AI är lanserat.",
+      "launched": "Nekreta är lanserat.",
       "waitlist": {
         "heading": "Gå med i väntelistan",
-        "description": "Fyll i din e-postadress så skickar vi ett meddelande när Realt AI lanseras.",
+        "description": "Fyll i din e-postadress så skickar vi ett meddelande när Nekreta lanseras.",
         "placeholder": "Din e-postadress",
         "button": "Gå med",
         "sending": "Går med…",
-        "success": "Du står på listan. Vi mejlar dig när Realt AI lanseras.",
+        "success": "Du står på listan. Vi mejlar dig när Nekreta lanseras.",
         "invalid": "Ange en giltig e-postadress.",
         "error": "Något gick fel. Försök igen.",
         "consent": "Vi använder bara din e-postadress för att berätta om lanseringen."
       }
     },
     "how": {
-      "heading": "Hur fungerar Realt AI?",
-      "subheading": "De flesta söktjänster visar bostäder. Realt AI börjar med dig: den lär sig vad som är viktigt, väger det ärligt och förklarar varje rekommendation.",
+      "heading": "Hur fungerar Nekreta?",
+      "subheading": "De flesta söktjänster visar bostäder. Nekreta börjar med dig: den lär sig vad som är viktigt, väger det ärligt och förklarar varje rekommendation.",
       "steps": {
         "describe": {
           "title": "Förstår dig med vanliga ord",
-          "description": "Skriv som du pratar. Realt AI läser av budget, pendling, yta, livsstil och det som är ett absolut nej i dina egna ord och gör om det till en strukturerad profil."
+          "description": "Skriv som du pratar. Nekreta läser av budget, pendling, yta, livsstil och det som är ett absolut nej i dina egna ord och gör om det till en strukturerad profil."
         },
         "weights": {
           "title": "Lär sig vad som väger tyngst",
@@ -153,7 +154,7 @@
         },
         "conflicts": {
           "title": "Ser konflikter före dig",
-          "description": "När två önskemål drar åt olika håll berättar Realt AI det direkt och hjälper dig välja, i stället för att låtsas att du kan få allt."
+          "description": "När två önskemål drar åt olika håll berättar Nekreta det direkt och hjälper dig välja, i stället för att låtsas att du kan få allt."
         },
         "score": {
           "title": "Poängsätter varje bostad, öppet",
@@ -165,7 +166,7 @@
         },
         "free": {
           "title": "Gratis för dig, alltid",
-          "description": "Att söka med Realt AI kostar ingenting. Vi tjänar pengar på affärspartnerskap, aldrig på människor som söker bostad."
+          "description": "Att söka med Nekreta kostar ingenting. Vi tjänar pengar på affärspartnerskap, aldrig på människor som söker bostad."
         }
       },
       "visual": {
@@ -209,7 +210,7 @@
         },
         "report": {
           "title": "Din beslutsrapport",
-          "text": "När Realt AI har lärt känna dig får du en rapport med de bostäder som passar dig bäst, varför de passar och vad du kanske får kompromissa med. Spara den eller dela den med den du ska bo med.",
+          "text": "När Nekreta har lärt känna dig får du en rapport med de bostäder som passar dig bäst, varför de passar och vad du kanske får kompromissa med. Spara den eller dela den med den du ska bo med.",
           "label": "En beslutsrapport där bästa matchningen är en ljus trea med balkong på 87 %, med skälen för och emot, och två fler alternativ på 81 % och 74 %.",
           "visual": {
             "save": "Spara",
@@ -234,25 +235,25 @@
       "analysis": {
         "title": "Personlig AI-analys",
         "subtitle": "Bostadsbeslut, byggda kring dig.",
-        "p1": "Realt AI analyserar dina individuella behov, din budget, livsstil och personliga prioriteringar för att hjälpa dig hitta bostäder som verkligen passar ditt liv. Genom en intelligent, samtalsbaserad analys lär sig Realt AI vad som är viktigast för dig — från läge och ekonomi till yta, komfort och vardagsbekvämlighet.",
-        "p2": "Utöver att förstå dina önskemål hjälper Realt AI dig att se möjliga kompromisser, motstridiga prioriteringar och faktorer du kanske inte har tänkt på. Genom att göra komplexa bostadskrav till tydliga insikter hjälper vi dig att förstå dina alternativ, fatta välgrundade beslut och känna dig tryggare under hela din bostadsresa."
+        "p1": "Nekreta analyserar dina individuella behov, din budget, livsstil och personliga prioriteringar för att hjälpa dig hitta bostäder som verkligen passar ditt liv. Genom en intelligent, samtalsbaserad analys lär sig Nekreta vad som är viktigast för dig — från läge och ekonomi till yta, komfort och vardagsbekvämlighet.",
+        "p2": "Utöver att förstå dina önskemål hjälper Nekreta dig att se möjliga kompromisser, motstridiga prioriteringar och faktorer du kanske inte har tänkt på. Genom att göra komplexa bostadskrav till tydliga insikter hjälper vi dig att förstå dina alternativ, fatta välgrundade beslut och känna dig tryggare under hela din bostadsresa."
       },
       "area": {
         "title": "Områdesutforskning",
         "subtitle": "Upptäck livet runt ditt nästa hem.",
-        "p1": "Att hitta rätt hem handlar om mer än själva bostaden. Området runt omkring spelar en lika viktig roll för din vardag. Med områdesutforskning hjälper Realt AI dig att upptäcka hur det faktiskt skulle vara att bo på en viss plats.",
+        "p1": "Att hitta rätt hem handlar om mer än själva bostaden. Området runt omkring spelar en lika viktig roll för din vardag. Med områdesutforskning hjälper Nekreta dig att upptäcka hur det faktiskt skulle vara att bo på en viss plats.",
         "p2": "Utforska närliggande restauranger, gym, matbutiker, parker, kollektivtrafik och annan viktig service direkt på en interaktiv karta. Förstå avstånd, hitta användbara platser och få en bredare bild av området innan du bestämmer dig.",
-        "p3": "Genom att ta med omgivningen i din bostadssökning hjälper Realt AI dig att bedöma inte bara var du skulle kunna bo, utan också hur väl platsen passar din livsstil, dina rutiner och dina dagliga behov."
+        "p3": "Genom att ta med omgivningen i din bostadssökning hjälper Nekreta dig att bedöma inte bara var du skulle kunna bo, utan också hur väl platsen passar din livsstil, dina rutiner och dina dagliga behov."
       },
       "matching": {
         "title": "Smartare bostadsmatchning",
         "subtitle": "Mindre letande. Mer meningsfulla träffar.",
-        "p1": "Realt AI går längre än traditionella bostadsfilter genom att utvärdera bostäder utifrån dina individuella behov, önskemål och prioriteringar. I stället för att bara visa annonser som matchar ett antal sökkriterier analyserar vår AI hur väl varje bostad passar det sätt du vill leva på.",
+        "p1": "Nekreta går längre än traditionella bostadsfilter genom att utvärdera bostäder utifrån dina individuella behov, önskemål och prioriteringar. I stället för att bara visa annonser som matchar ett antal sökkriterier analyserar vår AI hur väl varje bostad passar det sätt du vill leva på.",
         "p2": "Varje rekommendation är utformad för att hjälpa dig förstå varför en bostad kan passa dig, med relevanta fördelar, möjliga nackdelar och viktiga faktorer att tänka på. Du kan jämföra olika alternativ utifrån det som är viktigast för dig, i stället för att drunkna i oändliga annonser.",
         "p3": "Resultatet är en mer fokuserad och intelligent bostadssökning där varje rekommendation har ett syfte — så att du lägger mindre tid på att leta och mer tid på att hitta en plats som verkligen känns rätt."
       },
       "visual": {
-        "chatTitle": "Realt AI",
+        "chatTitle": "Nekreta",
         "question": "Vad är viktigast för dig?",
         "chipLocation": "Läge",
         "chipPrice": "Pris",
@@ -279,15 +280,15 @@
       },
       "s2": {
         "title": "Svara på grunderna",
-        "description": "Realt AI frågar först var du vill bo, om du vill hyra eller köpa och vilken typ av bostad du söker."
+        "description": "Nekreta frågar först var du vill bo, om du vill hyra eller köpa och vilken typ av bostad du söker."
       },
       "s3": {
         "title": "Gå djupare",
-        "description": "Realt AI ställer fler frågor, även om sådant du inte trodde skulle spela roll."
+        "description": "Nekreta ställer fler frågor, även om sådant du inte trodde skulle spela roll."
       },
       "s4": {
         "title": "Dina svar analyseras",
-        "description": "Realt AI går igenom allt du sagt och gör om det till en tydlig bild av dina prioriteringar."
+        "description": "Nekreta går igenom allt du sagt och gör om det till en tydlig bild av dina prioriteringar."
       },
       "s5": {
         "title": "Konflikter upptäcks",
@@ -308,7 +309,7 @@
     },
     "partner": {
       "eyebrow": "Samarbete",
-      "heading": "Vill ni samarbeta med Realt AI?",
+      "heading": "Vill ni samarbeta med Nekreta?",
       "text": "Är ni mäklare, fastighetsbolag, bostadsplattform eller något annat företag i bostadsbranschen? Berätta vem ni är, så hör vi av oss.",
       "name": "Ditt namn",
       "company": "Företag",
@@ -323,8 +324,8 @@
     },
     "finalCta": {
       "heading": "Så vad väntar du på? Hitta ditt drömboende.",
-      "paragraph1": "Det tar bara några minuter att berätta för Realt AI vad som är viktigt för dig. Skriv med egna ord, svara på ett par snabba frågor och se hur dina prioriteringar formar de bostäder som passar dig bäst.",
-      "paragraph2": "Och återigen: Realt AI är helt gratis för dig som söker bostad. Inga dolda avgifter, inga betalda uppgraderingar, ingen hake. Det finns ingen bra anledning att låta bli att prova. Det värsta som kan hända är att du förstår dina egna prioriteringar lite bättre, och det bästa är att du hittar platsen där du hör hemma.",
+      "paragraph1": "Det tar bara några minuter att berätta för Nekreta vad som är viktigt för dig. Skriv med egna ord, svara på ett par snabba frågor och se hur dina prioriteringar formar de bostäder som passar dig bäst.",
+      "paragraph2": "Och återigen: Nekreta är helt gratis för dig som söker bostad. Inga dolda avgifter, inga betalda uppgraderingar, ingen hake. Det finns ingen bra anledning att låta bli att prova. Det värsta som kan hända är att du förstår dina egna prioriteringar lite bättre, och det bästa är att du hittar platsen där du hör hemma.",
       "text": "Det tar några minuter att berätta vad som är viktigt för dig. Helt gratis, ingen hake.",
       "steps": {
         "tell": "Berätta vad du vill ha",
@@ -335,27 +336,27 @@
     },
     "contact": {
       "heading": "Kontakta oss",
-      "description": "Frågor, idéer eller vill du testa Realt AI tidigt? Skriv till oss.",
+      "description": "Frågor, idéer eller vill du testa Nekreta tidigt? Skriv till oss.",
       "person": "Kontakta vår vd och huvudutvecklare",
-      "subject": "Hej Realt AI",
+      "subject": "Hej Nekreta",
       "business": "Är du mäklare, hyresvärd eller företag och vill veta mer? Skriv till oss, så berättar vi hur ett samarbete kan se ut."
     },
     "work": {
-      "heading": "Inom fastighetsbranschen? Kika in på Realt AI Work."
+      "heading": "Inom fastighetsbranschen? Kika in på Nekreta Work."
 ,
       "text": "AI som hjälper företag inom fastighets- och byggbranschen med det dagliga arbetet, från automatisering till smartare verktyg. Så att ert jobb blir enklare och går snabbare.",
-      "text2": "Mycket av arbetet i branschen går åt till samma moment om och om igen: att samla in information, sammanställa underlag och svara på samma frågor. Realt AI Work tar hand om de delarna, så att ni kan lägga tiden på det som faktiskt kräver er.",
+      "text2": "Mycket av arbetet i branschen går åt till samma moment om och om igen: att samla in information, sammanställa underlag och svara på samma frågor. Nekreta Work tar hand om de delarna, så att ni kan lägga tiden på det som faktiskt kräver er.",
       "images": {
-        "logo": "Realt AI Work-logotypen",
+        "logo": "Nekreta Work-logotypen",
         "skyscrapers": "Höga kontorsbyggnader i glas sedda underifrån",
         "viewing": "Mäklare som visar en ljus bostad för ett par",
         "site": "Byggkranar i siluett mot kvällshimlen",
         "keys": "Nycklarna till ett nytt hem lämnas över i dörren"
       },
-      "status": "Just nu i arbete: Realt AI Work för mäklare",
-      "eyebrow": "Realt AI Work",
+      "status": "Just nu i arbete: Nekreta Work för mäklare",
+      "eyebrow": "Nekreta Work",
       "tablet": {
-        "label": "En surfplatta med Realt AI Work i ett kundmöte: mäklaren skriver vad kunden söker, Work väljer ut de tre kontorsbostäder som passar bäst och rapporten skickas till kunden.",
+        "label": "En surfplatta med Nekreta Work i ett kundmöte: mäklaren skriver vad kunden söker, Work väljer ut de tre kontorsbostäder som passar bäst och rapporten skickas till kunden.",
         "office": "Ditt mäklarkontor",
         "nav": {
           "meeting": "Kundmöte",
@@ -400,7 +401,7 @@
           "text": "Smartare underlag och färre upprepade moment i vardagen, från planering till överlämning."
         }
       },
-      "instagram": "Följ Realt AI Work på Instagram",
+      "instagram": "Följ Nekreta Work på Instagram",
       "card": {
         "title": "Så hjälper vi mäklare",
         "more": "Läs mer",
@@ -411,20 +412,20 @@
   },
   "onboarding": {
     "metaTitle": "Berätta vad du letar efter",
-    "metaDescription": "Beskriv dina prioriteringar så att Realt AI kan förstå vad som är viktigt för dig.",
+    "metaDescription": "Beskriv dina prioriteringar så att Nekreta kan förstå vad som är viktigt för dig.",
     "progressLabel": "Framsteg i introduktionen",
     "describe": {
       "heading": "Berätta vad du letar efter",
       "description": "Beskriv ditt drömboende med egna ord. Ta med det som är viktigast — budget, pendling, yta, trygghet, skolor eller livsstil.",
       "label": "Dina prioriteringar",
       "placeholder": "Vi är en familj på fyra som letar efter ett hus med 3–4 sovrum under 6 000 000 kr, helst högst 30 minuters bilresa till centrum, i ett lugnt, familjevänligt område med bra skolor. En trädgård vore toppen, och vi vill utesluta allt utan egen parkering.",
-      "hint": "Realt AI använder bara det du skriver här — den hittar inte på detaljer du inte har nämnt.",
+      "hint": "Nekreta använder bara det du skriver här — den hittar inte på detaljer du inte har nämnt.",
       "submit": "Fortsätt",
       "submitting": "Förstår dina prioriteringar…"
     },
     "review": {
       "heading": "Granska dina prioriteringar",
-      "description": "Så här uppfattade Realt AI det. Justera vid behov innan vi letar efter matchningar.",
+      "description": "Så här uppfattade Nekreta det. Justera vid behov innan vi letar efter matchningar.",
       "offlineTitle": "Körs i offlineläge",
       "offlineDescription": "Ingen AI-modell är konfigurerad, så prioriteringarna extraherades med en enklare, regelbaserad läsare. Granska fälten nedan noga.",
       "back": "Tillbaka",
@@ -460,7 +461,7 @@
     },
     "summary": {
       "heading": "Så här uppfattade vi det",
-      "description": "Det här är vad Realt AI använder för att hitta och poängsätta dina matchningar.",
+      "description": "Det här är vad Nekreta använder för att hitta och poängsätta dina matchningar.",
       "budget": "Budget",
       "commute": "Pendling",
       "commuteValue": "{mode}, upp till {minutes} min",
@@ -540,7 +541,7 @@
     }
   },
   "recommendations": {
-    "metaTitle": "Din Realt-beslutsrapport",
+    "metaTitle": "Din Nekreta-beslutsrapport",
     "metaDescription": "En komplett, förklarbar genomgång av dina prioriteringar, avvägningar och bäst matchande bostäder.",
     "loading": "Bygger din beslutsrapport…",
     "missing": {
@@ -572,7 +573,7 @@
       "headlineBest": "{title} passar dig bäst.",
       "basis1": "Byggd på dina egna svar.",
       "basis2": "Skapad {date}.",
-      "basis3": "Realt AI väljer inte åt dig, den visar vad som talar för och emot.",
+      "basis3": "Nekreta väljer inte åt dig, den visar vad som talar för och emot.",
       "nextStep": "Nästa steg",
       "agent": {
         "shownBy": "Visas av {name}.",
@@ -682,11 +683,11 @@
       "headlineWithChecks": "{title} passar dig bäst – men kolla {count, plural, one {en sak} other {# saker}} först.",
       "headlineClean": "{title} passar dig bäst, och inget stort står i vägen.",
       "headlineNone": "Inget som finns nu passar riktigt bra – så här kan det ändras.",
-      "basis": "Byggd på dina egna svar. Skapad {date}. Realt AI väljer inte åt dig, den visar vad som talar för och emot.",
+      "basis": "Byggd på dina egna svar. Skapad {date}. Nekreta väljer inte åt dig, den visar vad som talar för och emot.",
       "bestMatch": "BÄSTA MATCHEN",
       "ofCount": "1 av {count} bostäder",
       "compareLink": "Se varför och jämför med de andra →",
-      "scoreAria": "Realt Score {score} av 100",
+      "scoreAria": "Nekreta Score {score} av 100",
       "score": {
         "strong": "En stark match för det du berättat.",
         "partial": "En rimlig match, med verkliga avvägningar att se över.",
@@ -749,10 +750,10 @@
       "checkHeadingFor": "Checklista för {title}",
       "checkProgress": "{done} av {total} klara · bockarna sparas på den här enheten",
       "openQuestions": "Frågor bara du kan svara på",
-      "askHeading": "Fråga Realt AI om rapporten",
+      "askHeading": "Fråga Nekreta om rapporten",
       "askHint": "Till exempel: \"Vad händer om vi höjer budgeten lite?\"",
       "askCta": "Öppna chatten",
-      "disclaimer": "Realt AI är ett beslutsstöd, inte finansiell eller juridisk rådgivning. Bostäderna är exempel tills riktiga annonser kopplas in. Kontrollera viktiga uppgifter innan du bestämmer dig.",
+      "disclaimer": "Nekreta är ett beslutsstöd, inte finansiell eller juridisk rådgivning. Bostäderna är exempel tills riktiga annonser kopplas in. Kontrollera viktiga uppgifter innan du bestämmer dig.",
       "photos": {
         "gallery": "bildspel",
         "alt": "{title}, bild {number} av {total}",
@@ -785,9 +786,9 @@
       "sharedFrom": "Rapport från {office}. Länken fungerar till och med {date}.",
       "sharedPrivacy": {
         "title": "Om dina uppgifter",
-        "text": "Rapporten har tagits fram av {office} med hjälp av Realt AI, utifrån det du berättat för mäklaren. {office} ansvarar för dina uppgifter, och Realt AI behandlar dem bara för att visa dig rapporten. Den kan bara öppnas med den här länken och raderas efter 30 dagar. Vill du att den tas bort tidigare, eller har du frågor om dina uppgifter, kontakta din mäklare."
+        "text": "Rapporten har tagits fram av {office} med hjälp av Nekreta, utifrån det du berättat för mäklaren. {office} ansvarar för dina uppgifter, och Nekreta behandlar dem bara för att visa dig rapporten. Den kan bara öppnas med den här länken och raderas efter 30 dagar. Vill du att den tas bort tidigare, eller har du frågor om dina uppgifter, kontakta din mäklare."
       },
-      "disclaimerBroker": "Realt AI är ett beslutsstöd, inte finansiell eller juridisk rådgivning. Kontrollera viktiga uppgifter med mäklaren innan du bestämmer dig.",
+      "disclaimerBroker": "Nekreta är ett beslutsstöd, inte finansiell eller juridisk rådgivning. Kontrollera viktiga uppgifter med mäklaren innan du bestämmer dig.",
       "perMonth": "{price} i månaden",
       "commuteNoWorkplace": "Ingen arbetsplats eller skola angiven, så pendling räknas inte med",
       "question": {
@@ -816,11 +817,11 @@
         }
       },
       "empty": {
-        "noneInArea": "Det finns inga bostäder i {place} i Realt AI än. Prova ett större område eller en annan ort.",
-        "noneForRent": "Det finns inga hyresbostäder som matchar i Realt AI än. Prova att söka på köp, eller kom tillbaka när fler hyresvärdar är anslutna.",
+        "noneInArea": "Det finns inga bostäder i {place} i Nekreta än. Prova ett större område eller en annan ort.",
+        "noneForRent": "Det finns inga hyresbostäder som matchar i Nekreta än. Prova att söka på köp, eller kom tillbaka när fler hyresvärdar är anslutna.",
         "noneForSale": "Det finns inga bostäder till salu som matchar än. Prova att söka på hyra.",
         "allExcluded": "Ingen bostad klarar dina krav just nu, ofta på grund av budget eller ett nej-krav. Prova att ändra något av dem i chatten.",
-        "brokerNoListings": "Kontoret har inga bostäder inlagda i Realt AI än.",
+        "brokerNoListings": "Kontoret har inga bostäder inlagda i Nekreta än.",
         "cta": "Ändra sökningen i chatten"
       },
       "conflict": {
@@ -1028,12 +1029,12 @@
       }
     },
     "header": {
-      "eyebrow": "Realt-beslutsrapport",
+      "eyebrow": "Nekreta-beslutsrapport",
       "heading": "Ditt beslut, förklarat",
       "subheading": "Inte en annonssida — en komplett, ärlig genomgång av vad du letar efter, var det motsäger sig självt och vad det betyder på lång sikt.",
       "generatedOn": "Genererad {date}",
       "print": "Skriv ut / Spara som PDF",
-      "realtScoreLabel": "Realt Score",
+      "realtScoreLabel": "Nekreta Score",
       "realtScoreExplain": {
         "strong": "Din bästa tillgängliga matchning passar bra med det du har berättat för oss.",
         "partial": "Din bästa tillgängliga matchning är rimlig, med verkliga avvägningar värda att granska.",
@@ -1080,7 +1081,7 @@
     },
     "openQuestions": {
       "heading": "Viktiga obesvarade frågor",
-      "description": "Realt AI väljer inte åt dig — det här är luckorna värda att lösa själv innan du fullt ut litar på rapporten.",
+      "description": "Nekreta väljer inte åt dig — det här är luckorna värda att lösa själv innan du fullt ut litar på rapporten.",
       "empty": "Inget viktigt är fortfarande olöst — rapporten bygger på en komplett bild."
     },
     "matches": {
@@ -1143,7 +1144,7 @@
       "error": "Något gick fel. Försök igen.",
       "firstNameLabel": "Förnamn",
       "lastNameLabel": "Efternamn",
-      "displayNameLabel": "Vad ska Realt AI kalla dig?",
+      "displayNameLabel": "Vad ska Nekreta kalla dig?",
       "displayNamePlaceholder": "Ditt smeknamn",
       "ageConfirm": "Jag bekräftar att jag är 13 år eller äldre.",
       "namesRequired": "Fyll i både förnamn och efternamn.",
@@ -1152,7 +1153,7 @@
   },
   "resetPassword": {
     "metaTitle": "Återställ ditt lösenord",
-    "metaDescription": "Ange ett nytt lösenord för ditt Realt AI-konto.",
+    "metaDescription": "Ange ett nytt lösenord för ditt Nekreta-konto.",
     "heading": "Ange ett nytt lösenord",
     "subheading": "Välj ett nytt lösenord för ditt konto.",
     "notConfigured": "Återställning av lösenord är inte konfigurerad än.",
@@ -1204,24 +1205,24 @@
   "legal": {
     "draftNotice": {
       "title": "Utkast — ännu inte juridiskt granskat",
-      "body": "Den här sidan beskriver, så korrekt vi kan, vad Realt AI faktiskt gör idag. Den har inte granskats av en kvalificerad jurist och ska inte betraktas som en slutgiltig, bindande policy förrän så har skett. Använd den inte som underlag för en publik lansering utan juridisk granskning, särskilt med avseende på GDPR."
+      "body": "Den här sidan beskriver, så korrekt vi kan, vad Nekreta faktiskt gör idag. Den har inte granskats av en kvalificerad jurist och ska inte betraktas som en slutgiltig, bindande policy förrän så har skett. Använd den inte som underlag för en publik lansering utan juridisk granskning, särskilt med avseende på GDPR."
     },
     "updatedLabel": "Utkast upprättat",
     "backLink": "Tillbaka till startsidan",
     "privacy": {
       "title": "Integritetspolicy",
-      "intro": "Den här integritetspolicyn förklarar vilken information Realt AI samlar in, varför, och vilka val du har.",
+      "intro": "Den här integritetspolicyn förklarar vilken information Nekreta samlar in, varför, och vilka val du har.",
       "sections": [
         {
           "heading": "Vilka vi är",
           "paragraphs": [
-            "Realt AI ([juridiskt företagsnamn att läggas till]) driver den här webbplatsen som en AI-first beslutsassistent för bostäder. Vid frågor om denna policy eller dina uppgifter, kontakta filip@realtai.tech."
+            "Nekreta ([juridiskt företagsnamn att läggas till]) driver den här webbplatsen som en AI-first beslutsassistent för bostäder. Vid frågor om denna policy eller dina uppgifter, kontakta filip@nekreta.com."
           ]
         },
         {
           "heading": "Vilken information vi samlar in",
           "paragraphs": [
-            "Det du berättar för Realt AI i chatten: var du vill bo, om du vill hyra eller köpa, ditt hushåll, din budget och dina svar om vardag och önskemål, samt de strukturerade prioriteringar som tas fram ur dem (budget, pendling, sovrum och badrum, måsten, nej-krav och livsstil).",
+            "Det du berättar för Nekreta i chatten: var du vill bo, om du vill hyra eller köpa, ditt hushåll, din budget och dina svar om vardag och önskemål, samt de strukturerade prioriteringar som tas fram ur dem (budget, pendling, sovrum och badrum, måsten, nej-krav och livsstil).",
             "Adresser du själv väljer att lägga till, till exempel till jobbet, skolan, familj eller vänner, så att kartan kan visa vägen och restiden dit.",
             "Om du skapar ett konto: din e-postadress och det namn du anger, samt sökningar du väljer att spara.",
             "Om du går med i väntelistan: din e-postadress och ditt språk.",
@@ -1241,7 +1242,7 @@
           "heading": "Var din information lagras",
           "paragraphs": [
             "Chatthistoriken och dina svar sparas i din egen webbläsare. Konton, sparade sökningar och väntelistan sparas i vår databas hos Supabase (inom EU).",
-            "Mäklarkontor som använder Realt AI Work loggar in med en tillgångskod och ett lösenord. Båda sparas bara i hashad form, och kontorets chattar sparas i webbläsaren på kontoret."
+            "Mäklarkontor som använder Nekreta Work loggar in med en tillgångskod och ett lösenord. Båda sparas bara i hashad form, och kontorets chattar sparas i webbläsaren på kontoret."
           ]
         },
         {
@@ -1254,20 +1255,20 @@
           "heading": "Dina rättigheter",
           "paragraphs": [
             "Beroende på var du befinner dig kan du ha rätt att få tillgång till, rätta, radera, begränsa eller få en kopia av dina uppgifter, samt att invända mot viss behandling. Om GDPR är tillämplig på dig har du också rätt att lämna in ett klagomål till din nationella tillsynsmyndighet — i Sverige, Integritetsskyddsmyndigheten (IMY).",
-            "Eftersom Realt AI för närvarande inte sparar dina uppgifter längre än din webbläsarsession, är de flesta av dessa rättigheter redan uppfyllda som standard. Kontakta oss om du har frågor."
+            "Eftersom Nekreta för närvarande inte sparar dina uppgifter längre än din webbläsarsession, är de flesta av dessa rättigheter redan uppfyllda som standard. Kontakta oss om du har frågor."
           ]
         },
         {
           "heading": "Cookies och liknande tekniker",
           "paragraphs": [
-            "Realt AI använder ett fåtal absolut nödvändiga tekniker: en cookie för att komma ihåg ditt valda språk, samt webbläsarens sessionslagring för att föra dina prioriteringar från introduktionsflödet till dina rekommendationer.",
-            "Realt AI använder för närvarande inte analys-, annons- eller spårningscookies. Om det ändras kommer denna policy att uppdateras och samtycke att inhämtas där det krävs."
+            "Nekreta använder ett fåtal absolut nödvändiga tekniker: en cookie för att komma ihåg ditt valda språk, samt webbläsarens sessionslagring för att föra dina prioriteringar från introduktionsflödet till dina rekommendationer.",
+            "Nekreta använder för närvarande inte analys-, annons- eller spårningscookies. Om det ändras kommer denna policy att uppdateras och samtycke att inhämtas där det krävs."
           ]
         },
         {
           "heading": "Barns integritet",
           "paragraphs": [
-            "Realt AI riktar sig inte till barn, och vi samlar inte medvetet in information från någon under 16 år."
+            "Nekreta riktar sig inte till barn, och vi samlar inte medvetet in information från någon under 16 år."
           ]
         },
         {
@@ -1279,31 +1280,31 @@
         {
           "heading": "Kontakta oss",
           "paragraphs": [
-            "filip@realtai.tech"
+            "filip@nekreta.com"
           ]
         }
       ]
     },
     "terms": {
       "title": "Användarvillkor",
-      "intro": "Dessa villkor reglerar din användning av Realt AI.",
+      "intro": "Dessa villkor reglerar din användning av Nekreta.",
       "sections": [
         {
           "heading": "Godkännande av dessa villkor",
           "paragraphs": [
-            "Genom att använda Realt AI godkänner du dessa villkor. Om du inte godkänner dem, vänligen använd inte tjänsten."
+            "Genom att använda Nekreta godkänner du dessa villkor. Om du inte godkänner dem, vänligen använd inte tjänsten."
           ]
         },
         {
-          "heading": "Vad Realt AI är",
+          "heading": "Vad Nekreta är",
           "paragraphs": [
-            "Realt AI är ett beslutsstödsverktyg som hjälper dig tänka igenom dina bostadsprioriteringar och se förklarbara, transparenta bostadsmatchningar. Realt AI är inte en licensierad fastighetsmäklare, agent, värderingsman eller finansiell, juridisk eller skatterådgivare, och inget i tjänsten utgör sådan rådgivning."
+            "Nekreta är ett beslutsstödsverktyg som hjälper dig tänka igenom dina bostadsprioriteringar och se förklarbara, transparenta bostadsmatchningar. Nekreta är inte en licensierad fastighetsmäklare, agent, värderingsman eller finansiell, juridisk eller skatterådgivare, och inget i tjänsten utgör sådan rådgivning."
           ]
         },
         {
           "heading": "Informationens korrekthet",
           "paragraphs": [
-            "Under detta utvecklingsskede är de bostäder som visas i Realt AI illustrativa exempeldata och representerar inte verkliga, för närvarande tillgängliga objekt. Detta avsnitt kommer att revideras när Realt AI kopplas till en verklig datakälla för bostäder.",
+            "Under detta utvecklingsskede är de bostäder som visas i Nekreta illustrativa exempeldata och representerar inte verkliga, för närvarande tillgängliga objekt. Detta avsnitt kommer att revideras när Nekreta kopplas till en verklig datakälla för bostäder.",
             "Matchningspoäng genereras utifrån de prioriteringar du anger och är avsedda att stödja, inte ersätta, ditt eget omdöme och professionell rådgivning."
           ]
         },
@@ -1316,7 +1317,7 @@
         {
           "heading": "Immateriella rättigheter",
           "paragraphs": [
-            "Namnet Realt AI, designen och den underliggande programvaran ägs av [juridiskt företagsnamn att läggas till]. Du får inte kopiera, återge eller skapa bearbetningar av dem utan tillstånd."
+            "Namnet Nekreta, designen och den underliggande programvaran ägs av [juridiskt företagsnamn att läggas till]. Du får inte kopiera, återge eller skapa bearbetningar av dem utan tillstånd."
           ]
         },
         {
@@ -1328,7 +1329,7 @@
         {
           "heading": "Ansvarsbegränsning",
           "paragraphs": [
-            "I den utsträckning lagen tillåter ansvarar Realt AI inte för beslut som fattas baserat på dess rekommendationer, eller för indirekta, tillfälliga eller följdskador som uppstår från din användning av tjänsten."
+            "I den utsträckning lagen tillåter ansvarar Nekreta inte för beslut som fattas baserat på dess rekommendationer, eller för indirekta, tillfälliga eller följdskador som uppstår från din användning av tjänsten."
           ]
         },
         {
@@ -1346,17 +1347,17 @@
         {
           "heading": "Kontakta oss",
           "paragraphs": [
-            "filip@realtai.tech"
+            "filip@nekreta.com"
           ]
         }
       ]
     }
   },
   "assistant": {
-    "name": "Realt AI Assistant",
-    "metaTitle": "Realt AI Assistant",
-    "metaDescription": "Chatta med Realt AI Assistant om bostaden du söker.",
-    "greeting": "Hej! Jag är Realt AI Assistant. Berätta med egna ord vilken bostad du söker – budget, pendling, yta, trygghet, skolor eller livsstil.",
+    "name": "Nekreta Assistant",
+    "metaTitle": "Nekreta Assistant",
+    "metaDescription": "Chatta med Nekreta Assistant om bostaden du söker.",
+    "greeting": "Hej! Jag är Nekreta Assistant. Berätta med egna ord vilken bostad du söker – budget, pendling, yta, trygghet, skolor eller livsstil.",
     "placeholder": "Beskriv din drömbostad…",
     "inputLabel": "Ditt meddelande",
     "send": "Skicka",
@@ -1410,11 +1411,11 @@
     "composerMenu": "Fler val",
     "forBrokers": "För mäklare",
     "workTagline": "För mäklare",
-    "forBrokersText": "Öppna Realt AI för mäklare i en egen chatt.",
+    "forBrokersText": "Öppna Nekreta för mäklare i en egen chatt.",
     "forSeekers": "För bostadssökare",
     "forSeekersText": "Tillbaka till chatten för dig som söker bostad.",
-    "metaTitleBroker": "Realt AI för mäklare",
-    "metaDescriptionBroker": "Chatta med Realt AI om dina objekt och köpare.",
+    "metaTitleBroker": "Nekreta för mäklare",
+    "metaDescriptionBroker": "Chatta med Nekreta om dina objekt och köpare.",
     "tenureAckRentArea": "Uppfattat, du vill hyra i {city}, området {area}. Jag ställer in sökningen där.",
     "tenureAckBuyArea": "Uppfattat, du vill köpa i {city}, området {area}. Jag ställer in sökningen där.",
     "firstQuestion": "Var vill du bo? Berätta område och stad.",
@@ -1430,7 +1431,7 @@
     "startLate": "Nu hittar vi ditt nästa hem, {name}.",
     "startLateNoName": "Nu hittar vi ditt nästa hem.",
     "you": "Du",
-    "disclaimer": "Realt AI kan göra fel. Kontrollera viktiga uppgifter innan du fattar ditt bostadsbeslut.",
+    "disclaimer": "Nekreta kan göra fel. Kontrollera viktiga uppgifter innan du fattar ditt bostadsbeslut.",
     "tenureAckRent": "Uppfattat, du vill hyra i {place}. Jag ställer in sökningen på {place}.",
     "tenureAckBuy": "Uppfattat, du vill köpa i {place}. Jag ställer in sökningen på {place}.",
     "scopeAsk": "Ska jag leta bara i {area}, eller även i områdena intill, och kanske lite bredare? Du bestämmer, och du kan ändra det senare.",
@@ -1762,15 +1763,15 @@
     "placeholderHousehold": "t.ex. jag och min flickvän",
     "placeholderRooms": "Dela eller separata rum?",
     "brokerLogin": {
-      "eyebrow": "Realt AI Work",
+      "eyebrow": "Nekreta Work",
       "title": "Logga in ditt mäklarkontor",
-      "subtitle": "Använd namnet, koden och lösenordet ni fick från Realt AI.",
+      "subtitle": "Använd namnet, koden och lösenordet ni fick från Nekreta.",
       "office": "Mäklarbyråns namn",
       "officePlaceholder": "t.ex. Realt Testmäkleri",
       "code": "Tillgångskod",
       "codePlaceholder": "XXXX-XXXX-XXXX",
       "password": "Lösenord",
-      "passwordPlaceholder": "Lösenordet ni fick från Realt AI",
+      "passwordPlaceholder": "Lösenordet ni fick från Nekreta",
       "submit": "Logga in",
       "submitting": "Loggar in…",
       "error_invalid": "Uppgifterna stämmer inte. Kontrollera namn, kod och lösenord.",
@@ -1778,8 +1779,8 @@
       "error_unavailable": "Inloggningen är inte tillgänglig just nu.",
       "error_generic": "Något gick fel. Försök igen.",
       "privacy": "Chatten sparas i er webbläsare. En rapport ni delar sparas hos oss inom EU i 30 dagar. Skriv aldrig personnummer eller hälsouppgifter. Vi säljer aldrig era kunders uppgifter och tränar ingen AI på dem.",
-      "help": "Saknar ni kod eller lösenord? Kontakta Realt AI så hjälper vi er.",
-      "back": "Till Realt AI för bostadssökare"
+      "help": "Saknar ni kod eller lösenord? Kontakta Nekreta så hjälper vi er.",
+      "back": "Till Nekreta för bostadssökare"
     },
     "broker": {
       "conflictQuestion": "Vad är viktigast för kunden?",
@@ -1796,7 +1797,7 @@
       "tenureAckBuyArea": "Uppfattat, kunden vill köpa i {city}, området {area}.",
       "tenureAckRentArea": "Uppfattat, kunden vill hyra i {city}, området {area}.",
       "placeholderLocation": "t.ex. Hultsfred eller Vimmerby",
-      "disclaimer": "Realt AI kan göra fel. Kontrollera viktiga uppgifter innan kunden fattar sitt bostadsbeslut.",
+      "disclaimer": "Nekreta kan göra fel. Kontrollera viktiga uppgifter innan kunden fattar sitt bostadsbeslut.",
       "summaryIntro": "Tack! Så här har jag förstått kunden. Kontrollera och justera innan jag letar bland era bostäder.",
       "profile_reason": "Därför flyttar kunden",
       "checklistTitle": "Innan kunden bestämmer sig",
@@ -1970,11 +1971,11 @@
   },
   "settings": {
     "metaTitle": "Inställningar",
-    "metaDescription": "Ändra utseende och språk för Realt AI.",
+    "metaDescription": "Ändra utseende och språk för Nekreta.",
     "title": "Inställningar",
     "back": "Tillbaka till chatten",
     "appearance": "Utseende",
-    "appearanceDescription": "Välj hur Realt AI ser ut. System följer din enhet.",
+    "appearanceDescription": "Välj hur Nekreta ser ut. System följer din enhet.",
     "language": "Språk",
     "languageDescription": "Välj vilket språk appen visas på.",
     "moreSoon": "Fler inställningar kommer.",
@@ -2000,7 +2001,7 @@
   },
   "profile": {
     "metaTitle": "Profil",
-    "metaDescription": "Ditt konto på Realt AI.",
+    "metaDescription": "Ditt konto på Nekreta.",
     "title": "Profil",
     "back": "Tillbaka till chatten",
     "email": "E-post",
@@ -2012,10 +2013,10 @@
     "name": "Namn",
     "nameDescription": "Namnet som är kopplat till ditt konto",
     "displayName": "Smeknamn",
-    "displayNameDescription": "Vad Realt AI kallar dig",
+    "displayNameDescription": "Vad Nekreta kallar dig",
     "emailDescription": "E-postadressen som är kopplad till ditt konto",
     "plan": "Plan",
-    "planDescription": "Realt AI är gratis för alla som söker bostad",
+    "planDescription": "Nekreta är gratis för alla som söker bostad",
     "planValue": "Gratis"
   },
   "welcome": {
@@ -2049,7 +2050,7 @@
     "copy": "Kopiera inloggningsuppgifter",
     "copied": "Kopierat",
     "done": "Klar",
-    "copyText": "Inloggning till Realt AI Work\nMäklarbyråns namn: {name}\nTillgångskod: {code}\nLösenord: {password}",
+    "copyText": "Inloggning till Nekreta Work\nMäklarbyråns namn: {name}\nTillgångskod: {code}\nLösenord: {password}",
     "listTitle": "Kontor ({count})",
     "empty": "Inga kontor än. Lägg till det första ovanför.",
     "statusActive": "Aktiv",
@@ -2068,7 +2069,7 @@
     "search": "Hitta mitt nästa hem"
   },
   "brokerListings": {
-    "metaTitle": "Våra bostäder | Realt AI Work",
+    "metaTitle": "Våra bostäder | Nekreta Work",
     "backToChat": "Till chatten",
     "loading": "Hämtar bostäder",
     "title": "Våra bostäder",

@@ -1707,14 +1707,16 @@ export function AssistantChat({
   return (
     <div className="fixed inset-0 z-50 flex bg-background text-foreground">
       {!isBroker && <AssistantAuthGate />}
-      {sidebarOpen && (
-        <button
-          type="button"
-          aria-label={ta("hideMenu")}
-          className="fixed inset-0 z-10 bg-black/40 md:hidden"
-          onClick={() => setSidebarOpen(false)}
-        />
-      )}
+      {/* The dimmed backdrop fades in and out with the menu on phones. */}
+      <button
+        type="button"
+        aria-label={ta("hideMenu")}
+        tabIndex={sidebarOpen ? 0 : -1}
+        className={`fixed inset-0 z-10 bg-black/40 transition-opacity duration-300 ease-out motion-reduce:transition-none md:hidden ${
+          sidebarOpen ? "opacity-100" : "pointer-events-none opacity-0"
+        }`}
+        onClick={() => setSidebarOpen(false)}
+      />
 
       {/* Collapsed rail: the roof mark opens the sidebar (desktop). */}
       {!sidebarOpen && (
@@ -1768,8 +1770,12 @@ export function AssistantChat({
         </div>
       )}
 
+      {/* On phones the menu always sits in the page and slides in and out. Desktop keeps its show/hide.
+          The slide is switched on after the first load, so the menu doesn't move when the page opens. */}
       <aside
-        className={`${sidebarOpen ? "flex" : "hidden"} absolute inset-y-0 left-0 z-20 w-72 flex-col border-r border-border bg-card md:static md:z-auto`}
+        className={`absolute inset-y-0 left-0 z-20 flex w-72 flex-col border-r border-border bg-card md:static md:z-auto md:translate-x-0 ${
+          sidebarOpen ? "translate-x-0 md:flex" : "-translate-x-full md:hidden"
+        } ${loaded ? "transition-transform duration-300 ease-out motion-reduce:transition-none" : ""}`}
       >
         <div className="flex items-center justify-between px-4 py-4">
           <Link href="/" aria-label={ta("backToSite")} className="flex items-center">

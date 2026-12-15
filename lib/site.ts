@@ -2,10 +2,10 @@
 export const CONTACT_EMAIL = "filip@realtai.tech";
 
 export const SOCIAL_LINKS = [
-  { key: "instagram", handle: "@realtaihq", href: "https://www.instagram.com/realtaihq" },
-  { key: "tiktok", handle: "@realtaihq", href: "https://www.tiktok.com/@realtaihq" },
-  { key: "linkedin", handle: "Realt AI", href: "https://www.linkedin.com/in/realt-ai-5b9745438/" },
-  { key: "x", handle: "@Realtaihq", href: "https://x.com/Realtaihq" },
+  { key: "instagram", handle: "@nekretahq", href: "https://www.instagram.com/nekretahq" },
+  { key: "tiktok", handle: "@nekreta", href: "https://www.tiktok.com/@nekreta" },
+  { key: "linkedin", handle: "Nekreta AI", href: "https://www.linkedin.com/in/nekreta-ai-5b9745438/" },
+  { key: "x", handle: "@Nekreta", href: "https://x.com/Nekreta" },
 ] as const;
 
 /**

@@ -82,7 +82,7 @@ export function WelcomeEffect() {
       <div className={`motion-ok welcome-content flex flex-col items-center gap-8 ${phase === "in" ? "" : "welcome-content-out"}`}>
         <div className="motion-ok welcome-logo">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/images/logo-white.png" alt="Realt AI" width={1000} height={140} className="h-6 w-auto" />
+          <img src="/images/nekreta-logo-white.png" alt="Nekreta" width={1300} height={140} className="h-6 w-auto" />
         </div>
         <p className="motion-ok welcome-text text-3xl font-semibold tracking-tight sm:text-5xl">{text}</p>
       </div>

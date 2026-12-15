@@ -18,5 +18,9 @@ export async function generateMetadata({
 
 /** Realt AI Work: the agency adds, edits, hides and removes its own homes for sale. */
 export default function BrokerListingsPage() {
-  return <BrokerListingsManager />;
+  return (
+    <div className="page-slide">
+      <BrokerListingsManager />
+    </div>
+  );
 }

@@ -3,7 +3,7 @@ import { PRIORITY_CATEGORIES } from "@/types";
 import { priorityConfidenceSchema, userPrioritiesSchema } from "@/lib/validation";
 import { AiServiceUnavailableError, isAiConfigured, requestStructuredCompletion } from "./client";
 
-const SYSTEM_PROMPT = `You are the intake reasoning layer for Realt AI, a calm and trustworthy housing decision assistant.
+const SYSTEM_PROMPT = `You are the intake reasoning layer for Nekreta, a calm and trustworthy housing decision assistant.
 Read the person's free-text description of what they want in a home and extract structured priorities.
 Only extract what the person actually stated or clearly implied. Do not invent numbers, amenities, or preferences
 they did not mention. If something is not mentioned, use the provided defaults instead of guessing.
@@ -12,7 +12,7 @@ You must also return a "confidence" object with a boolean for each of budget, co
 Mark a field true only if the person actually stated that information themselves (an amount, a time, a count,
 an explicit preference about what matters most). Mark it false if you had to fall back to a default or infer it
 loosely — even if the value you returned is plausible, confidence reflects whether they actually said it, not
-whether your guess seems reasonable. This drives whether Realt AI asks a short follow-up question, so it must be
+whether your guess seems reasonable. This drives whether Nekreta asks a short follow-up question, so it must be
 honest, not optimistic.`;
 
 const PRIORITIES_JSON_SCHEMA = {

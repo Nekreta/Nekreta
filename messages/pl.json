@@ -2,22 +2,22 @@
   "home": {
     "intro": {
       "heading": "Znajdź miejsce, do którego należysz",
-      "text": "Realt AI powstało z przekonania, że szukanie domu powinno oznaczać coś więcej niż znalezienie miejsca do zamieszkania. Powinno oznaczać odkrycie miejsca, w którym życie naprawdę może się rozwinąć.",
+      "text": "Nekreta powstało z przekonania, że szukanie domu powinno oznaczać coś więcej niż znalezienie miejsca do zamieszkania. Powinno oznaczać odkrycie miejsca, w którym życie naprawdę może się rozwinąć.",
       "scroll": "Przewiń w dół"
     },
     "hero": {
       "heading": "Szukasz nowego domu? Trafiłeś we właściwe miejsce.",
-      "paragraph1": "Niezależnie od tego, czy chcesz wynająć mieszkanie, kupić swój pierwszy dom, czy znaleźć miejsce na nowy początek, Realt AI pomoże Ci na każdym etapie. Odkrywaj nowe możliwości, poznawaj okolice pasujące do Twojego stylu życia i znajdź dom, który naprawdę Ci odpowiada – nie tylko na papierze, ale i na co dzień.",
-      "paragraph2": "A co najlepsze? Realt AI jest całkowicie bezpłatne dla osób szukających mieszkania. Bez ukrytych opłat, płatnych ulepszeń i dodatkowych kosztów. Jesteśmy tu, aby pomóc Ci znaleźć właściwe miejsce – i nie powinno Cię to nic kosztować.",
+      "paragraph1": "Niezależnie od tego, czy chcesz wynająć mieszkanie, kupić swój pierwszy dom, czy znaleźć miejsce na nowy początek, Nekreta pomoże Ci na każdym etapie. Odkrywaj nowe możliwości, poznawaj okolice pasujące do Twojego stylu życia i znajdź dom, który naprawdę Ci odpowiada – nie tylko na papierze, ale i na co dzień.",
+      "paragraph2": "A co najlepsze? Nekreta jest całkowicie bezpłatne dla osób szukających mieszkania. Bez ukrytych opłat, płatnych ulepszeń i dodatkowych kosztów. Jesteśmy tu, aby pomóc Ci znaleźć właściwe miejsce – i nie powinno Cię to nic kosztować.",
       "cta": "Znajdź mój następny dom"
     },
     "showcase": {
-      "label": "Laptop i telefon z tym samym czatem Realt AI. Ktoś wpisuje, gdzie chce mieszkać, otrzymuje dopasowanie na poziomie 87 procent i dowiaduje się, że aplikacja Realt AI pojawi się 15 lutego 2027.",
+      "label": "Laptop i telefon z tym samym czatem Nekreta. Ktoś wpisuje, gdzie chce mieszkać, otrzymuje dopasowanie na poziomie 87 procent i dowiaduje się, że aplikacja Nekreta pojawi się 15 lutego 2027.",
       "newSearch": "Nowe wyszukiwanie",
       "history": "Ostatnie czaty",
       "syncedPhone": "Zsynchronizowano z telefonem",
       "syncedLaptop": "Zsynchronizowano z laptopem",
-      "placeholder": "Napisz do Realt AI…",
+      "placeholder": "Napisz do Nekreta…",
       "bestMatch": "Najlepsze dopasowanie",
       "home": "Jasne dwupokojowe mieszkanie z balkonem",
       "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
@@ -26,7 +26,7 @@
         "q2": "Świetnie. Chcesz wynająć czy kupić?",
         "a2": "Kupić, dwa pokoje z balkonem",
         "found": "Przejrzałem oferty i znalazłem tę, która pasuje do Ciebie najlepiej.",
-        "app": "A przy okazji, sekret: Realt AI pojawi się jako aplikacja na iPhone'a i Androida 15 lutego 2027. 📱"
+        "app": "A przy okazji, sekret: Nekreta pojawi się jako aplikacja na iPhone'a i Androida 15 lutego 2027. 📱"
       }
     },
     "about": {
@@ -35,11 +35,11 @@
       "cols": {
         "what": {
           "title": "Co robimy",
-          "text": "Realt AI rozumie Twoje potrzeby, budżet i codzienność, a następnie znajduje mieszkania, które naprawdę do Ciebie pasują. Każda rekomendacja jest wyjaśniona, więc wiesz dlaczego."
+          "text": "Nekreta rozumie Twoje potrzeby, budżet i codzienność, a następnie znajduje mieszkania, które naprawdę do Ciebie pasują. Każda rekomendacja jest wyjaśniona, więc wiesz dlaczego."
         },
         "money": {
           "title": "Jak zarabiamy",
-          "text": "Realt AI jest i pozostanie bezpłatne dla osób szukających mieszkania. Zarabiamy na współpracy z pośrednikami nieruchomości i firmami mieszkaniowymi, nigdy na Tobie."
+          "text": "Nekreta jest i pozostanie bezpłatne dla osób szukających mieszkania. Zarabiamy na współpracy z pośrednikami nieruchomości i firmami mieszkaniowymi, nigdy na Tobie."
         },
         "vision": {
           "title": "Nasza wizja",
@@ -61,26 +61,26 @@
       "hours": "godz.",
       "minutes": "min",
       "seconds": "sek.",
-      "launched": "Realt AI wystartowało.",
+      "launched": "Nekreta wystartowało.",
       "waitlist": {
         "heading": "Dołącz do listy oczekujących",
-        "description": "Podaj swój adres e-mail, a wyślemy Ci jedną wiadomość, gdy Realt AI wystartuje.",
+        "description": "Podaj swój adres e-mail, a wyślemy Ci jedną wiadomość, gdy Nekreta wystartuje.",
         "placeholder": "Twój adres e-mail",
         "button": "Dołącz",
         "sending": "Dołączanie…",
-        "success": "Jesteś na liście. Napiszemy do Ciebie, gdy Realt AI wystartuje.",
+        "success": "Jesteś na liście. Napiszemy do Ciebie, gdy Nekreta wystartuje.",
         "invalid": "Podaj prawidłowy adres e-mail.",
         "error": "Coś poszło nie tak. Spróbuj ponownie.",
         "consent": "Używamy Twojego adresu e-mail tylko po to, by poinformować Cię o starcie."
       }
     },
     "how": {
-      "heading": "Jak działa Realt AI?",
-      "subheading": "Większość wyszukiwarek pokazuje Ci mieszkania. Realt AI zaczyna od Ciebie: poznaje to, co ważne, uczciwie to waży i wyjaśnia każdą rekomendację.",
+      "heading": "Jak działa Nekreta?",
+      "subheading": "Większość wyszukiwarek pokazuje Ci mieszkania. Nekreta zaczyna od Ciebie: poznaje to, co ważne, uczciwie to waży i wyjaśnia każdą rekomendację.",
       "steps": {
         "describe": {
           "title": "Rozumie Cię zwykłymi słowami",
-          "description": "Pisz tak, jak mówisz. Realt AI odczytuje z Twoich słów budżet, dojazd, metraż, styl życia i rzeczy nie do przyjęcia, a następnie tworzy z nich uporządkowany profil."
+          "description": "Pisz tak, jak mówisz. Nekreta odczytuje z Twoich słów budżet, dojazd, metraż, styl życia i rzeczy nie do przyjęcia, a następnie tworzy z nich uporządkowany profil."
         },
         "weights": {
           "title": "Uczy się, co jest najważniejsze",
@@ -88,7 +88,7 @@
         },
         "conflicts": {
           "title": "Wychwytuje konflikty przed Tobą",
-          "description": "Gdy dwa życzenia ciągną w przeciwne strony, Realt AI od razu Ci to mówi i pomaga wybrać, zamiast udawać, że możesz mieć wszystko."
+          "description": "Gdy dwa życzenia ciągną w przeciwne strony, Nekreta od razu Ci to mówi i pomaga wybrać, zamiast udawać, że możesz mieć wszystko."
         },
         "score": {
           "title": "Ocenia każde mieszkanie, przejrzyście",
@@ -138,7 +138,7 @@
         },
         "report": {
           "title": "Twój raport decyzyjny",
-          "text": "Gdy Realt AI Cię pozna, otrzymasz raport z mieszkaniami, które pasują do Ciebie najlepiej, z wyjaśnieniem dlaczego i gdzie być może trzeba pójść na kompromis. Zapisz go lub udostępnij osobie, z którą zamieszkasz.",
+          "text": "Gdy Nekreta Cię pozna, otrzymasz raport z mieszkaniami, które pasują do Ciebie najlepiej, z wyjaśnieniem dlaczego i gdzie być może trzeba pójść na kompromis. Zapisz go lub udostępnij osobie, z którą zamieszkasz.",
           "label": "Raport decyzyjny, w którym najlepsze dopasowanie to jasne trzypokojowe mieszkanie z balkonem na poziomie 87%, z powodami za i przeciw, oraz dwie kolejne opcje na poziomie 81% i 74%.",
           "visual": {
             "save": "Zapisz",
@@ -160,7 +160,7 @@
     },
     "finalCta": {
       "heading": "Na co więc czekasz? Znajdź dom swoich marzeń.",
-      "text": "Wystarczy kilka minut, by powiedzieć Realt AI, co jest dla Ciebie ważne. Całkowicie za darmo, bez haczyków.",
+      "text": "Wystarczy kilka minut, by powiedzieć Nekreta, co jest dla Ciebie ważne. Całkowicie za darmo, bez haczyków.",
       "steps": {
         "tell": "Powiedz, czego szukasz",
         "report": "Otrzymaj raport decyzyjny",
@@ -169,12 +169,12 @@
       "button": "Zacznij"
     },
     "work": {
-      "heading": "Działasz w branży nieruchomości? Poznaj Realt AI Work.",
+      "heading": "Działasz w branży nieruchomości? Poznaj Nekreta Work.",
       "text": "AI, która pomaga firmom z branży nieruchomości i budownictwa w codziennej pracy – od automatyzacji po inteligentniejsze narzędzia. Żeby Twoja praca była łatwiejsza i szybsza.",
-      "text2": "Duża część pracy w branży to wciąż te same zadania: zbieranie informacji, kompletowanie dokumentów i odpowiadanie na te same pytania. Realt AI Work zajmuje się tymi elementami, abyś mógł poświęcić czas temu, co naprawdę wymaga Twojej uwagi.",
-      "status": "Teraz w przygotowaniu: Realt AI Work dla pośredników nieruchomości",
+      "text2": "Duża część pracy w branży to wciąż te same zadania: zbieranie informacji, kompletowanie dokumentów i odpowiadanie na te same pytania. Nekreta Work zajmuje się tymi elementami, abyś mógł poświęcić czas temu, co naprawdę wymaga Twojej uwagi.",
+      "status": "Teraz w przygotowaniu: Nekreta Work dla pośredników nieruchomości",
       "tablet": {
-        "label": "Tablet z Realt AI Work podczas spotkania z klientem: pośrednik wpisuje, czego szuka klient, Work wybiera trzy najlepiej pasujące oferty biura, a raport trafia do klienta.",
+        "label": "Tablet z Nekreta Work podczas spotkania z klientem: pośrednik wpisuje, czego szuka klient, Work wybiera trzy najlepiej pasujące oferty biura, a raport trafia do klienta.",
         "office": "Twoje biuro",
         "nav": {
           "meeting": "Spotkanie z klientem",
@@ -219,7 +219,7 @@
           "text": "Mądrzejsza dokumentacja i mniej powtarzalnych zadań na co dzień, od planowania po odbiór."
         }
       },
-      "instagram": "Obserwuj Realt AI Work na Instagramie"
+      "instagram": "Obserwuj Nekreta Work na Instagramie"
     }
   },
   "nav": {
@@ -227,8 +227,8 @@
     "findMyHome": "Znajdź mój dom"
   },
   "footer": {
-    "tagline": "Realt AI pomaga zrozumieć Twoje priorytety, zanim zaczniesz oglądać mieszkania.",
-    "copyright": "© {year} Realt AI. Wszelkie prawa zastrzeżone.",
+    "tagline": "Nekreta pomaga zrozumieć Twoje priorytety, zanim zaczniesz oglądać mieszkania.",
+    "copyright": "© {year} Nekreta. Wszelkie prawa zastrzeżone.",
     "privacyLink": "Polityka prywatności",
     "termsLink": "Warunki korzystania",
     "contactHeading": "Kontakt",
@@ -237,8 +237,8 @@
     "legalNav": "Linki prawne"
   },
   "metadata": {
-    "title": "Realt AI – Podejmuj lepsze decyzje mieszkaniowe",
-    "description": "Realt AI to inteligentny asystent decyzyjny, który pomaga zrozumieć Twoje priorytety, rozważyć za i przeciw oraz pewnie wybrać właściwy dom."
+    "title": "Nekreta – Podejmuj lepsze decyzje mieszkaniowe",
+    "description": "Nekreta to inteligentny asystent decyzyjny, który pomaga zrozumieć Twoje priorytety, rozważyć za i przeciw oraz pewnie wybrać właściwy dom."
   },
   "common": {
     "skipToContent": "Przejdź do treści głównej"
@@ -278,20 +278,20 @@
   },
   "onboarding": {
     "metaTitle": "Powiedz nam, czego szukasz",
-    "metaDescription": "Opisz swoje priorytety, aby Realt AI zrozumiało, co jest dla Ciebie ważne.",
+    "metaDescription": "Opisz swoje priorytety, aby Nekreta zrozumiało, co jest dla Ciebie ważne.",
     "progressLabel": "Postęp wprowadzenia",
     "describe": {
       "heading": "Powiedz nam, czego szukasz",
       "description": "Opisz swój idealny dom własnymi słowami. Uwzględnij to, co najważniejsze — budżet, dojazdy, przestrzeń, bezpieczeństwo, szkoły lub styl życia.",
       "label": "Twoje priorytety",
       "placeholder": "Jesteśmy czteroosobową rodziną i szukamy domu z 3–4 sypialniami poniżej 6 000 000 kr, najlepiej maksymalnie 30 minut samochodem do centrum, w spokojnej, rodzinnej okolicy z dobrymi szkołami. Ogród byłby miły, a wszystko bez miejsca parkingowego odpada.",
-      "hint": "Realt AI korzysta tylko z tego, co tu napiszesz — nie wymyśla szczegółów, których nie podałeś.",
+      "hint": "Nekreta korzysta tylko z tego, co tu napiszesz — nie wymyśla szczegółów, których nie podałeś.",
       "submit": "Dalej",
       "submitting": "Analizujemy Twoje priorytety…"
     },
     "review": {
       "heading": "Sprawdź swoje priorytety",
-      "description": "Oto, co zrozumiało Realt AI. Zmień cokolwiek, zanim zaczniemy szukać dopasowań.",
+      "description": "Oto, co zrozumiało Nekreta. Zmień cokolwiek, zanim zaczniemy szukać dopasowań.",
       "offlineTitle": "Działa w trybie offline",
       "offlineDescription": "Nie skonfigurowano modelu AI, więc priorytety zostały odczytane prostszym czytnikiem opartym na regułach. Dokładnie sprawdź poniższe pola.",
       "back": "Wstecz",
@@ -327,7 +327,7 @@
     },
     "summary": {
       "heading": "Oto, co zrozumieliśmy",
-      "description": "Tego Realt AI użyje, aby znaleźć i ocenić Twoje dopasowania.",
+      "description": "Tego Nekreta użyje, aby znaleźć i ocenić Twoje dopasowania.",
       "budget": "Budżet",
       "commute": "Dojazd",
       "commuteValue": "{mode}, do {minutes} min",
@@ -439,7 +439,7 @@
       "headlineBest": "{title} pasuje do Ciebie najlepiej.",
       "basis1": "Na podstawie Twoich odpowiedzi.",
       "basis2": "Wygenerowano {date}.",
-      "basis3": "Realt AI nie wybiera za Ciebie, pokazuje, co przemawia za, a co przeciw.",
+      "basis3": "Nekreta nie wybiera za Ciebie, pokazuje, co przemawia za, a co przeciw.",
       "nextStep": "Następny krok",
       "agent": {
         "shownBy": "Prezentuje {name}.",
@@ -549,11 +549,11 @@
       "headlineWithChecks": "{title} pasuje do Ciebie najlepiej – ale najpierw sprawdź {count, plural, one {jedną rzecz} few {# rzeczy} many {# rzeczy} other {# rzeczy}}.",
       "headlineClean": "{title} pasuje do Ciebie najlepiej i nic dużego nie stoi na przeszkodzie.",
       "headlineNone": "Nic dostępnego jeszcze dobrze nie pasuje – oto, co mogłoby to zmienić.",
-      "basis": "Na podstawie Twoich odpowiedzi. Wygenerowano {date}. Realt AI nie wybiera za Ciebie, pokazuje, co przemawia za, a co przeciw.",
+      "basis": "Na podstawie Twoich odpowiedzi. Wygenerowano {date}. Nekreta nie wybiera za Ciebie, pokazuje, co przemawia za, a co przeciw.",
       "bestMatch": "NAJLEPSZE DOPASOWANIE",
       "ofCount": "1 z {count} domów",
       "compareLink": "Zobacz dlaczego i porównaj z pozostałymi →",
-      "scoreAria": "Realt Score {score} na 100",
+      "scoreAria": "Nekreta Score {score} na 100",
       "score": {
         "strong": "Mocne dopasowanie do tego, co nam powiedziałeś.",
         "partial": "Rozsądne dopasowanie, z realnymi kompromisami do przemyślenia.",
@@ -616,10 +616,10 @@
       "checkHeadingFor": "Lista kontrolna dla {title}",
       "checkProgress": "Gotowe {done} z {total} · zaznaczenia są zapisywane na tym urządzeniu",
       "openQuestions": "Pytania, na które tylko Ty możesz odpowiedzieć",
-      "askHeading": "Zapytaj Realt AI o raport",
+      "askHeading": "Zapytaj Nekreta o raport",
       "askHint": "Na przykład: „Co się stanie, jeśli trochę podniesiemy budżet?”",
       "askCta": "Otwórz czat",
-      "disclaimer": "Realt AI to pomoc w podejmowaniu decyzji, a nie porada finansowa ani prawna. Pokazane ogłoszenia są przykładami do czasu podłączenia prawdziwych ogłoszeń. Sprawdź ważne szczegóły przed decyzją.",
+      "disclaimer": "Nekreta to pomoc w podejmowaniu decyzji, a nie porada finansowa ani prawna. Pokazane ogłoszenia są przykładami do czasu podłączenia prawdziwych ogłoszeń. Sprawdź ważne szczegóły przed decyzją.",
       "photos": {
         "gallery": "pokaz zdjęć",
         "alt": "{title}, zdjęcie {number} z {total}",
@@ -652,9 +652,9 @@
       "sharedFrom": "Raport od {office}. Link działa do {date}.",
       "sharedPrivacy": {
         "title": "O Twoich danych",
-        "text": "Ten raport przygotowało {office} z pomocą Realt AI na podstawie tego, co powiedziałeś pośrednikowi. {office} odpowiada za Twoje dane, a Realt AI przetwarza je wyłącznie po to, by pokazać Ci ten raport. Można go otworzyć tylko przez ten link i zostanie usunięty po 30 dniach. Jeśli chcesz, by usunięto go wcześniej, lub masz pytania o swoje dane, skontaktuj się ze swoim pośrednikiem."
+        "text": "Ten raport przygotowało {office} z pomocą Nekreta na podstawie tego, co powiedziałeś pośrednikowi. {office} odpowiada za Twoje dane, a Nekreta przetwarza je wyłącznie po to, by pokazać Ci ten raport. Można go otworzyć tylko przez ten link i zostanie usunięty po 30 dniach. Jeśli chcesz, by usunięto go wcześniej, lub masz pytania o swoje dane, skontaktuj się ze swoim pośrednikiem."
       },
-      "disclaimerBroker": "Realt AI to wsparcie w podejmowaniu decyzji, a nie porada finansowa ani prawna. Sprawdź ważne szczegóły z pośrednikiem przed decyzją.",
+      "disclaimerBroker": "Nekreta to wsparcie w podejmowaniu decyzji, a nie porada finansowa ani prawna. Sprawdź ważne szczegóły z pośrednikiem przed decyzją.",
       "perMonth": "{price} miesięcznie",
       "commuteNoWorkplace": "Nie podano miejsca pracy ani szkoły, więc dojazd nie jest liczony",
       "question": {
@@ -683,11 +683,11 @@
         }
       },
       "empty": {
-        "noneInArea": "W Realt AI nie ma jeszcze domów w {place}. Spróbuj szerszego obszaru lub innej miejscowości.",
-        "noneForRent": "W Realt AI nie ma jeszcze pasujących mieszkań na wynajem. Spróbuj wyszukać kupno albo wróć, gdy dołączy więcej właścicieli.",
+        "noneInArea": "W Nekreta nie ma jeszcze domów w {place}. Spróbuj szerszego obszaru lub innej miejscowości.",
+        "noneForRent": "W Nekreta nie ma jeszcze pasujących mieszkań na wynajem. Spróbuj wyszukać kupno albo wróć, gdy dołączy więcej właścicieli.",
         "noneForSale": "Nie ma jeszcze pasujących domów na sprzedaż. Spróbuj wyszukać wynajem.",
         "allExcluded": "Obecnie żaden dom nie spełnia Twoich wymagań, zwykle z powodu budżetu lub warunku wykluczającego. Spróbuj zmienić jeden z nich w czacie.",
-        "brokerNoListings": "Biuro nie ma jeszcze domów w Realt AI.",
+        "brokerNoListings": "Biuro nie ma jeszcze domów w Nekreta.",
         "cta": "Zmień wyszukiwanie w czacie"
       },
       "conflict": {
@@ -900,7 +900,7 @@
       "subheading": "Nie strona z ogłoszeniami — pełna, uczciwa analiza tego, czego szukasz, gdzie to się wzajemnie wyklucza i co to oznacza na dłuższą metę.",
       "generatedOn": "Wygenerowano {date}",
       "print": "Drukuj / Zapisz jako PDF",
-      "realtScoreLabel": "Realt Score",
+      "realtScoreLabel": "Nekreta Score",
       "realtScoreExplain": {
         "strong": "Twoje najlepsze dostępne dopasowanie mocno odpowiada temu, co nam powiedziałeś.",
         "partial": "Twoje najlepsze dostępne dopasowanie jest rozsądne, z realnymi kompromisami wartymi przemyślenia.",
@@ -947,7 +947,7 @@
     },
     "openQuestions": {
       "heading": "Ważne pytania bez odpowiedzi",
-      "description": "Realt AI nie wybiera za Ciebie — to luki, które warto samodzielnie wyjaśnić, zanim w pełni zaufasz temu raportowi.",
+      "description": "Nekreta nie wybiera za Ciebie — to luki, które warto samodzielnie wyjaśnić, zanim w pełni zaufasz temu raportowi.",
       "empty": "Nic ważnego nie pozostaje nierozstrzygnięte — ten raport opiera się na pełnym obrazie."
     },
     "matches": {
@@ -1010,7 +1010,7 @@
       "error": "Coś poszło nie tak. Spróbuj ponownie.",
       "firstNameLabel": "Imię",
       "lastNameLabel": "Nazwisko",
-      "displayNameLabel": "Jak Realt AI ma się do Ciebie zwracać?",
+      "displayNameLabel": "Jak Nekreta ma się do Ciebie zwracać?",
       "displayNamePlaceholder": "Twój pseudonim",
       "ageConfirm": "Potwierdzam, że mam co najmniej 13 lat.",
       "namesRequired": "Wpisz imię i nazwisko.",
@@ -1019,7 +1019,7 @@
   },
   "resetPassword": {
     "metaTitle": "Zresetuj hasło",
-    "metaDescription": "Ustaw nowe hasło do konta Realt AI.",
+    "metaDescription": "Ustaw nowe hasło do konta Nekreta.",
     "heading": "Ustaw nowe hasło",
     "subheading": "Wybierz nowe hasło do swojego konta.",
     "notConfigured": "Reset hasła nie jest jeszcze skonfigurowany.",
@@ -1069,10 +1069,10 @@
     "upTo": "do {max}"
   },
   "assistant": {
-    "name": "Asystent Realt AI",
-    "metaTitle": "Asystent Realt AI",
-    "metaDescription": "Porozmawiaj z Asystentem Realt AI o domu, którego szukasz.",
-    "greeting": "Cześć! Jestem Asystentem Realt AI. Opowiedz mi własnymi słowami o domu, którego szukasz — budżet, dojazd, przestrzeń, bezpieczeństwo, szkoły lub styl życia.",
+    "name": "Asystent Nekreta",
+    "metaTitle": "Asystent Nekreta",
+    "metaDescription": "Porozmawiaj z Asystentem Nekreta o domu, którego szukasz.",
+    "greeting": "Cześć! Jestem Asystentem Nekreta. Opowiedz mi własnymi słowami o domu, którego szukasz — budżet, dojazd, przestrzeń, bezpieczeństwo, szkoły lub styl życia.",
     "placeholder": "Opisz swój idealny dom…",
     "inputLabel": "Twoja wiadomość",
     "send": "Wyślij",
@@ -1107,11 +1107,11 @@
     "composerMenu": "Więcej opcji",
     "forBrokers": "Dla pośredników",
     "workTagline": "Dla pośredników",
-    "forBrokersText": "Otwórz Realt AI dla pośredników w osobnym czacie.",
+    "forBrokersText": "Otwórz Nekreta dla pośredników w osobnym czacie.",
     "forSeekers": "Dla szukających domu",
     "forSeekersText": "Wróć do czatu dla osób szukających domu.",
-    "metaTitleBroker": "Realt AI dla pośredników",
-    "metaDescriptionBroker": "Rozmawiaj z Realt AI o swoich ogłoszeniach i kupujących.",
+    "metaTitleBroker": "Nekreta dla pośredników",
+    "metaDescriptionBroker": "Rozmawiaj z Nekreta o swoich ogłoszeniach i kupujących.",
     "tenureAckRentArea": "Rozumiem, chcesz wynająć w okolicy {area} w {city}. Ustawiam tam wyszukiwanie.",
     "tenureAckBuyArea": "Rozumiem, chcesz kupić w okolicy {area} w {city}. Ustawiam tam wyszukiwanie.",
     "firstQuestion": "Gdzie chcesz mieszkać? Podaj miejsce i miasto.",
@@ -1127,7 +1127,7 @@
     "startLate": "Znajdźmy Twój następny dom, {name}.",
     "startLateNoName": "Znajdźmy Twój następny dom.",
     "you": "Ty",
-    "disclaimer": "Realt AI może się mylić. Sprawdź ważne szczegóły, zanim podejmiesz decyzję mieszkaniową.",
+    "disclaimer": "Nekreta może się mylić. Sprawdź ważne szczegóły, zanim podejmiesz decyzję mieszkaniową.",
     "tenureAckRent": "Rozumiem, chcesz wynająć w {place}. Ustawiam wyszukiwanie na {place}.",
     "tenureAckBuy": "Rozumiem, chcesz kupić w {place}. Ustawiam wyszukiwanie na {place}.",
     "scopeAsk": "Mam szukać tylko w {area}, czy też w sąsiednich okolicach, a może trochę szerzej? Ty decydujesz i możesz to później zmienić.",
@@ -1489,11 +1489,11 @@
   },
   "settings": {
     "metaTitle": "Ustawienia",
-    "metaDescription": "Zmień wygląd i język Realt AI.",
+    "metaDescription": "Zmień wygląd i język Nekreta.",
     "title": "Ustawienia",
     "back": "Wróć do czatu",
     "appearance": "Wygląd",
-    "appearanceDescription": "Wybierz, jak wygląda Realt AI. „System” podąża za Twoim urządzeniem.",
+    "appearanceDescription": "Wybierz, jak wygląda Nekreta. „System” podąża za Twoim urządzeniem.",
     "language": "Język",
     "languageDescription": "Wybierz język, w którym wyświetla się aplikacja.",
     "moreSoon": "Więcej ustawień wkrótce.",
@@ -1519,7 +1519,7 @@
   },
   "profile": {
     "metaTitle": "Profil",
-    "metaDescription": "Twoje konto Realt AI.",
+    "metaDescription": "Twoje konto Nekreta.",
     "title": "Profil",
     "back": "Wróć do czatu",
     "email": "E-mail",
@@ -1531,10 +1531,10 @@
     "name": "Imię i nazwisko",
     "nameDescription": "Imię i nazwisko powiązane z kontem",
     "displayName": "Pseudonim",
-    "displayNameDescription": "Jak zwraca się do Ciebie Realt AI",
+    "displayNameDescription": "Jak zwraca się do Ciebie Nekreta",
     "emailDescription": "Adres e-mail powiązany z kontem",
     "plan": "Plan",
-    "planDescription": "Realt AI jest darmowe dla wszystkich szukających domu",
+    "planDescription": "Nekreta jest darmowe dla wszystkich szukających domu",
     "planValue": "Darmowy"
   }
 }

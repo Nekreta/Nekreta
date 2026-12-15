@@ -166,7 +166,7 @@ export function WorkTablet({ className }: { className?: string }) {
             {/* Sidebar */}
             <div className="flex w-48 shrink-0 flex-col border-r border-neutral-100 bg-neutral-50 p-4">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/images/work/realt-ai-work-wordmark.png" alt="" className="h-9 w-auto self-start" />
+              <img src="/images/work/nekreta-work-wordmark.png" alt="" className="h-9 w-auto self-start" />
               <p className="mt-3 truncate text-[11px] text-neutral-500">{t("office")}</p>
               <div className="mt-6 flex flex-col gap-1">
                 {nav.map(({ key, icon: Icon, active }) => (

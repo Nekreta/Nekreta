@@ -68,7 +68,7 @@ export async function POST(request: Request) {
 }
 
 const PARTNER_INBOX = "partnerships@realtai.tech";
-const MAIL_FROM = "Realt AI <partnerships@realtai.tech>";
+const MAIL_FROM = "Nekreta <partnerships@realtai.tech>";
 
 type PartnerInquiry = {
   name: string;

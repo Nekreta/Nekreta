@@ -7,12 +7,12 @@ import { useTranslations } from "next-intl";
 /** Unsplash photos (free for commercial use), requested at full sharpness. */
 const unsplash = (id: string) => `https://images.unsplash.com/${id}?auto=format&fit=crop&w=1600&q=80`;
 
-/** The Realt AI Work logo comes first (a light and a dark version that follow the theme), then the photos. */
+/** The Nekreta Work logo comes first (a light and a dark version that follow the theme), then the photos. */
 const PHOTOS = [
   {
     key: "logo",
-    src: "/images/work/realt-ai-work-dark.png",
-    srcLight: "/images/work/realt-ai-work-light.png",
+    src: "/images/work/nekreta-work-dark.png",
+    srcLight: "/images/work/nekreta-work-light.png",
     position: "center",
   },
   { key: "skyscrapers", src: unsplash("photo-1486406146926-c627a92ad1ab"), position: "center" },

@@ -2,22 +2,22 @@
   "home": {
     "intro": {
       "heading": "Löydä paikka, johon kuulut",
-      "text": "Realt AI perustettiin siihen uskoon, että kodin löytämisen pitäisi olla muutakin kuin asunnon löytämistä. Sen pitäisi olla paikan löytämistä, jossa elämä voi todella kukoistaa.",
+      "text": "Nekreta perustettiin siihen uskoon, että kodin löytämisen pitäisi olla muutakin kuin asunnon löytämistä. Sen pitäisi olla paikan löytämistä, jossa elämä voi todella kukoistaa.",
       "scroll": "Vieritä alas"
     },
     "hero": {
       "heading": "Etsitkö uutta kotia? Olet oikeassa paikassa.",
-      "paragraph1": "Halusitpa vuokrata asunnon, ostaa ensimmäisen talosi tai löytää paikan aloittaa alusta, Realt AI auttaa sinua koko asumisen polun ajan. Tutki uusia mahdollisuuksia, löydä elämäntyyliisi sopivia alueita ja saa apua kodin löytämiseen, joka tuntuu oikealta – ei vain paperilla vaan arjessa.",
-      "paragraph2": "Ja parasta? Realt AI on täysin ilmainen kotia etsiville. Ei piilomaksuja, ei maksullisia päivityksiä eikä lisäkuluja. Olemme täällä auttaaksemme sinua löytämään oikean paikan – eikä sen pitäisi maksaa sinulle mitään.",
+      "paragraph1": "Halusitpa vuokrata asunnon, ostaa ensimmäisen talosi tai löytää paikan aloittaa alusta, Nekreta auttaa sinua koko asumisen polun ajan. Tutki uusia mahdollisuuksia, löydä elämäntyyliisi sopivia alueita ja saa apua kodin löytämiseen, joka tuntuu oikealta – ei vain paperilla vaan arjessa.",
+      "paragraph2": "Ja parasta? Nekreta on täysin ilmainen kotia etsiville. Ei piilomaksuja, ei maksullisia päivityksiä eikä lisäkuluja. Olemme täällä auttaaksemme sinua löytämään oikean paikan – eikä sen pitäisi maksaa sinulle mitään.",
       "cta": "Löydä seuraava kotini"
     },
     "showcase": {
-      "label": "Kannettava tietokone ja puhelin, joissa näkyy sama Realt AI -keskustelu. Joku kirjoittaa, missä haluaa asua, saa 87 prosentin osuman ja kuulee, että Realt AI -sovellus julkaistaan 15. helmikuuta 2027.",
+      "label": "Kannettava tietokone ja puhelin, joissa näkyy sama Nekreta -keskustelu. Joku kirjoittaa, missä haluaa asua, saa 87 prosentin osuman ja kuulee, että Nekreta -sovellus julkaistaan 15. helmikuuta 2027.",
       "newSearch": "Uusi haku",
       "history": "Viimeisimmät keskustelut",
       "syncedPhone": "Synkronoitu puhelimen kanssa",
       "syncedLaptop": "Synkronoitu tietokoneen kanssa",
-      "placeholder": "Kirjoita Realt AI:lle…",
+      "placeholder": "Kirjoita Nekreta:lle…",
       "bestMatch": "Paras osuma",
       "home": "Valoisa kaksio parvekkeella",
       "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
@@ -26,7 +26,7 @@
         "q2": "Hienoa. Haluatko vuokrata vai ostaa?",
         "a2": "Ostaa, kaksio parvekkeella",
         "found": "Kävin asunnot läpi ja löysin sen, joka sopii sinulle parhaiten.",
-        "app": "Muuten, salaisuus: Realt AI tulee sovelluksena iPhonelle ja Androidille 15. helmikuuta 2027. 📱"
+        "app": "Muuten, salaisuus: Nekreta tulee sovelluksena iPhonelle ja Androidille 15. helmikuuta 2027. 📱"
       }
     },
     "about": {
@@ -35,11 +35,11 @@
       "cols": {
         "what": {
           "title": "Mitä teemme",
-          "text": "Realt AI ymmärtää tarpeesi, budjettisi ja arkesi ja löytää kodit, jotka todella sopivat sinulle. Jokainen suositus perustellaan, joten tiedät miksi."
+          "text": "Nekreta ymmärtää tarpeesi, budjettisi ja arkesi ja löytää kodit, jotka todella sopivat sinulle. Jokainen suositus perustellaan, joten tiedät miksi."
         },
         "money": {
           "title": "Miten ansaitsemme rahaa",
-          "text": "Realt AI on ja pysyy ilmaisena kotia etsiville. Ansaitsemme yhteistyöstä kiinteistönvälittäjien ja asuntoyhtiöiden kanssa, emme koskaan sinulta."
+          "text": "Nekreta on ja pysyy ilmaisena kotia etsiville. Ansaitsemme yhteistyöstä kiinteistönvälittäjien ja asuntoyhtiöiden kanssa, emme koskaan sinulta."
         },
         "vision": {
           "title": "Visiomme",
@@ -61,26 +61,26 @@
       "hours": "tuntia",
       "minutes": "minuuttia",
       "seconds": "sekuntia",
-      "launched": "Realt AI on julkaistu.",
+      "launched": "Nekreta on julkaistu.",
       "waitlist": {
         "heading": "Liity jonotuslistalle",
-        "description": "Anna sähköpostiosoitteesi, niin lähetämme sinulle yhden viestin, kun Realt AI julkaistaan.",
+        "description": "Anna sähköpostiosoitteesi, niin lähetämme sinulle yhden viestin, kun Nekreta julkaistaan.",
         "placeholder": "Sähköpostiosoitteesi",
         "button": "Liity",
         "sending": "Liitytään…",
-        "success": "Olet listalla. Lähetämme sinulle sähköpostia, kun Realt AI julkaistaan.",
+        "success": "Olet listalla. Lähetämme sinulle sähköpostia, kun Nekreta julkaistaan.",
         "invalid": "Anna kelvollinen sähköpostiosoite.",
         "error": "Jokin meni vikaan. Yritä uudelleen.",
         "consent": "Käytämme sähköpostiosoitettasi vain kertoaksemme julkaisusta."
       }
     },
     "how": {
-      "heading": "Miten Realt AI toimii?",
-      "subheading": "Useimmat hakupalvelut näyttävät sinulle asuntoja. Realt AI aloittaa sinusta: se oppii, mikä on tärkeää, punnitsee sen rehellisesti ja perustelee jokaisen suosituksen.",
+      "heading": "Miten Nekreta toimii?",
+      "subheading": "Useimmat hakupalvelut näyttävät sinulle asuntoja. Nekreta aloittaa sinusta: se oppii, mikä on tärkeää, punnitsee sen rehellisesti ja perustelee jokaisen suosituksen.",
       "steps": {
         "describe": {
           "title": "Ymmärtää sinua tavallisella kielellä",
-          "description": "Kirjoita niin kuin puhut. Realt AI poimii omista sanoistasi budjetin, työmatkan, tilan, elämäntavan ja ehdottomat ei-asiat ja muuttaa ne jäsennellyksi profiiliksi."
+          "description": "Kirjoita niin kuin puhut. Nekreta poimii omista sanoistasi budjetin, työmatkan, tilan, elämäntavan ja ehdottomat ei-asiat ja muuttaa ne jäsennellyksi profiiliksi."
         },
         "weights": {
           "title": "Oppii, mikä painaa eniten",
@@ -88,7 +88,7 @@
         },
         "conflicts": {
           "title": "Huomaa ristiriidat ennen sinua",
-          "description": "Kun kaksi toivetta vetää eri suuntiin, Realt AI kertoo sen heti ja auttaa sinua valitsemaan sen sijaan, että teeskentelisi kaiken olevan mahdollista."
+          "description": "Kun kaksi toivetta vetää eri suuntiin, Nekreta kertoo sen heti ja auttaa sinua valitsemaan sen sijaan, että teeskentelisi kaiken olevan mahdollista."
         },
         "score": {
           "title": "Pisteyttää jokaisen kodin avoimesti",
@@ -138,7 +138,7 @@
         },
         "report": {
           "title": "Päätösraporttisi",
-          "text": "Kun Realt AI on oppinut tuntemaan sinut, saat raportin kodeista, jotka sopivat sinulle parhaiten, miksi ne sopivat ja missä saatat joutua tekemään kompromisseja. Tallenna se tai jaa se sen kanssa, jonka kanssa aiot asua.",
+          "text": "Kun Nekreta on oppinut tuntemaan sinut, saat raportin kodeista, jotka sopivat sinulle parhaiten, miksi ne sopivat ja missä saatat joutua tekemään kompromisseja. Tallenna se tai jaa se sen kanssa, jonka kanssa aiot asua.",
           "label": "Päätösraportti, jossa paras osuma on valoisa kolmio parvekkeella 87 %:lla, perusteet puolesta ja vastaan sekä kaksi muuta vaihtoehtoa 81 %:lla ja 74 %:lla.",
           "visual": {
             "save": "Tallenna",
@@ -160,7 +160,7 @@
     },
     "finalCta": {
       "heading": "Mitä siis odotat? Löydä unelmiesi koti.",
-      "text": "Muutamassa minuutissa voit kertoa Realt AI:lle, mikä sinulle on tärkeää. Täysin ilmainen, ei koukkuja.",
+      "text": "Muutamassa minuutissa voit kertoa Nekreta:lle, mikä sinulle on tärkeää. Täysin ilmainen, ei koukkuja.",
       "steps": {
         "tell": "Kerro, mitä haluat",
         "report": "Saat päätösraporttisi",
@@ -169,12 +169,12 @@
       "button": "Aloita"
     },
     "work": {
-      "heading": "Toimitko kiinteistöalalla? Tutustu Realt AI Workiin.",
+      "heading": "Toimitko kiinteistöalalla? Tutustu Nekreta Workiin.",
       "text": "Tekoäly, joka auttaa kiinteistö- ja rakennusalan yrityksiä arjen työssä automaatiosta fiksumpiin työkaluihin. Jotta työsi olisi helpompaa ja nopeampaa.",
-      "text2": "Suuri osa alan työstä kuluu samoihin tehtäviin yhä uudelleen: tietojen keräämiseen, asiakirjojen kokoamiseen ja samoihin kysymyksiin vastaamiseen. Realt AI Work hoitaa nämä osat, jotta voit käyttää aikasi siihen, mikä todella vaatii sinua.",
-      "status": "Työn alla juuri nyt: Realt AI Work kiinteistönvälittäjille",
+      "text2": "Suuri osa alan työstä kuluu samoihin tehtäviin yhä uudelleen: tietojen keräämiseen, asiakirjojen kokoamiseen ja samoihin kysymyksiin vastaamiseen. Nekreta Work hoitaa nämä osat, jotta voit käyttää aikasi siihen, mikä todella vaatii sinua.",
+      "status": "Työn alla juuri nyt: Nekreta Work kiinteistönvälittäjille",
       "tablet": {
-        "label": "Tabletti, jossa Realt AI Work on käytössä asiakastapaamisessa: välittäjä kirjoittaa, mitä asiakas etsii, Work valitsee toimiston kolme parhaiten sopivaa kotia ja raportti lähetetään asiakkaalle.",
+        "label": "Tabletti, jossa Nekreta Work on käytössä asiakastapaamisessa: välittäjä kirjoittaa, mitä asiakas etsii, Work valitsee toimiston kolme parhaiten sopivaa kotia ja raportti lähetetään asiakkaalle.",
         "office": "Välitystoimistosi",
         "nav": {
           "meeting": "Asiakastapaaminen",
@@ -219,7 +219,7 @@
           "text": "Fiksumpia asiakirjoja ja vähemmän toistuvia tehtäviä arjessa suunnittelusta luovutukseen."
         }
       },
-      "instagram": "Seuraa Realt AI Workia Instagramissa"
+      "instagram": "Seuraa Nekreta Workia Instagramissa"
     }
   },
   "nav": {
@@ -227,8 +227,8 @@
     "findMyHome": "Löydä kotini"
   },
   "footer": {
-    "tagline": "Realt AI auttaa sinua ymmärtämään prioriteettisi ennen kuin katsot asuntoja.",
-    "copyright": "© {year} Realt AI. Kaikki oikeudet pidätetään.",
+    "tagline": "Nekreta auttaa sinua ymmärtämään prioriteettisi ennen kuin katsot asuntoja.",
+    "copyright": "© {year} Nekreta. Kaikki oikeudet pidätetään.",
     "privacyLink": "Tietosuojaseloste",
     "termsLink": "Käyttöehdot",
     "contactHeading": "Ota yhteyttä",
@@ -237,8 +237,8 @@
     "legalNav": "Juridiset linkit"
   },
   "metadata": {
-    "title": "Realt AI – Tee parempia asumispäätöksiä",
-    "description": "Realt AI on älykäs päätösavustaja, joka auttaa sinua ymmärtämään prioriteettisi, punnitsemaan hyviä ja huonoja puolia ja valitsemaan oikean kodin varmalla mielellä."
+    "title": "Nekreta – Tee parempia asumispäätöksiä",
+    "description": "Nekreta on älykäs päätösavustaja, joka auttaa sinua ymmärtämään prioriteettisi, punnitsemaan hyviä ja huonoja puolia ja valitsemaan oikean kodin varmalla mielellä."
   },
   "common": {
     "skipToContent": "Siirry pääsisältöön"
@@ -278,20 +278,20 @@
   },
   "onboarding": {
     "metaTitle": "Kerro meille, mitä etsit",
-    "metaDescription": "Kuvaile prioriteettisi, jotta Realt AI ymmärtää, mikä sinulle on tärkeää.",
+    "metaDescription": "Kuvaile prioriteettisi, jotta Nekreta ymmärtää, mikä sinulle on tärkeää.",
     "progressLabel": "Aloituksen edistyminen",
     "describe": {
       "heading": "Kerro meille, mitä etsit",
       "description": "Kuvaile unelmakotisi omin sanoin. Kerro tärkeimmät asiat — budjetti, työmatka, tila, turvallisuus, koulut tai elämäntyyli.",
       "label": "Prioriteettisi",
       "placeholder": "Olemme nelihenkinen perhe ja etsimme 3–4 makuuhuoneen kotia alle 6 000 000 kr, mieluiten enintään 30 minuutin automatkan päässä keskustasta, rauhalliselta ja lapsiystävälliseltä alueelta, jossa on hyvät koulut. Piha olisi kiva, ja kaikki ilman pysäköintipaikkaa karsitaan.",
-      "hint": "Realt AI käyttää vain sitä, mitä kirjoitat tähän — se ei keksi yksityiskohtia, joita et maininnut.",
+      "hint": "Nekreta käyttää vain sitä, mitä kirjoitat tähän — se ei keksi yksityiskohtia, joita et maininnut.",
       "submit": "Jatka",
       "submitting": "Ymmärretään prioriteettejasi…"
     },
     "review": {
       "heading": "Tarkista prioriteettisi",
-      "description": "Tämän Realt AI ymmärsi. Muuta mitä tahansa ennen kuin etsimme sopivia koteja.",
+      "description": "Tämän Nekreta ymmärsi. Muuta mitä tahansa ennen kuin etsimme sopivia koteja.",
       "offlineTitle": "Toimii offline-tilassa",
       "offlineDescription": "Tekoälymallia ei ole määritetty, joten prioriteetit poimittiin yksinkertaisemmalla sääntöpohjaisella lukijalla. Tarkista alla olevat kentät huolellisesti.",
       "back": "Takaisin",
@@ -327,7 +327,7 @@
     },
     "summary": {
       "heading": "Tämän ymmärsimme",
-      "description": "Tätä Realt AI käyttää sopivien kotien löytämiseen ja pisteyttämiseen.",
+      "description": "Tätä Nekreta käyttää sopivien kotien löytämiseen ja pisteyttämiseen.",
       "budget": "Budjetti",
       "commute": "Työmatka",
       "commuteValue": "{mode}, enintään {minutes} min",
@@ -439,7 +439,7 @@
       "headlineBest": "{title} sopii sinulle parhaiten.",
       "basis1": "Perustuu omiin vastauksiisi.",
       "basis2": "Luotu {date}.",
-      "basis3": "Realt AI ei valitse puolestasi, vaan näyttää, mikä puhuu puolesta ja mikä vastaan.",
+      "basis3": "Nekreta ei valitse puolestasi, vaan näyttää, mikä puhuu puolesta ja mikä vastaan.",
       "nextStep": "Seuraava askel",
       "agent": {
         "shownBy": "Esittelijä: {name}.",
@@ -549,7 +549,7 @@
       "headlineWithChecks": "{title} sopii sinulle parhaiten – mutta tarkista ensin {count, plural, one {yksi asia} other {# asiaa}}.",
       "headlineClean": "{title} sopii sinulle parhaiten, eikä mikään iso asia ole tiellä.",
       "headlineNone": "Mikään saatavilla oleva ei vielä sovi hyvin – tässä, mikä voisi muuttaa sen.",
-      "basis": "Perustuu omiin vastauksiisi. Luotu {date}. Realt AI ei valitse puolestasi, vaan näyttää, mikä puhuu puolesta ja mikä vastaan.",
+      "basis": "Perustuu omiin vastauksiisi. Luotu {date}. Nekreta ei valitse puolestasi, vaan näyttää, mikä puhuu puolesta ja mikä vastaan.",
       "bestMatch": "PARAS VAIHTOEHTO",
       "ofCount": "1/{count} kodista",
       "compareLink": "Katso miksi ja vertaa muihin →",
@@ -616,10 +616,10 @@
       "checkHeadingFor": "Tarkistuslista: {title}",
       "checkProgress": "{done}/{total} tehty · rastit tallentuvat tälle laitteelle",
       "openQuestions": "Kysymykset, joihin vain sinä voit vastata",
-      "askHeading": "Kysy Realt AI:lta raportista",
+      "askHeading": "Kysy Nekreta:lta raportista",
       "askHint": "Esimerkiksi: ”Mitä tapahtuu, jos nostamme budjettia vähän?”",
       "askCta": "Avaa keskustelu",
-      "disclaimer": "Realt AI on päätöksenteon apuväline, ei talous- tai oikeusneuvontaa. Näytetyt ilmoitukset ovat esimerkkejä, kunnes oikeat ilmoitukset on yhdistetty. Tarkista tärkeät tiedot ennen päätöstä.",
+      "disclaimer": "Nekreta on päätöksenteon apuväline, ei talous- tai oikeusneuvontaa. Näytetyt ilmoitukset ovat esimerkkejä, kunnes oikeat ilmoitukset on yhdistetty. Tarkista tärkeät tiedot ennen päätöstä.",
       "photos": {
         "gallery": "kuvaesitys",
         "alt": "{title}, kuva {number}/{total}",
@@ -652,9 +652,9 @@
       "sharedFrom": "Raportti: {office}. Linkki toimii {date} asti.",
       "sharedPrivacy": {
         "title": "Tietojesi käsittely",
-        "text": "Tämän raportin on laatinut {office} Realt AI:n avulla sen perusteella, mitä kerroit välittäjälle. {office} vastaa tiedoistasi, ja Realt AI käsittelee niitä vain näyttääkseen sinulle tämän raportin. Sen voi avata vain tällä linkillä, ja se poistetaan 30 päivän kuluttua. Jos haluat sen poistettavan aiemmin tai sinulla on kysyttävää tiedoistasi, ota yhteyttä välittäjääsi."
+        "text": "Tämän raportin on laatinut {office} Nekreta:n avulla sen perusteella, mitä kerroit välittäjälle. {office} vastaa tiedoistasi, ja Nekreta käsittelee niitä vain näyttääkseen sinulle tämän raportin. Sen voi avata vain tällä linkillä, ja se poistetaan 30 päivän kuluttua. Jos haluat sen poistettavan aiemmin tai sinulla on kysyttävää tiedoistasi, ota yhteyttä välittäjääsi."
       },
-      "disclaimerBroker": "Realt AI on päätöksenteon tuki, ei talous- tai oikeusneuvontaa. Tarkista tärkeät tiedot välittäjältä ennen päätöstä.",
+      "disclaimerBroker": "Nekreta on päätöksenteon tuki, ei talous- tai oikeusneuvontaa. Tarkista tärkeät tiedot välittäjältä ennen päätöstä.",
       "perMonth": "{price}/kk",
       "commuteNoWorkplace": "Työpaikkaa tai koulua ei annettu, joten työmatkaa ei lasketa",
       "question": {
@@ -683,11 +683,11 @@
         }
       },
       "empty": {
-        "noneInArea": "Realt AI:ssa ei ole vielä koteja kohteessa {place}. Kokeile laajempaa aluetta tai toista paikkakuntaa.",
-        "noneForRent": "Realt AI:ssa ei ole vielä sopivia vuokra-asuntoja. Kokeile hakea ostettavaa tai palaa, kun lisää vuokranantajia on liittynyt.",
+        "noneInArea": "Nekreta:ssa ei ole vielä koteja kohteessa {place}. Kokeile laajempaa aluetta tai toista paikkakuntaa.",
+        "noneForRent": "Nekreta:ssa ei ole vielä sopivia vuokra-asuntoja. Kokeile hakea ostettavaa tai palaa, kun lisää vuokranantajia on liittynyt.",
         "noneForSale": "Sopivia myytäviä koteja ei ole vielä. Kokeile hakea vuokra-asuntoa.",
         "allExcluded": "Mikään koti ei nyt täytä vaatimuksiasi, yleensä budjetin tai poissulkevan ehdon vuoksi. Kokeile muuttaa yhtä niistä keskustelussa.",
-        "brokerNoListings": "Toimistolla ei ole vielä koteja Realt AI:ssa.",
+        "brokerNoListings": "Toimistolla ei ole vielä koteja Nekreta:ssa.",
         "cta": "Muuta hakua keskustelussa"
       },
       "conflict": {
@@ -947,7 +947,7 @@
     },
     "openQuestions": {
       "heading": "Tärkeitä vastaamattomia kysymyksiä",
-      "description": "Realt AI ei valitse puolestasi — nämä ovat aukkoja, jotka kannattaa ratkaista itse ennen kuin luotat raporttiin täysin.",
+      "description": "Nekreta ei valitse puolestasi — nämä ovat aukkoja, jotka kannattaa ratkaista itse ennen kuin luotat raporttiin täysin.",
       "empty": "Mitään tärkeää ei ole jäänyt ratkaisematta — raportti perustuu kokonaiskuvaan."
     },
     "matches": {
@@ -1010,7 +1010,7 @@
       "error": "Jokin meni pieleen. Yritä uudelleen.",
       "firstNameLabel": "Etunimi",
       "lastNameLabel": "Sukunimi",
-      "displayNameLabel": "Miksi Realt AI saa kutsua sinua?",
+      "displayNameLabel": "Miksi Nekreta saa kutsua sinua?",
       "displayNamePlaceholder": "Lempinimesi",
       "ageConfirm": "Vahvistan, että olen vähintään 13-vuotias.",
       "namesRequired": "Anna etu- ja sukunimesi.",
@@ -1019,7 +1019,7 @@
   },
   "resetPassword": {
     "metaTitle": "Palauta salasana",
-    "metaDescription": "Aseta uusi salasana Realt AI -tilillesi.",
+    "metaDescription": "Aseta uusi salasana Nekreta -tilillesi.",
     "heading": "Aseta uusi salasana",
     "subheading": "Valitse tilillesi uusi salasana.",
     "notConfigured": "Salasanan palautusta ei ole vielä määritetty.",
@@ -1069,10 +1069,10 @@
     "upTo": "enintään {max}"
   },
   "assistant": {
-    "name": "Realt AI -avustaja",
-    "metaTitle": "Realt AI -avustaja",
-    "metaDescription": "Keskustele Realt AI -avustajan kanssa kodista, jota etsit.",
-    "greeting": "Hei! Olen Realt AI -avustaja. Kerro omin sanoin kodista, jota etsit — budjetti, työmatka, tila, turvallisuus, koulut tai elämäntyyli.",
+    "name": "Nekreta -avustaja",
+    "metaTitle": "Nekreta -avustaja",
+    "metaDescription": "Keskustele Nekreta -avustajan kanssa kodista, jota etsit.",
+    "greeting": "Hei! Olen Nekreta -avustaja. Kerro omin sanoin kodista, jota etsit — budjetti, työmatka, tila, turvallisuus, koulut tai elämäntyyli.",
     "placeholder": "Kuvaile unelmakotiasi…",
     "inputLabel": "Viestisi",
     "send": "Lähetä",
@@ -1107,11 +1107,11 @@
     "composerMenu": "Lisää vaihtoehtoja",
     "forBrokers": "Kiinteistönvälittäjille",
     "workTagline": "Kiinteistönvälittäjille",
-    "forBrokersText": "Avaa Realt AI välittäjille omassa keskustelussaan.",
+    "forBrokersText": "Avaa Nekreta välittäjille omassa keskustelussaan.",
     "forSeekers": "Kodin etsijöille",
     "forSeekersText": "Takaisin kodin etsijöiden keskusteluun.",
-    "metaTitleBroker": "Realt AI kiinteistönvälittäjille",
-    "metaDescriptionBroker": "Keskustele Realt AI:n kanssa ilmoituksistasi ja ostajistasi.",
+    "metaTitleBroker": "Nekreta kiinteistönvälittäjille",
+    "metaDescriptionBroker": "Keskustele Nekreta:n kanssa ilmoituksistasi ja ostajistasi.",
     "tenureAckRentArea": "Selvä, haluat vuokrata alueelta {area}, {city}. Asetan haun sinne.",
     "tenureAckBuyArea": "Selvä, haluat ostaa alueelta {area}, {city}. Asetan haun sinne.",
     "firstQuestion": "Missä haluat asua? Kerro paikka ja kaupunki.",
@@ -1127,7 +1127,7 @@
     "startLate": "Löydetään seuraava kotisi, {name}.",
     "startLateNoName": "Löydetään seuraava kotisi.",
     "you": "Sinä",
-    "disclaimer": "Realt AI voi tehdä virheitä. Tarkista tärkeät tiedot ennen asumispäätöstäsi.",
+    "disclaimer": "Nekreta voi tehdä virheitä. Tarkista tärkeät tiedot ennen asumispäätöstäsi.",
     "tenureAckRent": "Selvä, haluat vuokrata kohteesta {place}. Asetan haun kohteeseen {place}.",
     "tenureAckBuy": "Selvä, haluat ostaa kohteesta {place}. Asetan haun kohteeseen {place}.",
     "scopeAsk": "Haenko vain alueelta {area}, vai myös viereisiltä alueilta ja ehkä vähän laajemmalti? Sinä päätät, ja voit muuttaa sitä myöhemmin.",
@@ -1489,11 +1489,11 @@
   },
   "settings": {
     "metaTitle": "Asetukset",
-    "metaDescription": "Muuta Realt AI:n ulkoasua ja kieltä.",
+    "metaDescription": "Muuta Nekreta:n ulkoasua ja kieltä.",
     "title": "Asetukset",
     "back": "Takaisin keskusteluun",
     "appearance": "Ulkoasu",
-    "appearanceDescription": "Valitse, miltä Realt AI näyttää. ”Järjestelmä” seuraa laitettasi.",
+    "appearanceDescription": "Valitse, miltä Nekreta näyttää. ”Järjestelmä” seuraa laitettasi.",
     "language": "Kieli",
     "languageDescription": "Valitse kieli, jolla sovellus näytetään.",
     "moreSoon": "Lisää asetuksia on tulossa.",
@@ -1519,7 +1519,7 @@
   },
   "profile": {
     "metaTitle": "Profiili",
-    "metaDescription": "Realt AI -tilisi.",
+    "metaDescription": "Nekreta -tilisi.",
     "title": "Profiili",
     "back": "Takaisin keskusteluun",
     "email": "Sähköposti",
@@ -1531,10 +1531,10 @@
     "name": "Nimi",
     "nameDescription": "Tiliisi liitetty nimi",
     "displayName": "Lempinimi",
-    "displayNameDescription": "Miksi Realt AI kutsuu sinua",
+    "displayNameDescription": "Miksi Nekreta kutsuu sinua",
     "emailDescription": "Tiliisi liitetty sähköpostiosoite",
     "plan": "Paketti",
-    "planDescription": "Realt AI on ilmainen kaikille kotia etsiville",
+    "planDescription": "Nekreta on ilmainen kaikille kotia etsiville",
     "planValue": "Ilmainen"
   }
 }

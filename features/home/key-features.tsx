@@ -257,7 +257,7 @@ function Report({ on }: { on: boolean }) {
       {/* Top row as in the real report: wordmark left, save and share right. */}
       <div className="flex items-center justify-between border-b border-neutral-100 px-3 py-3 sm:px-5">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/images/logo-black.png" alt="" className="h-3.5 w-auto" />
+        <img src="/images/nekreta-logo-black.png" alt="" className="h-3.5 w-auto" />
         <div className="flex gap-1.5">
           <span className="inline-flex items-center gap-1 rounded-full border border-neutral-200 px-2.5 py-1 text-[11px] font-medium">
             <Bookmark className="h-3 w-3" />

@@ -20,5 +20,9 @@ export async function generateMetadata({
 }
 
 export default function MySearchesPage() {
-  return <MySearchesList />;
+  return (
+    <div className="page-slide">
+      <MySearchesList />
+    </div>
+  );
 }

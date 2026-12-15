@@ -561,10 +561,10 @@ export function DecisionReport({ shared }: { shared?: SharedReportView } = {}) {
     <div ref={reportRef} tabIndex={-1} className="outline-none">
       <PrintExpandDetails />
 
-      {/* Top row: the Realt AI wordmark where the site header shows it, plus save, share and settings */}
+      {/* Top row: the Nekreta wordmark where the site header shows it, plus save, share and settings */}
       <div className="px-4 pt-3 sm:px-6 sm:pt-4">
         <div className="mx-auto flex min-h-14 max-w-6xl items-center justify-between gap-3 px-1 sm:px-5">
-          <Link href="/" className="flex shrink-0 items-center" aria-label="Realt AI">
+          <Link href="/" className="flex shrink-0 items-center" aria-label="Nekreta">
             {context?.audience === "broker" ? <WorkLockup size="md" /> : <Logo className="h-4 sm:h-5" />}
           </Link>
           <div className="flex shrink-0 items-center gap-2 print:hidden">
@@ -672,7 +672,7 @@ export function DecisionReport({ shared }: { shared?: SharedReportView } = {}) {
                     <span className="absolute inset-0 flex items-center justify-center text-3xl font-bold tabular-nums">{best ? report.realtScore : "–"}</span>
                   </div>
                   <div>
-                    <p className="text-xs font-semibold uppercase tracking-[0.08em] text-muted-foreground">Realt Score</p>
+                    <p className="text-xs font-semibold uppercase tracking-[0.08em] text-muted-foreground">Nekreta Score</p>
                     <p className="mt-1 text-[15px] leading-snug">{best ? tr(`score.${scoreTier(report.realtScore)}`) : tr("score.none")}</p>
                   </div>
                 </div>

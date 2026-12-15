@@ -2,22 +2,22 @@
   "home": {
     "intro": {
       "heading": "Hel meesha aad ka tirsan tahay",
-      "text": "Realt AI waxaa lagu aasaasay rumaysadka ah in raadinta guri ay ahaato wax ka badan helitaanka meel lagu noolaado. Waa inay noqotaa helitaanka meel noloshu runtii ku koraan karto.",
+      "text": "Nekreta waxaa lagu aasaasay rumaysadka ah in raadinta guri ay ahaato wax ka badan helitaanka meel lagu noolaado. Waa inay noqotaa helitaanka meel noloshu runtii ku koraan karto.",
       "scroll": "Hoos u dhaadhac"
     },
     "hero": {
       "heading": "Ma raadinaysaa guri cusub? Waxaad timid meeshii saxda ahayd.",
-      "paragraph1": "Haddii aad rabto inaad kirayso aqal, iibsato gurigaagii ugu horreeyay ama hesho meel aad bilow cusub ka samayso, Realt AI ayaa kaa caawinaysa safarka guri raadinta oo dhan. Baadh fursado cusub, hel xaafado ku habboon habka noloshaada, oo hel caawimaad aad ku hesho guri adiga kugu habboon – ma aha warqad keliya, ee nolol maalmeedka.",
-      "paragraph2": "Waxa ugu fiican? Realt AI waa bilaash dhammaystiran dadka guri raadinaya. Ma jiraan lacag qarsoon, kor-u-qaadis lacag leh ama kharash dheeraad ah. Waxaan halkan u joognaa inaan kaa caawinno helitaanka meesha saxda ah – waana inaysan waxba kugu kicin.",
+      "paragraph1": "Haddii aad rabto inaad kirayso aqal, iibsato gurigaagii ugu horreeyay ama hesho meel aad bilow cusub ka samayso, Nekreta ayaa kaa caawinaysa safarka guri raadinta oo dhan. Baadh fursado cusub, hel xaafado ku habboon habka noloshaada, oo hel caawimaad aad ku hesho guri adiga kugu habboon – ma aha warqad keliya, ee nolol maalmeedka.",
+      "paragraph2": "Waxa ugu fiican? Nekreta waa bilaash dhammaystiran dadka guri raadinaya. Ma jiraan lacag qarsoon, kor-u-qaadis lacag leh ama kharash dheeraad ah. Waxaan halkan u joognaa inaan kaa caawinno helitaanka meesha saxda ah – waana inaysan waxba kugu kicin.",
       "cta": "Hel gurigayga xiga"
     },
     "showcase": {
-      "label": "Laptop iyo taleefan oo muujinaya isla sheekaysiga Realt AI. Qof ayaa qoraya meesha uu rabo inuu ku noolaado, wuxuu helayaa 87 boqolkiiba is-waafaqid, wuxuuna ogaanayaa in app-ka Realt AI uu soo baxayo 15 Febraayo 2027.",
+      "label": "Laptop iyo taleefan oo muujinaya isla sheekaysiga Nekreta. Qof ayaa qoraya meesha uu rabo inuu ku noolaado, wuxuu helayaa 87 boqolkiiba is-waafaqid, wuxuuna ogaanayaa in app-ka Nekreta uu soo baxayo 15 Febraayo 2027.",
       "newSearch": "Raadin cusub",
       "history": "Sheekaysiyadii u dambeeyay",
       "syncedPhone": "La jaanqaaday taleefanka",
       "syncedLaptop": "La jaanqaaday laptop-ka",
-      "placeholder": "U qor Realt AI…",
+      "placeholder": "U qor Nekreta…",
       "bestMatch": "Is-waafaqidda ugu fiican",
       "home": "Aqal iftiin leh oo hal qol jiif iyo balakoon leh",
       "homeFacts": "Södermalm · 54 m² · 3,950,000 kr",
@@ -26,7 +26,7 @@
         "q2": "Fiican. Ma rabtaa inaad kirayso mise iibsato?",
         "a2": "Iibsasho, hal qol jiif oo balakoon leh",
         "found": "Waan eegay guryaha, waxaanan helay kan sida ugu fiican kuugu habboon.",
-        "app": "Haddaba, sir: Realt AI waxay u imanaysaa app ahaan iPhone iyo Android 15 Febraayo 2027. 📱"
+        "app": "Haddaba, sir: Nekreta waxay u imanaysaa app ahaan iPhone iyo Android 15 Febraayo 2027. 📱"
       }
     },
     "about": {
@@ -35,11 +35,11 @@
       "cols": {
         "what": {
           "title": "Waxa aan qabanno",
-          "text": "Realt AI waxay fahantaa baahiyahaaga, miisaaniyaddaada iyo noloshaada maalinlaha ah, waxayna helaysaa guryaha runtii kugu habboon. Talo kasta waa la sharxaa, si aad u ogaato sababta."
+          "text": "Nekreta waxay fahantaa baahiyahaaga, miisaaniyaddaada iyo noloshaada maalinlaha ah, waxayna helaysaa guryaha runtii kugu habboon. Talo kasta waa la sharxaa, si aad u ogaato sababta."
         },
         "money": {
           "title": "Sida aan lacag u samayno",
-          "text": "Realt AI waa bilaash dadka guri raadinaya, waana sii ahaanaysaa. Waxaan lacag ka helnaa iskaashiga dillaaliinta guryaha iyo shirkadaha guryaha, weligeed adiga kaama helno."
+          "text": "Nekreta waa bilaash dadka guri raadinaya, waana sii ahaanaysaa. Waxaan lacag ka helnaa iskaashiga dillaaliinta guryaha iyo shirkadaha guryaha, weligeed adiga kaama helno."
         },
         "vision": {
           "title": "Aragtideena",
@@ -61,26 +61,26 @@
       "hours": "saacadood",
       "minutes": "daqiiqo",
       "seconds": "ilbiriqsi",
-      "launched": "Realt AI waa la bilaabay.",
+      "launched": "Nekreta waa la bilaabay.",
       "waitlist": {
         "heading": "Ku biir liiska sugitaanka",
-        "description": "Geli iimaylkaaga, waxaanan kuu soo diri doonnaa hal fariin marka Realt AI la bilaabo.",
+        "description": "Geli iimaylkaaga, waxaanan kuu soo diri doonnaa hal fariin marka Nekreta la bilaabo.",
         "placeholder": "Ciwaankaaga iimaylka",
         "button": "Ku biir",
         "sending": "Waa lagu darayaa…",
-        "success": "Waxaad ku jirtaa liiska. Waxaan kuu soo diri doonnaa iimayl marka Realt AI la bilaabo.",
+        "success": "Waxaad ku jirtaa liiska. Waxaan kuu soo diri doonnaa iimayl marka Nekreta la bilaabo.",
         "invalid": "Fadlan geli iimayl sax ah.",
         "error": "Wax baa khaldamay. Fadlan isku day mar kale.",
         "consent": "Iimaylkaaga waxaan u isticmaalnaa oo keliya inaan kuu sheegno bilaabidda."
       }
     },
     "how": {
-      "heading": "Sidee ayay Realt AI u shaqaysaa?",
-      "subheading": "Inta badan adeegyada raadintu waxay ku tusaan guryo. Realt AI waxay ka bilaabataa adiga: waxay bartaa waxa muhiimka ah, si daacad ah ayay u miisaamtaa, oo talo kasta way sharxdaa.",
+      "heading": "Sidee ayay Nekreta u shaqaysaa?",
+      "subheading": "Inta badan adeegyada raadintu waxay ku tusaan guryo. Nekreta waxay ka bilaabataa adiga: waxay bartaa waxa muhiimka ah, si daacad ah ayay u miisaamtaa, oo talo kasta way sharxdaa.",
       "steps": {
         "describe": {
           "title": "Waxay kugu fahantaa erayo fudud",
-          "description": "U qor sida aad u hadasho. Realt AI waxay erayadaada ka akhridaa miisaaniyadda, socdaalka shaqada, booska, habka nolosha iyo waxyaabaha aadan aqbalayn, waxayna u beddeshaa muuqaal habaysan."
+          "description": "U qor sida aad u hadasho. Nekreta waxay erayadaada ka akhridaa miisaaniyadda, socdaalka shaqada, booska, habka nolosha iyo waxyaabaha aadan aqbalayn, waxayna u beddeshaa muuqaal habaysan."
         },
         "weights": {
           "title": "Waxay bartaa waxa ugu muhiimsan",
@@ -88,7 +88,7 @@
         },
         "conflicts": {
           "title": "Waxay arkaysaa isku dhacyada adiga kahor",
-          "description": "Markay laba rabitaan is diidaan, Realt AI isla markiiba way kuu sheegtaa oo kaa caawisaa inaad doorato, halkii ay iska yeeli lahayd inaad wax walba heli karto."
+          "description": "Markay laba rabitaan is diidaan, Nekreta isla markiiba way kuu sheegtaa oo kaa caawisaa inaad doorato, halkii ay iska yeeli lahayd inaad wax walba heli karto."
         },
         "score": {
           "title": "Guri kasta si hufan ayay u qiimaysaa",
@@ -138,7 +138,7 @@
         },
         "report": {
           "title": "Warbixintaada go'aanka",
-          "text": "Marka Realt AI ay ku barato, waxaad helaysaa warbixin ay ku jiraan guryaha sida ugu fiican kuugu habboon, sababta ay kuugu habboon yihiin iyo waxa laga yaabo inaad tanaasul ka samayso. Kaydi ama la wadaag qofka aad la noolaan doonto.",
+          "text": "Marka Nekreta ay ku barato, waxaad helaysaa warbixin ay ku jiraan guryaha sida ugu fiican kuugu habboon, sababta ay kuugu habboon yihiin iyo waxa laga yaabo inaad tanaasul ka samayso. Kaydi ama la wadaag qofka aad la noolaan doonto.",
           "label": "Warbixin go'aan oo is-waafaqidda ugu fiican ay tahay aqal iftiin leh oo laba qol jiif iyo balakoon leh 87%, oo leh sababaha u roon iyo kuwa ka soo horjeeda, iyo laba doorasho oo kale 81% iyo 74%.",
           "visual": {
             "save": "Kaydi",
@@ -160,7 +160,7 @@
     },
     "finalCta": {
       "heading": "Haddaba maxaad sugaysaa? Hel guriga riyadaada.",
-      "text": "Dhawr daqiiqo ayay qaadanaysaa inaad u sheegto Realt AI waxa kuu muhiimka ah. Bilaash dhammaystiran, shuruud qarsoon ma leh.",
+      "text": "Dhawr daqiiqo ayay qaadanaysaa inaad u sheegto Nekreta waxa kuu muhiimka ah. Bilaash dhammaystiran, shuruud qarsoon ma leh.",
       "steps": {
         "tell": "Noo sheeg waxa aad rabto",
         "report": "Hel warbixintaada go'aanka",
@@ -169,12 +169,12 @@
       "button": "Bilow"
     },
     "work": {
-      "heading": "Ma ka shaqaysaa ganacsiga guryaha? Eeg Realt AI Work.",
+      "heading": "Ma ka shaqaysaa ganacsiga guryaha? Eeg Nekreta Work.",
       "text": "AI caawisa shirkadaha guryaha iyo dhismaha shaqadooda maalinlaha ah, laga bilaabo otomaatig ilaa qalab caqli badan. Si shaqadaadu u fududaato oo u dhaqsato.",
-      "text2": "Shaqada badankeeda waxay ku baxdaa hawlo isku mid ah oo soo noqnoqda: ururinta macluumaadka, diyaarinta dukumentiyada iyo ka jawaabidda isla su'aalaha. Realt AI Work ayaa qabata qaybahaas, si aad waqtigaaga u siiso waxa runtii adiga u baahan.",
-      "status": "Hadda la dhisayaa: Realt AI Work dillaaliinta guryaha",
+      "text2": "Shaqada badankeeda waxay ku baxdaa hawlo isku mid ah oo soo noqnoqda: ururinta macluumaadka, diyaarinta dukumentiyada iyo ka jawaabidda isla su'aalaha. Nekreta Work ayaa qabata qaybahaas, si aad waqtigaaga u siiso waxa runtii adiga u baahan.",
+      "status": "Hadda la dhisayaa: Nekreta Work dillaaliinta guryaha",
       "tablet": {
-        "label": "Tablet uu ku shaqaynayo Realt AI Work kulan macmiil: dillaalku wuxuu qorayaa waxa macmiilku raadinayo, Work wuxuu doortaa saddexda guri ee xafiiska ugu habboon, warbixintana waxaa loo diraa macmiilka.",
+        "label": "Tablet uu ku shaqaynayo Nekreta Work kulan macmiil: dillaalku wuxuu qorayaa waxa macmiilku raadinayo, Work wuxuu doortaa saddexda guri ee xafiiska ugu habboon, warbixintana waxaa loo diraa macmiilka.",
         "office": "Xafiiskaaga dillaalka",
         "nav": {
           "meeting": "Kulanka macmiilka",
@@ -219,7 +219,7 @@
           "text": "Dukumentiyo caqli badan iyo hawlo soo noqnoqda oo ka yar shaqada maalinlaha ah, laga bilaabo qorshaynta ilaa wareejinta."
         }
       },
-      "instagram": "Raac Realt AI Work Instagram-ka"
+      "instagram": "Raac Nekreta Work Instagram-ka"
     }
   },
   "nav": {
@@ -227,8 +227,8 @@
     "findMyHome": "Hel gurigayga"
   },
   "footer": {
-    "tagline": "Realt AI waxay kaa caawisaa inaad fahanto mudnaantaada ka hor intaadan eegin guryaha.",
-    "copyright": "© {year} Realt AI. Xuquuqda oo dhan way dhowran tahay.",
+    "tagline": "Nekreta waxay kaa caawisaa inaad fahanto mudnaantaada ka hor intaadan eegin guryaha.",
+    "copyright": "© {year} Nekreta. Xuquuqda oo dhan way dhowran tahay.",
     "privacyLink": "Siyaasadda asturnaanta",
     "termsLink": "Shuruudaha isticmaalka",
     "contactHeading": "Nala soo xiriir",
@@ -237,8 +237,8 @@
     "legalNav": "Xiriiriyeyaasha sharciga"
   },
   "metadata": {
-    "title": "Realt AI – Gaar go'aanno guri oo ka wanaagsan",
-    "description": "Realt AI waa kaaliye go'aan oo caqli leh oo kaa caawiya inaad fahanto mudnaantaada, miisaanto faa'iidooyinka iyo khasaarooyinka, oo si kalsooni leh u doorato guriga saxda ah."
+    "title": "Nekreta – Gaar go'aanno guri oo ka wanaagsan",
+    "description": "Nekreta waa kaaliye go'aan oo caqli leh oo kaa caawiya inaad fahanto mudnaantaada, miisaanto faa'iidooyinka iyo khasaarooyinka, oo si kalsooni leh u doorato guriga saxda ah."
   },
   "common": {
     "skipToContent": "U gudub nuxurka ugu muhiimsan"
@@ -278,20 +278,20 @@
   },
   "onboarding": {
     "metaTitle": "Noo sheeg waxaad raadinayso",
-    "metaDescription": "Sharax mudnaantaada si Realt AI u fahmo waxa kuu muhiimka ah.",
+    "metaDescription": "Sharax mudnaantaada si Nekreta u fahmo waxa kuu muhiimka ah.",
     "progressLabel": "Horumarka bilowga",
     "describe": {
       "heading": "Noo sheeg waxaad raadinayso",
       "description": "Ku sharax gurigaaga ku habboon ereyadaada. Ku dar waxa ugu muhiimsan — miisaaniyadda, safarka shaqada, booska, nabadgelyada, dugsiyada ama hab-nololeedka.",
       "label": "Mudnaantaada",
       "placeholder": "Waxaan nahay qoys afar qof ah oo raadinaya guri 3–4 qol jiif ah oo ka yar 6 000 000 kr, ugu badnaan 30 daqiiqo baabuur ah oo u jira bartamaha, xaafad deggan oo qoysaska ku habboon oo leh dugsiyo wanaagsan. Beer way fiicnaan lahayd, waxaanan diidaynaa wax kasta oo aan lahayn meel baabuur la dhigto.",
-      "hint": "Realt AI wuxuu isticmaalaa oo keliya waxaad halkan ku qorto — ma abuurayo faahfaahin aadan sheegin.",
+      "hint": "Nekreta wuxuu isticmaalaa oo keliya waxaad halkan ku qorto — ma abuurayo faahfaahin aadan sheegin.",
       "submit": "Sii wad",
       "submitting": "Waxaa la fahmayaa mudnaantaada…"
     },
     "review": {
       "heading": "Dib u eeg mudnaantaada",
-      "description": "Kani waa waxa Realt AI fahmay. Wax kasta beddel ka hor intaanan raadin guryo kugu habboon.",
+      "description": "Kani waa waxa Nekreta fahmay. Wax kasta beddel ka hor intaanan raadin guryo kugu habboon.",
       "offlineTitle": "Wuxuu ku shaqaynayaa hab aan khadka ahayn",
       "offlineDescription": "Ma jiro moodel AI ah oo la dejiyay, sidaa darteed mudnaanta waxaa lagu soo saaray akhriye fudud oo xeerar ku salaysan. Si taxaddar leh dib ugu eeg meelaha hoose.",
       "back": "Dib u noqo",
@@ -327,7 +327,7 @@
     },
     "summary": {
       "heading": "Kani waa waxa aan fahamnay",
-      "description": "Kani waa waxa Realt AI u isticmaali doono inuu helo oo qiimeeyo guryaha kugu habboon.",
+      "description": "Kani waa waxa Nekreta u isticmaali doono inuu helo oo qiimeeyo guryaha kugu habboon.",
       "budget": "Miisaaniyadda",
       "commute": "Safarka",
       "commuteValue": "{mode}, ilaa {minutes} daqiiqo",
@@ -439,7 +439,7 @@
       "headlineBest": "{title} ayaa kuugu habboon.",
       "basis1": "Waxaa lagu dhisay jawaabahaaga.",
       "basis2": "Waxaa la sameeyay {date}.",
-      "basis3": "Realt AI kuuma doorto, wuxuu muujiyaa waxa taageeraya iyo waxa ka soo horjeeda.",
+      "basis3": "Nekreta kuuma doorto, wuxuu muujiyaa waxa taageeraya iyo waxa ka soo horjeeda.",
       "nextStep": "Tallaabada xigta",
       "agent": {
         "shownBy": "Waxaa soo bandhigay {name}.",
@@ -549,7 +549,7 @@
       "headlineWithChecks": "{title} ayaa kuugu habboon – laakiin marka hore hubi {count, plural, one {hal arrin} other {# arrimood}}.",
       "headlineClean": "{title} ayaa kuugu habboon, oo ma jiro wax weyn oo hor taagan.",
       "headlineNone": "Wax la heli karo oo si fiican kuugu habboon weli ma jiro – waa kan waxa beddeli kara taas.",
-      "basis": "Waxaa lagu dhisay jawaabahaaga. Waxaa la sameeyay {date}. Realt AI kuuma doorto, wuxuu muujiyaa waxa taageeraya iyo waxa ka soo horjeeda.",
+      "basis": "Waxaa lagu dhisay jawaabahaaga. Waxaa la sameeyay {date}. Nekreta kuuma doorto, wuxuu muujiyaa waxa taageeraya iyo waxa ka soo horjeeda.",
       "bestMatch": "KAN UGU HABBOON",
       "ofCount": "1 ka mid ah {count} guri",
       "compareLink": "Eeg sababta, oo la barbar dhig kuwa kale →",
@@ -616,10 +616,10 @@
       "checkHeadingFor": "Liiska hubinta {title}",
       "checkProgress": "{done} ka mid ah {total} waa la dhammeeyay · calaamadaha waxaa lagu kaydiyaa qalabkan",
       "openQuestions": "Su'aalo adiga keligaa ka jawaabi karto",
-      "askHeading": "Realt AI wax ka weydii warbixinta",
+      "askHeading": "Nekreta wax ka weydii warbixinta",
       "askHint": "Tusaale: «Maxaa dhacaya haddii aan miisaaniyadda wax yar kor u qaadno?»",
       "askCta": "Fur sheekada",
-      "disclaimer": "Realt AI waa caawimaad go'aan, ma aha talo maaliyadeed ama sharci. Xayeysiisyada la muujiyay waa tusaalooyin ilaa xayeysiisyo dhab ah la xiriiriyo. Hubi faahfaahinta muhiimka ah ka hor intaadan go'aansan.",
+      "disclaimer": "Nekreta waa caawimaad go'aan, ma aha talo maaliyadeed ama sharci. Xayeysiisyada la muujiyay waa tusaalooyin ilaa xayeysiisyo dhab ah la xiriiriyo. Hubi faahfaahinta muhiimka ah ka hor intaadan go'aansan.",
       "photos": {
         "gallery": "bandhig sawirro",
         "alt": "{title}, sawirka {number} ka mid ah {total}",
@@ -652,9 +652,9 @@
       "sharedFrom": "Warbixin ka timid {office}. Xiriirku wuu shaqaynayaa ilaa {date}.",
       "sharedPrivacy": {
         "title": "Ku saabsan xogtaada",
-        "text": "Warbixintan waxaa sameeyay {office} iyadoo la adeegsanayo Realt AI, iyadoo lagu salaynayo waxaad u sheegtay dillaalka. {office} ayaa mas'uul ka ah xogtaada, Realt AI-na wuxuu u maamulaa oo keliya si uu kuu tuso warbixintan. Waxaa lagu furi karaa oo keliya xiriirkan, waxaana la tirtiraa 30 maalmood kadib. Haddii aad rabto in la tirtiro goor hore, ama aad su'aalo ka qabto xogtaada, la xiriir dillaalkaaga."
+        "text": "Warbixintan waxaa sameeyay {office} iyadoo la adeegsanayo Nekreta, iyadoo lagu salaynayo waxaad u sheegtay dillaalka. {office} ayaa mas'uul ka ah xogtaada, Nekreta-na wuxuu u maamulaa oo keliya si uu kuu tuso warbixintan. Waxaa lagu furi karaa oo keliya xiriirkan, waxaana la tirtiraa 30 maalmood kadib. Haddii aad rabto in la tirtiro goor hore, ama aad su'aalo ka qabto xogtaada, la xiriir dillaalkaaga."
       },
-      "disclaimerBroker": "Realt AI waa taageero go'aan, ma aha talo maaliyadeed ama sharci. Ka hubi faahfaahinta muhiimka ah dillaalka ka hor intaadan go'aansan.",
+      "disclaimerBroker": "Nekreta waa taageero go'aan, ma aha talo maaliyadeed ama sharci. Ka hubi faahfaahinta muhiimka ah dillaalka ka hor intaadan go'aansan.",
       "perMonth": "{price} bishii",
       "commuteNoWorkplace": "Lama sheegin goob shaqo ama dugsi, sidaa darteed safarka lama xisaabin",
       "question": {
@@ -683,11 +683,11 @@
         }
       },
       "empty": {
-        "noneInArea": "Weli ma jiraan guryo {place} ku yaal Realt AI. Isku day aag ballaaran ama magaalo kale.",
-        "noneForRent": "Weli ma jiraan guryo kiro ah oo ku habboon Realt AI. Isku day inaad raadiso iibsasho, ama soo noqo marka mulkiileyaal badan ku biiraan.",
+        "noneInArea": "Weli ma jiraan guryo {place} ku yaal Nekreta. Isku day aag ballaaran ama magaalo kale.",
+        "noneForRent": "Weli ma jiraan guryo kiro ah oo ku habboon Nekreta. Isku day inaad raadiso iibsasho, ama soo noqo marka mulkiileyaal badan ku biiraan.",
         "noneForSale": "Weli ma jiraan guryo iib ah oo ku habboon. Isku day inaad raadiso kiro.",
         "allExcluded": "Hadda ma jiro guri buuxiya shuruudahaaga, inta badan miisaaniyadda ama shuruud diidmo dartood. Isku day inaad mid ka mid ah ku beddesho sheekada.",
-        "brokerNoListings": "Hay'adda weli guryo kuma laha Realt AI.",
+        "brokerNoListings": "Hay'adda weli guryo kuma laha Nekreta.",
         "cta": "Ka beddel raadinta sheekada"
       },
       "conflict": {
@@ -947,7 +947,7 @@
     },
     "openQuestions": {
       "heading": "Su'aalo muhiim ah oo aan laga jawaabin",
-      "description": "Realt AI kuuma doorto — kuwani waa meelaha banaan ee mudan inaad adigu xalliso ka hor intaadan si buuxda ugu kalsoonaan warbixintan.",
+      "description": "Nekreta kuuma doorto — kuwani waa meelaha banaan ee mudan inaad adigu xalliso ka hor intaadan si buuxda ugu kalsoonaan warbixintan.",
       "empty": "Ma jiro wax muhiim ah oo weli aan la xallin — warbixintan waxay ku dhisan tahay sawir dhammaystiran."
     },
     "matches": {
@@ -1010,7 +1010,7 @@
       "error": "Wax baa khaldamay. Fadlan isku day mar kale.",
       "firstNameLabel": "Magaca hore",
       "lastNameLabel": "Magaca dambe",
-      "displayNameLabel": "Maxay Realt AI kugu magacaabaa?",
+      "displayNameLabel": "Maxay Nekreta kugu magacaabaa?",
       "displayNamePlaceholder": "Naanaystaada",
       "ageConfirm": "Waxaan xaqiijinayaa inaan ahay 13 jir ama ka weyn.",
       "namesRequired": "Fadlan geli magacaaga hore iyo kan dambe.",
@@ -1019,7 +1019,7 @@
   },
   "resetPassword": {
     "metaTitle": "Dib u deji furaha sirtaada",
-    "metaDescription": "Deji furo sir cusub oo loogu talagalay akoonkaaga Realt AI.",
+    "metaDescription": "Deji furo sir cusub oo loogu talagalay akoonkaaga Nekreta.",
     "heading": "Deji furo sir cusub",
     "subheading": "Dooro furo sir cusub oo akoonkaaga ah.",
     "notConfigured": "Dib-u-dejinta furaha sirta weli lama dejin.",
@@ -1069,10 +1069,10 @@
     "upTo": "ilaa {max}"
   },
   "assistant": {
-    "name": "Caawiyaha Realt AI",
-    "metaTitle": "Caawiyaha Realt AI",
-    "metaDescription": "La sheekayso Caawiyaha Realt AI oo ku saabsan gurigaad raadinayso.",
-    "greeting": "Haye! Waxaan ahay Caawiyaha Realt AI. Iiga sheekee gurigaad raadinayso — miisaaniyadda, safarka, booska, nabadgelyada, dugsiyada ama hab-nololeedka — ereyadaada.",
+    "name": "Caawiyaha Nekreta",
+    "metaTitle": "Caawiyaha Nekreta",
+    "metaDescription": "La sheekayso Caawiyaha Nekreta oo ku saabsan gurigaad raadinayso.",
+    "greeting": "Haye! Waxaan ahay Caawiyaha Nekreta. Iiga sheekee gurigaad raadinayso — miisaaniyadda, safarka, booska, nabadgelyada, dugsiyada ama hab-nololeedka — ereyadaada.",
     "placeholder": "Sharax gurigaaga ku habboon…",
     "inputLabel": "Fariintaada",
     "send": "Dir",
@@ -1107,11 +1107,11 @@
     "composerMenu": "Doorashooyin kale",
     "forBrokers": "Dillaaliinta guryaha",
     "workTagline": "Dillaaliinta guryaha",
-    "forBrokersText": "Ku fur Realt AI dillaaliinta sheeko gaar ah.",
+    "forBrokersText": "Ku fur Nekreta dillaaliinta sheeko gaar ah.",
     "forSeekers": "Kuwa guri raadinaya",
     "forSeekersText": "Ku noqo sheekada dadka guri raadinaya.",
-    "metaTitleBroker": "Realt AI dillaaliinta guryaha",
-    "metaDescriptionBroker": "La sheekayso Realt AI oo ku saabsan xayeysiisyadaada iyo iibsadayaashaada.",
+    "metaTitleBroker": "Nekreta dillaaliinta guryaha",
+    "metaDescriptionBroker": "La sheekayso Nekreta oo ku saabsan xayeysiisyadaada iyo iibsadayaashaada.",
     "tenureAckRentArea": "Waa fahmay, waxaad rabtaa inaad kiraysato aagga {area} ee {city}. Raadintayada halkaas ayaan dhigayaa.",
     "tenureAckBuyArea": "Waa fahmay, waxaad rabtaa inaad iibsato aagga {area} ee {city}. Raadintayada halkaas ayaan dhigayaa.",
     "firstQuestion": "Xagee rabtaa inaad ku noolaato? Ii sheeg meesha iyo magaalada.",
@@ -1127,7 +1127,7 @@
     "startLate": "Aan helno gurigaaga xiga, {name}.",
     "startLateNoName": "Aan helno gurigaaga xiga.",
     "you": "Adiga",
-    "disclaimer": "Realt AI wuu qaldami karaa. Hubi faahfaahinta muhiimka ah ka hor intaadan go'aanka gurigaaga gaarin.",
+    "disclaimer": "Nekreta wuu qaldami karaa. Hubi faahfaahinta muhiimka ah ka hor intaadan go'aanka gurigaaga gaarin.",
     "tenureAckRent": "Waa fahmay, waxaad rabtaa inaad kiraysato {place}. Raadintayada waxaan u dhigayaa {place}.",
     "tenureAckBuy": "Waa fahmay, waxaad rabtaa inaad iibsato {place}. Raadintayada waxaan u dhigayaa {place}.",
     "scopeAsk": "Ma raadiyaa {area} oo keliya, mise sidoo kale aagagga ku xiga, laga yaabee xoogaa ka ballaaran? Adiga ayaa go'aansanaya, hadhowna waad beddeli kartaa.",
@@ -1489,11 +1489,11 @@
   },
   "settings": {
     "metaTitle": "Dejinta",
-    "metaDescription": "Beddel muuqaalka iyo luqadda Realt AI.",
+    "metaDescription": "Beddel muuqaalka iyo luqadda Nekreta.",
     "title": "Dejinta",
     "back": "Ku noqo sheekada",
     "appearance": "Muuqaalka",
-    "appearanceDescription": "Dooro sida Realt AI u ekaado. «Nidaamka» wuxuu raacaa qalabkaaga.",
+    "appearanceDescription": "Dooro sida Nekreta u ekaado. «Nidaamka» wuxuu raacaa qalabkaaga.",
     "language": "Luqadda",
     "languageDescription": "Dooro luqadda abka lagu muujiyo.",
     "moreSoon": "Dejin badan ayaa imanaysa.",
@@ -1519,7 +1519,7 @@
   },
   "profile": {
     "metaTitle": "Astaanta",
-    "metaDescription": "Akoonkaaga Realt AI.",
+    "metaDescription": "Akoonkaaga Nekreta.",
     "title": "Astaanta",
     "back": "Ku noqo sheekada",
     "email": "Iimayl",
@@ -1531,10 +1531,10 @@
     "name": "Magac",
     "nameDescription": "Magaca ku xiran akoonkaaga",
     "displayName": "Naanays",
-    "displayNameDescription": "Waxa Realt AI kugu magacaabo",
+    "displayNameDescription": "Waxa Nekreta kugu magacaabo",
     "emailDescription": "Ciwaanka iimaylka ee ku xiran akoonkaaga",
     "plan": "Qorshe",
-    "planDescription": "Realt AI waa bilaash qof kasta oo guri raadinaya",
+    "planDescription": "Nekreta waa bilaash qof kasta oo guri raadinaya",
     "planValue": "Bilaash"
   }
 }

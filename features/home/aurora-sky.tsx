@@ -5,8 +5,8 @@ import { useEffect, useRef } from "react";
 /**
  * A night sky with the northern lights, as if you lie in the snow and look up.
  * Drawn live with WebGL so the curtains slowly fold, the rays shimmer and the
- * stars twinkle. With reduced motion it is one still frame. Without WebGL the
- * dark background of the parent shows through.
+ * stars twinkle. It keeps moving even when the computer asks for less motion,
+ * because the motion is the point. Without WebGL the dark background of the parent shows through.
  */
 
 const VERTEX = "attribute vec2 p;void main(){gl_Position=vec4(p,0.0,1.0);}";
@@ -150,7 +150,7 @@ export function AuroraSky({ className }: { className?: string }) {
     const uRes = gl.getUniformLocation(program, "uRes");
     const uTime = gl.getUniformLocation(program, "uTime");
 
-    const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const still = false;
     let frame = 0;
     let sized = false;
     let elapsed = 0;
