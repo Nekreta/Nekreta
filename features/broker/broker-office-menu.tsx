@@ -7,6 +7,7 @@ import { useTheme } from "next-themes";
 
 import { LanguageList } from "@/components/language-list";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
+import { SignOutConfirm, SIGN_OUT_ITEM_CLASS } from "@/components/sign-out-confirm";
 import { usePathname, useRouter } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
 import type { BrokerOfficeInfo } from "@/types/broker";
@@ -15,11 +16,11 @@ const THEMES = ["light", "dark", "system"] as const;
 const THEME_KEYS = { light: "themeLight", dark: "themeDark", system: "themeSystem" } as const;
 
 /** Round badge with the agency's first letter, same look as the account avatar. */
-function OfficeAvatar({ name }: { name: string }) {
+function OfficeAvatar({ name, large = false }: { name: string; large?: boolean }) {
   return (
     <span
       aria-hidden="true"
-      className="inline-flex h-8 w-8 shrink-0 select-none items-center justify-center rounded-full border border-border bg-muted text-sm font-semibold text-foreground"
+      className={`inline-flex ${large ? "h-9 w-9 text-[15px]" : "h-8 w-8 text-sm"} shrink-0 select-none items-center justify-center rounded-full border border-border bg-muted font-semibold text-foreground`}
     >
       {name.trim().charAt(0).toUpperCase()}
     </span>
@@ -31,9 +32,11 @@ function OfficeAvatar({ name }: { name: string }) {
  * seekers' chat: the agency's name, a menu with Settings (language, e.g.
  * English for a client from abroad, and theme) and Sign out.
  */
-export function BrokerOfficeMenu({ office, onSignOut }: { office: BrokerOfficeInfo; onSignOut?: () => void }) {
+/** compact: only the office circle, for the collapsed menu rail. */
+export function BrokerOfficeMenu({ office, onSignOut, compact = false }: { office: BrokerOfficeInfo; onSignOut?: () => void; compact?: boolean }) {
   const t = useTranslations("assistant.brokerMenu");
   const [open, setOpen] = useState(false);
+  const [confirmSignOut, setConfirmSignOut] = useState(false);
   const [settingsOpen, setSettingsOpen] = useState(false);
   const rootRef = useRef<HTMLDivElement>(null);
 
@@ -58,11 +61,12 @@ export function BrokerOfficeMenu({ office, onSignOut }: { office: BrokerOfficeIn
 
   return (
     <div ref={rootRef} className="relative">
+      {onSignOut && <SignOutConfirm open={confirmSignOut} onOpenChange={setConfirmSignOut} onConfirm={onSignOut} />}
       {open && (
         <div
           role="menu"
           aria-label={t("menuLabel")}
-          className="absolute bottom-full left-0 right-0 z-50 mb-2 rounded-xl border border-border bg-background p-1.5 shadow-lg"
+          className={compact ? "absolute bottom-0 left-full z-50 ml-2 w-60 rounded-xl border border-border bg-background p-1.5 shadow-lg" : "absolute bottom-full left-0 right-0 z-50 mb-2 rounded-xl border border-border bg-background p-1.5 shadow-lg"}
         >
           <div className="flex items-center gap-3 px-3 py-2">
             <OfficeAvatar name={office.name} />
@@ -87,10 +91,10 @@ export function BrokerOfficeMenu({ office, onSignOut }: { office: BrokerOfficeIn
               <button
                 type="button"
                 role="menuitem"
-                className={itemClass}
+                className={SIGN_OUT_ITEM_CLASS}
                 onClick={() => {
                   setOpen(false);
-                  onSignOut();
+                  setConfirmSignOut(true);
                 }}
               >
                 <LogOut className="h-4 w-4" aria-hidden="true" />
@@ -105,10 +109,11 @@ export function BrokerOfficeMenu({ office, onSignOut }: { office: BrokerOfficeIn
         aria-haspopup="menu"
         aria-expanded={open}
         onClick={() => setOpen((value) => !value)}
-        className="flex w-full items-center gap-3 rounded-lg px-2 py-2 text-left hover:bg-muted"
+        aria-label={compact ? office.name : undefined}
+        className={compact ? "flex h-10 w-10 items-center justify-center rounded-xl hover:bg-muted" : "flex w-full items-center gap-3 rounded-xl px-2.5 py-2.5 text-left hover:bg-muted dark:bg-neutral-800 dark:hover:bg-neutral-700"}
       >
-        <OfficeAvatar name={office.name} />
-        <span className="min-w-0 truncate text-sm font-medium">{office.name}</span>
+        <OfficeAvatar name={office.name} large={!compact} />
+        {!compact && <span className="min-w-0 truncate text-base font-semibold">{office.name}</span>}
       </button>
 
       <BrokerSettingsDialog office={office} open={settingsOpen} onOpenChange={setSettingsOpen} />

@@ -25,6 +25,7 @@ import type {
   UserPriorities,
 } from "@/types";
 import { PRIORITY_FIELD_ORDER } from "@/types";
+import { ElectricityCard } from "./electricity-card";
 import { MapCard } from "./map-card";
 import { ReportSettingsMenu } from "./report-settings-menu";
 import { SaveSearchButton } from "./save-search-button";
@@ -699,6 +700,7 @@ export function DecisionReport({ shared }: { shared?: SharedReportView } = {}) {
               )}
 
               {best && <MapCard property={best.property} profile={context?.profile} />}
+              {best && <ElectricityCard property={best.property} homeType={homeType} />}
             </aside>
           </div>
         </section>

@@ -5,6 +5,7 @@ import { useTranslations } from "next-intl";
 
 import { Logo } from "@/components/logo";
 
+import { CHAT_SWITCH_KEY, removeChatSwitchOverlay } from "./chat-switch";
 import type { ChatAudience } from "./composer-menu";
 
 // Timeline: REALT AI sharpens in -> (estate agents: WORK builds letter by
@@ -88,6 +89,7 @@ export function ChatIntro({ audience }: { audience: ChatAudience }) {
   const [phase, setPhase] = useState<Phase>("in");
   const work = audience === "broker";
   const decision = useRef<"show" | "skip" | null>(null);
+  const [instant, setInstant] = useState(false);
 
   // Decided before the first paint: the intro plays once per browser tab and audience.
   // Going to settings and back to the chat doesn't play it again. Reading the flag
@@ -96,15 +98,23 @@ export function ChatIntro({ audience }: { audience: ChatAudience }) {
     if (decision.current === null) {
       const key = `${INTRO_SEEN_PREFIX}${audience}`;
       let seen = false;
+      let switched = false;
       try {
         seen = window.sessionStorage.getItem(key) !== null;
         window.sessionStorage.setItem(key, "1");
+        // Coming from the other chat (seekers <-> Nekreta Work): always play,
+        // starting fully covered because the screen has just faded out.
+        switched = window.sessionStorage.getItem(CHAT_SWITCH_KEY) !== null;
+        window.sessionStorage.removeItem(CHAT_SWITCH_KEY);
       } catch {
         seen = false;
       }
-      decision.current = seen ? "skip" : "show";
+      decision.current = seen && !switched ? "skip" : "show";
+      if (switched) setInstant(true);
     }
     if (decision.current === "skip") setPhase("done");
+    // This page's intro (or the chat itself) is now in place: drop the fade cover.
+    removeChatSwitchOverlay();
   }, [audience]);
 
   useEffect(() => {
@@ -130,7 +140,7 @@ export function ChatIntro({ audience }: { audience: ChatAudience }) {
       onClick={() => setPhase("reveal")}
       className={`motion-ok welcome-overlay fixed inset-0 z-[100] flex cursor-pointer items-center justify-center bg-background px-6 text-foreground ${
         phase === "reveal" ? "welcome-reveal" : ""
-      }`}
+      } ${instant ? "welcome-instant" : ""}`}
     >
       <div className={`motion-ok welcome-content work-glow inline-flex flex-col items-center gap-3 text-center sm:gap-5 ${phase === "in" ? "" : "welcome-content-out"}`}>
         <div className="motion-ok work-logo-in">

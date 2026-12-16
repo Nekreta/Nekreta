@@ -14,6 +14,7 @@ import {
   DialogDescription,
 } from "@/components/ui/dialog";
 import { SignInForm } from "@/features/account/sign-in-form";
+import { SignOutConfirm, SIGN_OUT_ITEM_CLASS } from "@/components/sign-out-confirm";
 
 /**
  * Profile circle with the first letter of the name the person goes by (falls
@@ -35,10 +36,12 @@ export function AccountAvatar({ className = "h-8 w-8 text-sm" }: { className?: s
   );
 }
 
-export function SidebarAccountMenu() {
+/** compact: only the profile circle, for the collapsed menu rail. */
+export function SidebarAccountMenu({ compact = false }: { compact?: boolean }) {
   const t = useTranslations("accountMenu");
   const { account, isLoading, signOut } = useAccount();
   const [open, setOpen] = useState(false);
+  const [confirmSignOut, setConfirmSignOut] = useState(false);
   const [dialogOpen, setDialogOpen] = useState(false);
   const rootRef = useRef<HTMLDivElement>(null);
 
@@ -59,7 +62,7 @@ export function SidebarAccountMenu() {
   }, [open]);
 
   if (isLoading) {
-    return <div className="h-12" aria-hidden="true" />;
+    return <div className={compact ? "h-10 w-10" : "h-14"} aria-hidden="true" />;
   }
 
   if (!account) {
@@ -68,10 +71,12 @@ export function SidebarAccountMenu() {
         <button
           type="button"
           onClick={() => setDialogOpen(true)}
-          className="flex w-full items-center gap-3 rounded-lg px-2 py-2 text-left text-sm hover:bg-muted"
+          aria-label={compact ? t("signIn") : undefined}
+          title={compact ? t("signIn") : undefined}
+          className={compact ? "flex h-10 w-10 items-center justify-center rounded-xl hover:bg-muted" : "flex w-full items-center gap-3 rounded-xl px-2.5 py-2.5 text-left text-[15px] hover:bg-muted dark:bg-neutral-800 dark:hover:bg-neutral-700"}
         >
-          <AccountAvatar />
-          <span className="font-medium">{t("signIn")}</span>
+          <AccountAvatar className={compact ? undefined : "h-9 w-9 text-[15px]"} />
+          {!compact && <span className="font-medium">{t("signIn")}</span>}
         </button>
         <DialogContent>
           <DialogHeader>
@@ -91,11 +96,12 @@ export function SidebarAccountMenu() {
 
   return (
     <div ref={rootRef} className="relative">
+      <SignOutConfirm open={confirmSignOut} onOpenChange={setConfirmSignOut} onConfirm={() => void signOut()} />
       {open && (
         <div
           role="menu"
           aria-label={t("menuLabel")}
-          className="absolute bottom-full left-0 right-0 z-50 mb-2 rounded-xl border border-border bg-background p-1.5 shadow-lg"
+          className={compact ? "absolute bottom-0 left-full z-50 ml-2 w-60 rounded-xl border border-border bg-background p-1.5 shadow-lg" : "absolute bottom-full left-0 right-0 z-50 mb-2 rounded-xl border border-border bg-background p-1.5 shadow-lg"}
         >
           <div className="flex items-center gap-3 px-3 py-2">
             <AccountAvatar />
@@ -118,10 +124,10 @@ export function SidebarAccountMenu() {
           <button
             type="button"
             role="menuitem"
-            className={itemClass}
+            className={SIGN_OUT_ITEM_CLASS}
             onClick={() => {
               setOpen(false);
-              void signOut();
+              setConfirmSignOut(true);
             }}
           >
             <LogOut className="h-4 w-4" aria-hidden="true" />
@@ -134,10 +140,11 @@ export function SidebarAccountMenu() {
         aria-haspopup="menu"
         aria-expanded={open}
         onClick={() => setOpen((value) => !value)}
-        className="flex w-full items-center gap-3 rounded-lg px-2 py-2 text-left hover:bg-muted"
+        aria-label={compact ? (account.displayName ?? account.email ?? undefined) : undefined}
+        className={compact ? "flex h-10 w-10 items-center justify-center rounded-xl hover:bg-muted" : "flex w-full items-center gap-3 rounded-xl px-2.5 py-2.5 text-left hover:bg-muted dark:bg-neutral-800 dark:hover:bg-neutral-700"}
       >
-        <AccountAvatar />
-        <span className="min-w-0 truncate text-sm font-medium">{account.displayName ?? account.email}</span>
+        <AccountAvatar className={compact ? undefined : "h-9 w-9 text-[15px]"} />
+        {!compact && <span className="min-w-0 truncate text-base font-semibold">{account.displayName ?? account.email}</span>}
       </button>
     </div>
   );

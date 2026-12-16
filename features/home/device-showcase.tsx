@@ -34,7 +34,6 @@ const SCRIPT: Line[] = [
 const STAGE_WIDTH = 990;
 const STAGE_HEIGHT = 620;
 /** On a phone screen only the phone is shown, larger: this part of the stage. */
-const PHONE_VIEW = { x: STAGE_WIDTH - 268, y: 98, w: 288, h: 540 };
 /** Where the match card and the sign-up line in the last message lead. */
 const REPORT_HREF = "/";
 const WAITLIST_HREF = "#waitlist";
@@ -243,7 +242,6 @@ export function DeviceShowcase({ className }: { className?: string }) {
   const t = useTranslations("home.showcase");
   const boxRef = useRef<HTMLDivElement>(null);
   const [scale, setScale] = useState(0.6);
-  const [phoneOnly, setPhoneOnly] = useState(false);
   const [seen, setSeen] = useState(false);
   // Always plays: the conversation is the point of this section.
   const still = false;
@@ -253,9 +251,8 @@ export function DeviceShowcase({ className }: { className?: string }) {
     const box = boxRef.current;
     if (!box) return;
     const resize = new ResizeObserver(() => {
-      const small = window.innerWidth < 640;
-      setPhoneOnly(small);
-      setScale(box.clientWidth / (small ? PHONE_VIEW.w : STAGE_WIDTH));
+      // Laptop and phone are always shown together; the stage just scales to fit.
+      setScale(box.clientWidth / STAGE_WIDTH);
     });
     resize.observe(box);
     const view = new IntersectionObserver(([entry]) => {
@@ -275,25 +272,23 @@ export function DeviceShowcase({ className }: { className?: string }) {
       ref={boxRef}
       role="img"
       aria-label={t("label")}
-      className={cn("relative w-full", phoneOnly && "mx-auto max-w-[280px]", className)}
-      style={{ aspectRatio: phoneOnly ? `${PHONE_VIEW.w} / ${PHONE_VIEW.h}` : `${STAGE_WIDTH} / ${STAGE_HEIGHT}` }}
+      className={cn("relative w-full", className)}
+      style={{ aspectRatio: `${STAGE_WIDTH} / ${STAGE_HEIGHT}` }}
     >
       <div
         className="absolute top-0 left-0 origin-top-left"
         style={{
           width: STAGE_WIDTH,
           height: STAGE_HEIGHT,
-          transform: phoneOnly
-            ? `scale(${scale}) translate(${-PHONE_VIEW.x}px, ${-PHONE_VIEW.y}px)`
-            : `scale(${scale})`,
+          transform: `scale(${scale})`,
         }}
         aria-hidden="true"
       >
         {/* Soft light behind the devices. */}
-        <div className={cn("absolute inset-x-10 top-16 bottom-6 rounded-full bg-white/10 blur-3xl dark:bg-white/5", phoneOnly && "hidden")} />
+        <div className={cn("absolute inset-x-10 top-16 bottom-6 rounded-full bg-white/10 blur-3xl dark:bg-white/5")} />
 
-        {/* Laptop: screen, thin bezel, and an aluminium base. Hidden when only the phone is shown. */}
-        <div className={cn("absolute top-5 left-0", phoneOnly && "hidden")} style={{ width: 760 }}>
+        {/* Laptop: screen, thin bezel, and an aluminium base. */}
+        <div className="absolute top-5 left-0" style={{ width: 760 }}>
           <div className="rounded-t-[22px] rounded-b-md bg-neutral-900 p-[11px] shadow-2xl ring-1 ring-neutral-700">
             <div className="relative flex h-[452px] overflow-hidden rounded-[10px] bg-white">
               <span className="absolute top-0 left-1/2 z-10 h-3.5 w-24 -translate-x-1/2 rounded-b-lg bg-neutral-900" />

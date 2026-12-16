@@ -1,0 +1,5 @@
+{
+  "crons": [
+    { "path": "/api/waitlist/launch", "schedule": "0 9 1-28 2 *" }
+  ]
+}

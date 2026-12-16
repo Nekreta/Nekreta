@@ -122,8 +122,9 @@ export function Countdown() {
   ] as const;
 
   return (
-    <div className="relative isolate overflow-hidden bg-[#03060c] px-4 py-28 sm:px-6 text-white sm:py-36 mx-3 rounded-[2rem] sm:mx-6 sm:rounded-[2.5rem] dark:mx-0 dark:rounded-none dark:py-36 dark:sm:py-48">
-      <AuroraSky className="absolute inset-0 -z-10 h-full w-full" />
+    <div className="relative isolate overflow-hidden bg-[#03060c] px-4 py-28 sm:px-6 text-white sm:py-36 mx-3 rounded-[2rem] sm:mx-6 sm:rounded-[2.5rem] dark:mx-0 dark:rounded-none dark:bg-background dark:py-36 dark:sm:py-48">
+      {/* In dark mode the sky fades out at the top and bottom, so the section melts into the black page without an edge. */}
+      <AuroraSky className="absolute inset-0 -z-10 h-full w-full dark:[mask-image:linear-gradient(to_bottom,transparent,black_28%,black_68%,transparent)]" />
       {/* A gentle darkening behind the text so it stays easy to read. */}
       <div
         aria-hidden="true"

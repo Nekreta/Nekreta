@@ -3,6 +3,13 @@ import { z } from "zod";
 
 import { checkRateLimit, getClientKey } from "@/lib/rate-limit";
 import { getSupabaseClient, isSupabaseConfigured } from "@/services/persistence/supabase/client";
+import { sendEmail } from "@/lib/email/resend";
+import {
+  WAITLIST_MAIL_FROM,
+  WAITLIST_REPLY_TO,
+  unsubscribeHeaders,
+  welcomeEmail,
+} from "@/lib/email/waitlist-emails";
 
 const RATE_LIMIT = 5;
 const RATE_WINDOW_MS = 60_000;
@@ -44,13 +51,33 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: "The waitlist is not available right now." }, { status: 503 });
   }
 
-  const { error } = await getSupabaseClient()
+  const supabase = getSupabaseClient();
+  const { data, error } = await supabase
     .from("waitlist")
-    .insert({ email: parsed.data.email, locale: parsed.data.locale ?? null });
+    .insert({ email: parsed.data.email, locale: parsed.data.locale ?? null })
+    .select("id, unsubscribe_token")
+    .single();
 
-  // 23505 = already on the list: treat as success, without revealing it.
+  // 23505 = already on the list: treat as success, without revealing it (and no second welcome email).
   if (error && error.code !== "23505") {
     return NextResponse.json({ error: "Something went wrong. Please try again." }, { status: 500 });
+  }
+
+  // New on the list: send the welcome email. The signup is already saved, so a failed email never fails the form.
+  if (data) {
+    const email = welcomeEmail(parsed.data.locale, data.unsubscribe_token);
+    const sent = await sendEmail({
+      from: WAITLIST_MAIL_FROM,
+      to: [parsed.data.email],
+      reply_to: WAITLIST_REPLY_TO,
+      subject: email.subject,
+      html: email.html,
+      text: email.text,
+      headers: unsubscribeHeaders(data.unsubscribe_token),
+    });
+    if (sent) {
+      await supabase.from("waitlist").update({ welcome_sent_at: new Date().toISOString() }).eq("id", data.id);
+    }
   }
 
   return NextResponse.json({ ok: true });

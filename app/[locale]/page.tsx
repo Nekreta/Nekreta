@@ -6,7 +6,6 @@ import { Link } from "@/i18n/navigation";
 import { Button } from "@/components/ui/button";
 import { Countdown } from "@/features/home/countdown";
 import { DeviceShowcase } from "@/features/home/device-showcase";
-import { IntroBuilding } from "@/features/home/intro-building";
 import { introFont } from "@/features/home/intro-font";
 import { HowItWorks } from "@/features/home/how-it-works";
 import { KeyFeatures } from "@/features/home/key-features";
@@ -24,9 +23,26 @@ export default function Home() {
         aria-labelledby="intro-heading"
         className="relative -mt-20 flex h-[100svh] w-full items-center overflow-hidden bg-black text-white sm:-mt-[5.25rem]"
       >
-        <IntroBuilding className="absolute inset-0 h-full w-full" />
-        {/* Darker on the left so the text stays readable, and a soft vignette like looking out of a window. */}
-        <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-r from-black/35 via-black/5 to-transparent dark:from-black/60 dark:via-black/10" />
+        {/* Background: a city skyline by day in light mode and by night in dark mode. */}
+        <Image
+          src="/images/intro/skyline-day.jpg"
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover object-[50%_60%] dark:hidden"
+        />
+        <Image
+          src="/images/intro/hero-night.jpg"
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          className="hidden object-cover object-[60%_60%] dark:block"
+        />
+        {/* Darker on the left so the white text stays readable, and a soft vignette like looking out of a window. */}
+        <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-r from-black/75 via-black/40 to-transparent dark:from-black/65 dark:via-black/15" />
+        <div aria-hidden="true" className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-black/50 to-transparent dark:from-black" />
         <div aria-hidden="true" className="absolute inset-0 shadow-[inset_0_0_140px_40px_rgba(0,0,0,0.35)] dark:shadow-[inset_0_0_140px_40px_rgba(0,0,0,0.75)]" />
         <div className="relative mx-auto w-full max-w-7xl px-6 sm:px-10">
           {/* The text stays in the left half so it never runs over the building on the right, in every language. */}
@@ -67,7 +83,8 @@ export default function Home() {
             </Button>
           </div>
         </div>
-        <DeviceShowcase />
+        {/* On phones the picture goes edge to edge so the laptop and phone are bigger. */}
+        <DeviceShowcase className="-mx-4 w-[calc(100%+2rem)] sm:mx-0 sm:w-full" />
       </section>
 
       {/* About us: one big statement, three short columns and three key figures. */}

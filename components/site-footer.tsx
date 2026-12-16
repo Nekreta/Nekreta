@@ -3,6 +3,7 @@ import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { SOCIAL_LINKS } from "@/lib/site";
 import { introFont } from "@/features/home/intro-font";
+import { SupportLink } from "@/components/support-link";
 
 /**
  * A quiet, centred footer: the logo on top, the social media names as text
@@ -25,7 +26,7 @@ export function SiteFooter() {
           <img src="/images/brand/realt-mark-footer-dark-mode.png" alt="" className="hidden h-20 w-auto dark:block sm:h-24" />
         </Link>
 
-        <ul className="mt-12 flex flex-wrap items-center justify-center gap-x-8 gap-y-4 text-base sm:text-lg">
+        <ul className={`${introFont.className} mt-12 flex flex-wrap items-center justify-center gap-x-8 gap-y-4 text-sm tracking-[0.12em] uppercase sm:text-base`}>
           {SOCIAL_LINKS.map(({ key, href }) => (
             <li key={key}>
               <a href={href} rel="noopener" className="text-muted-foreground underline-offset-4 transition-colors hover:text-foreground hover:underline">
@@ -42,9 +43,9 @@ export function SiteFooter() {
             </Link>
           </li>
           <li>
-            <a href="mailto:support@nekreta.com" className="underline-offset-4 transition-opacity hover:opacity-70 hover:underline">
+            <SupportLink className="underline-offset-4 transition-opacity hover:opacity-70 hover:underline">
               {t("supportLink")}
-            </a>
+            </SupportLink>
           </li>
         </ul>
       </div>

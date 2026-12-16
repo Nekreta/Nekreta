@@ -4,12 +4,11 @@ import { useCallback, useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
 import { Loader2 } from "lucide-react";
 
-import { Logo } from "@/components/logo";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
-import { Link } from "@/i18n/navigation";
 import { AssistantChat } from "@/features/assistant/assistant-chat";
+import { ChatSwitchLink, fadeOutChatSwitchOverlay } from "@/features/assistant/chat-switch";
 import type { BrokerOfficeInfo } from "@/types/broker";
 
 type LoginError = "invalid" | "tooMany" | "unavailable" | "generic";
@@ -55,6 +54,11 @@ function BrokerLogin({ onSignedIn }: { onSignedIn: (office: BrokerOfficeInfo) =>
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<LoginError | null>(null);
 
+  // Arriving here from the seekers' chat: the screen faded out, fade it back in.
+  useEffect(() => {
+    fadeOutChatSwitchOverlay();
+  }, []);
+
   async function submit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
     if (busy) return;
@@ -83,9 +87,12 @@ function BrokerLogin({ onSignedIn }: { onSignedIn: (office: BrokerOfficeInfo) =>
     <main className="fixed inset-0 z-50 flex items-center justify-center overflow-y-auto bg-background p-4 text-foreground">
       <div className="my-auto w-full max-w-sm rounded-2xl border border-border bg-card p-6 text-card-foreground shadow-xl">
         <div className="mb-6 flex flex-col items-center gap-3 text-center">
-          <Logo className="h-5" />
-          <span className="text-[0.65rem] font-medium uppercase tracking-[0.3em] text-muted-foreground">
-            {t("eyebrow")}
+          {/* The Nekreta Work wordmark, black in light mode and white in dark mode. */}
+          <span role="img" aria-label="Nekreta Work" className="block">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/images/work/nekreta-work-wordmark-black.png" alt="" className="h-10 w-auto dark:hidden" />
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/images/work/nekreta-work-wordmark-white.png" alt="" className="hidden h-10 w-auto dark:block" />
           </span>
           <div className="space-y-1">
             <h1 className="text-lg font-semibold tracking-tight">{t("title")}</h1>
@@ -141,7 +148,7 @@ function BrokerLogin({ onSignedIn }: { onSignedIn: (office: BrokerOfficeInfo) =>
 
           <Button
             type="submit"
-            className="w-full"
+            className="w-full rounded-full disabled:opacity-80"
             disabled={busy || !name.trim() || !code.trim() || !password}
           >
             {busy && <Loader2 className="motion-ok mr-2 h-4 w-4 animate-spin" aria-hidden="true" />}
@@ -152,9 +159,9 @@ function BrokerLogin({ onSignedIn }: { onSignedIn: (office: BrokerOfficeInfo) =>
         <p className="mt-4 text-center text-xs text-muted-foreground">{t("help")}</p>
         <p className="mt-3 text-center text-xs leading-relaxed text-muted-foreground">{t("privacy")}</p>
         <div className="mt-4 border-t border-border pt-4 text-center">
-          <Link href="/assistant" className="text-sm text-muted-foreground underline-offset-4 hover:text-foreground hover:underline">
+          <ChatSwitchLink href="/assistant" className="text-sm text-muted-foreground underline-offset-4 hover:text-foreground hover:underline">
             {t("back")}
-          </Link>
+          </ChatSwitchLink>
         </div>
       </div>
     </main>

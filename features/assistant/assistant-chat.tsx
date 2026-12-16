@@ -1,15 +1,18 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { useLocale, useTranslations } from "next-intl";
 import {
   ArrowRight,
   ArrowUp,
+  ExternalLink,
   House,
   Info,
+  Link2,
   Menu,
   MessageSquare,
+  ScanSearch,
   MoreHorizontal,
   PanelLeftClose,
   Pencil,
@@ -18,6 +21,7 @@ import {
   SquarePen,
   Trash2,
   TriangleAlert,
+  X,
 } from "lucide-react";
 
 import { Link, useRouter } from "@/i18n/navigation";
@@ -28,7 +32,7 @@ import { LogoMark } from "@/components/logo-mark";
 import { BrokerOfficeMenu } from "@/features/broker/broker-office-menu";
 import { WorkLockup } from "./work-intro";
 import { AssistantAuthGate } from "@/features/assistant/auth-gate";
-import { ComposerMenu, type ChatAudience } from "@/features/assistant/composer-menu";
+import { ComposerMenu, type ChatAudience, type InspirationItem } from "@/features/assistant/composer-menu";
 import { VoiceButton } from "@/features/assistant/voice-button";
 import { SidebarAccountMenu } from "@/features/assistant/sidebar-account-menu";
 import { Button } from "@/components/ui/button";
@@ -162,7 +166,34 @@ const HOME_STEPS = [
   "mustHaves",
 ] as const;
 const TIMING_STEPS = ["moveIn", "stayLength", "financing", "monthly", "moneyPriority"] as const;
-const EXTRA_STEPS = [...LIFE_STEPS, ...HOME_STEPS, ...TIMING_STEPS] as const;
+/**
+ * Optional household budget. Asked only after a yes to "budgetConsent"; a no
+ * or a skip leaves the rest out. Nekreta works out what the home may cost per
+ * month from these answers and never gives loan advice.
+ */
+const BUDGET_STEPS = [
+  "budgetConsent",
+  "income",
+  "incomeType",
+  "otherIncome",
+  "carCost",
+  "commuteCost",
+  "childCosts",
+  "subscriptions",
+  "debts",
+  "savings",
+  "buffer",
+  "monthlySaving",
+  "affordPriority",
+  "margin",
+  "currentCost",
+  "utilities",
+  "electricity",
+  "broadband",
+] as const;
+/** Nekreta Work: the client sits at the agency, so only a short budget is asked. */
+const BROKER_BUDGET_STEPS: readonly string[] = ["budgetConsent", "income", "debts", "savings", "utilities"];
+const EXTRA_STEPS = [...LIFE_STEPS, ...HOME_STEPS, ...TIMING_STEPS, ...BUDGET_STEPS] as const;
 type ExtraStep = (typeof EXTRA_STEPS)[number];
 type IntakeStepKey = "location" | "tenure" | "scope" | "household" | "rooms" | "budget" | ExtraStep;
 
@@ -195,6 +226,24 @@ const EXTRA_LABEL: Record<ExtraStep, string> = {
   financing: "Financing",
   monthly: "Monthly costs I can handle",
   moneyPriority: "What matters most with money",
+  budgetConsent: "Wants help with a household budget",
+  income: "Household income after tax per month",
+  incomeType: "Kind of income",
+  otherIncome: "Benefits and other income",
+  carCost: "Car costs per month",
+  commuteCost: "Travel costs to work or school",
+  childCosts: "Childcare and activity costs",
+  subscriptions: "Subscriptions (mobile, streaming, gym)",
+  debts: "Loans and instalments, and what they cost per month",
+  savings: "Savings for a down payment or deposit",
+  buffer: "Buffer for unexpected costs",
+  monthlySaving: "Wants to save per month after housing",
+  affordPriority: "Most important to afford besides housing",
+  margin: "Budget margin wanted",
+  currentCost: "What I pay for housing today",
+  utilities: "Electricity, water, heating and internet included or not",
+  electricity: "Electricity use",
+  broadband: "Broadband needs",
 };
 
 /** Quick-reply buttons per question (translation keys). Free text always works too. */
@@ -220,6 +269,16 @@ const EXTRA_CHIPS: Partial<Record<ExtraStep, readonly string[]>> = {
   stayLength: ["stay1to2", "stay3to5", "stay5plus", "stayUnsure"],
   financing: ["finPromise", "finApplying", "finCash", "finNotYet"],
   moneyPriority: ["moneyLowest", "moneyBest", "moneySafe", "moneyInvest"],
+  budgetConsent: ["budgetYes", "budgetNo"],
+  incomeType: ["incFixed", "incVarying", "incTemporary", "incStudent"],
+  otherIncome: ["otherChild", "otherSupport", "otherHousing", "otherNone"],
+  debts: ["debtNone", "debtCsn", "debtCar", "debtLoan"],
+  savings: ["saveNone", "saveSome", "saveDeposit", "saveDown"],
+  buffer: ["bufferYes", "bufferSmall", "bufferNo"],
+  margin: ["marginSafe", "marginBalanced", "marginTight"],
+  utilities: ["utilIncluded", "utilSome", "utilSelf", "utilUnsure"],
+  electricity: ["elLow", "elNormal", "elHigh", "elUnsure"],
+  broadband: ["bbNormal", "bbFast", "bbNone"],
 };
 
 type StepContext = {
@@ -233,6 +292,10 @@ type StepContext = {
   hobbies?: string;
   /** The home type is asked among the opening questions, so it is not asked again later. */
   housingAsked?: boolean;
+  /** Nekreta Work asks the short budget only. */
+  broker?: boolean;
+  /** The answer to "budgetConsent": the budget questions follow only after a yes. */
+  budgetConsent?: string;
 };
 
 /** An answer that says there is nothing to add ("no", "none", "nej", "inga"). */
@@ -240,7 +303,19 @@ function isNoAnswer(text: string | undefined): boolean {
   return !text || /^\s*(no|none|nope|nej|inga|inget|ingen|nothing)\b/i.test(text);
 }
 
+function isBudgetStep(step: string): boolean {
+  return (BUDGET_STEPS as readonly string[]).includes(step);
+}
+
 function stepApplies(step: ExtraStep, ctx: StepContext): boolean {
+  if (isBudgetStep(step)) {
+    if (ctx.broker && !BROKER_BUDGET_STEPS.includes(step)) return false;
+    if (step === "budgetConsent") return true;
+    if (isNoAnswer(ctx.budgetConsent)) return false;
+    if (step === "carCost") return /\b(car|cars|drive|driving|bil|bilen)\b/i.test(ctx.transport ?? "");
+    if (step === "childCosts") return ctx.householdKind === "family";
+    return true;
+  }
   if (step === "housing") return !ctx.housingAsked;
   if (step === "networkAddress") return !isNoAnswer(ctx.network);
   if (step === "hobbyAddress") return !isNoAnswer(ctx.hobbies);
@@ -265,7 +340,14 @@ function isExtraStep(value: string | undefined): value is ExtraStep {
   return (EXTRA_STEPS as readonly string[]).includes(value ?? "");
 }
 
-const SECTION_KEYS = ["sectionBasics", "sectionLife", "sectionHome", "sectionTiming", "sectionNumbers"] as const;
+const SECTION_KEYS = [
+  "sectionBasics",
+  "sectionLife",
+  "sectionHome",
+  "sectionTiming",
+  "sectionBudget",
+  "sectionNumbers",
+] as const;
 const SKIP_KEY = "skipQuestion";
 
 /** Which part of the conversation a chat is in (0-4), or null once it is summarised. */
@@ -278,9 +360,10 @@ function sectionOf(chat: { intake?: string; stage?: string; householdKind?: Hous
     if ((LIFE_STEPS as readonly string[]).includes(step)) return 1;
     if ((HOME_STEPS as readonly string[]).includes(step)) return 2;
     if ((TIMING_STEPS as readonly string[]).includes(step)) return 3;
+    if (isBudgetStep(step)) return 4;
     return 0;
   }
-  return 4;
+  return 5;
 }
 type HouseholdKind = "alone" | "couple" | "friends" | "family" | "other";
 
@@ -523,6 +606,9 @@ function Chip({ children }: { children: React.ReactNode }) {
   );
 }
 
+/** Answer choices in the chat: grey in dark mode, white while the mouse is on them. */
+const CHOICE_DARK = "dark:border-transparent dark:bg-neutral-800 dark:hover:bg-white dark:hover:text-black";
+
 /**
  * The Realt AI chat. `audience` picks who it is for: home seekers (default,
  * /assistant) or estate agents (/broker). Each keeps its own chat history.
@@ -582,6 +668,31 @@ export function AssistantChat({
   const [loaded, setLoaded] = useState(false);
   const [sidebarOpen, setSidebarOpen] = useState(true);
   const [draft, setDraft] = useState("");
+  // Pictures and links of homes the next home should look like (the "+" menu → Files).
+  // Kept in this tab for now; the AI will look at them once it can read pictures.
+  const [inspiration, setInspiration] = useState<InspirationItem[]>([]);
+  const addInspirationImages = useCallback((files: File[]) => {
+    setInspiration((items) => [
+      ...items,
+      ...files.map((file) => ({ id: crypto.randomUUID(), kind: "image" as const, url: URL.createObjectURL(file), name: file.name })),
+    ]);
+  }, []);
+  const addInspirationLink = useCallback((url: string) => {
+    let name = url;
+    try {
+      name = new URL(url).hostname.replace(/^www\./, "");
+    } catch {
+      // Keep the text as written.
+    }
+    setInspiration((items) => [...items, { id: crypto.randomUUID(), kind: "link", url, name }]);
+  }, []);
+  const removeInspiration = useCallback((id: string) => {
+    setInspiration((items) => {
+      const item = items.find((entry) => entry.id === id);
+      if (item?.kind === "image") URL.revokeObjectURL(item.url);
+      return items.filter((entry) => entry.id !== id);
+    });
+  }, []);
   const [selectedWeights, setSelectedWeights] = useState<Category[]>([]);
   const [editingStep, setEditingStep] = useState<ExtraStep | null>(null);
   const [editDraft, setEditDraft] = useState("");
@@ -1144,7 +1255,12 @@ export function AssistantChat({
   /** Budget, asked right after the basics because it decides the most. */
   async function answerBudget(chat: Chat, text: string) {
     const skipped = text === ta(SKIP_KEY);
-    const firstLife = nextExtraStep(null, { tenure: chat.tenure, householdKind: chat.householdKind, housingAsked: true });
+    const firstLife = nextExtraStep(null, {
+      tenure: chat.tenure,
+      householdKind: chat.householdKind,
+      housingAsked: true,
+      broker: isBroker,
+    });
     const texts = skipped ? chat.userTexts : [...chat.userTexts, `Budget: ${text}`];
     patchChat(chat.id, (c) => ({
       ...c,
@@ -1191,6 +1307,8 @@ export function AssistantChat({
       work: step === "work" ? answer : chat.profile?.work,
       hobbies: step === "hobbies" ? answer : chat.profile?.hobbies,
       housingAsked: true,
+      broker: isBroker,
+      budgetConsent: step === "budgetConsent" ? answer : chat.profile?.budgetConsent,
     };
     // The home type is among the opening questions (where, rent or buy, what kind); the household comes next.
     const early = step === "housing" && !chat.householdKind;
@@ -1206,7 +1324,14 @@ export function AssistantChat({
       userTexts: line ? [...c.userTexts, line] : c.userTexts,
       messages: [...c.messages, makeMessage("user", text)],
     }));
-    const ackKey = skipped ? "extraAckSkip" : `extraAck${(EXTRA_STEPS.indexOf(step) % 6) + 1}`;
+    const ackKey =
+      step === "budgetConsent"
+        ? isNoAnswer(answer)
+          ? "budgetConsentNoAck"
+          : "budgetConsentYesAck"
+        : skipped
+          ? "extraAckSkip"
+          : `extraAck${(EXTRA_STEPS.indexOf(step) % 6) + 1}`;
     await assistantSays(chat.id, { ns: "assistant", key: ackKey }, 600);
     if (scopeNext) {
       const { area } = placeFor(chat);
@@ -1319,6 +1444,8 @@ export function AssistantChat({
           network: step === "network" ? text : chat.profile?.network,
           work: step === "work" ? text : chat.profile?.work,
           hobbies: step === "hobbies" ? text : chat.profile?.hobbies,
+          broker: isBroker,
+          budgetConsent: step === "budgetConsent" ? text : chat.profile?.budgetConsent,
         });
       }
       return true;
@@ -1531,8 +1658,39 @@ export function AssistantChat({
           {t("clarify.skip")}
         </Button>
       )}
-      <div className="flex items-end gap-1 rounded-[26px] border border-border bg-background p-1.5 transition-colors focus-within:border-foreground/30 dark:bg-card">
-        <ComposerMenu audience={audience} />
+      {inspiration.length > 0 && (
+        <ul className="flex flex-wrap gap-2 px-1">
+          {inspiration.map((item) => (
+            <li key={item.id} className="group relative">
+              {item.kind === "image" ? (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img src={item.url} alt={item.name} className="h-16 w-16 rounded-xl border border-border object-cover" />
+              ) : (
+                <a
+                  href={item.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex h-16 max-w-48 items-center gap-2 rounded-xl border border-border bg-muted px-3 text-sm"
+                >
+                  <Link2 className="h-4 w-4 shrink-0 text-muted-foreground" aria-hidden="true" />
+                  <span className="truncate">{item.name}</span>
+                </a>
+              )}
+              <button
+                type="button"
+                onClick={() => removeInspiration(item.id)}
+                aria-label={`${taBase("filesRemove")}: ${item.name}`}
+                title={taBase("filesRemove")}
+                className="absolute -right-1.5 -top-1.5 flex h-5 w-5 items-center justify-center rounded-full bg-foreground text-background shadow"
+              >
+                <X className="h-3 w-3" aria-hidden="true" />
+              </button>
+            </li>
+          ))}
+        </ul>
+      )}
+      <div className="relative flex items-end gap-1 rounded-[26px] border border-border bg-background p-1.5 transition-[color,border-color,box-shadow] duration-300 focus-within:border-foreground/30 dark:border-transparent dark:focus-within:border-transparent dark:bg-neutral-800 dark:before:pointer-events-none dark:before:absolute dark:before:inset-x-6 dark:before:-top-px dark:before:h-px dark:before:content-[''] dark:before:bg-[linear-gradient(to_right,transparent,rgba(255,255,255,0.28)_25%,rgba(255,255,255,0.28)_75%,transparent)] dark:after:pointer-events-none dark:after:absolute dark:after:inset-x-6 dark:after:-bottom-px dark:after:h-px dark:after:content-[''] dark:after:bg-[linear-gradient(to_right,transparent,rgba(255,255,255,0.28)_25%,rgba(255,255,255,0.28)_75%,transparent)] dark:shadow-[0_-14px_28px_-16px_rgba(255,255,255,0.22),0_14px_28px_-16px_rgba(255,255,255,0.22),0_-24px_48px_-28px_rgba(255,255,255,0.1),0_24px_48px_-28px_rgba(255,255,255,0.1)] dark:focus-within:shadow-[0_-14px_28px_-16px_rgba(255,255,255,0.3),0_14px_28px_-16px_rgba(255,255,255,0.3),0_-24px_48px_-28px_rgba(255,255,255,0.14),0_24px_48px_-28px_rgba(255,255,255,0.14)]">
+        <ComposerMenu audience={audience} onAddImages={addInspirationImages} onAddLink={addInspirationLink} />
         <Textarea
           ref={draftRef}
           value={draft}
@@ -1632,7 +1790,7 @@ export function AssistantChat({
             }}
             maxLength={60}
             aria-label={ta("rename")}
-            className="w-full rounded-lg border border-border bg-background px-2 py-2 text-sm outline-none focus:ring-2 focus:ring-ring"
+            className="w-full rounded-lg border border-border bg-background px-2 py-2 text-sm outline-none focus:border-transparent focus:ring-2 focus:ring-foreground"
           />
         </li>
       );
@@ -1645,12 +1803,12 @@ export function AssistantChat({
           onClick={() => openChat(chat.id)}
           className={`flex w-full min-w-0 items-center gap-2 rounded-lg py-2 pl-2 pr-9 text-left text-sm hover:bg-muted ${
             isActive || menuOpen ? "bg-muted font-medium" : ""
-          }`}
+          } ${chat.pinned ? "dark:border dark:border-border dark:bg-neutral-800 dark:hover:bg-neutral-700" : ""}`}
         >
           {chat.pinned ? (
             <Pin className="h-4 w-4 shrink-0 text-muted-foreground" aria-hidden="true" />
           ) : (
-            <MessageSquare className="h-4 w-4 shrink-0 text-muted-foreground" aria-hidden="true" />
+            <ScanSearch className="h-4 w-4 shrink-0 text-muted-foreground" aria-hidden="true" />
           )}
           <span className="truncate">{chat.title || ta("newChatTitle")}</span>
         </button>
@@ -1720,7 +1878,7 @@ export function AssistantChat({
 
       {/* Collapsed rail: the roof mark opens the sidebar (desktop). */}
       {!sidebarOpen && (
-        <div className="hidden w-14 shrink-0 flex-col items-center gap-1 border-r border-border bg-card py-3 md:flex">
+        <div className="hidden w-14 shrink-0 flex-col items-center gap-1 border-r border-border bg-card py-3 dark:bg-black md:flex">
           <button
             type="button"
             aria-label={ta("showMenu")}
@@ -1767,13 +1925,21 @@ export function AssistantChat({
           >
             <MessageSquare className="h-5 w-5" aria-hidden="true" />
           </button>
+          {/* The profile circle stays reachable when the menu is collapsed. */}
+          <div className="mt-auto">
+            {isBroker && office ? (
+              <BrokerOfficeMenu office={office} onSignOut={onSignOut} compact />
+            ) : (
+              <SidebarAccountMenu compact />
+            )}
+          </div>
         </div>
       )}
 
       {/* On phones the menu always sits in the page and slides in and out. Desktop keeps its show/hide.
           The slide is switched on after the first load, so the menu doesn't move when the page opens. */}
       <aside
-        className={`absolute inset-y-0 left-0 z-20 flex w-72 flex-col border-r border-border bg-card md:static md:z-auto md:translate-x-0 ${
+        className={`absolute inset-y-0 left-0 z-20 flex w-72 flex-col border-r border-border bg-card dark:bg-black md:static md:z-auto md:translate-x-0 ${
           sidebarOpen ? "translate-x-0 md:flex" : "-translate-x-full md:hidden"
         } ${loaded ? "transition-transform duration-300 ease-out motion-reduce:transition-none" : ""}`}
       >
@@ -1787,7 +1953,7 @@ export function AssistantChat({
         </div>
 
         <div className="px-3">
-          <Button variant="outline" className="w-full justify-start gap-2" onClick={startNewChat}>
+          <Button variant="outline" className="w-full justify-start gap-2 dark:bg-neutral-800 dark:hover:bg-neutral-700" onClick={startNewChat}>
             <SquarePen className="h-4 w-4" aria-hidden="true" />
             {ta("newChat")}
           </Button>
@@ -1848,7 +2014,7 @@ export function AssistantChat({
                 <h2 className="flex items-center gap-3 text-2xl font-semibold tracking-tight md:justify-center md:text-3xl">
                   {/* The Realt AI mark: black in light mode, white in dark mode. */}
                   <Image src="/images/brand/realt-mark-light-mode.png" alt="" width={40} height={40} priority className="hidden h-9 w-9 shrink-0 md:block md:dark:hidden" />
-                  <Image src="/images/brand/realt-mark-dark-mode.png" alt="" width={40} height={40} priority className="hidden h-9 w-9 shrink-0 md:dark:block" />
+                  <Image src="/images/brand/realt-mark-dark-mode.png" alt="" width={40} height={40} priority className="hidden h-9 w-9 shrink-0 md:dark:block dark:drop-shadow-[0_0_14px_rgba(255,255,255,0.45)]" />
                   {/* A soft glow behind the greeting in dark mode only. */}
                   <span className="dark:[text-shadow:0_0_18px_rgba(255,255,255,0.45),0_0_42px_rgba(255,255,255,0.2)]">
                     {isBroker && office
@@ -1874,7 +2040,7 @@ export function AssistantChat({
                       type="button"
                       disabled={isSending}
                       onClick={() => void submit(ta(key))}
-                      className="h-11 rounded-2xl border border-border px-4 text-left text-sm text-muted-foreground transition-colors md:h-9 md:rounded-full md:text-center hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:opacity-50"
+                      className="h-11 rounded-2xl border border-border px-4 text-left text-sm text-muted-foreground transition-colors md:h-9 md:rounded-full md:text-center hover:bg-muted hover:text-foreground dark:bg-neutral-800 dark:text-foreground dark:hover:bg-neutral-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:opacity-50"
                     >
                       {ta(key)}
                     </button>
@@ -1958,10 +2124,10 @@ export function AssistantChat({
 
                 {active?.intake === "tenure" && !isSending && (
                   <div className="flex flex-wrap gap-2">
-                    <Button variant="outline" className="rounded-full px-6" onClick={() => void chooseTenure("rent")}>
+                    <Button variant="outline" className={`rounded-full px-6 ${CHOICE_DARK}`} onClick={() => void chooseTenure("rent")}>
                       {ta("rent")}
                     </Button>
-                    <Button variant="outline" className="rounded-full px-6" onClick={() => void chooseTenure("buy")}>
+                    <Button variant="outline" className={`rounded-full px-6 ${CHOICE_DARK}`} onClick={() => void chooseTenure("buy")}>
                       {ta("buy")}
                     </Button>
                   </div>
@@ -1973,7 +2139,7 @@ export function AssistantChat({
                       <Button
                         key={option}
                         variant="outline"
-                        className="rounded-full px-5"
+                        className={`rounded-full px-5 ${CHOICE_DARK}`}
                         onClick={() => void chooseScope(option)}
                       >
                         {ta(option === "only" ? "scopeOnly" : option === "nearby" ? "scopeNearby" : "scopeWider", {
@@ -1987,7 +2153,7 @@ export function AssistantChat({
                 {active?.intake === "household" && !(active.householdKind === "family" && active.householdSize == null) && !isSending && (
                   <div className="flex flex-wrap gap-2">
                     {(["hhAlone", "hhCouple", "hhFamily", "hhFriends", "hhSiblings"] as const).map((key) => (
-                      <Button key={key} variant="outline" className="rounded-full px-5" onClick={() => void submit(ta(key))}>
+                      <Button key={key} variant="outline" className={`rounded-full px-5 ${CHOICE_DARK}`} onClick={() => void submit(ta(key))}>
                         {ta(key)}
                       </Button>
                     ))}
@@ -1999,6 +2165,18 @@ export function AssistantChat({
                     <Info className="mt-px h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                     <span>{ta(`why_${active?.intake}` as Parameters<typeof ta>[0])}</span>
                   </p>
+                )}
+
+                {active?.intake === "electricity" && !isBroker && !isSending && (
+                  <a
+                    href="https://elpriskollen.se"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="-mt-2 inline-flex items-center gap-1 text-xs font-medium underline underline-offset-4"
+                  >
+                    {ta("elpriskollenLink")}
+                    <ExternalLink className="h-3 w-3" aria-hidden="true" />
+                  </a>
                 )}
 
                 {(isExtraStep(active?.intake) || active?.intake === "budget") && !isSending && (
@@ -2014,7 +2192,7 @@ export function AssistantChat({
                         key={key}
                         // One real choice besides "skip" is the main action, so it is dark.
                         variant={key === "skipQuestion" ? "ghost" : keys.length === 2 ? "default" : "outline"}
-                        className={key === "skipQuestion" ? "rounded-full px-4 text-muted-foreground" : "rounded-full px-5"}
+                        className={key === "skipQuestion" ? "rounded-full px-4 text-muted-foreground" : keys.length === 2 ? "rounded-full px-5" : `rounded-full px-5 ${CHOICE_DARK}`}
                         onClick={() => void submit(ta(key as Parameters<typeof ta>[0]))}
                       >
                         {ta(key as Parameters<typeof ta>[0])}
@@ -2034,7 +2212,7 @@ export function AssistantChat({
                       <Button
                         key={key}
                         variant="outline"
-                        className="rounded-full px-5"
+                        className={`rounded-full px-5 ${CHOICE_DARK}`}
                         onClick={() => void chooseRooms(separate, undefined, key)}
                       >
                         {ta(key)}
@@ -2063,7 +2241,7 @@ export function AssistantChat({
                             className={`rounded-full border px-4 py-1.5 text-sm transition-colors ${
                               selected
                                 ? "border-foreground bg-foreground text-background"
-                                : "border-border hover:bg-muted"
+                                : `border-border hover:bg-muted ${CHOICE_DARK}`
                             }`}
                           >
                             {categoryLabel(category)}
@@ -2091,7 +2269,7 @@ export function AssistantChat({
 
                 {showResults && priorities && confidence && (
                   <div className="space-y-4">
-                    <section className="rounded-2xl border border-border p-4">
+                    <section className="rounded-2xl border border-border p-4 dark:bg-neutral-800">
                       <h2 className="mb-3 text-xs font-medium uppercase tracking-wide text-muted-foreground">
                         {ta("situationTitle")}
                       </h2>
@@ -2144,7 +2322,7 @@ export function AssistantChat({
                     </section>
 
                     {active?.profile && Object.keys(active.profile).length > 0 && (
-                      <section className="rounded-2xl border border-border p-4">
+                      <section className="rounded-2xl border border-border p-4 dark:bg-neutral-800">
                         <p className="mb-1 text-xs font-medium uppercase tracking-wide text-muted-foreground">
                           {ta("profileTitle")}
                         </p>
@@ -2198,7 +2376,7 @@ export function AssistantChat({
                       </section>
                     )}
 
-                    <section className="rounded-2xl border border-border p-4">
+                    <section className="rounded-2xl border border-border p-4 dark:bg-neutral-800">
                       <p className="mb-1 text-xs font-medium uppercase tracking-wide text-muted-foreground">
                         {ta("checklistTitle")}
                       </p>
@@ -2237,7 +2415,7 @@ export function AssistantChat({
                         return (
                           <section key={conflict.id} className="chat-message-in motion-ok space-y-3">
                             <span className="block text-xs font-medium text-muted-foreground">{ta("name")}</span>
-                            <div className="rounded-2xl border border-border bg-muted/40 p-4">
+                            <div className="rounded-2xl border border-border bg-muted/40 p-4 dark:bg-neutral-800">
                               <p className="mb-1.5 flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wide">
                                 <TriangleAlert className="h-3.5 w-3.5" aria-hidden="true" />
                                 {ta("conflictHeadsUp")}
@@ -2251,7 +2429,7 @@ export function AssistantChat({
                                 <Button
                                   key={option.label}
                                   variant={chosen === index ? "default" : "outline"}
-                                  className="rounded-full px-5"
+                                  className={chosen === index ? "rounded-full px-5" : `rounded-full px-5 ${CHOICE_DARK}`}
                                   aria-pressed={chosen === index}
                                   onClick={() => chooseConflictOption(conflict.id, index)}
                                 >
