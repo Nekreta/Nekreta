@@ -2328,5 +2328,13 @@
       "urban": "Stadsliv",
       "suburban": "Förort"
     }
+  },
+  "comingSoon": {
+    "metaTitle": "Snart här",
+    "eyebrow": "Snart här",
+    "title": "Vi lägger sista handen vid Nekreta",
+    "text": "Sökchatten öppnar den 1 februari 2027 kl. 10:00. Skriv upp dig på kölistan så får du veta först, och ett mejl när vi är live.",
+    "back": "Till startsidan",
+    "broker": "Mäklare? Logga in på Nekreta Work"
   }
 }

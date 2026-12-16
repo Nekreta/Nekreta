@@ -22,7 +22,8 @@ function remaining(now: number) {
   };
 }
 
-function WaitlistForm() {
+/** The waitlist sign-up (email field and button), styled for a dark background. */
+export function WaitlistForm() {
   const t = useTranslations("home.countdown.waitlist");
   const locale = useLocale();
   const [email, setEmail] = useState("");

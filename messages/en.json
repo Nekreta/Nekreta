@@ -2326,5 +2326,13 @@
       "urban": "City life",
       "suburban": "Suburban"
     }
+  },
+  "comingSoon": {
+    "metaTitle": "Coming soon",
+    "eyebrow": "Coming soon",
+    "title": "We're putting the finishing touches on Nekreta",
+    "text": "The home search chat opens on 1 February 2027 at 10:00 (CET). Join the waitlist to be the first to know, and get an email the moment we're live.",
+    "back": "Back to home",
+    "broker": "Estate agent? Sign in to Nekreta Work"
   }
 }
