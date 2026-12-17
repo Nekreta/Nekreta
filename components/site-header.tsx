@@ -13,7 +13,7 @@ export function SiteHeader() {
     // In dark mode a fade behind the floating bar hides page content scrolling past above it; light mode has no fade.
     // The bar always reads left to right (logo left, language menu right), also on right-to-left pages.
     <header className="sticky top-0 z-40 dark:bg-gradient-to-b dark:from-background dark:via-background/90 dark:to-transparent px-4 pb-3 pt-3 sm:px-6 sm:pt-4 print:hidden">
-      <div dir="ltr" className="mx-auto grid h-14 max-w-6xl grid-cols-[1fr_auto_1fr] items-center gap-2 rounded-full border border-border bg-card/90 px-3 shadow-sm backdrop-blur sm:px-5">
+      <div dir="ltr" className="mx-auto flex h-14 max-w-6xl items-center gap-2 rounded-full sm:grid sm:grid-cols-[1fr_auto_1fr] border border-border bg-card/90 px-3 shadow-sm backdrop-blur sm:px-5">
         <Link href="/" aria-label="Nekreta" className="flex shrink-0 items-center justify-self-start">
           {/* On phones the full wordmark collides with the button, so show the mark. */}
           <LogoMark className="h-6 w-6 shrink-0 sm:hidden" />
@@ -22,7 +22,8 @@ export function SiteHeader() {
             <Logo className="h-5" />
           </span>
         </Link>
-        <nav aria-label={t("nav.primary")} className="justify-self-center">
+        {/* On phones the button sits in the middle of the space between the logo and the language menu, so it looks centred. */}
+        <nav aria-label={t("nav.primary")} className="flex flex-1 justify-center sm:flex-none sm:justify-self-center">
           <Button asChild size="sm">
             <Link href="/assistant">{t("home.hero.cta")}</Link>
           </Button>
