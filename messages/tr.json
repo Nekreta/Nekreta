@@ -407,7 +407,7 @@
     }
   },
   "recommendations": {
-    "metaTitle": "Realt Karar Raporunuz",
+    "metaTitle": "Nekreta Karar Raporunuz",
     "metaDescription": "Önceliklerinizin, ödünleşimlerinizin ve size en uygun evlerin eksiksiz ve açıklanabilir bir analizi.",
     "loading": "Karar raporunuz hazırlanıyor…",
     "missing": {
@@ -553,7 +553,7 @@
       "bestMatch": "EN İYİ EŞLEŞME",
       "ofCount": "{count} evden 1'i",
       "compareLink": "Nedenini görün ve diğerleriyle karşılaştırın →",
-      "scoreAria": "Realt Puanı 100 üzerinden {score}",
+      "scoreAria": "Nekreta Puanı 100 üzerinden {score}",
       "score": {
         "strong": "Bize anlattıklarınızla güçlü bir eşleşme.",
         "partial": "Makul bir eşleşme, gözden geçirilmesi gereken gerçek ödünleşimlerle.",
@@ -895,12 +895,12 @@
       }
     },
     "header": {
-      "eyebrow": "Realt Karar Raporu",
+      "eyebrow": "Nekreta Karar Raporu",
       "heading": "Kararınız, açıklanmış hâliyle",
       "subheading": "Bir ilan sayfası değil — ne aradığınızın, nerede kendisiyle çeliştiğinin ve uzun vadede ne anlama geldiğinin eksiksiz ve dürüst bir analizi.",
       "generatedOn": "{date} tarihinde oluşturuldu",
       "print": "Yazdır / PDF olarak kaydet",
-      "realtScoreLabel": "Realt Puanı",
+      "realtScoreLabel": "Nekreta Puanı",
       "realtScoreExplain": {
         "strong": "Mevcut en iyi eşleşmeniz, bize anlattıklarınızla güçlü biçimde uyuşuyor.",
         "partial": "Mevcut en iyi eşleşmeniz makul ölçüde uygun, gözden geçirmeye değer gerçek ödünleşimlerle.",

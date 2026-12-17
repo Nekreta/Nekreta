@@ -2,22 +2,22 @@
   "home": {
     "intro": {
       "heading": "Lorg an t-àite far a bheil thu a' buntainn",
-      "text": "Chaidh Realt AI a stèidheachadh air a' chreideas gum bu chòir do lorg dachaigh a bhith nas motha na dìreach àite airson fuireach a lorg. Bu chòir dha a bhith mu dheidhinn àite a lorg far an urrainn do bheatha fàs gu fìor.",
+      "text": "Chaidh Nekreta a stèidheachadh air a' chreideas gum bu chòir do lorg dachaigh a bhith nas motha na dìreach àite airson fuireach a lorg. Bu chòir dha a bhith mu dheidhinn àite a lorg far an urrainn do bheatha fàs gu fìor.",
       "scroll": "Sgrolaich sìos"
     },
     "hero": {
       "heading": "A' lorg dachaigh ùr? Tha thu san àite cheart.",
-      "paragraph1": "Co-dhiù a tha thu airson flat fhaighinn air màl, a' chiad taigh agad a cheannach no àite a lorg airson tòiseachadh às ùr, cuidichidh Realt AI thu tron lorg dachaigh air fad. Rannsaich cothroman ùra, lorg sgìrean a fhreagras air do dhòigh-beatha agus faigh cuideachadh gus dachaigh a lorg a tha ceart dhut gu fìor – chan ann air pàipear a-mhàin, ach sa bheatha làitheil cuideachd.",
-      "paragraph2": "Agus am pàirt as fheàrr? Tha Realt AI saor an-asgaidh gu tur do dhaoine a tha a' lorg dachaigh. Gun chosgaisean falaichte, gun àrdachaidhean pàighte agus gun chosgaisean a bharrachd. Tha sinn an seo gus do chuideachadh an t-àite ceart a lorg – agus cha bu chòir dha sgillinn a chosg dhut.",
+      "paragraph1": "Co-dhiù a tha thu airson flat fhaighinn air màl, a' chiad taigh agad a cheannach no àite a lorg airson tòiseachadh às ùr, cuidichidh Nekreta thu tron lorg dachaigh air fad. Rannsaich cothroman ùra, lorg sgìrean a fhreagras air do dhòigh-beatha agus faigh cuideachadh gus dachaigh a lorg a tha ceart dhut gu fìor – chan ann air pàipear a-mhàin, ach sa bheatha làitheil cuideachd.",
+      "paragraph2": "Agus am pàirt as fheàrr? Tha Nekreta saor an-asgaidh gu tur do dhaoine a tha a' lorg dachaigh. Gun chosgaisean falaichte, gun àrdachaidhean pàighte agus gun chosgaisean a bharrachd. Tha sinn an seo gus do chuideachadh an t-àite ceart a lorg – agus cha bu chòir dha sgillinn a chosg dhut.",
       "cta": "Lorg an ath dhachaigh agam"
     },
     "showcase": {
-      "label": "Laptop agus fòn a' sealltainn an aon chòmhradh Realt AI. Tha cuideigin a' sgrìobhadh far a bheil iad airson fuireach, a' faighinn maids 87 sa cheud agus a' faighinn a-mach gu bheil aplacaid Realt AI a' tighinn air 15 an Gearran 2027.",
+      "label": "Laptop agus fòn a' sealltainn an aon chòmhradh Nekreta. Tha cuideigin a' sgrìobhadh far a bheil iad airson fuireach, a' faighinn maids 87 sa cheud agus a' faighinn a-mach gu bheil aplacaid Nekreta a' tighinn air 15 an Gearran 2027.",
       "newSearch": "Lorg ùr",
       "history": "Còmhraidhean o chionn ghoirid",
       "syncedPhone": "Sioncronaichte leis an fhòn",
       "syncedLaptop": "Sioncronaichte leis an laptop",
-      "placeholder": "Cuir teachdaireachd gu Realt AI…",
+      "placeholder": "Cuir teachdaireachd gu Nekreta…",
       "bestMatch": "Am maids as fheàrr",
       "home": "Flat soilleir le aon seòmar-cadail agus balconaidh",
       "homeFacts": "Södermalm · 54 m² · 3,950,000 kr",
@@ -26,7 +26,7 @@
         "q2": "Sgoinneil. A bheil thu airson màl a phàigheadh no ceannach?",
         "a2": "Ceannach, aon seòmar-cadail le balconaidh",
         "found": "Choimhead mi tro na dachaighean agus lorg mi an tè as fheàrr a fhreagras ort.",
-        "app": "Co-dhiù, dìomhaireachd: tha Realt AI a' tighinn mar aplacaid airson iPhone agus Android air 15 an Gearran 2027. 📱"
+        "app": "Co-dhiù, dìomhaireachd: tha Nekreta a' tighinn mar aplacaid airson iPhone agus Android air 15 an Gearran 2027. 📱"
       }
     },
     "about": {
@@ -35,11 +35,11 @@
       "cols": {
         "what": {
           "title": "Na nì sinn",
-          "text": "Tha Realt AI a' tuigsinn d' fheumalachdan, do bhuidseat agus do bheatha làitheil, agus a' lorg dhachaighean a fhreagras ort gu fìor. Thèid gach moladh a mhìneachadh gus am bi fios agad carson."
+          "text": "Tha Nekreta a' tuigsinn d' fheumalachdan, do bhuidseat agus do bheatha làitheil, agus a' lorg dhachaighean a fhreagras ort gu fìor. Thèid gach moladh a mhìneachadh gus am bi fios agad carson."
         },
         "money": {
           "title": "Mar a nì sinn airgead",
-          "text": "Tha Realt AI saor an-asgaidh agus fanaidh e mar sin do dhaoine a tha a' lorg dachaigh. Bidh sinn a' dèanamh airgead tro chom-pàirteachasan le àidseantan thaighean agus companaidhean taigheadais, gu bràth bhuatsa."
+          "text": "Tha Nekreta saor an-asgaidh agus fanaidh e mar sin do dhaoine a tha a' lorg dachaigh. Bidh sinn a' dèanamh airgead tro chom-pàirteachasan le àidseantan thaighean agus companaidhean taigheadais, gu bràth bhuatsa."
         },
         "vision": {
           "title": "Ar lèirsinn",
@@ -61,26 +61,26 @@
       "hours": "uairean",
       "minutes": "mionaidean",
       "seconds": "diogan",
-      "launched": "Chaidh Realt AI a chur air bhog.",
+      "launched": "Chaidh Nekreta a chur air bhog.",
       "waitlist": {
         "heading": "Clàraich air an liosta-feitheimh",
-        "description": "Cuir a-steach am post-d agad agus cuiridh sinn aon teachdaireachd thugad nuair a thèid Realt AI a chur air bhog.",
+        "description": "Cuir a-steach am post-d agad agus cuiridh sinn aon teachdaireachd thugad nuair a thèid Nekreta a chur air bhog.",
         "placeholder": "Do sheòladh puist-d",
         "button": "Clàraich",
         "sending": "A' clàradh…",
-        "success": "Tha thu air an liosta. Cuiridh sinn post-d thugad nuair a thèid Realt AI a chur air bhog.",
+        "success": "Tha thu air an liosta. Cuiridh sinn post-d thugad nuair a thèid Nekreta a chur air bhog.",
         "invalid": "Cuir a-steach seòladh puist-d dligheach.",
         "error": "Chaidh rudeigin ceàrr. Feuch a-rithist.",
         "consent": "Cha chleachd sinn am post-d agad ach airson innse dhut mun chur air bhog."
       }
     },
     "how": {
-      "heading": "Ciamar a tha Realt AI ag obair?",
-      "subheading": "Cha dèan a' mhòr-chuid de sheirbheisean lorg ach dachaighean a shealltainn. Tòisichidh Realt AI leatsa: ionnsaichidh e dè tha cudromach, cuthaichidh e gu h-onarach e agus mìnichidh e gach moladh.",
+      "heading": "Ciamar a tha Nekreta ag obair?",
+      "subheading": "Cha dèan a' mhòr-chuid de sheirbheisean lorg ach dachaighean a shealltainn. Tòisichidh Nekreta leatsa: ionnsaichidh e dè tha cudromach, cuthaichidh e gu h-onarach e agus mìnichidh e gach moladh.",
       "steps": {
         "describe": {
           "title": "Tuigidh e thu ann an cànan sìmplidh",
-          "description": "Sgrìobh mar a bhruidhneas tu. Leughaidh Realt AI do bhuidseat, do thuras dhan obair, an t-àite, do dhòigh-beatha agus na rudan nach gabh thu idir bho na faclan agad fhèin, agus nì e pròifil structaraichte dhiubh."
+          "description": "Sgrìobh mar a bhruidhneas tu. Leughaidh Nekreta do bhuidseat, do thuras dhan obair, an t-àite, do dhòigh-beatha agus na rudan nach gabh thu idir bho na faclan agad fhèin, agus nì e pròifil structaraichte dhiubh."
         },
         "weights": {
           "title": "Ionnsaichidh e dè as cudromaiche",
@@ -88,7 +88,7 @@
         },
         "conflicts": {
           "title": "Chì e còmhstri romhad",
-          "description": "Nuair a bhios dà mhiann a' tarraing an aghaidh a chèile, innsidh Realt AI dhut sa bhad agus cuidichidh e thu taghadh, an àite leigeil air gum faod a h-uile càil a bhith agad."
+          "description": "Nuair a bhios dà mhiann a' tarraing an aghaidh a chèile, innsidh Nekreta dhut sa bhad agus cuidichidh e thu taghadh, an àite leigeil air gum faod a h-uile càil a bhith agad."
         },
         "score": {
           "title": "Bheir e sgòr follaiseach do gach dachaigh",
@@ -138,7 +138,7 @@
         },
         "report": {
           "title": "D' aithisg co-dhùnaidh",
-          "text": "Nuair a dh'aithnicheas Realt AI thu, gheibh thu aithisg leis na dachaighean as fheàrr a fhreagras ort, carson a fhreagras iad agus càite am feum thu gèilleadh 's dòcha. Sàbhail i no co-roinn i leis an neach leis am bi thu a' fuireach.",
+          "text": "Nuair a dh'aithnicheas Nekreta thu, gheibh thu aithisg leis na dachaighean as fheàrr a fhreagras ort, carson a fhreagras iad agus càite am feum thu gèilleadh 's dòcha. Sàbhail i no co-roinn i leis an neach leis am bi thu a' fuireach.",
           "label": "Aithisg co-dhùnaidh far a bheil am maids as fheàrr na flat soilleir le dà sheòmar-cadail agus balconaidh aig 87%, le adhbharan air a shon agus na aghaidh, agus dà roghainn eile aig 81% agus 74%.",
           "visual": {
             "save": "Sàbhail",
@@ -160,7 +160,7 @@
     },
     "finalCta": {
       "heading": "Mar sin, dè ris a bheil thu a' feitheamh? Lorg dachaigh do bhruadair.",
-      "text": "Cha toir e ach beagan mhionaidean innse do Realt AI dè tha cudromach dhut. Saor an-asgaidh gu tur, gun char sam bith.",
+      "text": "Cha toir e ach beagan mhionaidean innse do Nekreta dè tha cudromach dhut. Saor an-asgaidh gu tur, gun char sam bith.",
       "steps": {
         "tell": "Innis dhuinn dè tha thu ag iarraidh",
         "report": "Faigh d' aithisg co-dhùnaidh",
@@ -169,12 +169,12 @@
       "button": "Tòisich"
     },
     "work": {
-      "heading": "Ag obair ann an saoghal na seilbh? Thoir sùil air Realt AI Work.",
+      "heading": "Ag obair ann an saoghal na seilbh? Thoir sùil air Nekreta Work.",
       "text": "Inntleachd fhuadain a chuidicheas companaidhean seilbh agus togail san obair làitheil aca, bho fhèin-obrachadh gu innealan nas glice. Gus am bi an obair agad nas fhasa agus nas luaithe.",
-      "text2": "Tha mòran den obair sa ghnìomhachas a' dol air na h-aon ghnìomhan a-rithist 's a-rithist: fiosrachadh a chruinneachadh, sgrìobhainnean ullachadh agus na h-aon cheistean a fhreagairt. Gabhaidh Realt AI Work os làimh na pàirtean sin, gus an urrainn dhut d' ùine a chaitheamh air na rudan a tha gad fheumachdainn gu fìor.",
-      "status": "Ga leasachadh a-nis: Realt AI Work do dh'àidseantan thaighean",
+      "text2": "Tha mòran den obair sa ghnìomhachas a' dol air na h-aon ghnìomhan a-rithist 's a-rithist: fiosrachadh a chruinneachadh, sgrìobhainnean ullachadh agus na h-aon cheistean a fhreagairt. Gabhaidh Nekreta Work os làimh na pàirtean sin, gus an urrainn dhut d' ùine a chaitheamh air na rudan a tha gad fheumachdainn gu fìor.",
+      "status": "Ga leasachadh a-nis: Nekreta Work do dh'àidseantan thaighean",
       "tablet": {
-        "label": "Tablaid le Realt AI Work aig coinneamh le neach-dèiligidh: sgrìobhaidh an t-àidseant na tha an neach-dèiligidh a' lorg, taghaidh Work na trì seilbhean aig an oifis as fheàrr a fhreagras agus thèid an aithisg a chur chun an neach-dèiligidh.",
+        "label": "Tablaid le Nekreta Work aig coinneamh le neach-dèiligidh: sgrìobhaidh an t-àidseant na tha an neach-dèiligidh a' lorg, taghaidh Work na trì seilbhean aig an oifis as fheàrr a fhreagras agus thèid an aithisg a chur chun an neach-dèiligidh.",
         "office": "D' àidseantachd",
         "nav": {
           "meeting": "Coinneamh le neach-dèiligidh",
@@ -219,7 +219,7 @@
           "text": "Clàradh nas glice agus nas lugha de ghnìomhan ath-aithriseach gach latha, bho dhealbhadh gu lìbhrigeadh."
         }
       },
-      "instagram": "Lean Realt AI Work air Instagram"
+      "instagram": "Lean Nekreta Work air Instagram"
     }
   },
   "nav": {
@@ -227,8 +227,8 @@
     "findMyHome": "Lorg mo dhachaigh"
   },
   "footer": {
-    "tagline": "Cuidichidh Realt AI thu gus na prìomhachasan agad a thuigsinn mus coimhead thu air dachaighean.",
-    "copyright": "© {year} Realt AI. Gach còir glèidhte.",
+    "tagline": "Cuidichidh Nekreta thu gus na prìomhachasan agad a thuigsinn mus coimhead thu air dachaighean.",
+    "copyright": "© {year} Nekreta. Gach còir glèidhte.",
     "privacyLink": "Poileasaidh prìobhaideachd",
     "termsLink": "Teirmichean cleachdaidh",
     "contactHeading": "Cuir fios thugainn",
@@ -237,8 +237,8 @@
     "legalNav": "Ceanglaichean laghail"
   },
   "metadata": {
-    "title": "Realt AI – Dèan co-dhùnaidhean taigheadais nas fheàrr",
-    "description": "'S e cuidiche co-dhùnaidh glic a th' ann an Realt AI a chuidicheas thu gus na prìomhachasan agad a thuigsinn, na buannachdan 's na h-ana-buannachdan a chuideamachadh agus an dachaigh cheart a thaghadh le misneachd."
+    "title": "Nekreta – Dèan co-dhùnaidhean taigheadais nas fheàrr",
+    "description": "'S e cuidiche co-dhùnaidh glic a th' ann an Nekreta a chuidicheas thu gus na prìomhachasan agad a thuigsinn, na buannachdan 's na h-ana-buannachdan a chuideamachadh agus an dachaigh cheart a thaghadh le misneachd."
   },
   "common": {
     "skipToContent": "Leum gun phrìomh shusbaint"

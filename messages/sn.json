@@ -2,22 +2,22 @@
   "home": {
     "intro": {
       "heading": "Wana nzvimbo yaunonzwa kuti ndeyako",
-      "text": "Realt AI yakavambwa pakutenda kuti kutsvaga imba kunofanira kupfuura kungowana nzvimbo yekugara. Kunofanira kuva kuwana nzvimbo umo upenyu hunogona kubudirira chaizvo.",
+      "text": "Nekreta yakavambwa pakutenda kuti kutsvaga imba kunofanira kupfuura kungowana nzvimbo yekugara. Kunofanira kuva kuwana nzvimbo umo upenyu hunogona kubudirira chaizvo.",
       "scroll": "Kwevera pasi"
     },
     "hero": {
       "heading": "Uri kutsvaga imba itsva? Wauya kunzvimbo kwayo.",
-      "paragraph1": "Kunyangwe uchida kuroja furati, kutenga imba yako yekutanga kana kuwana nzvimbo yekutanga patsva, Realt AI inokubatsira murwendo rwese rwekutsvaga pekugara. Ongorora mikana mitsva, wana nharaunda dzinoenderana nemararamiro ako, uye uwane rubatsiro rwekuwana imba inokukodzera chaizvo – kwete pamapepa chete, asiwo muupenyu hwezuva nezuva.",
-      "paragraph2": "Uye chakanakisa? Realt AI ndeyemahara zvachose kune vanotsvaga dzimba. Hapana mari dzakavanzika, hapana zvekuvandudza zvinobhadharwa uye hapana mamwe mari. Tiri pano kuti tikubatsire kuwana nzvimbo yakakodzera – uye hazvifaniri kukubhadharisa kana sendi.",
+      "paragraph1": "Kunyangwe uchida kuroja furati, kutenga imba yako yekutanga kana kuwana nzvimbo yekutanga patsva, Nekreta inokubatsira murwendo rwese rwekutsvaga pekugara. Ongorora mikana mitsva, wana nharaunda dzinoenderana nemararamiro ako, uye uwane rubatsiro rwekuwana imba inokukodzera chaizvo – kwete pamapepa chete, asiwo muupenyu hwezuva nezuva.",
+      "paragraph2": "Uye chakanakisa? Nekreta ndeyemahara zvachose kune vanotsvaga dzimba. Hapana mari dzakavanzika, hapana zvekuvandudza zvinobhadharwa uye hapana mamwe mari. Tiri pano kuti tikubatsire kuwana nzvimbo yakakodzera – uye hazvifaniri kukubhadharisa kana sendi.",
       "cta": "Wana imba yangu inotevera"
     },
     "showcase": {
-      "label": "Laptop nefoni zvinoratidza hurukuro imwe chete yeRealt AI. Mumwe munhu anonyora kwaanoda kugara, anowana kuenderana kwezvikamu makumi masere nemanomwe muzana uye anoziva kuti app yeRealt AI ichauya musi wa15 Kukadzi 2027.",
+      "label": "Laptop nefoni zvinoratidza hurukuro imwe chete yeNekreta. Mumwe munhu anonyora kwaanoda kugara, anowana kuenderana kwezvikamu makumi masere nemanomwe muzana uye anoziva kuti app yeNekreta ichauya musi wa15 Kukadzi 2027.",
       "newSearch": "Kutsvaga kutsva",
       "history": "Hurukuro dzichangobva",
       "syncedPhone": "Yakabatanidzwa nefoni",
       "syncedLaptop": "Yakabatanidzwa nelaptop",
-      "placeholder": "Nyorera Realt AI…",
+      "placeholder": "Nyorera Nekreta…",
       "bestMatch": "Inonyanya kuenderana",
       "home": "Furati rakajeka rine imba imwe yekurara nebhalkoni",
       "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
@@ -26,7 +26,7 @@
         "q2": "Zvakanaka. Unoda kuroja here kana kutenga?",
         "a2": "Kutenga, imba imwe yekurara ine bhalkoni",
         "found": "Ndatarisa dzimba uye ndawana inonyanya kukukodzera.",
-        "app": "Zvisinei, chakavanzika: Realt AI iri kuuya seapp yeiPhone neAndroid musi wa15 Kukadzi 2027. 📱"
+        "app": "Zvisinei, chakavanzika: Nekreta iri kuuya seapp yeiPhone neAndroid musi wa15 Kukadzi 2027. 📱"
       }
     },
     "about": {
@@ -35,11 +35,11 @@
       "cols": {
         "what": {
           "title": "Zvatinoita",
-          "text": "Realt AI inonzwisisa zvaunoda, bhajeti rako neupenyu hwako hwezuva nezuva, uye inowana dzimba dzinokukodzera chaizvo. Zano rimwe nerimwe rinotsanangurwa kuti uzive kuti sei."
+          "text": "Nekreta inonzwisisa zvaunoda, bhajeti rako neupenyu hwako hwezuva nezuva, uye inowana dzimba dzinokukodzera chaizvo. Zano rimwe nerimwe rinotsanangurwa kuti uzive kuti sei."
         },
         "money": {
           "title": "Matinowana mari",
-          "text": "Realt AI ndeyemahara uye icharamba iri yemahara kune vanotsvaga dzimba. Tinowana mari kuburikidza nekudyidzana nevamiririri vedzimba nemakambani edzimba, kwete kubva kwauri."
+          "text": "Nekreta ndeyemahara uye icharamba iri yemahara kune vanotsvaga dzimba. Tinowana mari kuburikidza nekudyidzana nevamiririri vedzimba nemakambani edzimba, kwete kubva kwauri."
         },
         "vision": {
           "title": "Chiono chedu",
@@ -61,26 +61,26 @@
       "hours": "maawa",
       "minutes": "maminitsi",
       "seconds": "masekondi",
-      "launched": "Realt AI yavhurwa.",
+      "launched": "Nekreta yavhurwa.",
       "waitlist": {
         "heading": "Pinda pane rondedzero yekumirira",
-        "description": "Isa email yako uye tichakutumira meseji imwe chete kana Realt AI yavhurwa.",
+        "description": "Isa email yako uye tichakutumira meseji imwe chete kana Nekreta yavhurwa.",
         "placeholder": "Kero yako yeemail",
         "button": "Pinda",
         "sending": "Kupinda…",
-        "success": "Uri pane rondedzero. Tichakutumira email kana Realt AI yavhurwa.",
+        "success": "Uri pane rondedzero. Tichakutumira email kana Nekreta yavhurwa.",
         "invalid": "Ndapota isa kero yeemail yakarurama.",
         "error": "Pane chakakanganisika. Edza zvakare.",
         "consent": "Tinoshandisa email yako chete kukuzivisa nezvekuvhurwa."
       }
     },
     "how": {
-      "heading": "Realt AI inoshanda sei?",
-      "subheading": "Mabasa mazhinji ekutsvaga anongokuratidza dzimba. Realt AI inotanga newe: inodzidza zvakakosha, inozviyera nekutendeseka uye inotsanangura zano rimwe nerimwe.",
+      "heading": "Nekreta inoshanda sei?",
+      "subheading": "Mabasa mazhinji ekutsvaga anongokuratidza dzimba. Nekreta inotanga newe: inodzidza zvakakosha, inozviyera nekutendeseka uye inotsanangura zano rimwe nerimwe.",
       "steps": {
         "describe": {
           "title": "Inokunzwisisa nemutauro wakapfava",
-          "description": "Nyora sezvaunotaura. Realt AI inoverenga bhajeti, rwendo rwekubasa, nzvimbo, mararamiro nezvinhu zvausingambogamuchiri kubva mumashoko ako, yozviita purofiri yakarongeka."
+          "description": "Nyora sezvaunotaura. Nekreta inoverenga bhajeti, rwendo rwekubasa, nzvimbo, mararamiro nezvinhu zvausingambogamuchiri kubva mumashoko ako, yozviita purofiri yakarongeka."
         },
         "weights": {
           "title": "Inodzidza zvakanyanya kukosha",
@@ -88,7 +88,7 @@
         },
         "conflicts": {
           "title": "Inoona kupesana usati wazviona",
-          "description": "Kana zvido zviviri zvichikweva kumativi akasiyana, Realt AI inokuudza pakarepo uye inokubatsira kusarudza, pane kunyepedzera kuti unogona kuwana zvese."
+          "description": "Kana zvido zviviri zvichikweva kumativi akasiyana, Nekreta inokuudza pakarepo uye inokubatsira kusarudza, pane kunyepedzera kuti unogona kuwana zvese."
         },
         "score": {
           "title": "Inopa imba yega yega mamakisi pachena",
@@ -138,7 +138,7 @@
         },
         "report": {
           "title": "Mushumo wako wesarudzo",
-          "text": "Kana Realt AI yakuziva, unowana mushumo wedzimba dzinonyanya kukukodzera, kuti sei dzichikodzera uye paungangoda kubvumirana. Uchengete kana kuugovana nemunhu wauchagara naye.",
+          "text": "Kana Nekreta yakuziva, unowana mushumo wedzimba dzinonyanya kukukodzera, kuti sei dzichikodzera uye paungangoda kubvumirana. Uchengete kana kuugovana nemunhu wauchagara naye.",
           "label": "Mushumo wesarudzo umo inonyanya kuenderana iri furati rakajeka rine makamuri maviri ekurara nebhalkoni pa87%, nezvikonzero zvekutsigira nekupikisa, nedzimwe sarudzo mbiri pa81% ne74%.",
           "visual": {
             "save": "Chengetedza",
@@ -160,7 +160,7 @@
     },
     "finalCta": {
       "heading": "Saka uri kumirirei? Wana imba yezviroto zvako.",
-      "text": "Zvinotora maminitsi mashoma chete kuudza Realt AI zvakakosha kwauri. Mahara zvachose, hapana chakavanzika.",
+      "text": "Zvinotora maminitsi mashoma chete kuudza Nekreta zvakakosha kwauri. Mahara zvachose, hapana chakavanzika.",
       "steps": {
         "tell": "Tiudze zvaunoda",
         "report": "Wana mushumo wako wesarudzo",
@@ -169,12 +169,12 @@
       "button": "Tanga"
     },
     "work": {
-      "heading": "Unoshanda mune zvedzimba? Tarisa Realt AI Work.",
+      "heading": "Unoshanda mune zvedzimba? Tarisa Nekreta Work.",
       "text": "AI inobatsira makambani edzimba nekuvaka pabasa rezuva nezuva, kubva pakuzviitira kusvika kumidziyo yakangwara. Kuitira kuti basa rako rive nyore uye nekukurumidza.",
-      "text2": "Basa rakawanda muindasitiri iyi rinoenda kumabasa mamwe chete kakawanda: kuunganidza ruzivo, kugadzirira magwaro nekupindura mibvunzo imwe chete. Realt AI Work inotora zvikamu izvozvo, kuitira kuti ushandise nguva yako pane zvinokuda chaizvo.",
-      "status": "Ikozvino iri kugadzirwa: Realt AI Work yevamiririri vedzimba",
+      "text2": "Basa rakawanda muindasitiri iyi rinoenda kumabasa mamwe chete kakawanda: kuunganidza ruzivo, kugadzirira magwaro nekupindura mibvunzo imwe chete. Nekreta Work inotora zvikamu izvozvo, kuitira kuti ushandise nguva yako pane zvinokuda chaizvo.",
+      "status": "Ikozvino iri kugadzirwa: Nekreta Work yevamiririri vedzimba",
       "tablet": {
-        "label": "Tabhuleti ine Realt AI Work pamusangano nemutengi: mumiririri anonyora zviri kutsvagwa nemutengi, Work inosarudza zvivakwa zvitatu zvehofisi zvinonyanya kukodzera uye mushumo unotumirwa kumutengi.",
+        "label": "Tabhuleti ine Nekreta Work pamusangano nemutengi: mumiririri anonyora zviri kutsvagwa nemutengi, Work inosarudza zvivakwa zvitatu zvehofisi zvinonyanya kukodzera uye mushumo unotumirwa kumutengi.",
         "office": "Ejensi yako",
         "nav": {
           "meeting": "Musangano nemutengi",
@@ -219,7 +219,7 @@
           "text": "Magwaro akangwara nemabasa mashoma anodzokororwa zuva nezuva, kubva pakuronga kusvika pakuendesa."
         }
       },
-      "instagram": "Tevera Realt AI Work paInstagram"
+      "instagram": "Tevera Nekreta Work paInstagram"
     }
   },
   "nav": {
@@ -227,8 +227,8 @@
     "findMyHome": "Wana imba yangu"
   },
   "footer": {
-    "tagline": "Realt AI inokubatsira kunzwisisa zvaunoisa pekutanga usati watarisa dzimba.",
-    "copyright": "© {year} Realt AI. Kodzero dzese dzakachengetedzwa.",
+    "tagline": "Nekreta inokubatsira kunzwisisa zvaunoisa pekutanga usati watarisa dzimba.",
+    "copyright": "© {year} Nekreta. Kodzero dzese dzakachengetedzwa.",
     "privacyLink": "Mutemo wekuvanzika",
     "termsLink": "Mitemo yekushandisa",
     "contactHeading": "Taura nesu",
@@ -237,8 +237,8 @@
     "legalNav": "Zvinongedzo zvemutemo"
   },
   "metadata": {
-    "title": "Realt AI – Ita sarudzo dziri nani dzedzimba",
-    "description": "Realt AI mubatsiri wesarudzo akangwara anokubatsira kunzwisisa zvaunoisa pekutanga, kuyera zvakanaka nezvakaipa uye kusarudza imba yakakodzera nechivimbo."
+    "title": "Nekreta – Ita sarudzo dziri nani dzedzimba",
+    "description": "Nekreta mubatsiri wesarudzo akangwara anokubatsira kunzwisisa zvaunoisa pekutanga, kuyera zvakanaka nezvakaipa uye kusarudza imba yakakodzera nechivimbo."
   },
   "common": {
     "skipToContent": "Svetukira kune zvirimo zvikuru"

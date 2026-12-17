@@ -407,7 +407,7 @@
     }
   },
   "recommendations": {
-    "metaTitle": "ናትካ ጸብጻብ ውሳነ Realt",
+    "metaTitle": "ናትካ ጸብጻብ ውሳነ Nekreta",
     "metaDescription": "ብዛዕባ ቀዳምነታትካ፣ ምርጫታትካን ዝበለጸ ዝሰማምዑኻ ገዛውትን ምሉእን ዝግለጽን ትንተና።",
     "loading": "ጸብጻብ ውሳነኻ ይዳሎ ኣሎ…",
     "missing": {
@@ -553,7 +553,7 @@
       "bestMatch": "ዝበለጸ ምስምማዕ",
       "ofCount": "1 ካብ {count} ገዛውቲ",
       "compareLink": "ስለምንታይ ርአ፣ ምስ ካልኦት ኣወዳድር →",
-      "scoreAria": "ነጥቢ Realt {score} ካብ 100",
+      "scoreAria": "ነጥቢ Nekreta {score} ካብ 100",
       "score": {
         "strong": "ምስቲ ዝነገርካና ጽኑዕ ምስምማዕ።",
         "partial": "ርትዓዊ ምስምማዕ፣ ክግምገሙ ዝግብኦም ሓቀኛታት ምርጫታት ዘለዉዎ።",
@@ -895,12 +895,12 @@
       }
     },
     "header": {
-      "eyebrow": "ጸብጻብ ውሳነ Realt",
+      "eyebrow": "ጸብጻብ ውሳነ Nekreta",
       "heading": "ውሳነኻ፣ ዝተገልጸ",
       "subheading": "ገጽ መወዓውዒታት ኣይኮነን — እንታይ ከም እትደሊ፣ ምስ ርእሱ ኣበይ ከም ዝጋጮ፣ ኣብ ነዊሕ ግዜ እንታይ ማለት ምዃኑ ምሉእን ቅኑዕን ትንተና።",
       "generatedOn": "ብ{date} ተዳልዩ",
       "print": "ሕተም / ከም PDF ዓቅብ",
-      "realtScoreLabel": "ነጥቢ Realt",
+      "realtScoreLabel": "ነጥቢ Nekreta",
       "realtScoreExplain": {
         "strong": "እቲ ዝበለጸ ዝርከብ ምስምማዕካ ምስቲ ዝነገርካና ጽኑዕ ምስምማዕ ኣለዎ።",
         "partial": "እቲ ዝበለጸ ዝርከብ ምስምማዕካ ርትዓዊ እዩ፣ ክግምገሙ ዝግብኦም ሓቀኛታት ምርጫታት ዘለዉዎ።",

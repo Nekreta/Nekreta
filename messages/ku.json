@@ -2,22 +2,22 @@
   "home": {
     "intro": {
       "heading": "Cihê ku tu lê aîdî bibîne",
-      "text": "Realt AI li ser wê baweriyê hate damezrandin ku dîtina malekê divê ji dîtina cihekî ji bo jiyînê zêdetir be. Divê dîtina cihekî be ku jiyan bi rastî lê geş bibe.",
+      "text": "Nekreta li ser wê baweriyê hate damezrandin ku dîtina malekê divê ji dîtina cihekî ji bo jiyînê zêdetir be. Divê dîtina cihekî be ku jiyan bi rastî lê geş bibe.",
       "scroll": "Ber bi jêr ve bikişîne"
     },
     "hero": {
       "heading": "Li maleke nû digerî? Tu li cihê rast î.",
-      "paragraph1": "Tu dixwazî apartmanekê bi kirê bigirî, mala xwe ya yekem bikirî an jî cihekî ji bo destpêkeke nû bibînî, Realt AI di tevahiya rêwîtiya xaniyan de alîkariya te dike. Derfetên nû keşf bike, taxên ku li gorî şêwaza jiyana te ne bibîne û alîkariyê bistîne da ku malekê bibînî ku bi rastî ji te re rast tê – ne tenê li ser kaxezê, lê di jiyana rojane de jî.",
-      "paragraph2": "Û ya herî baş? Realt AI ji bo kesên li malê digerin bi tevahî belaş e. Ne lêçûnên veşartî, ne nûvekirinên bi pere û ne lêçûnên zêde hene. Em li vir in ku alîkariya te bikin da ku cihê rast bibînî – û divê ev ji te re tiştekî nebe lêçûn.",
+      "paragraph1": "Tu dixwazî apartmanekê bi kirê bigirî, mala xwe ya yekem bikirî an jî cihekî ji bo destpêkeke nû bibînî, Nekreta di tevahiya rêwîtiya xaniyan de alîkariya te dike. Derfetên nû keşf bike, taxên ku li gorî şêwaza jiyana te ne bibîne û alîkariyê bistîne da ku malekê bibînî ku bi rastî ji te re rast tê – ne tenê li ser kaxezê, lê di jiyana rojane de jî.",
+      "paragraph2": "Û ya herî baş? Nekreta ji bo kesên li malê digerin bi tevahî belaş e. Ne lêçûnên veşartî, ne nûvekirinên bi pere û ne lêçûnên zêde hene. Em li vir in ku alîkariya te bikin da ku cihê rast bibînî – û divê ev ji te re tiştekî nebe lêçûn.",
       "cta": "Mala min a din bibîne"
     },
     "showcase": {
-      "label": "Laptopek û telefonek ku heman sohbeta Realt AI nîşan didin. Kesek dinivîse ku dixwaze li ku bijî, 87 ji sedî lihevhatin distîne û hîn dibe ku sepana Realt AI di 15ê Sibata 2027an de tê.",
+      "label": "Laptopek û telefonek ku heman sohbeta Nekreta nîşan didin. Kesek dinivîse ku dixwaze li ku bijî, 87 ji sedî lihevhatin distîne û hîn dibe ku sepana Nekreta di 15ê Sibata 2027an de tê.",
       "newSearch": "Lêgerîna nû",
       "history": "Sohbetên dawî",
       "syncedPhone": "Bi telefonê re hevdemkirî",
       "syncedLaptop": "Bi laptopê re hevdemkirî",
-      "placeholder": "Ji Realt AI re binivîse…",
+      "placeholder": "Ji Nekreta re binivîse…",
       "bestMatch": "Lihevhatina herî baş",
       "home": "Apartmana yek-odeyî ya ronî bi balkon",
       "homeFacts": "Södermalm · 54 m² · 3.950.000 kr",
@@ -26,7 +26,7 @@
         "q2": "Baş e. Tu dixwazî bi kirê bigirî an bikirî?",
         "a2": "Bikirim, yek-odeyî bi balkon",
         "found": "Min li xaniyan nihêrî û ya ku herî baş li te tê min dît.",
-        "app": "Bi rê ve, sirrek: Realt AI di 15ê Sibata 2027an de wekî sepan ji bo iPhone û Android tê. 📱"
+        "app": "Bi rê ve, sirrek: Nekreta di 15ê Sibata 2027an de wekî sepan ji bo iPhone û Android tê. 📱"
       }
     },
     "about": {
@@ -35,11 +35,11 @@
       "cols": {
         "what": {
           "title": "Em çi dikin",
-          "text": "Realt AI hewcedariyên te, budçeya te û jiyana te ya rojane fêm dike û xaniyên ku bi rastî li te tên dibîne. Her pêşniyar tê ravekirin, da ku tu bizanî çima."
+          "text": "Nekreta hewcedariyên te, budçeya te û jiyana te ya rojane fêm dike û xaniyên ku bi rastî li te tên dibîne. Her pêşniyar tê ravekirin, da ku tu bizanî çima."
         },
         "money": {
           "title": "Em çawa pere qezenc dikin",
-          "text": "Realt AI ji bo kesên li malê digerin belaş e û dê belaş bimîne. Em ji hevkariyên bi şîrketên xaniyan û emlakvanan pere qezenc dikin, qet ji te na."
+          "text": "Nekreta ji bo kesên li malê digerin belaş e û dê belaş bimîne. Em ji hevkariyên bi şîrketên xaniyan û emlakvanan pere qezenc dikin, qet ji te na."
         },
         "vision": {
           "title": "Dîtina me",
@@ -61,26 +61,26 @@
       "hours": "saet",
       "minutes": "deqîqe",
       "seconds": "çirke",
-      "launched": "Realt AI dest pê kir.",
+      "launched": "Nekreta dest pê kir.",
       "waitlist": {
         "heading": "Tevlî lîsteya bendemayînê bibe",
-        "description": "E-nameya xwe binivîse û dema Realt AI dest pê bike em ê yek peyamê ji te re bişînin.",
+        "description": "E-nameya xwe binivîse û dema Nekreta dest pê bike em ê yek peyamê ji te re bişînin.",
         "placeholder": "Navnîşana e-nameya te",
         "button": "Tevlî bibe",
         "sending": "Tê tevlîkirin…",
-        "success": "Tu di lîsteyê de yî. Dema Realt AI dest pê bike em ê e-nameyekê ji te re bişînin.",
+        "success": "Tu di lîsteyê de yî. Dema Nekreta dest pê bike em ê e-nameyekê ji te re bişînin.",
         "invalid": "Ji kerema xwe e-nameyeke derbasdar binivîse.",
         "error": "Tiştek xelet çû. Ji kerema xwe dîsa biceribîne.",
         "consent": "Em e-nameya te tenê ji bo agahdarkirina derbarê destpêkê bikar tînin."
       }
     },
     "how": {
-      "heading": "Realt AI çawa dixebite?",
-      "subheading": "Piraniya amûrên lêgerînê xaniyan nîşanî te didin. Realt AI bi te dest pê dike: fêr dibe ka çi girîng e, bi dilsozî dinirxîne û her pêşniyarê rave dike.",
+      "heading": "Nekreta çawa dixebite?",
+      "subheading": "Piraniya amûrên lêgerînê xaniyan nîşanî te didin. Nekreta bi te dest pê dike: fêr dibe ka çi girîng e, bi dilsozî dinirxîne û her pêşniyarê rave dike.",
       "steps": {
         "describe": {
           "title": "Te bi peyvên hêsan fêm dike",
-          "description": "Wekî ku tu diaxivî binivîse. Realt AI ji gotinên te budçe, rêya kar, cih, şêwaza jiyanê û tiştên qet qebûl nakî derdixe û wan dike profîleke rêkûpêk."
+          "description": "Wekî ku tu diaxivî binivîse. Nekreta ji gotinên te budçe, rêya kar, cih, şêwaza jiyanê û tiştên qet qebûl nakî derdixe û wan dike profîleke rêkûpêk."
         },
         "weights": {
           "title": "Fêr dibe ka çi herî girîng e",
@@ -88,7 +88,7 @@
         },
         "conflicts": {
           "title": "Nakokiyan berî te dibîne",
-          "description": "Dema du daxwaz berevajî hev dikişînin, Realt AI yekser ji te re dibêje û alîkariya te dike ku hilbijêrî, li şûna ku xwe wisa nîşan bide ku tu dikarî her tiştî bistînî."
+          "description": "Dema du daxwaz berevajî hev dikişînin, Nekreta yekser ji te re dibêje û alîkariya te dike ku hilbijêrî, li şûna ku xwe wisa nîşan bide ku tu dikarî her tiştî bistînî."
         },
         "score": {
           "title": "Her xaniyî bi zelalî dinirxîne",
@@ -138,7 +138,7 @@
         },
         "report": {
           "title": "Rapora te ya biryarê",
-          "text": "Dema Realt AI te nas dike, tu raporekê distînî ku tê de xaniyên herî li te tên, çima li te tên û dibe ku tu li ser çi lihevkirinê bikî hene. Wê tomar bike an jî bi kesê ku tu yê pê re bijî re parve bike.",
+          "text": "Dema Nekreta te nas dike, tu raporekê distînî ku tê de xaniyên herî li te tên, çima li te tên û dibe ku tu li ser çi lihevkirinê bikî hene. Wê tomar bike an jî bi kesê ku tu yê pê re bijî re parve bike.",
           "label": "Raporeke biryarê ku tê de lihevhatina herî baş apartmaneke ronî ya du-odeyên-razanê bi balkon e bi 87%, bi sedemên alîgir û dijber, û du vebijarkên din bi 81% û 74%.",
           "visual": {
             "save": "Tomar bike",
@@ -160,7 +160,7 @@
     },
     "finalCta": {
       "heading": "Îcar tu li benda çi yî? Mala xewnên xwe bibîne.",
-      "text": "Çend deqîqe ne ku tu ji Realt AI re bibêjî çi ji bo te girîng e. Bi tevahî belaş, bê fêl.",
+      "text": "Çend deqîqe ne ku tu ji Nekreta re bibêjî çi ji bo te girîng e. Bi tevahî belaş, bê fêl.",
       "steps": {
         "tell": "Ji me re bêje tu çi dixwazî",
         "report": "Rapora xwe ya biryarê bistîne",
@@ -169,12 +169,12 @@
       "button": "Dest pê bike"
     },
     "work": {
-      "heading": "Tu di warê xaniyan de dixebitî? Li Realt AI Work binêre.",
+      "heading": "Tu di warê xaniyan de dixebitî? Li Nekreta Work binêre.",
       "text": "AI ku alîkariya şîrketên warê xanî û avahîsaziyê di karê wan ê rojane de dike, ji otomasyonê heta amûrên jîrtir. Da ku karê te hêsantir û zûtir bibe.",
-      "text2": "Beşeke mezin a karê di vî warî de ji bo heman karan dîsa û dîsa diçe: berhevkirina agahiyan, amadekirina belgeyan û bersivdana heman pirsan. Realt AI Work van beşan digire ser xwe, da ku tu dema xwe bidî tiştên ku bi rastî hewceyî te ne.",
-      "status": "Niha di amadekirinê de: Realt AI Work ji bo emlakvanan",
+      "text2": "Beşeke mezin a karê di vî warî de ji bo heman karan dîsa û dîsa diçe: berhevkirina agahiyan, amadekirina belgeyan û bersivdana heman pirsan. Nekreta Work van beşan digire ser xwe, da ku tu dema xwe bidî tiştên ku bi rastî hewceyî te ne.",
+      "status": "Niha di amadekirinê de: Nekreta Work ji bo emlakvanan",
       "tablet": {
-        "label": "Tabletek bi Realt AI Work di civîneke bi xerîdar re: emlakvan dinivîse ka xerîdar li çi digere, Work sê xaniyên ofîsê yên herî guncav hildibijêre û rapor ji xerîdar re tê şandin.",
+        "label": "Tabletek bi Nekreta Work di civîneke bi xerîdar re: emlakvan dinivîse ka xerîdar li çi digere, Work sê xaniyên ofîsê yên herî guncav hildibijêre û rapor ji xerîdar re tê şandin.",
         "office": "Ofîsa te ya emlakê",
         "nav": {
           "meeting": "Civîna xerîdar",
@@ -219,7 +219,7 @@
           "text": "Belgeyên jîrtir û karên dubarekirî kêmtir di karê rojane de, ji plansaziyê heta radestkirinê."
         }
       },
-      "instagram": "Realt AI Work li ser Instagramê bişopîne"
+      "instagram": "Nekreta Work li ser Instagramê bişopîne"
     }
   },
   "nav": {
@@ -227,8 +227,8 @@
     "findMyHome": "Mala min bibîne"
   },
   "footer": {
-    "tagline": "Realt AI alîkariya te dike ku berî ku li xaniyan binêrî pêşengiyên xwe fêm bikî.",
-    "copyright": "© {year} Realt AI. Hemû maf parastî ne.",
+    "tagline": "Nekreta alîkariya te dike ku berî ku li xaniyan binêrî pêşengiyên xwe fêm bikî.",
+    "copyright": "© {year} Nekreta. Hemû maf parastî ne.",
     "privacyLink": "Siyaseta nihêniyê",
     "termsLink": "Mercên bikaranînê",
     "contactHeading": "Têkilî bi me re",
@@ -237,8 +237,8 @@
     "legalNav": "Girêdanên qanûnî"
   },
   "metadata": {
-    "title": "Realt AI – Biryarên xaniyan ên çêtir bide",
-    "description": "Realt AI alîkarekî biryarê yê jîr e ku alîkariya te dike pêşengiyên xwe fêm bikî, avantaj û dezavantajan bipîvî û bi ewlehî xaniyê rast hilbijêrî."
+    "title": "Nekreta – Biryarên xaniyan ên çêtir bide",
+    "description": "Nekreta alîkarekî biryarê yê jîr e ku alîkariya te dike pêşengiyên xwe fêm bikî, avantaj û dezavantajan bipîvî û bi ewlehî xaniyê rast hilbijêrî."
   },
   "common": {
     "skipToContent": "Here naveroka sereke"

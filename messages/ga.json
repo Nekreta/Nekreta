@@ -2,22 +2,22 @@
   "home": {
     "intro": {
       "heading": "Aimsigh an áit lena mbaineann tú",
-      "text": "Bunaíodh Realt AI ar an gcreideamh gur cheart go mbeadh cuardach tí níos mó ná áit chónaithe a aimsiú. Ba cheart gur faoi áit a aimsiú ina bhféadfadh an saol bláthú i ndáiríre a bheadh sé.",
+      "text": "Bunaíodh Nekreta ar an gcreideamh gur cheart go mbeadh cuardach tí níos mó ná áit chónaithe a aimsiú. Ba cheart gur faoi áit a aimsiú ina bhféadfadh an saol bláthú i ndáiríre a bheadh sé.",
       "scroll": "Scrollaigh síos"
     },
     "hero": {
       "heading": "Ag lorg baile nua? Tá tú san áit cheart.",
-      "paragraph1": "Cibé an bhfuil tú ag iarraidh árasán a fháil ar cíos, do chéad teach a cheannach nó áit a aimsiú le tosú as an nua, cabhraíonn Realt AI leat ar feadh an chuardaigh tithíochta ar fad. Fiosraigh féidearthachtaí nua, aimsigh ceantair a oireann do do stíl mhaireachtála agus faigh cabhair chun baile a aimsiú a oireann duit i ndáiríre – ní ar pháipéar amháin, ach sa saol laethúil freisin.",
-      "paragraph2": "Agus an chuid is fearr? Tá Realt AI saor in aisce go hiomlán dóibh siúd atá ag lorg tí. Gan táillí folaithe, gan uasghráduithe íoctha agus gan costais bhreise. Táimid anseo chun cabhrú leat an áit cheart a aimsiú – agus níor cheart go gcosnódh sé pingin ort.",
+      "paragraph1": "Cibé an bhfuil tú ag iarraidh árasán a fháil ar cíos, do chéad teach a cheannach nó áit a aimsiú le tosú as an nua, cabhraíonn Nekreta leat ar feadh an chuardaigh tithíochta ar fad. Fiosraigh féidearthachtaí nua, aimsigh ceantair a oireann do do stíl mhaireachtála agus faigh cabhair chun baile a aimsiú a oireann duit i ndáiríre – ní ar pháipéar amháin, ach sa saol laethúil freisin.",
+      "paragraph2": "Agus an chuid is fearr? Tá Nekreta saor in aisce go hiomlán dóibh siúd atá ag lorg tí. Gan táillí folaithe, gan uasghráduithe íoctha agus gan costais bhreise. Táimid anseo chun cabhrú leat an áit cheart a aimsiú – agus níor cheart go gcosnódh sé pingin ort.",
       "cta": "Aimsigh mo chéad bhaile eile"
     },
     "showcase": {
-      "label": "Ríomhaire glúine agus fón a thaispeánann an comhrá céanna le Realt AI. Clóscríobhann duine cá háit ar mian leis cónaí, faigheann sé meaitseáil 87 faoin gcéad agus faigheann sé amach go mbeidh aip Realt AI ar fáil ar 15 Feabhra 2027.",
+      "label": "Ríomhaire glúine agus fón a thaispeánann an comhrá céanna le Nekreta. Clóscríobhann duine cá háit ar mian leis cónaí, faigheann sé meaitseáil 87 faoin gcéad agus faigheann sé amach go mbeidh aip Nekreta ar fáil ar 15 Feabhra 2027.",
       "newSearch": "Cuardach nua",
       "history": "Comhráite le déanaí",
       "syncedPhone": "Sioncronaithe leis an bhfón",
       "syncedLaptop": "Sioncronaithe leis an ríomhaire glúine",
-      "placeholder": "Seol teachtaireacht chuig Realt AI…",
+      "placeholder": "Seol teachtaireacht chuig Nekreta…",
       "bestMatch": "An mheaitseáil is fearr",
       "home": "Árasán geal aon seomra leapa le balcóin",
       "homeFacts": "Södermalm · 54 m² · 3,950,000 kr",
@@ -26,7 +26,7 @@
         "q2": "Ar fheabhas. Ar mhaith leat cíos a íoc nó ceannach?",
         "a2": "Ceannach, aon seomra leapa le balcóin",
         "found": "D'fhéach mé trí na tithe agus d'aimsigh mé an ceann is fearr a oireann duit.",
-        "app": "Dála an scéil, rún: beidh Realt AI ar fáil mar aip do iPhone agus Android ar 15 Feabhra 2027. 📱"
+        "app": "Dála an scéil, rún: beidh Nekreta ar fáil mar aip do iPhone agus Android ar 15 Feabhra 2027. 📱"
       }
     },
     "about": {
@@ -35,11 +35,11 @@
       "cols": {
         "what": {
           "title": "Cad a dhéanaimid",
-          "text": "Tuigeann Realt AI do riachtanais, do bhuiséad agus do shaol laethúil, agus aimsíonn sé tithe a oireann duit i ndáiríre. Mínítear gach moladh ionas go mbeidh a fhios agat cén fáth."
+          "text": "Tuigeann Nekreta do riachtanais, do bhuiséad agus do shaol laethúil, agus aimsíonn sé tithe a oireann duit i ndáiríre. Mínítear gach moladh ionas go mbeidh a fhios agat cén fáth."
         },
         "money": {
           "title": "Conas a thuillimid airgead",
-          "text": "Tá Realt AI saor in aisce agus fanfaidh sé saor in aisce dóibh siúd atá ag lorg tí. Tuillimid airgead trí chomhpháirtíochtaí le gníomhairí eastáit agus cuideachtaí tithíochta, riamh uaitse."
+          "text": "Tá Nekreta saor in aisce agus fanfaidh sé saor in aisce dóibh siúd atá ag lorg tí. Tuillimid airgead trí chomhpháirtíochtaí le gníomhairí eastáit agus cuideachtaí tithíochta, riamh uaitse."
         },
         "vision": {
           "title": "Ár bhfís",
@@ -61,26 +61,26 @@
       "hours": "uair",
       "minutes": "nóiméad",
       "seconds": "soicind",
-      "launched": "Tá Realt AI seolta.",
+      "launched": "Tá Nekreta seolta.",
       "waitlist": {
         "heading": "Cláraigh ar an liosta feithimh",
-        "description": "Cuir isteach do ríomhphost agus seolfaimid teachtaireacht amháin nuair a sheolfar Realt AI.",
+        "description": "Cuir isteach do ríomhphost agus seolfaimid teachtaireacht amháin nuair a sheolfar Nekreta.",
         "placeholder": "Do sheoladh ríomhphoist",
         "button": "Cláraigh",
         "sending": "Ag clárú…",
-        "success": "Tá tú ar an liosta. Seolfaimid ríomhphost chugat nuair a sheolfar Realt AI.",
+        "success": "Tá tú ar an liosta. Seolfaimid ríomhphost chugat nuair a sheolfar Nekreta.",
         "invalid": "Cuir isteach seoladh ríomhphoist bailí.",
         "error": "Chuaigh rud éigin mícheart. Bain triail eile as.",
         "consent": "Ní úsáidimid do ríomhphost ach chun an seoladh a chur in iúl duit."
       }
     },
     "how": {
-      "heading": "Conas a oibríonn Realt AI?",
-      "subheading": "Ní dhéanann formhór na seirbhísí cuardaigh ach tithe a thaispeáint. Tosaíonn Realt AI leatsa: foghlaimíonn sé cad atá tábhachtach, meánn sé é go macánta agus míníonn sé gach moladh.",
+      "heading": "Conas a oibríonn Nekreta?",
+      "subheading": "Ní dhéanann formhór na seirbhísí cuardaigh ach tithe a thaispeáint. Tosaíonn Nekreta leatsa: foghlaimíonn sé cad atá tábhachtach, meánn sé é go macánta agus míníonn sé gach moladh.",
       "steps": {
         "describe": {
           "title": "Tuigeann sé thú i ngnáthchaint",
-          "description": "Scríobh mar a labhraíonn tú. Léann Realt AI do bhuiséad, do thuras chun na hoibre, an spás, do stíl mhaireachtála agus na rudaí nach nglacfaidh tú leo ar chor ar bith ó do chuid focal féin, agus déanann sé próifíl struchtúrtha díobh."
+          "description": "Scríobh mar a labhraíonn tú. Léann Nekreta do bhuiséad, do thuras chun na hoibre, an spás, do stíl mhaireachtála agus na rudaí nach nglacfaidh tú leo ar chor ar bith ó do chuid focal féin, agus déanann sé próifíl struchtúrtha díobh."
         },
         "weights": {
           "title": "Foghlaimíonn sé cad is tábhachtaí",
@@ -88,7 +88,7 @@
         },
         "conflicts": {
           "title": "Feiceann sé coinbhleachtaí romhat",
-          "description": "Nuair a tharraingíonn dhá mhian i dtreonna éagsúla, insíonn Realt AI duit láithreach agus cabhraíonn sé leat roghnú, in ionad ligean air go bhféadfá gach rud a bheith agat."
+          "description": "Nuair a tharraingíonn dhá mhian i dtreonna éagsúla, insíonn Nekreta duit láithreach agus cabhraíonn sé leat roghnú, in ionad ligean air go bhféadfá gach rud a bheith agat."
         },
         "score": {
           "title": "Tugann sé scór trédhearcach do gach teach",
@@ -138,7 +138,7 @@
         },
         "report": {
           "title": "Do thuarascáil chinnidh",
-          "text": "Nuair a chuireann Realt AI aithne ort, faigheann tú tuarascáil ar na tithe is fearr a oireann, cén fáth a n-oireann siad agus cá mb'fhéidir go mbeadh ort géilleadh. Sábháil í nó roinn í leis an duine a mbeidh tú ag cónaí leis.",
+          "text": "Nuair a chuireann Nekreta aithne ort, faigheann tú tuarascáil ar na tithe is fearr a oireann, cén fáth a n-oireann siad agus cá mb'fhéidir go mbeadh ort géilleadh. Sábháil í nó roinn í leis an duine a mbeidh tú ag cónaí leis.",
           "label": "Tuarascáil chinnidh inarb í an mheaitseáil is fearr árasán geal dhá sheomra leapa le balcóin ag 87%, le cúiseanna ar a shon agus ina choinne, agus dhá rogha eile ag 81% agus 74%.",
           "visual": {
             "save": "Sábháil",
@@ -160,7 +160,7 @@
     },
     "finalCta": {
       "heading": "Mar sin, cad atá tú ag fanacht leis? Aimsigh teach do bhrionglóidí.",
-      "text": "Ní thógann sé ach cúpla nóiméad a insint do Realt AI cad atá tábhachtach duit. Saor in aisce go hiomlán, gan aon chleas.",
+      "text": "Ní thógann sé ach cúpla nóiméad a insint do Nekreta cad atá tábhachtach duit. Saor in aisce go hiomlán, gan aon chleas.",
       "steps": {
         "tell": "Inis dúinn cad atá uait",
         "report": "Faigh do thuarascáil chinnidh",
@@ -169,12 +169,12 @@
       "button": "Tosaigh"
     },
     "work": {
-      "heading": "Ag obair i réimse na maoine? Féach ar Realt AI Work.",
+      "heading": "Ag obair i réimse na maoine? Féach ar Nekreta Work.",
       "text": "Intleacht shaorga a chabhraíonn le cuideachtaí maoine agus tógála ina gcuid oibre laethúla, ó uathoibriú go huirlisí níos cliste. Ionas go mbeidh do chuid oibre níos éasca agus níos tapúla.",
-      "text2": "Téann cuid mhór den obair sa tionscal ar na tascanna céanna arís agus arís eile: faisnéis a bhailiú, cáipéisí a ullmhú agus na ceisteanna céanna a fhreagairt. Glacann Realt AI Work na codanna sin air féin, ionas gur féidir leat do chuid ama a chaitheamh ar an rud a dteastaíonn tusa uaidh i ndáiríre.",
-      "status": "Á fhorbairt anois: Realt AI Work do ghníomhairí eastáit",
+      "text2": "Téann cuid mhór den obair sa tionscal ar na tascanna céanna arís agus arís eile: faisnéis a bhailiú, cáipéisí a ullmhú agus na ceisteanna céanna a fhreagairt. Glacann Nekreta Work na codanna sin air féin, ionas gur féidir leat do chuid ama a chaitheamh ar an rud a dteastaíonn tusa uaidh i ndáiríre.",
+      "status": "Á fhorbairt anois: Nekreta Work do ghníomhairí eastáit",
       "tablet": {
-        "label": "Táibléad le Realt AI Work i gcruinniú cliaint: clóscríobhann an gníomhaire cad atá á lorg ag an gcliant, roghnaíonn Work na trí mhaoin is fearr a oireann ón oifig agus seoltar an tuarascáil chuig an gcliant.",
+        "label": "Táibléad le Nekreta Work i gcruinniú cliaint: clóscríobhann an gníomhaire cad atá á lorg ag an gcliant, roghnaíonn Work na trí mhaoin is fearr a oireann ón oifig agus seoltar an tuarascáil chuig an gcliant.",
         "office": "Do ghníomhaireacht",
         "nav": {
           "meeting": "Cruinniú cliaint",
@@ -219,7 +219,7 @@
           "text": "Doiciméadú níos cliste agus níos lú tascanna athchleachtacha gach lá, ón bpleanáil go dtí an tabhairt anonn."
         }
       },
-      "instagram": "Lean Realt AI Work ar Instagram"
+      "instagram": "Lean Nekreta Work ar Instagram"
     }
   },
   "nav": {
@@ -227,8 +227,8 @@
     "findMyHome": "Aimsigh mo bhaile"
   },
   "footer": {
-    "tagline": "Cabhraíonn Realt AI leat do thosaíochtaí a thuiscint sula bhféachann tú ar thithe.",
-    "copyright": "© {year} Realt AI. Gach ceart ar cosaint.",
+    "tagline": "Cabhraíonn Nekreta leat do thosaíochtaí a thuiscint sula bhféachann tú ar thithe.",
+    "copyright": "© {year} Nekreta. Gach ceart ar cosaint.",
     "privacyLink": "Polasaí príobháideachta",
     "termsLink": "Téarmaí úsáide",
     "contactHeading": "Déan teagmháil linn",
@@ -237,8 +237,8 @@
     "legalNav": "Naisc dhlíthiúla"
   },
   "metadata": {
-    "title": "Realt AI – Déan cinntí tithíochta níos fearr",
-    "description": "Is cúntóir cinnteoireachta cliste é Realt AI a chabhraíonn leat do thosaíochtaí a thuiscint, na buntáistí agus na míbhuntáistí a mheá agus an teach ceart a roghnú le muinín."
+    "title": "Nekreta – Déan cinntí tithíochta níos fearr",
+    "description": "Is cúntóir cinnteoireachta cliste é Nekreta a chabhraíonn leat do thosaíochtaí a thuiscint, na buntáistí agus na míbhuntáistí a mheá agus an teach ceart a roghnú le muinín."
   },
   "common": {
     "skipToContent": "Léim go dtí an príomhábhar"

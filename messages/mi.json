@@ -2,22 +2,22 @@
   "home": {
     "intro": {
       "heading": "Kimihia te wāhi e rongo ai koe he wāhi nōu",
-      "text": "I whakatūria a Realt AI i runga i te whakapono me nui ake te kimi kāinga i te kimi noa i tētahi wāhi noho. Me mātua kitea he wāhi e tino puāwai ai te ora.",
+      "text": "I whakatūria a Nekreta i runga i te whakapono me nui ake te kimi kāinga i te kimi noa i tētahi wāhi noho. Me mātua kitea he wāhi e tino puāwai ai te ora.",
       "scroll": "Panuku whakararo"
     },
     "hero": {
       "heading": "E kimi ana koe i tētahi kāinga hou? Kei te wāhi tika koe.",
-      "paragraph1": "Ahakoa e hiahia ana koe ki te rēti whare, ki te hoko i tō kāinga tuatahi, ki te kimi wāhi rānei hei tīmatanga hou, ka āwhina a Realt AI i a koe puta noa i te haerenga kimi kāinga. Torohia ngā whai wāhitanga hou, kimihia ngā takiwā e hāngai ana ki tō āhua noho, ā, whiwhi āwhina ki te kimi kāinga e tino tika ana mōu – ehara i runga pepa anake, engari i te ao o ia rā hoki.",
-      "paragraph2": "Ā, te mea pai rawa? He kore utu katoa a Realt AI mō te hunga kimi kāinga. Kāore he utu huna, kāore he whakapainga utu, kāore hoki he utu tāpiri. Kei konei mātou hei āwhina i a koe ki te kimi i te wāhi tika – ā, kāore e tika kia utu koe ahakoa he hēneti kotahi.",
+      "paragraph1": "Ahakoa e hiahia ana koe ki te rēti whare, ki te hoko i tō kāinga tuatahi, ki te kimi wāhi rānei hei tīmatanga hou, ka āwhina a Nekreta i a koe puta noa i te haerenga kimi kāinga. Torohia ngā whai wāhitanga hou, kimihia ngā takiwā e hāngai ana ki tō āhua noho, ā, whiwhi āwhina ki te kimi kāinga e tino tika ana mōu – ehara i runga pepa anake, engari i te ao o ia rā hoki.",
+      "paragraph2": "Ā, te mea pai rawa? He kore utu katoa a Nekreta mō te hunga kimi kāinga. Kāore he utu huna, kāore he whakapainga utu, kāore hoki he utu tāpiri. Kei konei mātou hei āwhina i a koe ki te kimi i te wāhi tika – ā, kāore e tika kia utu koe ahakoa he hēneti kotahi.",
       "cta": "Kimihia taku kāinga e whai ake nei"
     },
     "showcase": {
-      "label": "He rorohiko pōnaho me tētahi waea e whakaatu ana i te kōrerorero Realt AI kotahi. Ka patopato tētahi tangata i te wāhi e hiahia ana ia ki te noho, ka whiwhi i te hāngaitanga 87 ōrau, ā, ka mōhio ka puta mai te taupānga Realt AI hei te 15 o Hui-tanguru 2027.",
+      "label": "He rorohiko pōnaho me tētahi waea e whakaatu ana i te kōrerorero Nekreta kotahi. Ka patopato tētahi tangata i te wāhi e hiahia ana ia ki te noho, ka whiwhi i te hāngaitanga 87 ōrau, ā, ka mōhio ka puta mai te taupānga Nekreta hei te 15 o Hui-tanguru 2027.",
       "newSearch": "Rapunga hou",
       "history": "Ngā kōrerorero o nā tata nei",
       "syncedPhone": "Kua tukutahitia ki te waea",
       "syncedLaptop": "Kua tukutahitia ki te rorohiko",
-      "placeholder": "Tuhia ki a Realt AI…",
+      "placeholder": "Tuhia ki a Nekreta…",
       "bestMatch": "Tino hāngai",
       "home": "Whare rama he rūma moe kotahi me te mahau",
       "homeFacts": "Södermalm · 54 m² · 3,950,000 kr",
@@ -26,7 +26,7 @@
         "q2": "Ka pai. E hiahia ana koe ki te rēti, ki te hoko rānei?",
         "a2": "Ki te hoko, kotahi te rūma moe me te mahau",
         "found": "Kua tirohia e au ngā kāinga, ā, kua kitea te mea tino hāngai ki a koe.",
-        "app": "Āe rā, he mea muna: ka puta mai a Realt AI hei taupānga mō iPhone me Android hei te 15 o Hui-tanguru 2027. 📱"
+        "app": "Āe rā, he mea muna: ka puta mai a Nekreta hei taupānga mō iPhone me Android hei te 15 o Hui-tanguru 2027. 📱"
       }
     },
     "about": {
@@ -35,11 +35,11 @@
       "cols": {
         "what": {
           "title": "Ā mātou mahi",
-          "text": "E mārama ana a Realt AI ki ō hiahia, ki tō tahua me tō oranga o ia rā, ā, ka kimi i ngā kāinga e tino hāngai ana ki a koe. Ka whakamāramatia ia tūtohu kia mōhio ai koe he aha ai."
+          "text": "E mārama ana a Nekreta ki ō hiahia, ki tō tahua me tō oranga o ia rā, ā, ka kimi i ngā kāinga e tino hāngai ana ki a koe. Ka whakamāramatia ia tūtohu kia mōhio ai koe he aha ai."
         },
         "money": {
           "title": "Ko tā mātou huarahi whiwhi moni",
-          "text": "He kore utu a Realt AI, ā, ka noho kore utu tonu mō te hunga kimi kāinga. Ka whiwhi moni mātou mā te mahi tahi me ngā kaihoko whare me ngā kamupene whare, kaua rawa i a koe."
+          "text": "He kore utu a Nekreta, ā, ka noho kore utu tonu mō te hunga kimi kāinga. Ka whiwhi moni mātou mā te mahi tahi me ngā kaihoko whare me ngā kamupene whare, kaua rawa i a koe."
         },
         "vision": {
           "title": "Tā mātou tirohanga",
@@ -61,26 +61,26 @@
       "hours": "hāora",
       "minutes": "meneti",
       "seconds": "hēkona",
-      "launched": "Kua whakarewaina a Realt AI.",
+      "launched": "Kua whakarewaina a Nekreta.",
       "waitlist": {
         "heading": "Hono atu ki te rārangi tatari",
-        "description": "Tāurua tō īmēra, ā, ka tukuna e mātou he karere kotahi anake ina whakarewaina a Realt AI.",
+        "description": "Tāurua tō īmēra, ā, ka tukuna e mātou he karere kotahi anake ina whakarewaina a Nekreta.",
         "placeholder": "Tō wāhitau īmēra",
         "button": "Hono",
         "sending": "E hono ana…",
-        "success": "Kei te rārangi koe. Ka īmēra atu mātou ina whakarewaina a Realt AI.",
+        "success": "Kei te rārangi koe. Ka īmēra atu mātou ina whakarewaina a Nekreta.",
         "invalid": "Tāurua koa he wāhitau īmēra tika.",
         "error": "I hē tētahi mea. Whakamātau anō.",
         "consent": "Ka whakamahia e mātou tō īmēra hei whakamōhio noa i a koe mō te whakarewatanga."
       }
     },
     "how": {
-      "heading": "Me pēhea te mahi a Realt AI?",
-      "subheading": "Ko te nuinga o ngā ratonga rapu ka whakaatu kāinga noa. Ka tīmata a Realt AI i a koe: ka ako he aha ngā mea nui, ka whakatau pono, ā, ka whakamārama i ia tūtohu.",
+      "heading": "Me pēhea te mahi a Nekreta?",
+      "subheading": "Ko te nuinga o ngā ratonga rapu ka whakaatu kāinga noa. Ka tīmata a Nekreta i a koe: ka ako he aha ngā mea nui, ka whakatau pono, ā, ka whakamārama i ia tūtohu.",
       "steps": {
         "describe": {
           "title": "Ka mārama ki a koe i te reo māmā",
-          "description": "Tuhia kia rite ki tō kōrero. Ka pānui a Realt AI i tō tahua, tō haerenga ki te mahi, te wāhi, tō āhua noho me ngā mea kāore rawa koe e whakaae mai i ō ake kupu, ā, ka huri hei kōtaha whakaraupapa."
+          "description": "Tuhia kia rite ki tō kōrero. Ka pānui a Nekreta i tō tahua, tō haerenga ki te mahi, te wāhi, tō āhua noho me ngā mea kāore rawa koe e whakaae mai i ō ake kupu, ā, ka huri hei kōtaha whakaraupapa."
         },
         "weights": {
           "title": "Ka ako i te mea nui rawa",
@@ -88,7 +88,7 @@
         },
         "conflicts": {
           "title": "Ka kite i ngā tautohetohe i mua i a koe",
-          "description": "Ina tō ngā hiahia e rua ki ngā ahunga rerekē, ka kōrero tonu a Realt AI ki a koe, ā, ka āwhina i a koe ki te kōwhiri, kaua e whakapōhehe ka taea e koe te whiwhi i ngā mea katoa."
+          "description": "Ina tō ngā hiahia e rua ki ngā ahunga rerekē, ka kōrero tonu a Nekreta ki a koe, ā, ka āwhina i a koe ki te kōwhiri, kaua e whakapōhehe ka taea e koe te whiwhi i ngā mea katoa."
         },
         "score": {
           "title": "Ka hoatu he kaute mārama ki ia kāinga",
@@ -138,7 +138,7 @@
         },
         "report": {
           "title": "Tō pūrongo whakatau",
-          "text": "Ina mōhio a Realt AI ki a koe, ka whiwhi koe i tētahi pūrongo mō ngā kāinga tino hāngai, he aha i hāngai ai me te wāhi e tika ai pea kia tuku koe. Tiakina, tohaina rānei ki te tangata ka noho tahi koe.",
+          "text": "Ina mōhio a Nekreta ki a koe, ka whiwhi koe i tētahi pūrongo mō ngā kāinga tino hāngai, he aha i hāngai ai me te wāhi e tika ai pea kia tuku koe. Tiakina, tohaina rānei ki te tangata ka noho tahi koe.",
           "label": "He pūrongo whakatau ko te tino hāngai he whare rama e rua ngā rūma moe me te mahau i te 87%, me ngā take tautoko me ngā take whakahē, me ētahi atu kōwhiringa e rua i te 81% me te 74%.",
           "visual": {
             "save": "Tiaki",
@@ -160,7 +160,7 @@
     },
     "finalCta": {
       "heading": "Nā, he aha tāu e tatari nei? Kimihia te kāinga o ō moemoeā.",
-      "text": "He meneti torutoru noa hei kōrero ki a Realt AI he aha ngā mea nui ki a koe. Kore utu katoa, kāore he mahanga.",
+      "text": "He meneti torutoru noa hei kōrero ki a Nekreta he aha ngā mea nui ki a koe. Kore utu katoa, kāore he mahanga.",
       "steps": {
         "tell": "Kōrero mai he aha tō hiahia",
         "report": "Whiwhi i tō pūrongo whakatau",
@@ -169,12 +169,12 @@
       "button": "Tīmata"
     },
     "work": {
-      "heading": "E mahi ana koe i te ao whare? Tirohia a Realt AI Work.",
+      "heading": "E mahi ana koe i te ao whare? Tirohia a Nekreta Work.",
       "text": "He AI e āwhina ana i ngā kamupene whare me ngā kamupene hanga i te mahi o ia rā, mai i te aunoatanga ki ngā taputapu mōhio ake. Kia māmā ake, kia tere ake ai tō mahi.",
-      "text2": "Ko te nuinga o te mahi i tēnei ahumahi ka pau ki ngā mahi ōrite i ia wā: te kohikohi mōhiohio, te whakarite tuhinga me te whakautu i ngā pātai ōrite. Ka mau a Realt AI Work i aua wāhanga, kia taea ai e koe te whakapau i tō wā ki ngā mea e tino hiahia ana ki a koe.",
-      "status": "Kei te whakawhanakehia ināianei: Realt AI Work mō ngā kaihoko whare",
+      "text2": "Ko te nuinga o te mahi i tēnei ahumahi ka pau ki ngā mahi ōrite i ia wā: te kohikohi mōhiohio, te whakarite tuhinga me te whakautu i ngā pātai ōrite. Ka mau a Nekreta Work i aua wāhanga, kia taea ai e koe te whakapau i tō wā ki ngā mea e tino hiahia ana ki a koe.",
+      "status": "Kei te whakawhanakehia ināianei: Nekreta Work mō ngā kaihoko whare",
       "tablet": {
-        "label": "He papa rorohiko me Realt AI Work i tētahi hui kiritaki: ka patopato te kaihoko i ngā mea e kimihia ana e te kiritaki, ka kōwhiri a Work i ngā rawa e toru o te tari tino hāngai, ā, ka tukuna te pūrongo ki te kiritaki.",
+        "label": "He papa rorohiko me Nekreta Work i tētahi hui kiritaki: ka patopato te kaihoko i ngā mea e kimihia ana e te kiritaki, ka kōwhiri a Work i ngā rawa e toru o te tari tino hāngai, ā, ka tukuna te pūrongo ki te kiritaki.",
         "office": "Tō tari kaihoko",
         "nav": {
           "meeting": "Hui kiritaki",
@@ -219,7 +219,7 @@
           "text": "He tuhinga mōhio ake me te iti iho o ngā mahi tāruarua ia rā, mai i te whakamahere ki te tuku."
         }
       },
-      "instagram": "Whāia a Realt AI Work i Instagram"
+      "instagram": "Whāia a Nekreta Work i Instagram"
     }
   },
   "nav": {
@@ -227,8 +227,8 @@
     "findMyHome": "Kimihia taku kāinga"
   },
   "footer": {
-    "tagline": "Ka āwhina a Realt AI i a koe kia mārama ki ō kaupapa matua i mua i tō tirotiro kāinga.",
-    "copyright": "© {year} Realt AI. Kua rāhuitia ngā mana katoa.",
+    "tagline": "Ka āwhina a Nekreta i a koe kia mārama ki ō kaupapa matua i mua i tō tirotiro kāinga.",
+    "copyright": "© {year} Nekreta. Kua rāhuitia ngā mana katoa.",
     "privacyLink": "Kaupapahere tūmataiti",
     "termsLink": "Ngā ture whakamahi",
     "contactHeading": "Whakapā mai",
@@ -237,8 +237,8 @@
     "legalNav": "Ngā hononga ā-ture"
   },
   "metadata": {
-    "title": "Realt AI – Whakatauria ngā whakataunga whare pai ake",
-    "description": "He kaiāwhina whakatau mōhio a Realt AI e āwhina ana i a koe kia mārama ki ō kaupapa matua, ki te whakatau i ngā painga me ngā ngoikoretanga, ā, ki te kōwhiri i te kāinga tika me te māia."
+    "title": "Nekreta – Whakatauria ngā whakataunga whare pai ake",
+    "description": "He kaiāwhina whakatau mōhio a Nekreta e āwhina ana i a koe kia mārama ki ō kaupapa matua, ki te whakatau i ngā painga me ngā ngoikoretanga, ā, ki te kōwhiri i te kāinga tika me te māia."
   },
   "common": {
     "skipToContent": "Peke ki te ihirangi matua"

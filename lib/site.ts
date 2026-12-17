@@ -1,5 +1,5 @@
 /** Public contact address on the company domain: the CEO and lead developer. */
-export const CONTACT_EMAIL = "filip@realtai.tech";
+export const CONTACT_EMAIL = "filip@nekreta.com";
 
 export const SOCIAL_LINKS = [
   { key: "instagram", handle: "@nekretahq", href: "https://www.instagram.com/nekretahq" },

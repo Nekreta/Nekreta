@@ -2,22 +2,22 @@
   "home": {
     "intro": {
       "heading": "Aurkitu zure lekua",
-      "text": "Realt AI etxebizitza bilatzea bizitzeko leku bat aurkitzea baino gehiago izan beharko litzatekeen ustean sortu zen. Bizitza benetan lora daitekeen leku bat aurkitzea izan beharko litzateke.",
+      "text": "Nekreta etxebizitza bilatzea bizitzeko leku bat aurkitzea baino gehiago izan beharko litzatekeen ustean sortu zen. Bizitza benetan lora daitekeen leku bat aurkitzea izan beharko litzateke.",
       "scroll": "Korritu behera"
     },
     "hero": {
       "heading": "Etxe berri baten bila? Leku egokian zaude.",
-      "paragraph1": "Pisu bat alokatu, zure lehen etxebizitza erosi edo berriz hasteko leku bat bilatu nahi duzun, Realt AI-k etxebizitza-bilaketa osoan laguntzen dizu. Esploratu aukera berriak, aurkitu zure bizimoduarekin bat datozen auzoak eta lortu laguntza benetan egokia den etxe bat aurkitzeko – ez paperean bakarrik, eguneroko bizitzan ere bai.",
-      "paragraph2": "Eta onena? Realt AI guztiz doakoa da etxebizitza bilatzen dutenentzat. Ezkutuko kuotarik gabe, ordainpeko hobekuntzarik gabe eta kostu gehigarririk gabe. Leku egokia aurkitzen laguntzeko gaude hemen – eta ez lizuke zentimo bat ere kostatu behar.",
+      "paragraph1": "Pisu bat alokatu, zure lehen etxebizitza erosi edo berriz hasteko leku bat bilatu nahi duzun, Nekreta-k etxebizitza-bilaketa osoan laguntzen dizu. Esploratu aukera berriak, aurkitu zure bizimoduarekin bat datozen auzoak eta lortu laguntza benetan egokia den etxe bat aurkitzeko – ez paperean bakarrik, eguneroko bizitzan ere bai.",
+      "paragraph2": "Eta onena? Nekreta guztiz doakoa da etxebizitza bilatzen dutenentzat. Ezkutuko kuotarik gabe, ordainpeko hobekuntzarik gabe eta kostu gehigarririk gabe. Leku egokia aurkitzen laguntzeko gaude hemen – eta ez lizuke zentimo bat ere kostatu behar.",
       "cta": "Aurkitu nire hurrengo etxea"
     },
     "showcase": {
-      "label": "Ordenagailu eramangarri bat eta telefono bat, biek Realt AI-ren txat bera erakusten dutela. Norbaitek non bizi nahi duen idazten du, ehuneko 87ko bat-etortzea lortzen du eta Realt AI aplikazioa 2027ko otsailaren 15ean iritsiko dela jakiten du.",
+      "label": "Ordenagailu eramangarri bat eta telefono bat, biek Nekreta-ren txat bera erakusten dutela. Norbaitek non bizi nahi duen idazten du, ehuneko 87ko bat-etortzea lortzen du eta Nekreta aplikazioa 2027ko otsailaren 15ean iritsiko dela jakiten du.",
       "newSearch": "Bilaketa berria",
       "history": "Azken txatak",
       "syncedPhone": "Telefonoarekin sinkronizatuta",
       "syncedLaptop": "Eramangarriarekin sinkronizatuta",
-      "placeholder": "Idatzi Realt AI-ri…",
+      "placeholder": "Idatzi Nekreta-ri…",
       "bestMatch": "Bat-etortze onena",
       "home": "Logela bateko pisu argitsua balkoiarekin",
       "homeFacts": "Södermalm · 54 m² · 3.950.000 kr",
@@ -26,7 +26,7 @@
         "q2": "Primeran. Alokatu ala erosi nahi duzu?",
         "a2": "Erosi, logela bat balkoiarekin",
         "found": "Etxebizitzak aztertu ditut eta zuri hobekien egokitzen zaizuna aurkitu dut.",
-        "app": "Bide batez, sekretu bat: Realt AI iPhone eta Androiderako aplikazio gisa iritsiko da 2027ko otsailaren 15ean. 📱"
+        "app": "Bide batez, sekretu bat: Nekreta iPhone eta Androiderako aplikazio gisa iritsiko da 2027ko otsailaren 15ean. 📱"
       }
     },
     "about": {
@@ -35,11 +35,11 @@
       "cols": {
         "what": {
           "title": "Zer egiten dugun",
-          "text": "Realt AI-k zure beharrak, aurrekontua eta eguneroko bizitza ulertzen ditu, eta benetan egokiak zaizkizun etxebizitzak aurkitzen ditu. Gomendio bakoitza azaltzen da, zergatik den jakin dezazun."
+          "text": "Nekreta-k zure beharrak, aurrekontua eta eguneroko bizitza ulertzen ditu, eta benetan egokiak zaizkizun etxebizitzak aurkitzen ditu. Gomendio bakoitza azaltzen da, zergatik den jakin dezazun."
         },
         "money": {
           "title": "Nola irabazten dugun dirua",
-          "text": "Realt AI doakoa da eta izango da etxebizitza bilatzen dutenentzat. Higiezin-agenteekin eta etxebizitza-enpresekin lankidetzan irabazten dugu dirua, inoiz ez zurekin."
+          "text": "Nekreta doakoa da eta izango da etxebizitza bilatzen dutenentzat. Higiezin-agenteekin eta etxebizitza-enpresekin lankidetzan irabazten dugu dirua, inoiz ez zurekin."
         },
         "vision": {
           "title": "Gure ikuspegia",
@@ -61,26 +61,26 @@
       "hours": "ordu",
       "minutes": "minutu",
       "seconds": "segundo",
-      "launched": "Realt AI abian da.",
+      "launched": "Nekreta abian da.",
       "waitlist": {
         "heading": "Eman izena itxaron-zerrendan",
-        "description": "Idatzi zure posta elektronikoa eta mezu bakarra bidaliko dizugu Realt AI abiarazten denean.",
+        "description": "Idatzi zure posta elektronikoa eta mezu bakarra bidaliko dizugu Nekreta abiarazten denean.",
         "placeholder": "Zure helbide elektronikoa",
         "button": "Eman izena",
         "sending": "Izena ematen…",
-        "success": "Zerrendan zaude. Mezu bat bidaliko dizugu Realt AI abiarazten denean.",
+        "success": "Zerrendan zaude. Mezu bat bidaliko dizugu Nekreta abiarazten denean.",
         "invalid": "Idatzi baliozko helbide elektroniko bat.",
         "error": "Zerbait gaizki joan da. Saiatu berriro.",
         "consent": "Zure posta abiarazteaz jakinarazteko soilik erabiltzen dugu."
       }
     },
     "how": {
-      "heading": "Nola funtzionatzen du Realt AI-k?",
-      "subheading": "Bilaketa-zerbitzu gehienek etxebizitzak erakusten dizkizute besterik ez. Realt AI zurekin hasten da: garrantzitsua dena ikasten du, zintzotasunez neurtzen du eta gomendio bakoitza azaltzen du.",
+      "heading": "Nola funtzionatzen du Nekreta-k?",
+      "subheading": "Bilaketa-zerbitzu gehienek etxebizitzak erakusten dizkizute besterik ez. Nekreta zurekin hasten da: garrantzitsua dena ikasten du, zintzotasunez neurtzen du eta gomendio bakoitza azaltzen du.",
       "steps": {
         "describe": {
           "title": "Hizkera arruntean ulertzen zaitu",
-          "description": "Idatzi hitz egiten duzun bezala. Realt AI-k zure hitzetatik ateratzen ditu aurrekontua, lanerako bidaia, espazioa, bizimodua eta inola ere onartzen ez duzuna, eta profil egituratu bihurtzen ditu."
+          "description": "Idatzi hitz egiten duzun bezala. Nekreta-k zure hitzetatik ateratzen ditu aurrekontua, lanerako bidaia, espazioa, bizimodua eta inola ere onartzen ez duzuna, eta profil egituratu bihurtzen ditu."
         },
         "weights": {
           "title": "Garrantzitsuena zer den ikasten du",
@@ -88,7 +88,7 @@
         },
         "conflicts": {
           "title": "Gatazkak zuk baino lehen ikusten ditu",
-          "description": "Bi nahi kontrako norabideetan doazenean, Realt AI-k berehala esaten dizu eta aukeratzen laguntzen dizu, dena izan dezakezula itxurak egin beharrean."
+          "description": "Bi nahi kontrako norabideetan doazenean, Nekreta-k berehala esaten dizu eta aukeratzen laguntzen dizu, dena izan dezakezula itxurak egin beharrean."
         },
         "score": {
           "title": "Etxebizitza bakoitza gardentasunez puntuatzen du",
@@ -138,7 +138,7 @@
         },
         "report": {
           "title": "Zure erabaki-txostena",
-          "text": "Realt AI-k ezagutzen zaituenean, txosten bat jasotzen duzu hobekien egokitzen zaizkizun etxebizitzekin, zergatik egokitzen diren eta non amore eman beharko zenukeen. Gorde edo partekatu zurekin biziko den pertsonarekin.",
+          "text": "Nekreta-k ezagutzen zaituenean, txosten bat jasotzen duzu hobekien egokitzen zaizkizun etxebizitzekin, zergatik egokitzen diren eta non amore eman beharko zenukeen. Gorde edo partekatu zurekin biziko den pertsonarekin.",
           "label": "Erabaki-txosten bat, non bat-etortze onena balkoidun bi logelako pisu argitsu bat den % 87rekin, aldeko eta kontrako arrazoiekin, eta beste bi aukera % 81ekin eta % 74rekin.",
           "visual": {
             "save": "Gorde",
@@ -160,7 +160,7 @@
     },
     "finalCta": {
       "heading": "Orduan, zertan zaude? Aurkitu zure ametsetako etxea.",
-      "text": "Minutu gutxi batzuk besterik ez dira behar Realt AI-ri zer den garrantzitsua zuretzat esateko. Guztiz doakoa, tranparik gabe.",
+      "text": "Minutu gutxi batzuk besterik ez dira behar Nekreta-ri zer den garrantzitsua zuretzat esateko. Guztiz doakoa, tranparik gabe.",
       "steps": {
         "tell": "Esaiguzu zer nahi duzun",
         "report": "Jaso zure erabaki-txostena",
@@ -169,12 +169,12 @@
       "button": "Hasi"
     },
     "work": {
-      "heading": "Higiezinen sektorean lan egiten duzu? Ezagutu Realt AI Work.",
+      "heading": "Higiezinen sektorean lan egiten duzu? Ezagutu Nekreta Work.",
       "text": "Higiezin- eta eraikuntza-enpresei eguneroko lanean laguntzen dien AA, automatizaziotik tresna adimentsuagoetara. Zure lana errazagoa eta azkarragoa izan dadin.",
-      "text2": "Sektoreko lanaren zati handi bat zeregin berdinetan joaten da behin eta berriz: informazioa biltzen, dokumentuak prestatzen eta galdera berdinei erantzuten. Realt AI Work-ek zati horiek hartzen ditu bere gain, benetan behar zaituzten gauzetan denbora eman dezazun.",
-      "status": "Orain garatzen: Realt AI Work higiezin-agenteentzat",
+      "text2": "Sektoreko lanaren zati handi bat zeregin berdinetan joaten da behin eta berriz: informazioa biltzen, dokumentuak prestatzen eta galdera berdinei erantzuten. Nekreta Work-ek zati horiek hartzen ditu bere gain, benetan behar zaituzten gauzetan denbora eman dezazun.",
+      "status": "Orain garatzen: Nekreta Work higiezin-agenteentzat",
       "tablet": {
-        "label": "Tablet bat Realt AI Work-ekin bezero-bilera batean: agenteak bezeroak zer bilatzen duen idazten du, Work-ek bulegoko hiru higiezin egokienak aukeratzen ditu eta txostena bezeroari bidaltzen zaio.",
+        "label": "Tablet bat Nekreta Work-ekin bezero-bilera batean: agenteak bezeroak zer bilatzen duen idazten du, Work-ek bulegoko hiru higiezin egokienak aukeratzen ditu eta txostena bezeroari bidaltzen zaio.",
         "office": "Zure agentzia",
         "nav": {
           "meeting": "Bezero-bilera",
@@ -219,7 +219,7 @@
           "text": "Dokumentazio adimentsuagoa eta zeregin errepikakor gutxiago egunero, plangintzatik entregara."
         }
       },
-      "instagram": "Jarraitu Realt AI Work Instagramen"
+      "instagram": "Jarraitu Nekreta Work Instagramen"
     }
   },
   "nav": {
@@ -227,8 +227,8 @@
     "findMyHome": "Aurkitu nire etxea"
   },
   "footer": {
-    "tagline": "Realt AI-k zure lehentasunak ulertzen laguntzen dizu etxebizitzak begiratu aurretik.",
-    "copyright": "© {year} Realt AI. Eskubide guztiak erreserbatuta.",
+    "tagline": "Nekreta-k zure lehentasunak ulertzen laguntzen dizu etxebizitzak begiratu aurretik.",
+    "copyright": "© {year} Nekreta. Eskubide guztiak erreserbatuta.",
     "privacyLink": "Pribatutasun-politika",
     "termsLink": "Erabilera-baldintzak",
     "contactHeading": "Jarri gurekin harremanetan",
@@ -237,8 +237,8 @@
     "legalNav": "Lege-estekak"
   },
   "metadata": {
-    "title": "Realt AI – Hartu etxebizitza-erabaki hobeak",
-    "description": "Realt AI erabaki-laguntzaile adimentsu bat da, zure lehentasunak ulertzen, alde onak eta txarrak neurtzen eta etxebizitza egokia konfiantzaz aukeratzen laguntzen dizuna."
+    "title": "Nekreta – Hartu etxebizitza-erabaki hobeak",
+    "description": "Nekreta erabaki-laguntzaile adimentsu bat da, zure lehentasunak ulertzen, alde onak eta txarrak neurtzen eta etxebizitza egokia konfiantzaz aukeratzen laguntzen dizuna."
   },
   "common": {
     "skipToContent": "Joan eduki nagusira"

@@ -2,22 +2,22 @@
   "home": {
     "intro": {
       "heading": "Pezani malo amene mumamva kuti ndi anu",
-      "text": "Realt AI idakhazikitsidwa pa chikhulupiriro chakuti kufunafuna nyumba kuyenera kukhala koposa kungopeza malo okhala. Kuyenera kukhala kupeza malo amene moyo ungathe kuyenda bwino kwenikweni.",
+      "text": "Nekreta idakhazikitsidwa pa chikhulupiriro chakuti kufunafuna nyumba kuyenera kukhala koposa kungopeza malo okhala. Kuyenera kukhala kupeza malo amene moyo ungathe kuyenda bwino kwenikweni.",
       "scroll": "Pitani pansi"
     },
     "hero": {
       "heading": "Mukufuna nyumba yatsopano? Mwafika pamalo oyenera.",
-      "paragraph1": "Kaya mukufuna kubwereka nyumba, kugula nyumba yanu yoyamba kapena kupeza malo oyambira mwatsopano, Realt AI imakuthandizani paulendo wonse wofunafuna malo okhala. Onani mipata yatsopano, pezani madera ogwirizana ndi moyo wanu ndipo mupeze thandizo lopeza nyumba yomwe ikukuyenererani kwenikweni – osati pa pepala lokha, komanso m'moyo wa tsiku ndi tsiku.",
-      "paragraph2": "Ndipo chabwino koposa? Realt AI ndi yaulere kwathunthu kwa ofunafuna nyumba. Palibe ndalama zobisika, palibe zokweza zolipira ndipo palibe ndalama zowonjezera. Tili pano kukuthandizani kupeza malo oyenera – ndipo sikuyenera kukutayitsani ngakhale tambala.",
+      "paragraph1": "Kaya mukufuna kubwereka nyumba, kugula nyumba yanu yoyamba kapena kupeza malo oyambira mwatsopano, Nekreta imakuthandizani paulendo wonse wofunafuna malo okhala. Onani mipata yatsopano, pezani madera ogwirizana ndi moyo wanu ndipo mupeze thandizo lopeza nyumba yomwe ikukuyenererani kwenikweni – osati pa pepala lokha, komanso m'moyo wa tsiku ndi tsiku.",
+      "paragraph2": "Ndipo chabwino koposa? Nekreta ndi yaulere kwathunthu kwa ofunafuna nyumba. Palibe ndalama zobisika, palibe zokweza zolipira ndipo palibe ndalama zowonjezera. Tili pano kukuthandizani kupeza malo oyenera – ndipo sikuyenera kukutayitsani ngakhale tambala.",
       "cta": "Pezani nyumba yanga yotsatira"
     },
     "showcase": {
-      "label": "Laputopu ndi foni zikuwonetsa macheza amodzi a Realt AI. Wina alemba komwe akufuna kukhala, alandira kugwirizana kwa 87 peresenti ndipo adziwa kuti pulogalamu ya Realt AI ikubwera pa 15 Febuluwale 2027.",
+      "label": "Laputopu ndi foni zikuwonetsa macheza amodzi a Nekreta. Wina alemba komwe akufuna kukhala, alandira kugwirizana kwa 87 peresenti ndipo adziwa kuti pulogalamu ya Nekreta ikubwera pa 15 Febuluwale 2027.",
       "newSearch": "Kusaka kwatsopano",
       "history": "Macheza aposachedwa",
       "syncedPhone": "Zalumikizidwa ndi foni",
       "syncedLaptop": "Zalumikizidwa ndi laputopu",
-      "placeholder": "Lemberani Realt AI…",
+      "placeholder": "Lemberani Nekreta…",
       "bestMatch": "Yogwirizana kwambiri",
       "home": "Nyumba yowala ya chipinda chimodzi chogona yokhala ndi khonde",
       "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
@@ -26,7 +26,7 @@
         "q2": "Zabwino. Mukufuna kubwereka kapena kugula?",
         "a2": "Kugula, chipinda chimodzi chogona chokhala ndi khonde",
         "found": "Ndayang'ana nyumba ndipo ndapeza yomwe ikukuyenererani kwambiri.",
-        "app": "Mwa njira, chinsinsi: Realt AI ikubwera ngati pulogalamu ya iPhone ndi Android pa 15 Febuluwale 2027. 📱"
+        "app": "Mwa njira, chinsinsi: Nekreta ikubwera ngati pulogalamu ya iPhone ndi Android pa 15 Febuluwale 2027. 📱"
       }
     },
     "about": {
@@ -35,11 +35,11 @@
       "cols": {
         "what": {
           "title": "Zomwe timachita",
-          "text": "Realt AI imamvetsa zosowa zanu, bajeti yanu ndi moyo wanu wa tsiku ndi tsiku, ndipo imapeza nyumba zomwe zikukuyenererani kwenikweni. Malangizo aliwonse amafotokozedwa kuti mudziwe chifukwa chake."
+          "text": "Nekreta imamvetsa zosowa zanu, bajeti yanu ndi moyo wanu wa tsiku ndi tsiku, ndipo imapeza nyumba zomwe zikukuyenererani kwenikweni. Malangizo aliwonse amafotokozedwa kuti mudziwe chifukwa chake."
         },
         "money": {
           "title": "Momwe timapezera ndalama",
-          "text": "Realt AI ndi yaulere ndipo ipitilira kukhala yaulere kwa ofunafuna nyumba. Timapeza ndalama kudzera mu mgwirizano ndi ogulitsa nyumba ndi makampani a nyumba, osati kwa inu."
+          "text": "Nekreta ndi yaulere ndipo ipitilira kukhala yaulere kwa ofunafuna nyumba. Timapeza ndalama kudzera mu mgwirizano ndi ogulitsa nyumba ndi makampani a nyumba, osati kwa inu."
         },
         "vision": {
           "title": "Masomphenya athu",
@@ -61,26 +61,26 @@
       "hours": "maola",
       "minutes": "mphindi",
       "seconds": "masekondi",
-      "launched": "Realt AI yakhazikitsidwa.",
+      "launched": "Nekreta yakhazikitsidwa.",
       "waitlist": {
         "heading": "Lowani pa mndandanda wodikira",
-        "description": "Lembani imelo yanu ndipo tidzakutumizirani uthenga umodzi wokha Realt AI ikakhazikitsidwa.",
+        "description": "Lembani imelo yanu ndipo tidzakutumizirani uthenga umodzi wokha Nekreta ikakhazikitsidwa.",
         "placeholder": "Adilesi yanu ya imelo",
         "button": "Lowani",
         "sending": "Akulowa…",
-        "success": "Muli pa mndandanda. Tidzakutumizirani imelo Realt AI ikakhazikitsidwa.",
+        "success": "Muli pa mndandanda. Tidzakutumizirani imelo Nekreta ikakhazikitsidwa.",
         "invalid": "Chonde lembani adilesi ya imelo yolondola.",
         "error": "China chake chalakwika. Yesaninso.",
         "consent": "Timagwiritsa ntchito imelo yanu pokhapokha kukudziwitsani za kukhazikitsidwa."
       }
     },
     "how": {
-      "heading": "Kodi Realt AI imagwira ntchito bwanji?",
-      "subheading": "Ntchito zambiri zosaka zimangokuwonetsani nyumba. Realt AI imayamba ndi inu: imaphunzira zofunika, imaziyeza moona mtima ndipo imafotokoza malangizo aliwonse.",
+      "heading": "Kodi Nekreta imagwira ntchito bwanji?",
+      "subheading": "Ntchito zambiri zosaka zimangokuwonetsani nyumba. Nekreta imayamba ndi inu: imaphunzira zofunika, imaziyeza moona mtima ndipo imafotokoza malangizo aliwonse.",
       "steps": {
         "describe": {
           "title": "Imakumvetsani m'chinenero chosavuta",
-          "description": "Lembani momwe mumalankhulira. Realt AI imawerenga bajeti, ulendo wopita kuntchito, malo, moyo ndi zinthu zomwe simungavomereze konse kuchokera m'mawu anu, ndipo imazipanga mbiri yokonzedwa."
+          "description": "Lembani momwe mumalankhulira. Nekreta imawerenga bajeti, ulendo wopita kuntchito, malo, moyo ndi zinthu zomwe simungavomereze konse kuchokera m'mawu anu, ndipo imazipanga mbiri yokonzedwa."
         },
         "weights": {
           "title": "Imaphunzira chofunika kwambiri",
@@ -88,7 +88,7 @@
         },
         "conflicts": {
           "title": "Imawona kusemphana musanaone inu",
-          "description": "Zofuna ziwiri zikakoka mbali zosiyana, Realt AI imakuuzani nthawi yomweyo ndipo imakuthandizani kusankha, m'malo monamizira kuti mutha kupeza zonse."
+          "description": "Zofuna ziwiri zikakoka mbali zosiyana, Nekreta imakuuzani nthawi yomweyo ndipo imakuthandizani kusankha, m'malo monamizira kuti mutha kupeza zonse."
         },
         "score": {
           "title": "Imapereka zigoli ku nyumba iliyonse mowonekera",
@@ -138,7 +138,7 @@
         },
         "report": {
           "title": "Lipoti lanu la chisankho",
-          "text": "Realt AI ikakudziwani, mumalandira lipoti la nyumba zokuyenererani kwambiri, chifukwa chake zikuyenera ndi pamene mungafunike kugonja. Lisungeni kapena mugawane ndi munthu amene mudzakhala naye.",
+          "text": "Nekreta ikakudziwani, mumalandira lipoti la nyumba zokuyenererani kwambiri, chifukwa chake zikuyenera ndi pamene mungafunike kugonja. Lisungeni kapena mugawane ndi munthu amene mudzakhala naye.",
           "label": "Lipoti la chisankho pomwe yogwirizana kwambiri ndi nyumba yowala ya zipinda ziwiri zogona yokhala ndi khonde pa 87%, ndi zifukwa zovomereza ndi zotsutsa, ndi zosankha zina ziwiri pa 81% ndi 74%.",
           "visual": {
             "save": "Sungani",
@@ -160,7 +160,7 @@
     },
     "finalCta": {
       "heading": "Ndiye mukudikira chiyani? Pezani nyumba yamaloto anu.",
-      "text": "Zimatenga mphindi zochepa chabe kuuza Realt AI zomwe zili zofunika kwa inu. Yaulere kwathunthu, palibe chobisika.",
+      "text": "Zimatenga mphindi zochepa chabe kuuza Nekreta zomwe zili zofunika kwa inu. Yaulere kwathunthu, palibe chobisika.",
       "steps": {
         "tell": "Tiuzeni zomwe mukufuna",
         "report": "Landirani lipoti lanu la chisankho",
@@ -169,12 +169,12 @@
       "button": "Yambani"
     },
     "work": {
-      "heading": "Mumagwira ntchito m'malo a nyumba? Onani Realt AI Work.",
+      "heading": "Mumagwira ntchito m'malo a nyumba? Onani Nekreta Work.",
       "text": "AI yomwe imathandiza makampani a nyumba ndi zomangamanga pa ntchito ya tsiku ndi tsiku, kuyambira zodzichitira zokha mpaka zida zanzeru. Kuti ntchito yanu ikhale yosavuta komanso yachangu.",
-      "text2": "Ntchito yambiri m'gawoli imapita ku ntchito zofanana mobwerezabwereza: kusonkhanitsa zambiri, kukonza zikalata ndi kuyankha mafunso omwewo. Realt AI Work imatenga mbali zimenezo, kotero mutha kugwiritsa ntchito nthawi yanu pa zomwe zikufunadi inu.",
-      "status": "Tsopano ikupangidwa: Realt AI Work ya ogulitsa nyumba",
+      "text2": "Ntchito yambiri m'gawoli imapita ku ntchito zofanana mobwerezabwereza: kusonkhanitsa zambiri, kukonza zikalata ndi kuyankha mafunso omwewo. Nekreta Work imatenga mbali zimenezo, kotero mutha kugwiritsa ntchito nthawi yanu pa zomwe zikufunadi inu.",
+      "status": "Tsopano ikupangidwa: Nekreta Work ya ogulitsa nyumba",
       "tablet": {
-        "label": "Tabuleti yokhala ndi Realt AI Work pa msonkhano ndi kasitomala: wogulitsa alemba zomwe kasitomala akufuna, Work isankha katundu atatu a ofesi oyenerera kwambiri ndipo lipoti litumizidwa kwa kasitomala.",
+        "label": "Tabuleti yokhala ndi Nekreta Work pa msonkhano ndi kasitomala: wogulitsa alemba zomwe kasitomala akufuna, Work isankha katundu atatu a ofesi oyenerera kwambiri ndipo lipoti litumizidwa kwa kasitomala.",
         "office": "Bungwe lanu",
         "nav": {
           "meeting": "Msonkhano ndi kasitomala",
@@ -219,7 +219,7 @@
           "text": "Zolemba zanzeru ndi ntchito zochepa zobwerezabwereza tsiku lililonse, kuyambira kukonzekera mpaka kupereka."
         }
       },
-      "instagram": "Tsatirani Realt AI Work pa Instagram"
+      "instagram": "Tsatirani Nekreta Work pa Instagram"
     }
   },
   "nav": {
@@ -227,8 +227,8 @@
     "findMyHome": "Pezani nyumba yanga"
   },
   "footer": {
-    "tagline": "Realt AI imakuthandizani kumvetsa zinthu zomwe mumaziika patsogolo musanayang'ane nyumba.",
-    "copyright": "© {year} Realt AI. Ufulu wonse ndi wotetezedwa.",
+    "tagline": "Nekreta imakuthandizani kumvetsa zinthu zomwe mumaziika patsogolo musanayang'ane nyumba.",
+    "copyright": "© {year} Nekreta. Ufulu wonse ndi wotetezedwa.",
     "privacyLink": "Ndondomeko yachinsinsi",
     "termsLink": "Malamulo ogwiritsa ntchito",
     "contactHeading": "Lumikizanani nafe",
@@ -237,8 +237,8 @@
     "legalNav": "Maulalo a malamulo"
   },
   "metadata": {
-    "title": "Realt AI – Pangani zisankho zabwino za nyumba",
-    "description": "Realt AI ndi wothandizira zisankho wanzeru amene amakuthandizani kumvetsa zinthu zomwe mumaziika patsogolo, kuyeza ubwino ndi kuipa ndi kusankha nyumba yoyenera molimba mtima."
+    "title": "Nekreta – Pangani zisankho zabwino za nyumba",
+    "description": "Nekreta ndi wothandizira zisankho wanzeru amene amakuthandizani kumvetsa zinthu zomwe mumaziika patsogolo, kuyeza ubwino ndi kuipa ndi kusankha nyumba yoyenera molimba mtima."
   },
   "common": {
     "skipToContent": "Pitani ku zomwe zili zazikulu"

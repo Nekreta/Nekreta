@@ -2,22 +2,22 @@
   "home": {
     "intro": {
       "heading": "Dewch o hyd i'r lle rydych chi'n perthyn iddo",
-      "text": "Sefydlwyd Realt AI ar y gred y dylai chwilio am gartref fod yn fwy na dod o hyd i le i fyw. Dylai fod yn ymwneud â darganfod lle y gall bywyd ffynnu go iawn.",
+      "text": "Sefydlwyd Nekreta ar y gred y dylai chwilio am gartref fod yn fwy na dod o hyd i le i fyw. Dylai fod yn ymwneud â darganfod lle y gall bywyd ffynnu go iawn.",
       "scroll": "Sgroliwch i lawr"
     },
     "hero": {
       "heading": "Chwilio am gartref newydd? Rydych chi yn y lle iawn.",
-      "paragraph1": "P'un a ydych am rentu fflat, prynu eich cartref cyntaf neu ddod o hyd i le i ddechrau o'r newydd, mae Realt AI yn eich helpu drwy'r chwilio am gartref i gyd. Archwiliwch bosibiliadau newydd, darganfyddwch ardaloedd sy'n gweddu i'ch ffordd o fyw a chael help i ddod o hyd i gartref sy'n teimlo'n iawn go iawn – nid ar bapur yn unig, ond ym mywyd bob dydd hefyd.",
-      "paragraph2": "A'r rhan orau? Mae Realt AI yn hollol am ddim i bobl sy'n chwilio am gartref. Dim ffioedd cudd, dim uwchraddio taledig a dim costau ychwanegol. Rydyn ni yma i'ch helpu i ddod o hyd i'r lle iawn – ac ni ddylai gostio ceiniog i chi.",
+      "paragraph1": "P'un a ydych am rentu fflat, prynu eich cartref cyntaf neu ddod o hyd i le i ddechrau o'r newydd, mae Nekreta yn eich helpu drwy'r chwilio am gartref i gyd. Archwiliwch bosibiliadau newydd, darganfyddwch ardaloedd sy'n gweddu i'ch ffordd o fyw a chael help i ddod o hyd i gartref sy'n teimlo'n iawn go iawn – nid ar bapur yn unig, ond ym mywyd bob dydd hefyd.",
+      "paragraph2": "A'r rhan orau? Mae Nekreta yn hollol am ddim i bobl sy'n chwilio am gartref. Dim ffioedd cudd, dim uwchraddio taledig a dim costau ychwanegol. Rydyn ni yma i'ch helpu i ddod o hyd i'r lle iawn – ac ni ddylai gostio ceiniog i chi.",
       "cta": "Dod o hyd i fy nghartref nesaf"
     },
     "showcase": {
-      "label": "Gliniadur a ffôn yn dangos yr un sgwrs Realt AI. Mae rhywun yn teipio ble mae am fyw, yn cael 87 y cant o gyfatebiaeth ac yn dysgu bod ap Realt AI yn cyrraedd ar 15 Chwefror 2027.",
+      "label": "Gliniadur a ffôn yn dangos yr un sgwrs Nekreta. Mae rhywun yn teipio ble mae am fyw, yn cael 87 y cant o gyfatebiaeth ac yn dysgu bod ap Nekreta yn cyrraedd ar 15 Chwefror 2027.",
       "newSearch": "Chwiliad newydd",
       "history": "Sgyrsiau diweddar",
       "syncedPhone": "Wedi'i gysoni â'r ffôn",
       "syncedLaptop": "Wedi'i gysoni â'r gliniadur",
-      "placeholder": "Anfonwch neges at Realt AI…",
+      "placeholder": "Anfonwch neges at Nekreta…",
       "bestMatch": "Cyfatebiaeth orau",
       "home": "Fflat un ystafell wely olau gyda balconi",
       "homeFacts": "Södermalm · 54 m² · 3,950,000 kr",
@@ -26,7 +26,7 @@
         "q2": "Gwych. Ydych chi am rentu neu brynu?",
         "a2": "Prynu, un ystafell wely gyda balconi",
         "found": "Rwyf wedi edrych drwy'r cartrefi ac wedi dod o hyd i'r un sy'n gweddu orau i chi.",
-        "app": "Gyda llaw, cyfrinach: mae Realt AI yn dod fel ap ar gyfer iPhone ac Android ar 15 Chwefror 2027. 📱"
+        "app": "Gyda llaw, cyfrinach: mae Nekreta yn dod fel ap ar gyfer iPhone ac Android ar 15 Chwefror 2027. 📱"
       }
     },
     "about": {
@@ -35,11 +35,11 @@
       "cols": {
         "what": {
           "title": "Beth rydyn ni'n ei wneud",
-          "text": "Mae Realt AI yn deall eich anghenion, eich cyllideb a'ch bywyd bob dydd, ac yn dod o hyd i gartrefi sy'n gweddu i chi go iawn. Caiff pob argymhelliad ei esbonio, fel eich bod yn gwybod pam."
+          "text": "Mae Nekreta yn deall eich anghenion, eich cyllideb a'ch bywyd bob dydd, ac yn dod o hyd i gartrefi sy'n gweddu i chi go iawn. Caiff pob argymhelliad ei esbonio, fel eich bod yn gwybod pam."
         },
         "money": {
           "title": "Sut rydyn ni'n gwneud arian",
-          "text": "Mae Realt AI am ddim a bydd yn aros am ddim i bobl sy'n chwilio am gartref. Rydyn ni'n gwneud arian drwy bartneriaethau ag asiantau tai a chwmnïau tai, byth gennych chi."
+          "text": "Mae Nekreta am ddim a bydd yn aros am ddim i bobl sy'n chwilio am gartref. Rydyn ni'n gwneud arian drwy bartneriaethau ag asiantau tai a chwmnïau tai, byth gennych chi."
         },
         "vision": {
           "title": "Ein gweledigaeth",
@@ -61,26 +61,26 @@
       "hours": "awr",
       "minutes": "munud",
       "seconds": "eiliad",
-      "launched": "Mae Realt AI wedi lansio.",
+      "launched": "Mae Nekreta wedi lansio.",
       "waitlist": {
         "heading": "Ymunwch â'r rhestr aros",
-        "description": "Rhowch eich e-bost a byddwn yn anfon un neges pan fydd Realt AI yn lansio.",
+        "description": "Rhowch eich e-bost a byddwn yn anfon un neges pan fydd Nekreta yn lansio.",
         "placeholder": "Eich cyfeiriad e-bost",
         "button": "Ymuno",
         "sending": "Yn ymuno…",
-        "success": "Rydych chi ar y rhestr. Byddwn yn anfon e-bost pan fydd Realt AI yn lansio.",
+        "success": "Rydych chi ar y rhestr. Byddwn yn anfon e-bost pan fydd Nekreta yn lansio.",
         "invalid": "Rhowch gyfeiriad e-bost dilys.",
         "error": "Aeth rhywbeth o'i le. Rhowch gynnig arall arni.",
         "consent": "Dim ond i roi gwybod am y lansiad rydyn ni'n defnyddio eich e-bost."
       }
     },
     "how": {
-      "heading": "Sut mae Realt AI yn gweithio?",
-      "subheading": "Mae'r rhan fwyaf o wasanaethau chwilio yn dangos cartrefi i chi yn unig. Mae Realt AI yn dechrau gyda chi: mae'n dysgu beth sy'n bwysig, yn ei bwyso'n onest ac yn esbonio pob argymhelliad.",
+      "heading": "Sut mae Nekreta yn gweithio?",
+      "subheading": "Mae'r rhan fwyaf o wasanaethau chwilio yn dangos cartrefi i chi yn unig. Mae Nekreta yn dechrau gyda chi: mae'n dysgu beth sy'n bwysig, yn ei bwyso'n onest ac yn esbonio pob argymhelliad.",
       "steps": {
         "describe": {
           "title": "Yn eich deall mewn iaith bob dydd",
-          "description": "Ysgrifennwch fel rydych chi'n siarad. Mae Realt AI yn darllen eich cyllideb, eich taith i'r gwaith, y lle, eich ffordd o fyw a'r pethau na wnewch chi eu derbyn o gwbl o'ch geiriau eich hun, ac yn eu troi'n broffil strwythuredig."
+          "description": "Ysgrifennwch fel rydych chi'n siarad. Mae Nekreta yn darllen eich cyllideb, eich taith i'r gwaith, y lle, eich ffordd o fyw a'r pethau na wnewch chi eu derbyn o gwbl o'ch geiriau eich hun, ac yn eu troi'n broffil strwythuredig."
         },
         "weights": {
           "title": "Yn dysgu beth sydd bwysicaf",
@@ -88,7 +88,7 @@
         },
         "conflicts": {
           "title": "Yn gweld gwrthdaro cyn i chi wneud",
-          "description": "Pan fydd dau ddymuniad yn tynnu i gyfeiriadau gwahanol, mae Realt AI yn dweud wrthych ar unwaith ac yn eich helpu i ddewis, yn lle esgus y gallwch gael popeth."
+          "description": "Pan fydd dau ddymuniad yn tynnu i gyfeiriadau gwahanol, mae Nekreta yn dweud wrthych ar unwaith ac yn eich helpu i ddewis, yn lle esgus y gallwch gael popeth."
         },
         "score": {
           "title": "Yn sgorio pob cartref yn dryloyw",
@@ -138,7 +138,7 @@
         },
         "report": {
           "title": "Eich adroddiad penderfynu",
-          "text": "Pan fydd Realt AI yn dod i'ch adnabod, cewch adroddiad o'r cartrefi sy'n gweddu orau, pam maen nhw'n gweddu a ble efallai y bydd angen i chi gyfaddawdu. Cadwch ef neu ei rannu â'r person y byddwch yn byw gydag ef.",
+          "text": "Pan fydd Nekreta yn dod i'ch adnabod, cewch adroddiad o'r cartrefi sy'n gweddu orau, pam maen nhw'n gweddu a ble efallai y bydd angen i chi gyfaddawdu. Cadwch ef neu ei rannu â'r person y byddwch yn byw gydag ef.",
           "label": "Adroddiad penderfynu lle mai'r gyfatebiaeth orau yw fflat dwy ystafell wely olau gyda balconi ar 87%, gyda rhesymau o blaid ac yn erbyn, a dau ddewis arall ar 81% a 74%.",
           "visual": {
             "save": "Cadw",
@@ -160,7 +160,7 @@
     },
     "finalCta": {
       "heading": "Felly am beth ydych chi'n aros? Dewch o hyd i gartref eich breuddwydion.",
-      "text": "Dim ond ychydig funudau mae'n ei gymryd i ddweud wrth Realt AI beth sy'n bwysig i chi. Hollol am ddim, dim dal.",
+      "text": "Dim ond ychydig funudau mae'n ei gymryd i ddweud wrth Nekreta beth sy'n bwysig i chi. Hollol am ddim, dim dal.",
       "steps": {
         "tell": "Dywedwch wrthym beth rydych chi ei eisiau",
         "report": "Cael eich adroddiad penderfynu",
@@ -169,12 +169,12 @@
       "button": "Dechrau"
     },
     "work": {
-      "heading": "Gweithio ym maes eiddo? Edrychwch ar Realt AI Work.",
+      "heading": "Gweithio ym maes eiddo? Edrychwch ar Nekreta Work.",
       "text": "Deallusrwydd artiffisial sy'n helpu cwmnïau eiddo ac adeiladu yn eu gwaith bob dydd, o awtomeiddio i offer clyfrach. Fel bod eich gwaith yn haws ac yn gyflymach.",
-      "text2": "Mae llawer o'r gwaith yn y diwydiant yn mynd ar yr un tasgau dro ar ôl tro: casglu gwybodaeth, paratoi dogfennau ac ateb yr un cwestiynau. Mae Realt AI Work yn cymryd y rhannau hynny drosodd, fel y gallwch dreulio eich amser ar yr hyn sydd wir eich angen chi.",
-      "status": "Yn cael ei ddatblygu nawr: Realt AI Work ar gyfer asiantau tai",
+      "text2": "Mae llawer o'r gwaith yn y diwydiant yn mynd ar yr un tasgau dro ar ôl tro: casglu gwybodaeth, paratoi dogfennau ac ateb yr un cwestiynau. Mae Nekreta Work yn cymryd y rhannau hynny drosodd, fel y gallwch dreulio eich amser ar yr hyn sydd wir eich angen chi.",
+      "status": "Yn cael ei ddatblygu nawr: Nekreta Work ar gyfer asiantau tai",
       "tablet": {
-        "label": "Llechen gyda Realt AI Work mewn cyfarfod cleient: mae'r asiant yn teipio beth mae'r cleient yn chwilio amdano, mae Work yn dewis y tri eiddo gan y swyddfa sy'n gweddu orau ac mae'r adroddiad yn cael ei anfon at y cleient.",
+        "label": "Llechen gyda Nekreta Work mewn cyfarfod cleient: mae'r asiant yn teipio beth mae'r cleient yn chwilio amdano, mae Work yn dewis y tri eiddo gan y swyddfa sy'n gweddu orau ac mae'r adroddiad yn cael ei anfon at y cleient.",
         "office": "Eich asiantaeth",
         "nav": {
           "meeting": "Cyfarfod cleient",
@@ -219,7 +219,7 @@
           "text": "Dogfennaeth glyfrach a llai o dasgau ailadroddus bob dydd, o gynllunio i drosglwyddo."
         }
       },
-      "instagram": "Dilynwch Realt AI Work ar Instagram"
+      "instagram": "Dilynwch Nekreta Work ar Instagram"
     }
   },
   "nav": {
@@ -227,8 +227,8 @@
     "findMyHome": "Dod o hyd i fy nghartref"
   },
   "footer": {
-    "tagline": "Mae Realt AI yn eich helpu i ddeall eich blaenoriaethau cyn i chi edrych ar gartrefi.",
-    "copyright": "© {year} Realt AI. Cedwir pob hawl.",
+    "tagline": "Mae Nekreta yn eich helpu i ddeall eich blaenoriaethau cyn i chi edrych ar gartrefi.",
+    "copyright": "© {year} Nekreta. Cedwir pob hawl.",
     "privacyLink": "Polisi preifatrwydd",
     "termsLink": "Telerau defnyddio",
     "contactHeading": "Cysylltwch â ni",
@@ -237,8 +237,8 @@
     "legalNav": "Dolenni cyfreithiol"
   },
   "metadata": {
-    "title": "Realt AI – Gwnewch benderfyniadau tai gwell",
-    "description": "Mae Realt AI yn gynorthwyydd penderfynu deallus sy'n eich helpu i ddeall eich blaenoriaethau, pwyso a mesur y manteision a'r anfanteision a dewis y cartref iawn yn hyderus."
+    "title": "Nekreta – Gwnewch benderfyniadau tai gwell",
+    "description": "Mae Nekreta yn gynorthwyydd penderfynu deallus sy'n eich helpu i ddeall eich blaenoriaethau, pwyso a mesur y manteision a'r anfanteision a dewis y cartref iawn yn hyderus."
   },
   "common": {
     "skipToContent": "Neidio i'r prif gynnwys"

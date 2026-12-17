@@ -21,17 +21,21 @@ export default function Home() {
 
   return (
     <div className="flex flex-col">
-      {/* Intro: a full black screen above the hero, pulled up under the sticky header so it fills the whole window. */}
+      {/* Intro: a full black screen above the hero, pulled up under the sticky header so it fills the whole window.
+          On phones it uses the large viewport height (100lvh), so the picture also reaches under Safari's
+          floating address bar instead of stopping above it. */}
       <section
         id="intro"
         aria-labelledby="intro-heading"
-        className="relative -mt-20 flex h-[100svh] w-full items-center overflow-hidden bg-background text-foreground sm:-mt-[5.25rem]"
+        className="relative -mt-20 flex h-[100svh] w-full items-center overflow-hidden bg-background text-foreground sm:-mt-[5.25rem] max-lg:h-[100lvh]"
       >
         {/* Phones only: the city-and-code window becomes the background behind the heading.
             Faded into the page at the top (behind the menu) and softly darkened so the text stays easy to read. */}
         <div aria-hidden="true" className="absolute inset-0 lg:hidden">
           <CodeSkyline />
           <div className="absolute inset-0 bg-gradient-to-b from-background from-25% via-background/60 via-55% to-background/75" />
+          {/* Fades fully into the page at the bottom, so there is no hard edge where the picture ends. */}
+          <div className="absolute inset-x-0 bottom-0 h-[calc(100lvh-100svh+6rem)] bg-gradient-to-b from-transparent to-background" />
         </div>
         {/* Section menu like SpaceX, right under the bar: one or two words per part of the page,
             kept in the left column so it stays clear of the window. */}
@@ -69,7 +73,7 @@ export default function Home() {
         {/* A quiet hint to scroll on, at the bottom of the screen. */}
         <a
           href="#start"
-          className="group absolute bottom-8 left-1/2 flex -translate-x-1/2 flex-col items-center gap-2 text-[11px] font-medium tracking-[0.3em] text-muted-foreground uppercase transition-colors hover:text-foreground"
+          className="group absolute bottom-8 left-1/2 flex -translate-x-1/2 flex-col items-center gap-2 text-[11px] font-medium tracking-[0.3em] text-muted-foreground uppercase transition-colors hover:text-foreground max-lg:bottom-[calc(100lvh-100svh+2rem)]"
         >
           {t("intro.scroll")}
           <ChevronDown className="h-5 w-5 motion-safe:animate-bounce" aria-hidden="true" />

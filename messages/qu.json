@@ -2,22 +2,22 @@
   "home": {
     "intro": {
       "heading": "Maskay chay kitita, maypichus qampa kasqaykita yachanki",
-      "text": "Realt AI nisqaqa kay iñiywan paqarirqa: wasi maskayqa manam tiyanapaq kitita tariyllachu kanan. Kawsay chiqaqpi wiñananpaq kitita tariymi kanan.",
+      "text": "Nekreta nisqaqa kay iñiywan paqarirqa: wasi maskayqa manam tiyanapaq kitita tariyllachu kanan. Kawsay chiqaqpi wiñananpaq kitita tariymi kanan.",
       "scroll": "Uraman kuyuchiy"
     },
     "hero": {
       "heading": "Musuq wasitachu maskachkanki? Allin kitipim kachkanki.",
-      "paragraph1": "Apartamentota alquilayta munaspapas, ñawpaq wasiykita rantiyta munaspapas utaq musuqmanta qallarinapaq kitita maskaspapas, Realt AI yanapasunki wasi maskay ñan llapanpi. Musuq atiykunata maskay, kawsayniykiman tupaq llaqtakunata tariy, chiqaqpi qampaq allin wasita tarinaykipaq yanapayta chaskiy – mana rapillapichu, sapa punchaw kawsaypipas.",
-      "paragraph2": "Aswan allinqa? Realt AI llapanpi mana qullqiyuqmi wasi maskaqkunapaq. Mana pakasqa qullqikuna kanchu, mana pagana allinchaykuna kanchu, mana yapa qullqi kanchu. Kaypim kachkaniku allin kitita tarinaykipaq yanapanaykupaq – chaypaqqa manam huk centavotapas qunaykichu.",
+      "paragraph1": "Apartamentota alquilayta munaspapas, ñawpaq wasiykita rantiyta munaspapas utaq musuqmanta qallarinapaq kitita maskaspapas, Nekreta yanapasunki wasi maskay ñan llapanpi. Musuq atiykunata maskay, kawsayniykiman tupaq llaqtakunata tariy, chiqaqpi qampaq allin wasita tarinaykipaq yanapayta chaskiy – mana rapillapichu, sapa punchaw kawsaypipas.",
+      "paragraph2": "Aswan allinqa? Nekreta llapanpi mana qullqiyuqmi wasi maskaqkunapaq. Mana pakasqa qullqikuna kanchu, mana pagana allinchaykuna kanchu, mana yapa qullqi kanchu. Kaypim kachkaniku allin kitita tarinaykipaq yanapanaykupaq – chaypaqqa manam huk centavotapas qunaykichu.",
       "cta": "Hamuq wasiyta maskay"
     },
     "showcase": {
-      "label": "Huk laptop huk telefonopiwan Realt AI kaqlla rimanakuyta rikuchinku. Huk runa maypi tiyayta munasqanta qillqan, 87 pachakmanta tupayta tarin, Realt AI app 15 febrero 2027 punchawpi hamunanta yachan.",
+      "label": "Huk laptop huk telefonopiwan Nekreta kaqlla rimanakuyta rikuchinku. Huk runa maypi tiyayta munasqanta qillqan, 87 pachakmanta tupayta tarin, Nekreta app 15 febrero 2027 punchawpi hamunanta yachan.",
       "newSearch": "Musuq maskay",
       "history": "Qayninpa rimanakuykuna",
       "syncedPhone": "Telefonowan tinkichisqa",
       "syncedLaptop": "Laptopwan tinkichisqa",
-      "placeholder": "Realt AI man qillqay…",
+      "placeholder": "Nekreta man qillqay…",
       "bestMatch": "Aswan tupaq",
       "home": "K'anchaq huk puñuna wasiyuq apartamento balconniyuq",
       "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
@@ -26,7 +26,7 @@
         "q2": "Allinmi. Alquilayta munankichu utaq rantiyta?",
         "a2": "Rantiy, huk puñuna wasi balconniyuq",
         "found": "Wasikunata qawarqani, qampaq aswan tupaqta tarirqani.",
-        "app": "Hinallataq, huk pakasqa: Realt AI iPhonepaq Androidpaqpas app hina hamunqa 15 febrero 2027 punchawpi. 📱"
+        "app": "Hinallataq, huk pakasqa: Nekreta iPhonepaq Androidpaqpas app hina hamunqa 15 febrero 2027 punchawpi. 📱"
       }
     },
     "about": {
@@ -35,11 +35,11 @@
       "cols": {
         "what": {
           "title": "Ima ruwasqayku",
-          "text": "Realt AI munasqaykikunata, qullqiykita, sapa punchaw kawsayniykitapas entiendenmi, chiqaqpi qampaq tupaq wasikunatam tarin. Sapa yuyaychaytam sut'inchakun, imarayku kasqanta yachanaykipaq."
+          "text": "Nekreta munasqaykikunata, qullqiykita, sapa punchaw kawsayniykitapas entiendenmi, chiqaqpi qampaq tupaq wasikunatam tarin. Sapa yuyaychaytam sut'inchakun, imarayku kasqanta yachanaykipaq."
         },
         "money": {
           "title": "Imaynatam qullqita tarinchik",
-          "text": "Realt AI mana qullqiyuqmi, mana qullqiyuqllataqmi kanqa wasi maskaqkunapaq. Wasi rantiqkunawan wasi empresakunawan kuska llamk'aspam qullqita tarinchik, manam hayk'appas qammantachu."
+          "text": "Nekreta mana qullqiyuqmi, mana qullqiyuqllataqmi kanqa wasi maskaqkunapaq. Wasi rantiqkunawan wasi empresakunawan kuska llamk'aspam qullqita tarinchik, manam hayk'appas qammantachu."
         },
         "vision": {
           "title": "Qawariyniyku",
@@ -61,26 +61,26 @@
       "hours": "horakuna",
       "minutes": "minutokuna",
       "seconds": "segundokuna",
-      "launched": "Realt AI qallarirqanña.",
+      "launched": "Nekreta qallarirqanña.",
       "waitlist": {
         "heading": "Suyana listaman yaykuy",
-        "description": "Correoykita churay, Realt AI qallariptin huk willakuyllata apachimusqayku.",
+        "description": "Correoykita churay, Nekreta qallariptin huk willakuyllata apachimusqayku.",
         "placeholder": "Correo direccionniyki",
         "button": "Yaykuy",
         "sending": "Yaykuchkan…",
-        "success": "Listapim kachkanki. Realt AI qallariptin correota apachimusqayku.",
+        "success": "Listapim kachkanki. Nekreta qallariptin correota apachimusqayku.",
         "invalid": "Ama hina kaspa allin correo direccionta churay.",
         "error": "Imapas mana allinchu karqa. Hukmanta kallpachakuy.",
         "consent": "Correoykitaqa qallariymanta willanaykupaqllam llamk'achiyku."
       }
     },
     "how": {
-      "heading": "Imaynatam Realt AI llamk'an?",
-      "subheading": "Achka maskay yanapakuykunaqa wasikunallatam rikuchin. Realt AI qammantam qallarin: ima chaniyuq kasqanta yachan, chiqaqpi tupun, sapa yuyaychaytam sut'inchan.",
+      "heading": "Imaynatam Nekreta llamk'an?",
+      "subheading": "Achka maskay yanapakuykunaqa wasikunallatam rikuchin. Nekreta qammantam qallarin: ima chaniyuq kasqanta yachan, chiqaqpi tupun, sapa yuyaychaytam sut'inchan.",
       "steps": {
         "describe": {
           "title": "Facil simipi entiendesunki",
-          "description": "Rimasqayki hina qillqay. Realt AI kikiykipa simiykimanta qullqiykita, llamk'anaman ñanta, kitita, kawsayniykita, manapuni chaskisqaykikunatapas leen, chaymanta allin churasqa perfilman tikran."
+          "description": "Rimasqayki hina qillqay. Nekreta kikiykipa simiykimanta qullqiykita, llamk'anaman ñanta, kitita, kawsayniykita, manapuni chaskisqaykikunatapas leen, chaymanta allin churasqa perfilman tikran."
         },
         "weights": {
           "title": "Aswan chaniyuqta yachan",
@@ -88,7 +88,7 @@
         },
         "conflicts": {
           "title": "Qammanta ñawpaqta ch'aqwakunata rikun",
-          "description": "Iskay munaykuna chimpa ñanman aysaptinku, Realt AI chaypachallam willasunki, akllanaykipaq yanapasunki, llapanta hap'iyta atinki nispa yanqa ruwakunanmantaqa."
+          "description": "Iskay munaykuna chimpa ñanman aysaptinku, Nekreta chaypachallam willasunki, akllanaykipaq yanapasunki, llapanta hap'iyta atinki nispa yanqa ruwakunanmantaqa."
         },
         "score": {
           "title": "Sapa wasiman sut'i puntota qun",
@@ -138,7 +138,7 @@
         },
         "report": {
           "title": "Akllay willakuyniyki",
-          "text": "Realt AI riqsisuptinkiqa, aswan tupaq wasikunamanta willakuyta chaskinki, imarayku tupasqanta, maypi pisiyachinaykipas kanman chayta. Waqaychay utaq kuska tiyanaykiwan rakinakuy.",
+          "text": "Nekreta riqsisuptinkiqa, aswan tupaq wasikunamanta willakuyta chaskinki, imarayku tupasqanta, maypi pisiyachinaykipas kanman chayta. Waqaychay utaq kuska tiyanaykiwan rakinakuy.",
           "label": "Huk akllay willakuy, aswan tupaqqa k'anchaq iskay puñuna wasiyuq apartamento balconniyuq 87% nisqapi, allin mana allin imaraykukunawan, hinallataq iskay huk akllaykuna 81% 74% nisqapi.",
           "visual": {
             "save": "Waqaychay",
@@ -160,7 +160,7 @@
     },
     "finalCta": {
       "heading": "Chaypas, imatataq suyachkanki? Musqusqayki wasita tariy.",
-      "text": "Realt AI man ima chaniyuq kasqanta niypaqqa pisi minutollam. Llapanpi mana qullqiyuq, mana pakasqa.",
+      "text": "Nekreta man ima chaniyuq kasqanta niypaqqa pisi minutollam. Llapanpi mana qullqiyuq, mana pakasqa.",
       "steps": {
         "tell": "Ima munasqaykita niwayku",
         "report": "Akllay willakuyniykita chaskiy",
@@ -169,12 +169,12 @@
       "button": "Qallariy"
     },
     "work": {
-      "heading": "Wasi rantinapichu llamk'anki? Realt AI Work qhaway.",
+      "heading": "Wasi rantinapichu llamk'anki? Nekreta Work qhaway.",
       "text": "AI wasi empresakunata, wasi ruwaq empresakunatapas sapa punchaw llamk'aypi yanapan, kikinmanta ruwakuymanta aswan yachaysapa llamk'anakunakama. Llamk'ayniyki aswan facil utqaypas kananpaq.",
-      "text2": "Kay llamk'aypi achka llamk'ayqa kaq ruwaykunapi kutin kutin tukukun: willakuykunata huñuy, qillqakunata wakichiy, kaq tapukuykunata kutichiy. Realt AI Work chay partekunata hap'in, chiqaqpi qamta munaq ruwaykunapi pachaykita churanaykipaq.",
-      "status": "Kunan ruwakuchkan: Realt AI Work wasi rantiqkunapaq",
+      "text2": "Kay llamk'aypi achka llamk'ayqa kaq ruwaykunapi kutin kutin tukukun: willakuykunata huñuy, qillqakunata wakichiy, kaq tapukuykunata kutichiy. Nekreta Work chay partekunata hap'in, chiqaqpi qamta munaq ruwaykunapi pachaykita churanaykipaq.",
+      "status": "Kunan ruwakuchkan: Nekreta Work wasi rantiqkunapaq",
       "tablet": {
-        "label": "Huk tableta Realt AI Workniyuq rantiqwan tantanakuypi: wasi rantiq qillqan rantiq ima maskasqanta, Work oficinapa kimsa aswan tupaq kaqninkunata akllan, willakuytam rantiqman apachin.",
+        "label": "Huk tableta Nekreta Workniyuq rantiqwan tantanakuypi: wasi rantiq qillqan rantiq ima maskasqanta, Work oficinapa kimsa aswan tupaq kaqninkunata akllan, willakuytam rantiqman apachin.",
         "office": "Agenciayki",
         "nav": {
           "meeting": "Rantiqwan tantanakuy",
@@ -219,7 +219,7 @@
           "text": "Aswan yachaysapa qillqakuna, sapa punchaw pisi kutichisqa ruwaykuna, yuyaykusqamanta qunakama."
         }
       },
-      "instagram": "Realt AI Workta Instagrampi qatipay"
+      "instagram": "Nekreta Workta Instagrampi qatipay"
     }
   },
   "nav": {
@@ -227,8 +227,8 @@
     "findMyHome": "Wasiyta maskay"
   },
   "footer": {
-    "tagline": "Realt AI yanapasunki wasikunata manaraq qawaspa ñawpaqman churasqaykikunata entiendenaykipaq.",
-    "copyright": "© {year} Realt AI. Llapan derechokuna waqaychasqa.",
+    "tagline": "Nekreta yanapasunki wasikunata manaraq qawaspa ñawpaqman churasqaykikunata entiendenaykipaq.",
+    "copyright": "© {year} Nekreta. Llapan derechokuna waqaychasqa.",
     "privacyLink": "Pakasqa kamachiy",
     "termsLink": "Llamk'achiy kamachikuykuna",
     "contactHeading": "Ñuqaykuwan rimay",
@@ -237,8 +237,8 @@
     "legalNav": "Kamachiy tinkikuykuna"
   },
   "metadata": {
-    "title": "Realt AI – Wasimanta aswan allin akllaykunata ruway",
-    "description": "Realt AI yachaysapa akllay yanapaqmi, ñawpaqman churasqaykikunata entiendenaykipaq, allin mana allintapas tupunaykipaq, allin wasita sunqu tiyasqa akllanaykipaqpas yanapasunki."
+    "title": "Nekreta – Wasimanta aswan allin akllaykunata ruway",
+    "description": "Nekreta yachaysapa akllay yanapaqmi, ñawpaqman churasqaykikunata entiendenaykipaq, allin mana allintapas tupunaykipaq, allin wasita sunqu tiyasqa akllanaykipaqpas yanapasunki."
   },
   "common": {
     "skipToContent": "Hatun kaqman phinkiy"

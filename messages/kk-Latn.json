@@ -2,22 +2,22 @@
   "home": {
     "intro": {
       "heading": "Özıñdı üidegıdei sezınetın jerdı tap",
-      "text": "Realt AI baspana ızdeu tek tūratyn jer tabudan artyq boluy kerek degen senımmen qūryldy. Būl ömır şynymen güldene alatyn jerdı aşu boluy kerek.",
+      "text": "Nekreta baspana ızdeu tek tūratyn jer tabudan artyq boluy kerek degen senımmen qūryldy. Būl ömır şynymen güldene alatyn jerdı aşu boluy kerek.",
       "scroll": "Tömen ainaldyr"
     },
     "hero": {
       "heading": "Jaña üi ızdep jürsıñ be? Dūrys jerge keldıñ.",
-      "paragraph1": "Päter jaldağyñ kele me, alğaşqy üiıñdı satyp alğyñ kele me, älde jañadan bastaityn jer ızdeisıñ be, Realt AI baspana ızdeudıñ bükıl jolynda sağan kömektesedı. Jaña mümkındıkterdı zerttep, ömır saltyña sai audandardy tauyp, şynymen laiyq üi tabuğa kömek al – qağaz jüzınde ğana emes, kündelıktı ömırde de.",
-      "paragraph2": "Al eñ jaqsysy? Realt AI baspana ızdeuşıler üşın tolyğymen tegın. Jasyryn tölemder, aqyly jañartular jäne qosymşa şyğyndar joq. Bız sağan dūrys jerdı tabuğa kömektesu üşın osyndamyz – jäne būl sağan bır tiyn da tūrmauy kerek.",
+      "paragraph1": "Päter jaldağyñ kele me, alğaşqy üiıñdı satyp alğyñ kele me, älde jañadan bastaityn jer ızdeisıñ be, Nekreta baspana ızdeudıñ bükıl jolynda sağan kömektesedı. Jaña mümkındıkterdı zerttep, ömır saltyña sai audandardy tauyp, şynymen laiyq üi tabuğa kömek al – qağaz jüzınde ğana emes, kündelıktı ömırde de.",
+      "paragraph2": "Al eñ jaqsysy? Nekreta baspana ızdeuşıler üşın tolyğymen tegın. Jasyryn tölemder, aqyly jañartular jäne qosymşa şyğyndar joq. Bız sağan dūrys jerdı tabuğa kömektesu üşın osyndamyz – jäne būl sağan bır tiyn da tūrmauy kerek.",
       "cta": "Kelesı üiımdı tabu"
     },
     "showcase": {
-      "label": "Bır noutbuk pen bır telefonda Realt AI-dıñ bır chaty körsetılgen. Bıreu qaida tūrğysy keletının jazady, 87 paiyzdyq säikestık alady jäne Realt AI qosymşasy 2027 jylğy 15 aqpanda şyğatynyn bıledı.",
+      "label": "Bır noutbuk pen bır telefonda Nekreta-dıñ bır chaty körsetılgen. Bıreu qaida tūrğysy keletının jazady, 87 paiyzdyq säikestık alady jäne Nekreta qosymşasy 2027 jylğy 15 aqpanda şyğatynyn bıledı.",
       "newSearch": "Jaña ızdeu",
       "history": "Soñğy chattar",
       "syncedPhone": "Telefonmen sinhrondaldy",
       "syncedLaptop": "Noutbukpen sinhrondaldy",
-      "placeholder": "Realt AI-ge jaz…",
+      "placeholder": "Nekreta-ge jaz…",
       "bestMatch": "Eñ jaqsy säikestık",
       "home": "Balkony bar jaryq bır bölmelı päter",
       "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
@@ -26,7 +26,7 @@
         "q2": "Keremet. Jaldağyñ kele me, älde satyp alğyñ kele me?",
         "a2": "Satyp alu, balkony bar bır jatyn bölme",
         "found": "Men baspanalardy qarap şyqtym jäne sağan eñ laiyğyn taptym.",
-        "app": "Aitpaqşy, bır qūpiia: Realt AI 2027 jylğy 15 aqpanda iPhone jäne Android üşın qosymşa retınde şyğady. 📱"
+        "app": "Aitpaqşy, bır qūpiia: Nekreta 2027 jylğy 15 aqpanda iPhone jäne Android üşın qosymşa retınde şyğady. 📱"
       }
     },
     "about": {
@@ -35,11 +35,11 @@
       "cols": {
         "what": {
           "title": "Bız ne ısteimız",
-          "text": "Realt AI senıñ qajettılıkterıñdı, biudjetıñdı jäne kündelıktı ömırıñdı tüsınıp, sağan şynymen laiyq baspanalardy tabady. Är ūsynys tüsındırıledı, sondyqtan nege ekenın bılesıñ."
+          "text": "Nekreta senıñ qajettılıkterıñdı, biudjetıñdı jäne kündelıktı ömırıñdı tüsınıp, sağan şynymen laiyq baspanalardy tabady. Är ūsynys tüsındırıledı, sondyqtan nege ekenın bılesıñ."
         },
         "money": {
           "title": "Bız qalai tabys tabamyz",
-          "text": "Realt AI baspana ızdeuşıler üşın tegın jäne tegın bolyp qala beredı. Bız jyljymaityn mülık agentterımen jäne tūrğyn üi kompaniialarymen serıktestıkten tabys tabamyz, eşqaşan senen emes."
+          "text": "Nekreta baspana ızdeuşıler üşın tegın jäne tegın bolyp qala beredı. Bız jyljymaityn mülık agentterımen jäne tūrğyn üi kompaniialarymen serıktestıkten tabys tabamyz, eşqaşan senen emes."
         },
         "vision": {
           "title": "Bızdıñ közqarasymyz",
@@ -61,26 +61,26 @@
       "hours": "sağat",
       "minutes": "minut",
       "seconds": "sekund",
-      "launched": "Realt AI ıske qosyldy.",
+      "launched": "Nekreta ıske qosyldy.",
       "waitlist": {
         "heading": "Kütu tızımıne qosyl",
-        "description": "Elektrondyq poştañdy engız, Realt AI ıske qosylğanda bız bır ğana habar jıberemız.",
+        "description": "Elektrondyq poştañdy engız, Nekreta ıske qosylğanda bız bır ğana habar jıberemız.",
         "placeholder": "Elektrondyq poşta mekenjaiyñ",
         "button": "Qosylu",
         "sending": "Qosyluda…",
-        "success": "Sen tızımdesıñ. Realt AI ıske qosylğanda sağan hat jıberemız.",
+        "success": "Sen tızımdesıñ. Nekreta ıske qosylğanda sağan hat jıberemız.",
         "invalid": "Jaramdy elektrondyq poşta mekenjaiyn engız.",
         "error": "Bırdeñe dūrys bolmady. Qaitalap kör.",
         "consent": "Bız poştañdy tek ıske qosu turaly habarlau üşın paidalanamyz."
       }
     },
     "how": {
-      "heading": "Realt AI qalai jūmys ısteidı?",
-      "subheading": "Köptegen ızdeu qyzmetterı jai ğana baspanalardy körsetedı. Realt AI senen bastaidy: ne mañyzdy ekenın üirenedı, ony adal tarazylaidy jäne är ūsynysty tüsındıredı.",
+      "heading": "Nekreta qalai jūmys ısteidı?",
+      "subheading": "Köptegen ızdeu qyzmetterı jai ğana baspanalardy körsetedı. Nekreta senen bastaidy: ne mañyzdy ekenın üirenedı, ony adal tarazylaidy jäne är ūsynysty tüsındıredı.",
       "steps": {
         "describe": {
           "title": "Senı qarapaiym tılde tüsınedı",
-          "description": "Söilegendei jaz. Realt AI senıñ sözderıñnen biudjettı, jūmysqa deiıngı joldy, kölemdı, ömır saltyn jäne müldem kelıspeitın närselerıñdı anyqtap, qūrylymdy profilge ainaldyrady."
+          "description": "Söilegendei jaz. Nekreta senıñ sözderıñnen biudjettı, jūmysqa deiıngı joldy, kölemdı, ömır saltyn jäne müldem kelıspeitın närselerıñdı anyqtap, qūrylymdy profilge ainaldyrady."
         },
         "weights": {
           "title": "Eñ mañyzdysyn üirenedı",
@@ -88,7 +88,7 @@
         },
         "conflicts": {
           "title": "Qaişylyqtardy senen būryn baiqaidy",
-          "description": "Ekı tılek qarama-qarsy jaqqa tartqanda, Realt AI bırden aityp, tañdauğa kömektesedı, bärın aluğa bolatyndai tür körsetpeidı."
+          "description": "Ekı tılek qarama-qarsy jaqqa tartqanda, Nekreta bırden aityp, tañdauğa kömektesedı, bärın aluğa bolatyndai tür körsetpeidı."
         },
         "score": {
           "title": "Är baspanany aşyq bağalaidy",
@@ -138,7 +138,7 @@
         },
         "report": {
           "title": "Şeşım esebıñ",
-          "text": "Realt AI senı tanyğan soñ, sağan eñ laiyq baspanalar, olardyñ nege laiyq ekenı jäne qai jerde mämılege keluge tura keletını bar esep berıledı. Ony saqta nemese bırge tūratyn adammen bölıs.",
+          "text": "Nekreta senı tanyğan soñ, sağan eñ laiyq baspanalar, olardyñ nege laiyq ekenı jäne qai jerde mämılege keluge tura keletını bar esep berıledı. Ony saqta nemese bırge tūratyn adammen bölıs.",
           "label": "Şeşım esebı: eñ jaqsy säikestık – 87% balkony bar jaryq ekı bölmelı päter, oñ jäne terıs sebepterımen, sondai-aq 81% jäne 74% bolatyn tağy ekı nūsqa.",
           "visual": {
             "save": "Saqtau",
@@ -160,7 +160,7 @@
     },
     "finalCta": {
       "heading": "Endeşe nege kütesıñ? Arman üiıñdı tap.",
-      "text": "Realt AI-ge sağan ne mañyzdy ekenın aitu bırneşe minutty ğana alady. Tolyğymen tegın, jasyryn şartsyz.",
+      "text": "Nekreta-ge sağan ne mañyzdy ekenın aitu bırneşe minutty ğana alady. Tolyğymen tegın, jasyryn şartsyz.",
       "steps": {
         "tell": "Ne qalaitynyñdy ait",
         "report": "Şeşım esebıñdı al",
@@ -169,12 +169,12 @@
       "button": "Bastau"
     },
     "work": {
-      "heading": "Jyljymaityn mülık salasynda jūmys ısteisıñ be? Realt AI Work-tı qara.",
+      "heading": "Jyljymaityn mülık salasynda jūmys ısteisıñ be? Nekreta Work-tı qara.",
       "text": "Jyljymaityn mülık jäne qūrylys kompaniialaryna kündelıktı jūmysta kömektesetın Jİ, avtomattandyrudan bastap aqyldy qūraldarğa deiın. Jūmysyñ jeñıl ärı jyldam boluy üşın.",
-      "text2": "Saladağy jūmystyñ köp bölıgı bırdei tapsyrmalarğa qaita-qaita ketedı: aqparat jinau, qūjattar daiyndau jäne sol sūraqtarğa jauap beru. Realt AI Work osy bölıkterdı öz moinyna alady, sonda sen uaqytyñdy şynymen sağan qajet ısterge jūmsai alasyñ.",
-      "status": "Qazır äzırlenude: jyljymaityn mülık agentterıne arnalğan Realt AI Work",
+      "text2": "Saladağy jūmystyñ köp bölıgı bırdei tapsyrmalarğa qaita-qaita ketedı: aqparat jinau, qūjattar daiyndau jäne sol sūraqtarğa jauap beru. Nekreta Work osy bölıkterdı öz moinyna alady, sonda sen uaqytyñdy şynymen sağan qajet ısterge jūmsai alasyñ.",
+      "status": "Qazır äzırlenude: jyljymaityn mülık agentterıne arnalğan Nekreta Work",
       "tablet": {
-        "label": "Klientpen kezdesudegı Realt AI Work bar planşet: agent klienttıñ ne ızdeitının jazady, Work keñsenıñ eñ laiyq üş nysanyn tañdaidy jäne esep klientke jıberıledı.",
+        "label": "Klientpen kezdesudegı Nekreta Work bar planşet: agent klienttıñ ne ızdeitının jazady, Work keñsenıñ eñ laiyq üş nysanyn tañdaidy jäne esep klientke jıberıledı.",
         "office": "Senıñ agenttıgıñ",
         "nav": {
           "meeting": "Klientpen kezdesu",
@@ -219,7 +219,7 @@
           "text": "Josparlaudan tapsyruğa deiın, aqyldyraq qūjattama jäne kün saiyn azyraq qaitalanatyn tapsyrmalar."
         }
       },
-      "instagram": "Realt AI Work-ke Instagram-da jazyl"
+      "instagram": "Nekreta Work-ke Instagram-da jazyl"
     }
   },
   "nav": {
@@ -227,8 +227,8 @@
     "findMyHome": "Üiımdı tabu"
   },
   "footer": {
-    "tagline": "Realt AI baspana qaramas būryn basymdyqtaryñdy tüsınuge kömektesedı.",
-    "copyright": "© {year} Realt AI. Barlyq qūqyqtar qorğalğan.",
+    "tagline": "Nekreta baspana qaramas būryn basymdyqtaryñdy tüsınuge kömektesedı.",
+    "copyright": "© {year} Nekreta. Barlyq qūqyqtar qorğalğan.",
     "privacyLink": "Qūpiialylyq saiasaty",
     "termsLink": "Paidalanu şarttary",
     "contactHeading": "Bızben bailanys",
@@ -237,8 +237,8 @@
     "legalNav": "Qūqyqtyq sıltemeler"
   },
   "metadata": {
-    "title": "Realt AI – Baspana turaly jaqsyraq şeşım qabylda",
-    "description": "Realt AI – basymdyqtaryñdy tüsınuge, artyqşylyqtar men kemşılıkterdı tarazylauğa jäne dūrys baspanany senımmen tañdauğa kömektesetın aqyldy şeşım kömekşısı."
+    "title": "Nekreta – Baspana turaly jaqsyraq şeşım qabylda",
+    "description": "Nekreta – basymdyqtaryñdy tüsınuge, artyqşylyqtar men kemşılıkterdı tarazylauğa jäne dūrys baspanany senımmen tañdauğa kömektesetın aqyldy şeşım kömekşısı."
   },
   "common": {
     "skipToContent": "Negızgı mazmūnğa ötu"

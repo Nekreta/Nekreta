@@ -2,22 +2,22 @@
   "home": {
     "intro": {
       "heading": "Troba el lloc on et sents a casa",
-      "text": "Realt AI es va fundar amb la convicció que buscar casa hauria de ser més que trobar un lloc on viure. Hauria de consistir a descobrir un lloc on la vida pugui florir de veritat.",
+      "text": "Nekreta es va fundar amb la convicció que buscar casa hauria de ser més que trobar un lloc on viure. Hauria de consistir a descobrir un lloc on la vida pugui florir de veritat.",
       "scroll": "Desplaça't cap avall"
     },
     "hero": {
       "heading": "Busques una casa nova? Ets al lloc adequat.",
-      "paragraph1": "Tant si vols llogar un pis, comprar el teu primer habitatge o trobar un lloc per començar de nou, Realt AI t'ajuda durant tota la cerca d'habitatge. Explora noves possibilitats, descobreix barris que encaixin amb el teu estil de vida i rep ajuda per trobar una llar que realment et convingui – no només sobre el paper, sinó també en el dia a dia.",
-      "paragraph2": "I el millor? Realt AI és completament gratuït per a qui busca habitatge. Sense comissions ocultes, sense millores de pagament i sense costos addicionals. Som aquí per ajudar-te a trobar el lloc adequat – i no t'hauria de costar ni un cèntim.",
+      "paragraph1": "Tant si vols llogar un pis, comprar el teu primer habitatge o trobar un lloc per començar de nou, Nekreta t'ajuda durant tota la cerca d'habitatge. Explora noves possibilitats, descobreix barris que encaixin amb el teu estil de vida i rep ajuda per trobar una llar que realment et convingui – no només sobre el paper, sinó també en el dia a dia.",
+      "paragraph2": "I el millor? Nekreta és completament gratuït per a qui busca habitatge. Sense comissions ocultes, sense millores de pagament i sense costos addicionals. Som aquí per ajudar-te a trobar el lloc adequat – i no t'hauria de costar ni un cèntim.",
       "cta": "Troba la meva propera llar"
     },
     "showcase": {
-      "label": "Un portàtil i un mòbil que mostren el mateix xat de Realt AI. Algú escriu on vol viure, obté una coincidència del 87 per cent i s'assabenta que l'app de Realt AI arriba el 15 de febrer de 2027.",
+      "label": "Un portàtil i un mòbil que mostren el mateix xat de Nekreta. Algú escriu on vol viure, obté una coincidència del 87 per cent i s'assabenta que l'app de Nekreta arriba el 15 de febrer de 2027.",
       "newSearch": "Nova cerca",
       "history": "Xats recents",
       "syncedPhone": "Sincronitzat amb el mòbil",
       "syncedLaptop": "Sincronitzat amb el portàtil",
-      "placeholder": "Escriu a Realt AI…",
+      "placeholder": "Escriu a Nekreta…",
       "bestMatch": "Millor coincidència",
       "home": "Pis lluminós d'una habitació amb balcó",
       "homeFacts": "Södermalm · 54 m² · 3.950.000 kr",
@@ -26,7 +26,7 @@
         "q2": "Perfecte. Vols llogar o comprar?",
         "a2": "Comprar, una habitació amb balcó",
         "found": "He revisat els habitatges i he trobat el que millor encaixa amb tu.",
-        "app": "Per cert, un secret: Realt AI arriba com a app per a iPhone i Android el 15 de febrer de 2027. 📱"
+        "app": "Per cert, un secret: Nekreta arriba com a app per a iPhone i Android el 15 de febrer de 2027. 📱"
       }
     },
     "about": {
@@ -35,11 +35,11 @@
       "cols": {
         "what": {
           "title": "Què fem",
-          "text": "Realt AI entén les teves necessitats, el teu pressupost i el teu dia a dia, i troba habitatges que realment et convenen. Cada recomanació s'explica perquè sàpigues per què."
+          "text": "Nekreta entén les teves necessitats, el teu pressupost i el teu dia a dia, i troba habitatges que realment et convenen. Cada recomanació s'explica perquè sàpigues per què."
         },
         "money": {
           "title": "Com guanyem diners",
-          "text": "Realt AI és i serà gratuït per a qui busca habitatge. Guanyem diners amb col·laboracions amb agents immobiliaris i empreses d'habitatge, mai amb tu."
+          "text": "Nekreta és i serà gratuït per a qui busca habitatge. Guanyem diners amb col·laboracions amb agents immobiliaris i empreses d'habitatge, mai amb tu."
         },
         "vision": {
           "title": "La nostra visió",
@@ -61,26 +61,26 @@
       "hours": "hores",
       "minutes": "minuts",
       "seconds": "segons",
-      "launched": "Realt AI ja s'ha llançat.",
+      "launched": "Nekreta ja s'ha llançat.",
       "waitlist": {
         "heading": "Uneix-te a la llista d'espera",
-        "description": "Introdueix el teu correu i t'enviarem un sol missatge quan es llanci Realt AI.",
+        "description": "Introdueix el teu correu i t'enviarem un sol missatge quan es llanci Nekreta.",
         "placeholder": "La teva adreça de correu",
         "button": "Uneix-m'hi",
         "sending": "Afegint…",
-        "success": "Ja ets a la llista. T'escriurem quan es llanci Realt AI.",
+        "success": "Ja ets a la llista. T'escriurem quan es llanci Nekreta.",
         "invalid": "Introdueix una adreça de correu vàlida.",
         "error": "Alguna cosa ha fallat. Torna-ho a provar.",
         "consent": "Només fem servir el teu correu per avisar-te del llançament."
       }
     },
     "how": {
-      "heading": "Com funciona Realt AI?",
-      "subheading": "La majoria de serveis de cerca només et mostren habitatges. Realt AI comença per tu: aprèn què és important, ho pondera amb honestedat i explica cada recomanació.",
+      "heading": "Com funciona Nekreta?",
+      "subheading": "La majoria de serveis de cerca només et mostren habitatges. Nekreta comença per tu: aprèn què és important, ho pondera amb honestedat i explica cada recomanació.",
       "steps": {
         "describe": {
           "title": "T'entén en llenguatge planer",
-          "description": "Escriu com parles. Realt AI extreu de les teves paraules el pressupost, el trajecte a la feina, l'espai, l'estil de vida i allò que no acceptes de cap manera, i ho converteix en un perfil estructurat."
+          "description": "Escriu com parles. Nekreta extreu de les teves paraules el pressupost, el trajecte a la feina, l'espai, l'estil de vida i allò que no acceptes de cap manera, i ho converteix en un perfil estructurat."
         },
         "weights": {
           "title": "Aprèn què és més important",
@@ -88,7 +88,7 @@
         },
         "conflicts": {
           "title": "Detecta conflictes abans que tu",
-          "description": "Quan dos desitjos estiren en direccions oposades, Realt AI t'ho diu de seguida i t'ajuda a triar, en lloc de fer veure que ho pots tenir tot."
+          "description": "Quan dos desitjos estiren en direccions oposades, Nekreta t'ho diu de seguida i t'ajuda a triar, en lloc de fer veure que ho pots tenir tot."
         },
         "score": {
           "title": "Puntua cada habitatge amb transparència",
@@ -138,7 +138,7 @@
         },
         "report": {
           "title": "El teu informe de decisió",
-          "text": "Quan Realt AI et coneix, reps un informe amb els habitatges que millor t'encaixen, per què encaixen i on potser hauràs de cedir. Desa'l o comparteix-lo amb la persona amb qui viuràs.",
+          "text": "Quan Nekreta et coneix, reps un informe amb els habitatges que millor t'encaixen, per què encaixen i on potser hauràs de cedir. Desa'l o comparteix-lo amb la persona amb qui viuràs.",
           "label": "Un informe de decisió on la millor coincidència és un pis lluminós de dues habitacions amb balcó amb un 87%, amb motius a favor i en contra, i dues opcions més amb un 81% i un 74%.",
           "visual": {
             "save": "Desa",
@@ -160,7 +160,7 @@
     },
     "finalCta": {
       "heading": "Doncs a què esperes? Troba la casa dels teus somnis.",
-      "text": "Només calen uns minuts per dir a Realt AI què t'importa. Completament gratuït, sense lletra petita.",
+      "text": "Només calen uns minuts per dir a Nekreta què t'importa. Completament gratuït, sense lletra petita.",
       "steps": {
         "tell": "Explica'ns què vols",
         "report": "Rep el teu informe de decisió",
@@ -169,12 +169,12 @@
       "button": "Comença"
     },
     "work": {
-      "heading": "Treballes en el sector immobiliari? Descobreix Realt AI Work.",
+      "heading": "Treballes en el sector immobiliari? Descobreix Nekreta Work.",
       "text": "IA que ajuda les empreses immobiliàries i de construcció en la feina diària, des de l'automatització fins a eines més intel·ligents. Perquè la teva feina sigui més fàcil i ràpida.",
-      "text2": "Gran part de la feina del sector se'n va en les mateixes tasques una vegada i una altra: recollir informació, preparar documents i respondre les mateixes preguntes. Realt AI Work se n'encarrega perquè puguis dedicar el temps al que realment et necessita.",
-      "status": "Ara en desenvolupament: Realt AI Work per a agents immobiliaris",
+      "text2": "Gran part de la feina del sector se'n va en les mateixes tasques una vegada i una altra: recollir informació, preparar documents i respondre les mateixes preguntes. Nekreta Work se n'encarrega perquè puguis dedicar el temps al que realment et necessita.",
+      "status": "Ara en desenvolupament: Nekreta Work per a agents immobiliaris",
       "tablet": {
-        "label": "Una tauleta amb Realt AI Work en una reunió amb un client: l'agent escriu què busca el client, Work tria els tres immobles de l'agència que millor encaixen i l'informe s'envia al client.",
+        "label": "Una tauleta amb Nekreta Work en una reunió amb un client: l'agent escriu què busca el client, Work tria els tres immobles de l'agència que millor encaixen i l'informe s'envia al client.",
         "office": "La teva agència",
         "nav": {
           "meeting": "Reunió amb el client",
@@ -219,7 +219,7 @@
           "text": "Documentació més intel·ligent i menys tasques repetitives cada dia, des de la planificació fins al lliurament."
         }
       },
-      "instagram": "Segueix Realt AI Work a Instagram"
+      "instagram": "Segueix Nekreta Work a Instagram"
     }
   },
   "nav": {
@@ -227,8 +227,8 @@
     "findMyHome": "Troba la meva llar"
   },
   "footer": {
-    "tagline": "Realt AI t'ajuda a entendre les teves prioritats abans de mirar habitatges.",
-    "copyright": "© {year} Realt AI. Tots els drets reservats.",
+    "tagline": "Nekreta t'ajuda a entendre les teves prioritats abans de mirar habitatges.",
+    "copyright": "© {year} Nekreta. Tots els drets reservats.",
     "privacyLink": "Política de privadesa",
     "termsLink": "Condicions d'ús",
     "contactHeading": "Contacta'ns",
@@ -237,8 +237,8 @@
     "legalNav": "Enllaços legals"
   },
   "metadata": {
-    "title": "Realt AI – Pren millors decisions d'habitatge",
-    "description": "Realt AI és un assistent intel·ligent de decisions que t'ajuda a entendre les teves prioritats, sospesar pros i contres i triar l'habitatge adequat amb confiança."
+    "title": "Nekreta – Pren millors decisions d'habitatge",
+    "description": "Nekreta és un assistent intel·ligent de decisions que t'ajuda a entendre les teves prioritats, sospesar pros i contres i triar l'habitatge adequat amb confiança."
   },
   "common": {
     "skipToContent": "Salta al contingut principal"

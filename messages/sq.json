@@ -2,22 +2,22 @@
   "home": {
     "intro": {
       "heading": "Gjej vendin ku i përket",
-      "text": "Realt AI u themelua me bindjen se gjetja e një shtëpie duhet të jetë më shumë se gjetja e një vendi për të jetuar. Duhet të jetë zbulimi i një vendi ku jeta mund të lulëzojë vërtet.",
+      "text": "Nekreta u themelua me bindjen se gjetja e një shtëpie duhet të jetë më shumë se gjetja e një vendi për të jetuar. Duhet të jetë zbulimi i një vendi ku jeta mund të lulëzojë vërtet.",
       "scroll": "Lëviz poshtë"
     },
     "hero": {
       "heading": "Po kërkon një shtëpi të re? Je në vendin e duhur.",
-      "paragraph1": "Qoftë që do të marrësh me qira një apartament, të blesh shtëpinë tënde të parë apo të gjesh një vend për një fillim të ri, Realt AI të ndihmon gjatë gjithë rrugëtimit. Eksploro mundësi të reja, zbulo lagje që i përshtaten stilit tënd të jetesës dhe merr ndihmë për të gjetur një shtëpi që ndihet vërtet e duhura për ty – jo vetëm në letër, por edhe në jetën e përditshme.",
-      "paragraph2": "Dhe pjesa më e mirë? Realt AI është plotësisht falas për ata që kërkojnë shtëpi. Pa tarifa të fshehura, pa përmirësime me pagesë dhe pa kosto shtesë. Jemi këtu për të të ndihmuar të gjesh vendin e duhur – dhe kjo nuk duhet të të kushtojë asgjë.",
+      "paragraph1": "Qoftë që do të marrësh me qira një apartament, të blesh shtëpinë tënde të parë apo të gjesh një vend për një fillim të ri, Nekreta të ndihmon gjatë gjithë rrugëtimit. Eksploro mundësi të reja, zbulo lagje që i përshtaten stilit tënd të jetesës dhe merr ndihmë për të gjetur një shtëpi që ndihet vërtet e duhura për ty – jo vetëm në letër, por edhe në jetën e përditshme.",
+      "paragraph2": "Dhe pjesa më e mirë? Nekreta është plotësisht falas për ata që kërkojnë shtëpi. Pa tarifa të fshehura, pa përmirësime me pagesë dhe pa kosto shtesë. Jemi këtu për të të ndihmuar të gjesh vendin e duhur – dhe kjo nuk duhet të të kushtojë asgjë.",
       "cta": "Gjej shtëpinë time të radhës"
     },
     "showcase": {
-      "label": "Një laptop dhe një telefon që shfaqin të njëjtën bisedë të Realt AI. Dikush shkruan ku dëshiron të jetojë, merr një përputhje prej 87 përqind dhe mëson se aplikacioni Realt AI vjen më 15 shkurt 2027.",
+      "label": "Një laptop dhe një telefon që shfaqin të njëjtën bisedë të Nekreta. Dikush shkruan ku dëshiron të jetojë, merr një përputhje prej 87 përqind dhe mëson se aplikacioni Nekreta vjen më 15 shkurt 2027.",
       "newSearch": "Kërkim i ri",
       "history": "Bisedat e fundit",
       "syncedPhone": "Sinkronizuar me telefonin",
       "syncedLaptop": "Sinkronizuar me laptopin",
-      "placeholder": "Shkruaji Realt AI…",
+      "placeholder": "Shkruaji Nekreta…",
       "bestMatch": "Përputhja më e mirë",
       "home": "Apartament i ndritshëm 1+1 me ballkon",
       "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
@@ -26,7 +26,7 @@
         "q2": "Shkëlqyeshëm. Do ta marrësh me qira apo ta blesh?",
         "a2": "Ta blej, një 1+1 me ballkon",
         "found": "I shqyrtova shtëpitë dhe gjeta atë që të përshtatet më mirë.",
-        "app": "Meqë ra fjala, një sekret: Realt AI vjen si aplikacion për iPhone dhe Android më 15 shkurt 2027. 📱"
+        "app": "Meqë ra fjala, një sekret: Nekreta vjen si aplikacion për iPhone dhe Android më 15 shkurt 2027. 📱"
       }
     },
     "about": {
@@ -35,11 +35,11 @@
       "cols": {
         "what": {
           "title": "Çfarë bëjmë",
-          "text": "Realt AI kupton nevojat, buxhetin dhe jetën tënde të përditshme dhe gjen shtëpitë që të përshtaten vërtet. Çdo rekomandim shpjegohet, që ta dish pse."
+          "text": "Nekreta kupton nevojat, buxhetin dhe jetën tënde të përditshme dhe gjen shtëpitë që të përshtaten vërtet. Çdo rekomandim shpjegohet, që ta dish pse."
         },
         "money": {
           "title": "Si fitojmë para",
-          "text": "Realt AI është dhe do të mbetet falas për ata që kërkojnë shtëpi. Fitojmë nga partneritetet me agjentët e pasurive të paluajtshme dhe kompanitë e banesave, kurrë nga ti."
+          "text": "Nekreta është dhe do të mbetet falas për ata që kërkojnë shtëpi. Fitojmë nga partneritetet me agjentët e pasurive të paluajtshme dhe kompanitë e banesave, kurrë nga ti."
         },
         "vision": {
           "title": "Vizioni ynë",
@@ -61,26 +61,26 @@
       "hours": "orë",
       "minutes": "minuta",
       "seconds": "sekonda",
-      "launched": "Realt AI u nis.",
+      "launched": "Nekreta u nis.",
       "waitlist": {
         "heading": "Bashkohu me listën e pritjes",
-        "description": "Shkruaj email-in tënd dhe do të të dërgojmë një mesazh të vetëm kur të niset Realt AI.",
+        "description": "Shkruaj email-in tënd dhe do të të dërgojmë një mesazh të vetëm kur të niset Nekreta.",
         "placeholder": "Adresa jote e email-it",
         "button": "Bashkohu",
         "sending": "Duke u bashkuar…",
-        "success": "Je në listë. Do të të shkruajmë kur të niset Realt AI.",
+        "success": "Je në listë. Do të të shkruajmë kur të niset Nekreta.",
         "invalid": "Shkruaj një adresë të vlefshme email-i.",
         "error": "Diçka shkoi keq. Provo përsëri.",
         "consent": "Email-in tënd e përdorim vetëm për të të njoftuar për nisjen."
       }
     },
     "how": {
-      "heading": "Si funksionon Realt AI?",
-      "subheading": "Shumica e mjeteve të kërkimit të tregojnë shtëpi. Realt AI fillon nga ti: mëson çfarë ka rëndësi, e peshon me ndershmëri dhe shpjegon çdo rekomandim.",
+      "heading": "Si funksionon Nekreta?",
+      "subheading": "Shumica e mjeteve të kërkimit të tregojnë shtëpi. Nekreta fillon nga ti: mëson çfarë ka rëndësi, e peshon me ndershmëri dhe shpjegon çdo rekomandim.",
       "steps": {
         "describe": {
           "title": "Të kupton me fjalë të thjeshta",
-          "description": "Shkruaj siç flet. Realt AI nxjerr nga fjalët e tua buxhetin, rrugën për në punë, hapësirën, stilin e jetesës dhe ato që nuk i pranon kurrsesi, dhe i kthen në një profil të strukturuar."
+          "description": "Shkruaj siç flet. Nekreta nxjerr nga fjalët e tua buxhetin, rrugën për në punë, hapësirën, stilin e jetesës dhe ato që nuk i pranon kurrsesi, dhe i kthen në një profil të strukturuar."
         },
         "weights": {
           "title": "Mëson çfarë ka më shumë rëndësi",
@@ -88,7 +88,7 @@
         },
         "conflicts": {
           "title": "I dallon konfliktet para teje",
-          "description": "Kur dy dëshira tërheqin në drejtime të kundërta, Realt AI ta thotë menjëherë dhe të ndihmon të zgjedhësh, në vend që të shtiret se mund t'i kesh të gjitha."
+          "description": "Kur dy dëshira tërheqin në drejtime të kundërta, Nekreta ta thotë menjëherë dhe të ndihmon të zgjedhësh, në vend që të shtiret se mund t'i kesh të gjitha."
         },
         "score": {
           "title": "Vlerëson çdo shtëpi me transparencë",
@@ -138,7 +138,7 @@
         },
         "report": {
           "title": "Raporti yt i vendimit",
-          "text": "Pasi Realt AI të njeh, merr një raport me shtëpitë që të përshtaten më mirë, pse të përshtaten dhe ku mund të duhet të bësh kompromis. Ruaje ose ndaje me personin me të cilin do të jetosh.",
+          "text": "Pasi Nekreta të njeh, merr një raport me shtëpitë që të përshtaten më mirë, pse të përshtaten dhe ku mund të duhet të bësh kompromis. Ruaje ose ndaje me personin me të cilin do të jetosh.",
           "label": "Një raport vendimi ku përputhja më e mirë është një apartament i ndritshëm me dy dhoma gjumi dhe ballkon me 87%, me arsyet pro dhe kundër, dhe dy mundësi të tjera me 81% dhe 74%.",
           "visual": {
             "save": "Ruaj",
@@ -160,7 +160,7 @@
     },
     "finalCta": {
       "heading": "Pra, çfarë pret? Gjej shtëpinë e ëndrrave të tua.",
-      "text": "Duhen vetëm pak minuta për t'i thënë Realt AI çfarë ka rëndësi për ty. Plotësisht falas, pa kurth.",
+      "text": "Duhen vetëm pak minuta për t'i thënë Nekreta çfarë ka rëndësi për ty. Plotësisht falas, pa kurth.",
       "steps": {
         "tell": "Na thuaj çfarë do",
         "report": "Merr raportin tënd të vendimit",
@@ -169,12 +169,12 @@
       "button": "Fillo"
     },
     "work": {
-      "heading": "Punon në sektorin e pasurive të paluajtshme? Hidhi një sy Realt AI Work.",
+      "heading": "Punon në sektorin e pasurive të paluajtshme? Hidhi një sy Nekreta Work.",
       "text": "AI që ndihmon kompanitë e pasurive të paluajtshme dhe të ndërtimit në punën e përditshme, nga automatizimi te mjete më të zgjuara. Që puna jote të jetë më e lehtë dhe më e shpejtë.",
-      "text2": "Një pjesë e madhe e punës në sektor shkon te të njëjtat detyra vazhdimisht: mbledhja e informacionit, përgatitja e dokumenteve dhe përgjigjja e të njëjtave pyetje. Realt AI Work i merr përsipër këto pjesë, që ta kalosh kohën me atë që ka vërtet nevojë për ty.",
-      "status": "Në zhvillim tani: Realt AI Work për agjentët e pasurive të paluajtshme",
+      "text2": "Një pjesë e madhe e punës në sektor shkon te të njëjtat detyra vazhdimisht: mbledhja e informacionit, përgatitja e dokumenteve dhe përgjigjja e të njëjtave pyetje. Nekreta Work i merr përsipër këto pjesë, që ta kalosh kohën me atë që ka vërtet nevojë për ty.",
+      "status": "Në zhvillim tani: Nekreta Work për agjentët e pasurive të paluajtshme",
       "tablet": {
-        "label": "Një tablet me Realt AI Work në një takim me klientin: agjenti shkruan çfarë kërkon klienti, Work zgjedh tri pronat e agjencisë që përshtaten më mirë dhe raporti i dërgohet klientit.",
+        "label": "Një tablet me Nekreta Work në një takim me klientin: agjenti shkruan çfarë kërkon klienti, Work zgjedh tri pronat e agjencisë që përshtaten më mirë dhe raporti i dërgohet klientit.",
         "office": "Agjencia jote",
         "nav": {
           "meeting": "Takim me klientin",
@@ -219,7 +219,7 @@
           "text": "Dokumente më të zgjuara dhe më pak detyra të përsëritura në punën e përditshme, nga planifikimi te dorëzimi."
         }
       },
-      "instagram": "Ndiq Realt AI Work në Instagram"
+      "instagram": "Ndiq Nekreta Work në Instagram"
     }
   },
   "nav": {
@@ -227,8 +227,8 @@
     "findMyHome": "Gjej shtëpinë time"
   },
   "footer": {
-    "tagline": "Realt AI të ndihmon të kuptosh prioritetet e tua përpara se të shikosh shtëpi.",
-    "copyright": "© {year} Realt AI. Të gjitha të drejtat e rezervuara.",
+    "tagline": "Nekreta të ndihmon të kuptosh prioritetet e tua përpara se të shikosh shtëpi.",
+    "copyright": "© {year} Nekreta. Të gjitha të drejtat e rezervuara.",
     "privacyLink": "Politika e privatësisë",
     "termsLink": "Kushtet e përdorimit",
     "contactHeading": "Na kontakto",
@@ -237,8 +237,8 @@
     "legalNav": "Lidhje ligjore"
   },
   "metadata": {
-    "title": "Realt AI – Merr vendime më të mira për banesën",
-    "description": "Realt AI është një asistent i zgjuar vendimmarrjeje që të ndihmon të kuptosh prioritetet e tua, të peshosh të mirat dhe të këqijat dhe të zgjedhësh me siguri shtëpinë e duhur."
+    "title": "Nekreta – Merr vendime më të mira për banesën",
+    "description": "Nekreta është një asistent i zgjuar vendimmarrjeje që të ndihmon të kuptosh prioritetet e tua, të peshosh të mirat dhe të këqijat dhe të zgjedhësh me siguri shtëpinë e duhur."
   },
   "common": {
     "skipToContent": "Kalo te përmbajtja kryesore"

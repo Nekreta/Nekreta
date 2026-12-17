@@ -2,22 +2,22 @@
   "home": {
     "intro": {
       "heading": "Fumana indawo oziva ungowayo",
-      "text": "I-Realt AI yasekwa ngenkolelo yokuba ukukhangela ikhaya kufanele kube ngaphezu nje kokufumana indawo yokuhlala. Kufanele kube malunga nokufumana indawo apho ubomi bunokuchuma ngokwenene.",
+      "text": "I-Nekreta yasekwa ngenkolelo yokuba ukukhangela ikhaya kufanele kube ngaphezu nje kokufumana indawo yokuhlala. Kufanele kube malunga nokufumana indawo apho ubomi bunokuchuma ngokwenene.",
       "scroll": "Skrolela ezantsi"
     },
     "hero": {
       "heading": "Ukhangela ikhaya elitsha? Ukwindawo efanelekileyo.",
-      "paragraph1": "Nokuba ufuna ukuqesha iflethi, ukuthenga ikhaya lakho lokuqala okanye ukufumana indawo yokuqala ngokutsha, i-Realt AI ikunceda kulo lonke uhambo lokukhangela indawo yokuhlala. Phonononga amathuba amatsha, fumana iindawo ezihambelana nendlela yakho yokuphila, kwaye ufumane uncedo lokufumana ikhaya elikufaneleyo ngokwenene – hayi nje ephepheni, kodwa nakubomi bemihla ngemihla.",
-      "paragraph2": "Kwaye eyona nto intle? I-Realt AI isimahla ngokupheleleyo kubantu abakhangela amakhaya. Akukho mirhumo ifihliweyo, akukho kuphuculwa okuhlawulelwayo kwaye akukho zindleko ezongezelelweyo. Silapha ukukunceda ufumane indawo efanelekileyo – kwaye akufuneki ikubize nokuba yisenti.",
+      "paragraph1": "Nokuba ufuna ukuqesha iflethi, ukuthenga ikhaya lakho lokuqala okanye ukufumana indawo yokuqala ngokutsha, i-Nekreta ikunceda kulo lonke uhambo lokukhangela indawo yokuhlala. Phonononga amathuba amatsha, fumana iindawo ezihambelana nendlela yakho yokuphila, kwaye ufumane uncedo lokufumana ikhaya elikufaneleyo ngokwenene – hayi nje ephepheni, kodwa nakubomi bemihla ngemihla.",
+      "paragraph2": "Kwaye eyona nto intle? I-Nekreta isimahla ngokupheleleyo kubantu abakhangela amakhaya. Akukho mirhumo ifihliweyo, akukho kuphuculwa okuhlawulelwayo kwaye akukho zindleko ezongezelelweyo. Silapha ukukunceda ufumane indawo efanelekileyo – kwaye akufuneki ikubize nokuba yisenti.",
       "cta": "Fumana ikhaya lam elilandelayo"
     },
     "showcase": {
-      "label": "Ilaptop nefowuni ebonisa incoko efanayo ye-Realt AI. Umntu uchwetheza apho afuna ukuhlala khona, ufumana ukufana kweepesenti ezingama-87 kwaye ufumanisa ukuba usetyenziso lwe-Realt AI luza nge-15 kaFebruwari 2027.",
+      "label": "Ilaptop nefowuni ebonisa incoko efanayo ye-Nekreta. Umntu uchwetheza apho afuna ukuhlala khona, ufumana ukufana kweepesenti ezingama-87 kwaye ufumanisa ukuba usetyenziso lwe-Nekreta luza nge-15 kaFebruwari 2027.",
       "newSearch": "Ukukhangela okutsha",
       "history": "Iincoko zakutshanje",
       "syncedPhone": "Ivumelaniswe nefowuni",
       "syncedLaptop": "Ivumelaniswe nelaptop",
-      "placeholder": "Bhalela i-Realt AI…",
+      "placeholder": "Bhalela i-Nekreta…",
       "bestMatch": "Okona kufana",
       "home": "Iflethi eqaqambileyo enegumbi lokulala elinye nebhalkhoni",
       "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
@@ -26,7 +26,7 @@
         "q2": "Kuhle kakhulu. Ufuna ukuqesha okanye ukuthenga?",
         "a2": "Ukuthenga, igumbi lokulala elinye nebhalkhoni",
         "found": "Ndijongile amakhaya kwaye ndifumene elona likufaneleyo.",
-        "app": "Kakade, imfihlo: i-Realt AI iza njengosetyenziso lwe-iPhone ne-Android nge-15 kaFebruwari 2027. 📱"
+        "app": "Kakade, imfihlo: i-Nekreta iza njengosetyenziso lwe-iPhone ne-Android nge-15 kaFebruwari 2027. 📱"
       }
     },
     "about": {
@@ -35,11 +35,11 @@
       "cols": {
         "what": {
           "title": "Esikwenzayo",
-          "text": "I-Realt AI iyazazi iimfuno zakho, uhlahlo-lwabiwo-mali lwakho nobomi bakho bemihla ngemihla, kwaye ifumana amakhaya akufaneleyo ngokwenene. Ingcebiso nganye iyacaciswa ukuze wazi isizathu."
+          "text": "I-Nekreta iyazazi iimfuno zakho, uhlahlo-lwabiwo-mali lwakho nobomi bakho bemihla ngemihla, kwaye ifumana amakhaya akufaneleyo ngokwenene. Ingcebiso nganye iyacaciswa ukuze wazi isizathu."
         },
         "money": {
           "title": "Indlela esenza ngayo imali",
-          "text": "I-Realt AI isimahla kwaye iya kuhlala isimahla kubantu abakhangela amakhaya. Senza imali ngentsebenziswano neearhente zezindlu neenkampani zezindlu, hayi kuwe nanini na."
+          "text": "I-Nekreta isimahla kwaye iya kuhlala isimahla kubantu abakhangela amakhaya. Senza imali ngentsebenziswano neearhente zezindlu neenkampani zezindlu, hayi kuwe nanini na."
         },
         "vision": {
           "title": "Umbono wethu",
@@ -61,26 +61,26 @@
       "hours": "iiyure",
       "minutes": "imizuzu",
       "seconds": "imizuzwana",
-      "launched": "I-Realt AI isungulwe.",
+      "launched": "I-Nekreta isungulwe.",
       "waitlist": {
         "heading": "Joyina uluhlu lokulinda",
-        "description": "Faka i-imeyile yakho kwaye siya kukuthumelela umyalezo omnye xa i-Realt AI isungulwa.",
+        "description": "Faka i-imeyile yakho kwaye siya kukuthumelela umyalezo omnye xa i-Nekreta isungulwa.",
         "placeholder": "Idilesi yakho ye-imeyile",
         "button": "Joyina",
         "sending": "Iyajoyina…",
-        "success": "Ukuluhlu. Siya kukuthumelela i-imeyile xa i-Realt AI isungulwa.",
+        "success": "Ukuluhlu. Siya kukuthumelela i-imeyile xa i-Nekreta isungulwa.",
         "invalid": "Nceda ufake idilesi ye-imeyile esebenzayo.",
         "error": "Kukho into engahambanga kakuhle. Zama kwakhona.",
         "consent": "Sisebenzisa i-imeyile yakho kuphela ukukwazisa ngokusungulwa."
       }
     },
     "how": {
-      "heading": "I-Realt AI isebenza njani?",
-      "subheading": "Uninzi lweenkonzo zokukhangela zikubonisa amakhaya kuphela. I-Realt AI iqala ngawe: ifunda okubalulekileyo, ikulinganisa ngokunyaniseka kwaye icacise ingcebiso nganye.",
+      "heading": "I-Nekreta isebenza njani?",
+      "subheading": "Uninzi lweenkonzo zokukhangela zikubonisa amakhaya kuphela. I-Nekreta iqala ngawe: ifunda okubalulekileyo, ikulinganisa ngokunyaniseka kwaye icacise ingcebiso nganye.",
       "steps": {
         "describe": {
           "title": "Ikuqonda ngolwimi olulula",
-          "description": "Bhala njengoko uthetha. I-Realt AI ifunda uhlahlo-lwabiwo-mali, uhambo oluya emsebenzini, indawo, indlela yokuphila nezinto ongazamkeliyo konke konke kumazwi akho, ize izenze iprofayile ecwangcisiweyo."
+          "description": "Bhala njengoko uthetha. I-Nekreta ifunda uhlahlo-lwabiwo-mali, uhambo oluya emsebenzini, indawo, indlela yokuphila nezinto ongazamkeliyo konke konke kumazwi akho, ize izenze iprofayile ecwangcisiweyo."
         },
         "weights": {
           "title": "Ifunda okona kubalulekileyo",
@@ -88,7 +88,7 @@
         },
         "conflicts": {
           "title": "Ibona iingxabano phambi kwakho",
-          "description": "Xa iminqweno emibini itsala kumacala achaseneyo, i-Realt AI ikuxelela kwangoko kwaye ikuncede ukhethe, endaweni yokwenza ngathi ungafumana yonke into."
+          "description": "Xa iminqweno emibini itsala kumacala achaseneyo, i-Nekreta ikuxelela kwangoko kwaye ikuncede ukhethe, endaweni yokwenza ngathi ungafumana yonke into."
         },
         "score": {
           "title": "Inika ikhaya ngalinye amanqaku ngokucacileyo",
@@ -138,7 +138,7 @@
         },
         "report": {
           "title": "Ingxelo yakho yesigqibo",
-          "text": "Xa i-Realt AI ikwazi, ufumana ingxelo yamakhaya akufaneleyo kakhulu, isizathu sokuba efanelekile kunye nalapho unokufuna ukunikezela khona. Yigcine okanye wabelane ngayo nomntu oza kuhlala naye.",
+          "text": "Xa i-Nekreta ikwazi, ufumana ingxelo yamakhaya akufaneleyo kakhulu, isizathu sokuba efanelekile kunye nalapho unokufuna ukunikezela khona. Yigcine okanye wabelane ngayo nomntu oza kuhlala naye.",
           "label": "Ingxelo yesigqibo apho okona kufana iflethi eqaqambileyo enamagumbi okulala amabini nebhalkhoni kwi-87%, nezizathu zokuxhasa nokuchasa, kunye nezinye iinketho ezimbini kwi-81% nakwi-74%.",
           "visual": {
             "save": "Gcina",
@@ -160,7 +160,7 @@
     },
     "finalCta": {
       "heading": "Ngoko ulinde ntoni? Fumana ikhaya lamaphupha akho.",
-      "text": "Kuthatha nje imizuzu embalwa ukuxelela i-Realt AI okubalulekileyo kuwe. Simahla ngokupheleleyo, akukho nto ifihliweyo.",
+      "text": "Kuthatha nje imizuzu embalwa ukuxelela i-Nekreta okubalulekileyo kuwe. Simahla ngokupheleleyo, akukho nto ifihliweyo.",
       "steps": {
         "tell": "Sixelele ukuba ufuna ntoni",
         "report": "Fumana ingxelo yakho yesigqibo",
@@ -169,12 +169,12 @@
       "button": "Qala"
     },
     "work": {
-      "heading": "Usebenza kwicandelo lezindlu? Jonga i-Realt AI Work.",
+      "heading": "Usebenza kwicandelo lezindlu? Jonga i-Nekreta Work.",
       "text": "I-AI enceda iinkampani zezindlu nezokwakha kumsebenzi wemihla ngemihla, ukusuka kwizinto ezizenzekelayo ukuya kwizixhobo ezilumkileyo. Ukuze umsebenzi wakho ube lula kwaye ukhawuleze.",
-      "text2": "Uninzi lomsebenzi kweli candelo luya kwimisebenzi efanayo kaninzi: ukuqokelela ulwazi, ukulungisa amaxwebhu nokuphendula imibuzo efanayo. I-Realt AI Work ithatha ezo nxalenye, ukuze ukwazi ukuchitha ixesha lakho kwizinto ezikufunayo ngokwenene.",
-      "status": "Ngoku iyaphuhliswa: i-Realt AI Work yeearhente zezindlu",
+      "text2": "Uninzi lomsebenzi kweli candelo luya kwimisebenzi efanayo kaninzi: ukuqokelela ulwazi, ukulungisa amaxwebhu nokuphendula imibuzo efanayo. I-Nekreta Work ithatha ezo nxalenye, ukuze ukwazi ukuchitha ixesha lakho kwizinto ezikufunayo ngokwenene.",
+      "status": "Ngoku iyaphuhliswa: i-Nekreta Work yeearhente zezindlu",
       "tablet": {
-        "label": "Ithebhulethi ene-Realt AI Work kwintlanganiso nomthengi: iarhente ichwetheza oko umthengi akufunayo, i-Work ikhetha iipropati ezintathu zeofisi ezifaneleke kakhulu kwaye ingxelo ithunyelwa kumthengi.",
+        "label": "Ithebhulethi ene-Nekreta Work kwintlanganiso nomthengi: iarhente ichwetheza oko umthengi akufunayo, i-Work ikhetha iipropati ezintathu zeofisi ezifaneleke kakhulu kwaye ingxelo ithunyelwa kumthengi.",
         "office": "I-arhente yakho",
         "nav": {
           "meeting": "Intlanganiso nomthengi",
@@ -219,7 +219,7 @@
           "text": "Amaxwebhu alumkileyo nemisebenzi ephindaphindwayo embalwa yonke imihla, ukusuka ekucwangciseni ukuya ekunikezeleni."
         }
       },
-      "instagram": "Landela i-Realt AI Work kwi-Instagram"
+      "instagram": "Landela i-Nekreta Work kwi-Instagram"
     }
   },
   "nav": {
@@ -227,8 +227,8 @@
     "findMyHome": "Fumana ikhaya lam"
   },
   "footer": {
-    "tagline": "I-Realt AI ikunceda uqonde izinto ozibeka phambili phambi kokuba ujonge amakhaya.",
-    "copyright": "© {year} Realt AI. Onke amalungelo agciniwe.",
+    "tagline": "I-Nekreta ikunceda uqonde izinto ozibeka phambili phambi kokuba ujonge amakhaya.",
+    "copyright": "© {year} Nekreta. Onke amalungelo agciniwe.",
     "privacyLink": "Umgaqo-nkqubo wabucala",
     "termsLink": "Imiqathango yokusetyenziswa",
     "contactHeading": "Qhagamshelana nathi",
@@ -237,8 +237,8 @@
     "legalNav": "Amakhonkco asemthethweni"
   },
   "metadata": {
-    "title": "Realt AI – Thatha izigqibo ezingcono zezindlu",
-    "description": "I-Realt AI ngumncedisi wezigqibo olumkileyo okunceda uqonde izinto ozibeka phambili, ulinganise iingenelo nezingeloncedo kwaye ukhethe ikhaya elifanelekileyo ngokuzithemba."
+    "title": "Nekreta – Thatha izigqibo ezingcono zezindlu",
+    "description": "I-Nekreta ngumncedisi wezigqibo olumkileyo okunceda uqonde izinto ozibeka phambili, ulinganise iingenelo nezingeloncedo kwaye ukhethe ikhaya elifanelekileyo ngokuzithemba."
   },
   "common": {
     "skipToContent": "Tsibela kumxholo ophambili"

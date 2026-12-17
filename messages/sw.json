@@ -2,22 +2,22 @@
   "home": {
     "intro": {
       "heading": "Pata mahali unapostahili",
-      "text": "Realt AI ilianzishwa kwa imani kwamba kutafuta nyumba kunapaswa kuwa zaidi ya kupata mahali pa kuishi. Kunapaswa kuwa kugundua mahali ambapo maisha yanaweza kustawi kweli.",
+      "text": "Nekreta ilianzishwa kwa imani kwamba kutafuta nyumba kunapaswa kuwa zaidi ya kupata mahali pa kuishi. Kunapaswa kuwa kugundua mahali ambapo maisha yanaweza kustawi kweli.",
       "scroll": "Sogeza chini"
     },
     "hero": {
       "heading": "Unatafuta nyumba mpya? Umefika mahali sahihi.",
-      "paragraph1": "Iwe unataka kupanga fleti, kununua nyumba yako ya kwanza au kutafuta mahali pa kuanza upya, Realt AI inakusaidia katika safari nzima. Gundua fursa mpya, pata mitaa inayolingana na mtindo wako wa maisha na upate msaada wa kupata nyumba inayokufaa kweli – si kwenye karatasi tu, bali katika maisha ya kila siku.",
-      "paragraph2": "Na sehemu bora zaidi? Realt AI ni bure kabisa kwa wanaotafuta nyumba. Hakuna ada zilizofichwa, hakuna maboresho ya kulipia wala gharama za ziada. Tuko hapa kukusaidia kupata mahali sahihi – na hilo halipaswi kukugharimu chochote.",
+      "paragraph1": "Iwe unataka kupanga fleti, kununua nyumba yako ya kwanza au kutafuta mahali pa kuanza upya, Nekreta inakusaidia katika safari nzima. Gundua fursa mpya, pata mitaa inayolingana na mtindo wako wa maisha na upate msaada wa kupata nyumba inayokufaa kweli – si kwenye karatasi tu, bali katika maisha ya kila siku.",
+      "paragraph2": "Na sehemu bora zaidi? Nekreta ni bure kabisa kwa wanaotafuta nyumba. Hakuna ada zilizofichwa, hakuna maboresho ya kulipia wala gharama za ziada. Tuko hapa kukusaidia kupata mahali sahihi – na hilo halipaswi kukugharimu chochote.",
       "cta": "Pata nyumba yangu inayofuata"
     },
     "showcase": {
-      "label": "Kompyuta mpakato na simu zinazoonyesha mazungumzo yale yale ya Realt AI. Mtu anaandika anapotaka kuishi, anapata ulinganifu wa asilimia 87 na kujua kwamba programu ya Realt AI inakuja tarehe 15 Februari 2027.",
+      "label": "Kompyuta mpakato na simu zinazoonyesha mazungumzo yale yale ya Nekreta. Mtu anaandika anapotaka kuishi, anapata ulinganifu wa asilimia 87 na kujua kwamba programu ya Nekreta inakuja tarehe 15 Februari 2027.",
       "newSearch": "Utafutaji mpya",
       "history": "Mazungumzo ya hivi karibuni",
       "syncedPhone": "Imesawazishwa na simu",
       "syncedLaptop": "Imesawazishwa na kompyuta",
-      "placeholder": "Mwandikie Realt AI…",
+      "placeholder": "Mwandikie Nekreta…",
       "bestMatch": "Ulinganifu bora",
       "home": "Fleti angavu ya chumba kimoja na balcony",
       "homeFacts": "Södermalm · 54 m² · kr 3,950,000",
@@ -26,7 +26,7 @@
         "q2": "Vizuri. Unataka kupanga au kununua?",
         "a2": "Kununua, chumba kimoja na balcony",
         "found": "Nimepitia nyumba na kupata ile inayokufaa zaidi.",
-        "app": "Kwa njia, siri moja: Realt AI inakuja kama programu ya iPhone na Android tarehe 15 Februari 2027. 📱"
+        "app": "Kwa njia, siri moja: Nekreta inakuja kama programu ya iPhone na Android tarehe 15 Februari 2027. 📱"
       }
     },
     "about": {
@@ -35,11 +35,11 @@
       "cols": {
         "what": {
           "title": "Tunachofanya",
-          "text": "Realt AI inaelewa mahitaji yako, bajeti yako na maisha yako ya kila siku, na kupata nyumba zinazokufaa kweli. Kila pendekezo linaelezwa, ili ujue kwa nini."
+          "text": "Nekreta inaelewa mahitaji yako, bajeti yako na maisha yako ya kila siku, na kupata nyumba zinazokufaa kweli. Kila pendekezo linaelezwa, ili ujue kwa nini."
         },
         "money": {
           "title": "Jinsi tunavyopata pesa",
-          "text": "Realt AI ni bure na itabaki bure kwa wanaotafuta nyumba. Tunapata mapato kutokana na ushirikiano na madalali wa nyumba na kampuni za makazi, kamwe si kutoka kwako."
+          "text": "Nekreta ni bure na itabaki bure kwa wanaotafuta nyumba. Tunapata mapato kutokana na ushirikiano na madalali wa nyumba na kampuni za makazi, kamwe si kutoka kwako."
         },
         "vision": {
           "title": "Maono yetu",
@@ -61,26 +61,26 @@
       "hours": "saa",
       "minutes": "dakika",
       "seconds": "sekunde",
-      "launched": "Realt AI imezinduliwa.",
+      "launched": "Nekreta imezinduliwa.",
       "waitlist": {
         "heading": "Jiunge na orodha ya kusubiri",
-        "description": "Weka barua pepe yako na tutakutumia ujumbe mmoja Realt AI itakapozinduliwa.",
+        "description": "Weka barua pepe yako na tutakutumia ujumbe mmoja Nekreta itakapozinduliwa.",
         "placeholder": "Barua pepe yako",
         "button": "Jiunge",
         "sending": "Inajiunga…",
-        "success": "Uko kwenye orodha. Tutakutumia barua pepe Realt AI itakapozinduliwa.",
+        "success": "Uko kwenye orodha. Tutakutumia barua pepe Nekreta itakapozinduliwa.",
         "invalid": "Tafadhali weka barua pepe sahihi.",
         "error": "Kuna hitilafu. Tafadhali jaribu tena.",
         "consent": "Tunatumia barua pepe yako tu kukujulisha kuhusu uzinduzi."
       }
     },
     "how": {
-      "heading": "Realt AI inafanyaje kazi?",
-      "subheading": "Huduma nyingi za utafutaji zinakuonyesha nyumba tu. Realt AI inaanza na wewe: inajifunza kilicho muhimu, inakipima kwa uaminifu na kueleza kila pendekezo.",
+      "heading": "Nekreta inafanyaje kazi?",
+      "subheading": "Huduma nyingi za utafutaji zinakuonyesha nyumba tu. Nekreta inaanza na wewe: inajifunza kilicho muhimu, inakipima kwa uaminifu na kueleza kila pendekezo.",
       "steps": {
         "describe": {
           "title": "Inakuelewa kwa maneno ya kawaida",
-          "description": "Andika jinsi unavyoongea. Realt AI inasoma bajeti, safari ya kazini, nafasi, mtindo wa maisha na mambo usiyoyakubali kabisa kutoka kwa maneno yako na kuyageuza kuwa wasifu uliopangwa."
+          "description": "Andika jinsi unavyoongea. Nekreta inasoma bajeti, safari ya kazini, nafasi, mtindo wa maisha na mambo usiyoyakubali kabisa kutoka kwa maneno yako na kuyageuza kuwa wasifu uliopangwa."
         },
         "weights": {
           "title": "Inajifunza kilicho muhimu zaidi",
@@ -88,7 +88,7 @@
         },
         "conflicts": {
           "title": "Inagundua migongano kabla yako",
-          "description": "Tamaa mbili zinapovuta pande tofauti, Realt AI inakuambia mara moja na kukusaidia kuchagua, badala ya kujifanya unaweza kupata kila kitu."
+          "description": "Tamaa mbili zinapovuta pande tofauti, Nekreta inakuambia mara moja na kukusaidia kuchagua, badala ya kujifanya unaweza kupata kila kitu."
         },
         "score": {
           "title": "Inapima kila nyumba kwa uwazi",
@@ -138,7 +138,7 @@
         },
         "report": {
           "title": "Ripoti yako ya uamuzi",
-          "text": "Realt AI ikishakufahamu, unapata ripoti yenye nyumba zinazokufaa zaidi, kwa nini zinakufaa na mahali ambapo huenda ukahitaji kukubali maelewano. Ihifadhi au ishiriki na mtu utakayeishi naye.",
+          "text": "Nekreta ikishakufahamu, unapata ripoti yenye nyumba zinazokufaa zaidi, kwa nini zinakufaa na mahali ambapo huenda ukahitaji kukubali maelewano. Ihifadhi au ishiriki na mtu utakayeishi naye.",
           "label": "Ripoti ya uamuzi ambapo ulinganifu bora ni fleti angavu ya vyumba viwili vya kulala na balcony kwa 87%, pamoja na sababu za kukubali na kukataa, na chaguo mbili zaidi kwa 81% na 74%.",
           "visual": {
             "save": "Hifadhi",
@@ -160,7 +160,7 @@
     },
     "finalCta": {
       "heading": "Basi unasubiri nini? Pata nyumba ya ndoto zako.",
-      "text": "Inachukua dakika chache tu kuiambia Realt AI kilicho muhimu kwako. Bure kabisa, bila masharti yaliyofichwa.",
+      "text": "Inachukua dakika chache tu kuiambia Nekreta kilicho muhimu kwako. Bure kabisa, bila masharti yaliyofichwa.",
       "steps": {
         "tell": "Tuambie unachotaka",
         "report": "Pata ripoti yako ya uamuzi",
@@ -169,12 +169,12 @@
       "button": "Anza"
     },
     "work": {
-      "heading": "Unafanya kazi katika sekta ya mali isiyohamishika? Angalia Realt AI Work.",
+      "heading": "Unafanya kazi katika sekta ya mali isiyohamishika? Angalia Nekreta Work.",
       "text": "AI inayosaidia kampuni za mali isiyohamishika na ujenzi katika kazi za kila siku, kuanzia uendeshaji wa kiotomatiki hadi zana nadhifu zaidi. Ili kazi yako iwe rahisi na ya haraka zaidi.",
-      "text2": "Sehemu kubwa ya kazi katika sekta hii huenda kwenye kazi zile zile tena na tena: kukusanya taarifa, kuandaa nyaraka na kujibu maswali yale yale. Realt AI Work inashughulikia sehemu hizo, ili utumie muda wako kwa kile kinachokuhitaji kweli.",
-      "status": "Inaundwa sasa hivi: Realt AI Work kwa madalali wa nyumba",
+      "text2": "Sehemu kubwa ya kazi katika sekta hii huenda kwenye kazi zile zile tena na tena: kukusanya taarifa, kuandaa nyaraka na kujibu maswali yale yale. Nekreta Work inashughulikia sehemu hizo, ili utumie muda wako kwa kile kinachokuhitaji kweli.",
+      "status": "Inaundwa sasa hivi: Nekreta Work kwa madalali wa nyumba",
       "tablet": {
-        "label": "Tablet yenye Realt AI Work katika mkutano na mteja: dalali anaandika anachotafuta mteja, Work inachagua nyumba tatu za ofisi zinazofaa zaidi na ripoti inatumwa kwa mteja.",
+        "label": "Tablet yenye Nekreta Work katika mkutano na mteja: dalali anaandika anachotafuta mteja, Work inachagua nyumba tatu za ofisi zinazofaa zaidi na ripoti inatumwa kwa mteja.",
         "office": "Ofisi yako ya udalali",
         "nav": {
           "meeting": "Mkutano na mteja",
@@ -219,7 +219,7 @@
           "text": "Nyaraka nadhifu zaidi na kazi chache za kurudiwa kila siku, kuanzia mipango hadi makabidhiano."
         }
       },
-      "instagram": "Fuata Realt AI Work kwenye Instagram"
+      "instagram": "Fuata Nekreta Work kwenye Instagram"
     }
   },
   "nav": {
@@ -227,8 +227,8 @@
     "findMyHome": "Pata nyumba yangu"
   },
   "footer": {
-    "tagline": "Realt AI inakusaidia kuelewa vipaumbele vyako kabla ya kuangalia nyumba.",
-    "copyright": "© {year} Realt AI. Haki zote zimehifadhiwa.",
+    "tagline": "Nekreta inakusaidia kuelewa vipaumbele vyako kabla ya kuangalia nyumba.",
+    "copyright": "© {year} Nekreta. Haki zote zimehifadhiwa.",
     "privacyLink": "Sera ya faragha",
     "termsLink": "Masharti ya matumizi",
     "contactHeading": "Wasiliana nasi",
@@ -237,8 +237,8 @@
     "legalNav": "Viungo vya kisheria"
   },
   "metadata": {
-    "title": "Realt AI – Fanya maamuzi bora ya makazi",
-    "description": "Realt AI ni msaidizi mahiri wa maamuzi anayekusaidia kuelewa vipaumbele vyako, kupima faida na hasara na kuchagua kwa ujasiri nyumba sahihi."
+    "title": "Nekreta – Fanya maamuzi bora ya makazi",
+    "description": "Nekreta ni msaidizi mahiri wa maamuzi anayekusaidia kuelewa vipaumbele vyako, kupima faida na hasara na kuchagua kwa ujasiri nyumba sahihi."
   },
   "common": {
     "skipToContent": "Ruka hadi maudhui makuu"

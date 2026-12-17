@@ -2,22 +2,22 @@
   "home": {
     "intro": {
       "heading": "Najdi místo, kam patříš",
-      "text": "Realt AI vznikl z přesvědčení, že hledání domova by mělo být víc než jen hledání místa k bydlení. Mělo by to být objevení místa, kde se život může opravdu rozvinout.",
+      "text": "Nekreta vznikl z přesvědčení, že hledání domova by mělo být víc než jen hledání místa k bydlení. Mělo by to být objevení místa, kde se život může opravdu rozvinout.",
       "scroll": "Posuň se dolů"
     },
     "hero": {
       "heading": "Hledáš nový domov? Jsi na správném místě.",
-      "paragraph1": "Ať už chceš pronajmout byt, koupit svůj první dům nebo najít místo pro nový začátek, Realt AI ti pomůže na celé cestě. Objevuj nové možnosti, najdi čtvrti, které sedí tvému životnímu stylu, a nech si pomoct najít domov, který ti opravdu sedí – nejen na papíře, ale i v každodenním životě.",
-      "paragraph2": "A to nejlepší? Realt AI je pro hledající bydlení úplně zdarma. Žádné skryté poplatky, žádná placená vylepšení ani další náklady. Jsme tu, abychom ti pomohli najít správné místo – a nemělo by tě to nic stát.",
+      "paragraph1": "Ať už chceš pronajmout byt, koupit svůj první dům nebo najít místo pro nový začátek, Nekreta ti pomůže na celé cestě. Objevuj nové možnosti, najdi čtvrti, které sedí tvému životnímu stylu, a nech si pomoct najít domov, který ti opravdu sedí – nejen na papíře, ale i v každodenním životě.",
+      "paragraph2": "A to nejlepší? Nekreta je pro hledající bydlení úplně zdarma. Žádné skryté poplatky, žádná placená vylepšení ani další náklady. Jsme tu, abychom ti pomohli najít správné místo – a nemělo by tě to nic stát.",
       "cta": "Najít můj další domov"
     },
     "showcase": {
-      "label": "Notebook a telefon se stejným chatem Realt AI. Někdo napíše, kde chce bydlet, dostane shodu 87 procent a dozví se, že aplikace Realt AI vyjde 15. února 2027.",
+      "label": "Notebook a telefon se stejným chatem Nekreta. Někdo napíše, kde chce bydlet, dostane shodu 87 procent a dozví se, že aplikace Nekreta vyjde 15. února 2027.",
       "newSearch": "Nové hledání",
       "history": "Nedávné chaty",
       "syncedPhone": "Synchronizováno s telefonem",
       "syncedLaptop": "Synchronizováno s notebookem",
-      "placeholder": "Napiš Realt AI…",
+      "placeholder": "Napiš Nekreta…",
       "bestMatch": "Nejlepší shoda",
       "home": "Světlý byt 2+kk s balkonem",
       "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
@@ -26,7 +26,7 @@
         "q2": "Super. Chceš si pronajmout, nebo koupit?",
         "a2": "Koupit, byt 2+kk s balkonem",
         "found": "Prošel jsem nabídky a našel ten, který ti sedí nejvíc.",
-        "app": "Mimochodem, tajemství: Realt AI vyjde jako aplikace pro iPhone a Android 15. února 2027. 📱"
+        "app": "Mimochodem, tajemství: Nekreta vyjde jako aplikace pro iPhone a Android 15. února 2027. 📱"
       }
     },
     "about": {
@@ -35,11 +35,11 @@
       "cols": {
         "what": {
           "title": "Co děláme",
-          "text": "Realt AI rozumí tvým potřebám, rozpočtu i každodennímu životu a najde bydlení, které ti opravdu sedí. Každé doporučení je vysvětlené, abys věděl proč."
+          "text": "Nekreta rozumí tvým potřebám, rozpočtu i každodennímu životu a najde bydlení, které ti opravdu sedí. Každé doporučení je vysvětlené, abys věděl proč."
         },
         "money": {
           "title": "Jak vyděláváme",
-          "text": "Realt AI je a zůstane zdarma pro hledající bydlení. Vyděláváme na spolupráci s realitními makléři a bytovými společnostmi, nikdy na tobě."
+          "text": "Nekreta je a zůstane zdarma pro hledající bydlení. Vyděláváme na spolupráci s realitními makléři a bytovými společnostmi, nikdy na tobě."
         },
         "vision": {
           "title": "Naše vize",
@@ -61,26 +61,26 @@
       "hours": "hodin",
       "minutes": "minut",
       "seconds": "sekund",
-      "launched": "Realt AI je spuštěn.",
+      "launched": "Nekreta je spuštěn.",
       "waitlist": {
         "heading": "Přidej se na čekací listinu",
-        "description": "Zadej svůj e-mail a pošleme ti jedinou zprávu, až Realt AI spustíme.",
+        "description": "Zadej svůj e-mail a pošleme ti jedinou zprávu, až Nekreta spustíme.",
         "placeholder": "Tvůj e-mail",
         "button": "Přidat se",
         "sending": "Přidávám…",
-        "success": "Jsi na seznamu. Napíšeme ti, až Realt AI spustíme.",
+        "success": "Jsi na seznamu. Napíšeme ti, až Nekreta spustíme.",
         "invalid": "Zadej platnou e-mailovou adresu.",
         "error": "Něco se pokazilo. Zkus to znovu.",
         "consent": "Tvůj e-mail použijeme jen k tomu, abychom tě informovali o spuštění."
       }
     },
     "how": {
-      "heading": "Jak Realt AI funguje?",
-      "subheading": "Většina vyhledávačů ti jen ukazuje nemovitosti. Realt AI začíná u tebe: zjistí, na čem záleží, poctivě to zváží a každé doporučení vysvětlí.",
+      "heading": "Jak Nekreta funguje?",
+      "subheading": "Většina vyhledávačů ti jen ukazuje nemovitosti. Nekreta začíná u tebe: zjistí, na čem záleží, poctivě to zváží a každé doporučení vysvětlí.",
       "steps": {
         "describe": {
           "title": "Rozumí ti běžnými slovy",
-          "description": "Piš, jak mluvíš. Realt AI vyčte z tvých slov rozpočet, dojíždění, prostor, životní styl i to, co nepřichází v úvahu, a udělá z toho přehledný profil."
+          "description": "Piš, jak mluvíš. Nekreta vyčte z tvých slov rozpočet, dojíždění, prostor, životní styl i to, co nepřichází v úvahu, a udělá z toho přehledný profil."
         },
         "weights": {
           "title": "Naučí se, na čem záleží nejvíc",
@@ -88,7 +88,7 @@
         },
         "conflicts": {
           "title": "Odhalí rozpory dřív než ty",
-          "description": "Když dvě přání táhnou opačným směrem, Realt AI ti to hned řekne a pomůže ti vybrat, místo aby předstíral, že můžeš mít všechno."
+          "description": "Když dvě přání táhnou opačným směrem, Nekreta ti to hned řekne a pomůže ti vybrat, místo aby předstíral, že můžeš mít všechno."
         },
         "score": {
           "title": "Hodnotí každý byt transparentně",
@@ -138,7 +138,7 @@
         },
         "report": {
           "title": "Tvoje rozhodovací zpráva",
-          "text": "Jakmile tě Realt AI pozná, dostaneš zprávu s byty, které ti sedí nejvíc, proč ti sedí a v čem možná budeš muset slevit. Ulož si ji nebo ji sdílej s tím, s kým budeš bydlet.",
+          "text": "Jakmile tě Nekreta pozná, dostaneš zprávu s byty, které ti sedí nejvíc, proč ti sedí a v čem možná budeš muset slevit. Ulož si ji nebo ji sdílej s tím, s kým budeš bydlet.",
           "label": "Rozhodovací zpráva, kde nejlepší shodou je světlý byt 3+kk s balkonem na 87 %, s důvody pro i proti, a další dvě možnosti na 81 % a 74 %.",
           "visual": {
             "save": "Uložit",
@@ -160,7 +160,7 @@
     },
     "finalCta": {
       "heading": "Tak na co čekáš? Najdi domov svých snů.",
-      "text": "Stačí pár minut, abys Realt AI řekl, na čem ti záleží. Úplně zdarma, bez háčku.",
+      "text": "Stačí pár minut, abys Nekreta řekl, na čem ti záleží. Úplně zdarma, bez háčku.",
       "steps": {
         "tell": "Řekni nám, co chceš",
         "report": "Získej rozhodovací zprávu",
@@ -169,12 +169,12 @@
       "button": "Začít"
     },
     "work": {
-      "heading": "Pracuješ v realitách? Podívej se na Realt AI Work.",
+      "heading": "Pracuješ v realitách? Podívej se na Nekreta Work.",
       "text": "AI, která pomáhá firmám v oblasti nemovitostí a stavebnictví s každodenní prací, od automatizace po chytřejší nástroje. Aby tvoje práce byla snazší a rychlejší.",
-      "text2": "Velká část práce v oboru padne na pořád stejné úkoly: sbírání informací, skládání podkladů a odpovídání na stejné otázky. Realt AI Work se o tyhle části postará, abys mohl věnovat čas tomu, co opravdu potřebuje tebe.",
-      "status": "Právě vzniká: Realt AI Work pro realitní makléře",
+      "text2": "Velká část práce v oboru padne na pořád stejné úkoly: sbírání informací, skládání podkladů a odpovídání na stejné otázky. Nekreta Work se o tyhle části postará, abys mohl věnovat čas tomu, co opravdu potřebuje tebe.",
+      "status": "Právě vzniká: Nekreta Work pro realitní makléře",
       "tablet": {
-        "label": "Tablet s Realt AI Work na schůzce s klientem: makléř napíše, co klient hledá, Work vybere tři nejvhodnější nemovitosti kanceláře a zpráva odejde klientovi.",
+        "label": "Tablet s Nekreta Work na schůzce s klientem: makléř napíše, co klient hledá, Work vybere tři nejvhodnější nemovitosti kanceláře a zpráva odejde klientovi.",
         "office": "Tvoje realitní kancelář",
         "nav": {
           "meeting": "Schůzka s klientem",
@@ -219,7 +219,7 @@
           "text": "Chytřejší podklady a méně opakovaných úkolů v každodenní práci, od plánování po předání."
         }
       },
-      "instagram": "Sleduj Realt AI Work na Instagramu"
+      "instagram": "Sleduj Nekreta Work na Instagramu"
     }
   },
   "nav": {
@@ -227,8 +227,8 @@
     "findMyHome": "Najít můj domov"
   },
   "footer": {
-    "tagline": "Realt AI ti pomůže pochopit tvé priority dřív, než se začneš dívat na byty.",
-    "copyright": "© {year} Realt AI. Všechna práva vyhrazena.",
+    "tagline": "Nekreta ti pomůže pochopit tvé priority dřív, než se začneš dívat na byty.",
+    "copyright": "© {year} Nekreta. Všechna práva vyhrazena.",
     "privacyLink": "Zásady ochrany soukromí",
     "termsLink": "Podmínky použití",
     "contactHeading": "Kontaktuj nás",
@@ -237,8 +237,8 @@
     "legalNav": "Právní odkazy"
   },
   "metadata": {
-    "title": "Realt AI – Rozhoduj se o bydlení lépe",
-    "description": "Realt AI je chytrý asistent pro rozhodování, který ti pomůže pochopit tvé priority, zvážit klady a zápory a s jistotou vybrat správné bydlení."
+    "title": "Nekreta – Rozhoduj se o bydlení lépe",
+    "description": "Nekreta je chytrý asistent pro rozhodování, který ti pomůže pochopit tvé priority, zvážit klady a zápory a s jistotou vybrat správné bydlení."
   },
   "common": {
     "skipToContent": "Přejít na hlavní obsah"

@@ -2,22 +2,22 @@
   "home": {
     "intro": {
       "heading": "Finn staðið, har tú hoyrir heima",
-      "text": "Realt AI varð stovnað við teirri sannføring, at at leita eftir heimi eigur at vera meira enn bara at finna eitt stað at búgva. Tað eigur at snúgva seg um at finna eitt stað, har lívið veruliga kann blóma.",
+      "text": "Nekreta varð stovnað við teirri sannføring, at at leita eftir heimi eigur at vera meira enn bara at finna eitt stað at búgva. Tað eigur at snúgva seg um at finna eitt stað, har lívið veruliga kann blóma.",
       "scroll": "Rulla niður"
     },
     "hero": {
       "heading": "Leitar tú eftir nýggjum heimi? So ert tú á røttum staði.",
-      "paragraph1": "Hvørt tú vilt leiga eina íbúð, keypa títt fyrsta hús ella finna eitt stað at byrja av nýggjum, hjálpir Realt AI tær gjøgnum alla bústaðarleitingina. Kanna nýggjar møguleikar, finn øki, sum hóska til tín lívsstíl, og fá hjálp at finna eitt heim, sum veruliga kennist rætt – ikki bara á pappíri, men eisini í gerandisdegnum.",
-      "paragraph2": "Og tað besta? Realt AI er heilt ókeypis fyri tey, sum leita eftir bústaði. Eingi fjald gjøld, eingar goldnar dagføringar og eingir eyka kostnaðir. Vit eru her fyri at hjálpa tær at finna rætta staðið – og tað eigur ikki at kosta teg eitt oyra.",
+      "paragraph1": "Hvørt tú vilt leiga eina íbúð, keypa títt fyrsta hús ella finna eitt stað at byrja av nýggjum, hjálpir Nekreta tær gjøgnum alla bústaðarleitingina. Kanna nýggjar møguleikar, finn øki, sum hóska til tín lívsstíl, og fá hjálp at finna eitt heim, sum veruliga kennist rætt – ikki bara á pappíri, men eisini í gerandisdegnum.",
+      "paragraph2": "Og tað besta? Nekreta er heilt ókeypis fyri tey, sum leita eftir bústaði. Eingi fjald gjøld, eingar goldnar dagføringar og eingir eyka kostnaðir. Vit eru her fyri at hjálpa tær at finna rætta staðið – og tað eigur ikki at kosta teg eitt oyra.",
       "cta": "Finn mítt næsta heim"
     },
     "showcase": {
-      "label": "Ein fartelda og ein fartelefon við sama Realt AI-kjatti. Onkur skrivar, hvar hann vil búgva, fær 87 prosent samsvar og fær at vita, at Realt AI-appin kemur 15. februar 2027.",
+      "label": "Ein fartelda og ein fartelefon við sama Nekreta-kjatti. Onkur skrivar, hvar hann vil búgva, fær 87 prosent samsvar og fær at vita, at Nekreta-appin kemur 15. februar 2027.",
       "newSearch": "Nýggj leiting",
       "history": "Seinastu kjatt",
       "syncedPhone": "Samstillað við fartelefon",
       "syncedLaptop": "Samstillað við fartelduna",
-      "placeholder": "Skriva til Realt AI…",
+      "placeholder": "Skriva til Nekreta…",
       "bestMatch": "Besta samsvar",
       "home": "Ljós eins kamars íbúð við svalgongd",
       "homeFacts": "Södermalm · 54 m² · 3.950.000 kr",
@@ -26,7 +26,7 @@
         "q2": "Frálíkt. Vilt tú leiga ella keypa?",
         "a2": "Keypa, eitt svøvnkamar við svalgongd",
         "found": "Eg havi hugt gjøgnum bústaðirnar og funnið tann, sum hóskar best til tín.",
-        "app": "Annars, eitt loyndarmál: Realt AI kemur sum app til iPhone og Android 15. februar 2027. 📱"
+        "app": "Annars, eitt loyndarmál: Nekreta kemur sum app til iPhone og Android 15. februar 2027. 📱"
       }
     },
     "about": {
@@ -35,11 +35,11 @@
       "cols": {
         "what": {
           "title": "Hvat vit gera",
-          "text": "Realt AI skilur tíni tørv, tín fíggjarkarm og tín gerandisdag og finnur bústaðir, sum veruliga hóska til tín. Hvørt tilmæli verður greitt frá, so tú veitst hví."
+          "text": "Nekreta skilur tíni tørv, tín fíggjarkarm og tín gerandisdag og finnur bústaðir, sum veruliga hóska til tín. Hvørt tilmæli verður greitt frá, so tú veitst hví."
         },
         "money": {
           "title": "Hvussu vit forvinna pening",
-          "text": "Realt AI er og verður ókeypis fyri tey, sum leita eftir bústaði. Vit forvinna pening gjøgnum samstarv við ognarhandlarar og bústaðarfeløg, aldri frá tær."
+          "text": "Nekreta er og verður ókeypis fyri tey, sum leita eftir bústaði. Vit forvinna pening gjøgnum samstarv við ognarhandlarar og bústaðarfeløg, aldri frá tær."
         },
         "vision": {
           "title": "Okkara sjónarmið",
@@ -61,26 +61,26 @@
       "hours": "tímar",
       "minutes": "minuttir",
       "seconds": "sekund",
-      "launched": "Realt AI er lanserað.",
+      "launched": "Nekreta er lanserað.",
       "waitlist": {
         "heading": "Skráset teg á bíðilistan",
-        "description": "Skriva tín teldupost, og vit senda eini boð, tá ið Realt AI verður lanserað.",
+        "description": "Skriva tín teldupost, og vit senda eini boð, tá ið Nekreta verður lanserað.",
         "placeholder": "Tín teldupostadressa",
         "button": "Ver við",
         "sending": "Skrásetur…",
-        "success": "Tú ert á listanum. Vit senda tær teldupost, tá ið Realt AI verður lanserað.",
+        "success": "Tú ert á listanum. Vit senda tær teldupost, tá ið Nekreta verður lanserað.",
         "invalid": "Skriva eina gilda teldupostadressu.",
         "error": "Okkurt gekk galið. Royn aftur.",
         "consent": "Vit nýta tín teldupost bert til at boða tær frá lanseringini."
       }
     },
     "how": {
-      "heading": "Hvussu virkar Realt AI?",
-      "subheading": "Flestar leititænastur vísa tær bara bústaðir. Realt AI byrjar hjá tær: lærir, hvat hevur týdning, vigar tað erliga og greiðir frá hvørjum tilmæli.",
+      "heading": "Hvussu virkar Nekreta?",
+      "subheading": "Flestar leititænastur vísa tær bara bústaðir. Nekreta byrjar hjá tær: lærir, hvat hevur týdning, vigar tað erliga og greiðir frá hvørjum tilmæli.",
       "steps": {
         "describe": {
           "title": "Skilur teg á vanligum máli",
-          "description": "Skriva, sum tú tosar. Realt AI lesur tín fíggjarkarm, ferðina til arbeiðis, pláss, lívsstíl og tað, tú als ikki góðtekur, úr tínum egnu orðum og ger tað til ein skipaðan vanga."
+          "description": "Skriva, sum tú tosar. Nekreta lesur tín fíggjarkarm, ferðina til arbeiðis, pláss, lívsstíl og tað, tú als ikki góðtekur, úr tínum egnu orðum og ger tað til ein skipaðan vanga."
         },
         "weights": {
           "title": "Lærir, hvat hevur mest týdning",
@@ -88,7 +88,7 @@
         },
         "conflicts": {
           "title": "Sær ósamsvar áðrenn tú",
-          "description": "Tá ið tvey ynskir draga í mótsettar ættir, sigur Realt AI tær tað beinanvegin og hjálpir tær at velja, heldur enn at láta sum um tú kanst fáa alt."
+          "description": "Tá ið tvey ynskir draga í mótsettar ættir, sigur Nekreta tær tað beinanvegin og hjálpir tær at velja, heldur enn at láta sum um tú kanst fáa alt."
         },
         "score": {
           "title": "Metir hvønn bústað gjøgnumskygdur",
@@ -138,7 +138,7 @@
         },
         "report": {
           "title": "Tín avgerðarfrágreiðing",
-          "text": "Tá ið Realt AI kennir teg, fært tú eina frágreiðing við teimum bústøðunum, sum hóska best, hví tey hóska og hvar tú kanska mást gera semjur. Goym hana ella deil hana við tann, tú skalt búgva saman við.",
+          "text": "Tá ið Nekreta kennir teg, fært tú eina frágreiðing við teimum bústøðunum, sum hóska best, hví tey hóska og hvar tú kanska mást gera semjur. Goym hana ella deil hana við tann, tú skalt búgva saman við.",
           "label": "Ein avgerðarfrágreiðing, har besta samsvarið er ein ljós tveggja svøvnkamara íbúð við svalgongd við 87 %, við grundum fyri og ímóti, og tvey onnur val við 81 % og 74 %.",
           "visual": {
             "save": "Goym",
@@ -160,7 +160,7 @@
     },
     "finalCta": {
       "heading": "So hví bíða? Finn títt dreymahús.",
-      "text": "Tað tekur bara nakrar minuttir at siga Realt AI, hvat hevur týdning fyri teg. Heilt ókeypis, einki fjalt.",
+      "text": "Tað tekur bara nakrar minuttir at siga Nekreta, hvat hevur týdning fyri teg. Heilt ókeypis, einki fjalt.",
       "steps": {
         "tell": "Sig okkum, hvat tú vilt",
         "report": "Fá tína avgerðarfrágreiðing",
@@ -169,12 +169,12 @@
       "button": "Byrja"
     },
     "work": {
-      "heading": "Arbeiðir tú við ogn? Hygg at Realt AI Work.",
+      "heading": "Arbeiðir tú við ogn? Hygg at Nekreta Work.",
       "text": "AI, sum hjálpir ognar- og byggifeløgum í gerandisarbeiðinum, frá sjálvvirkni til klókari amboð. So títt arbeiði verður lættari og skjótari.",
-      "text2": "Nógv av arbeiðinum í vinnuni fer til somu uppgávur aftur og aftur: at savna upplýsingar, fyrireika skjøl og svara somu spurningum. Realt AI Work tekur sær av hesum pørtunum, so tú kanst brúka tína tíð til tað, sum veruliga hevur tørv á tær.",
-      "status": "Nú í menning: Realt AI Work til ognarhandlarar",
+      "text2": "Nógv av arbeiðinum í vinnuni fer til somu uppgávur aftur og aftur: at savna upplýsingar, fyrireika skjøl og svara somu spurningum. Nekreta Work tekur sær av hesum pørtunum, so tú kanst brúka tína tíð til tað, sum veruliga hevur tørv á tær.",
+      "status": "Nú í menning: Nekreta Work til ognarhandlarar",
       "tablet": {
-        "label": "Ein teldupláta við Realt AI Work á einum kundafundi: handlarin skrivar, hvat kundin leitar eftir, Work velur tær tríggjar ognirnar hjá skrivstovuni, sum hóska best, og frágreiðingin verður send kundanum.",
+        "label": "Ein teldupláta við Nekreta Work á einum kundafundi: handlarin skrivar, hvat kundin leitar eftir, Work velur tær tríggjar ognirnar hjá skrivstovuni, sum hóska best, og frágreiðingin verður send kundanum.",
         "office": "Tín handil",
         "nav": {
           "meeting": "Kundafundur",
@@ -219,7 +219,7 @@
           "text": "Klókari skjalfesting og færri endurtiknar uppgávur hvønn dag, frá ætlan til handan."
         }
       },
-      "instagram": "Fylg Realt AI Work á Instagram"
+      "instagram": "Fylg Nekreta Work á Instagram"
     }
   },
   "nav": {
@@ -227,8 +227,8 @@
     "findMyHome": "Finn mítt heim"
   },
   "footer": {
-    "tagline": "Realt AI hjálpir tær at skilja tíni raðfestingar, áðrenn tú hyggur at bústøðum.",
-    "copyright": "© {year} Realt AI. Øll rættindi tryggjað.",
+    "tagline": "Nekreta hjálpir tær at skilja tíni raðfestingar, áðrenn tú hyggur at bústøðum.",
+    "copyright": "© {year} Nekreta. Øll rættindi tryggjað.",
     "privacyLink": "Privatlívspolitikkur",
     "termsLink": "Nýtslutreytir",
     "contactHeading": "Set teg í samband við okkum",
@@ -237,8 +237,8 @@
     "legalNav": "Løgfrøðiligar leinkjur"
   },
   "metadata": {
-    "title": "Realt AI – Tak betri bústaðaravgerðir",
-    "description": "Realt AI er ein klókur avgerðarhjálpari, sum hjálpir tær at skilja tíni raðfestingar, viga fyrimunir og vansar og velja rætta bústaðin við álit."
+    "title": "Nekreta – Tak betri bústaðaravgerðir",
+    "description": "Nekreta er ein klókur avgerðarhjálpari, sum hjálpir tær at skilja tíni raðfestingar, viga fyrimunir og vansar og velja rætta bústaðin við álit."
   },
   "common": {
     "skipToContent": "Leyp til høvuðsinnihaldið"

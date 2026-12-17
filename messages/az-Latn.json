@@ -2,22 +2,22 @@
   "home": {
     "intro": {
       "heading": "Özünü evdə hiss etdiyin yeri tap",
-      "text": "Realt AI ev axtarışının sadəcə yaşamaq üçün yer tapmaqdan daha çox olmalı olduğu inamı ilə yaradılıb. Bu, həyatın həqiqətən çiçəklənə biləcəyi bir yeri kəşf etmək olmalıdır.",
+      "text": "Nekreta ev axtarışının sadəcə yaşamaq üçün yer tapmaqdan daha çox olmalı olduğu inamı ilə yaradılıb. Bu, həyatın həqiqətən çiçəklənə biləcəyi bir yeri kəşf etmək olmalıdır.",
       "scroll": "Aşağı sürüşdür"
     },
     "hero": {
       "heading": "Yeni ev axtarırsan? Doğru yerdəsən.",
-      "paragraph1": "İstər mənzil kirayələmək, istər ilk evini almaq, istərsə də yenidən başlamaq üçün yer tapmaq istəyəsən, Realt AI bütün ev axtarışı boyunca sənə kömək edir. Yeni imkanları kəşf et, həyat tərzinə uyğun məhəllələr tap və həqiqətən sənə uyğun gələn evi tapmaqda kömək al – təkcə kağız üzərində deyil, gündəlik həyatda da.",
-      "paragraph2": "Ən yaxşısı isə? Realt AI ev axtaranlar üçün tamamilə pulsuzdur. Gizli ödənişlər, pullu təkmilləşdirmələr və əlavə xərclər yoxdur. Biz sənə doğru yeri tapmaqda kömək etmək üçün buradayıq – və bu sənə bir qəpik də başa gəlməməlidir.",
+      "paragraph1": "İstər mənzil kirayələmək, istər ilk evini almaq, istərsə də yenidən başlamaq üçün yer tapmaq istəyəsən, Nekreta bütün ev axtarışı boyunca sənə kömək edir. Yeni imkanları kəşf et, həyat tərzinə uyğun məhəllələr tap və həqiqətən sənə uyğun gələn evi tapmaqda kömək al – təkcə kağız üzərində deyil, gündəlik həyatda da.",
+      "paragraph2": "Ən yaxşısı isə? Nekreta ev axtaranlar üçün tamamilə pulsuzdur. Gizli ödənişlər, pullu təkmilləşdirmələr və əlavə xərclər yoxdur. Biz sənə doğru yeri tapmaqda kömək etmək üçün buradayıq – və bu sənə bir qəpik də başa gəlməməlidir.",
       "cta": "Növbəti evimi tap"
     },
     "showcase": {
-      "label": "Eyni Realt AI söhbətini göstərən noutbuk və telefon. Kimsə harada yaşamaq istədiyini yazır, 87 faizlik uyğunluq alır və Realt AI tətbiqinin 15 fevral 2027-ci ildə çıxacağını öyrənir.",
+      "label": "Eyni Nekreta söhbətini göstərən noutbuk və telefon. Kimsə harada yaşamaq istədiyini yazır, 87 faizlik uyğunluq alır və Nekreta tətbiqinin 15 fevral 2027-ci ildə çıxacağını öyrənir.",
       "newSearch": "Yeni axtarış",
       "history": "Son söhbətlər",
       "syncedPhone": "Telefonla sinxronlaşdırılıb",
       "syncedLaptop": "Noutbukla sinxronlaşdırılıb",
-      "placeholder": "Realt AI-yə yaz…",
+      "placeholder": "Nekreta-yə yaz…",
       "bestMatch": "Ən yaxşı uyğunluq",
       "home": "Eyvanlı işıqlı birotaqlı mənzil",
       "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
@@ -26,7 +26,7 @@
         "q2": "Əla. Kirayələmək istəyirsən, yoxsa almaq?",
         "a2": "Almaq, eyvanlı bir yataq otağı",
         "found": "Evlərə baxdım və sənə ən uyğun olanı tapdım.",
-        "app": "Yeri gəlmişkən, bir sirr: Realt AI 15 fevral 2027-ci ildə iPhone və Android üçün tətbiq kimi gəlir. 📱"
+        "app": "Yeri gəlmişkən, bir sirr: Nekreta 15 fevral 2027-ci ildə iPhone və Android üçün tətbiq kimi gəlir. 📱"
       }
     },
     "about": {
@@ -35,11 +35,11 @@
       "cols": {
         "what": {
           "title": "Nə edirik",
-          "text": "Realt AI ehtiyaclarını, büdcəni və gündəlik həyatını anlayır və sənə həqiqətən uyğun olan evləri tapır. Hər tövsiyə izah olunur ki, səbəbini biləsən."
+          "text": "Nekreta ehtiyaclarını, büdcəni və gündəlik həyatını anlayır və sənə həqiqətən uyğun olan evləri tapır. Hər tövsiyə izah olunur ki, səbəbini biləsən."
         },
         "money": {
           "title": "Necə qazanırıq",
-          "text": "Realt AI ev axtaranlar üçün pulsuzdur və pulsuz qalacaq. Biz daşınmaz əmlak agentləri və mənzil şirkətləri ilə əməkdaşlıqdan qazanırıq, heç vaxt səndən yox."
+          "text": "Nekreta ev axtaranlar üçün pulsuzdur və pulsuz qalacaq. Biz daşınmaz əmlak agentləri və mənzil şirkətləri ilə əməkdaşlıqdan qazanırıq, heç vaxt səndən yox."
         },
         "vision": {
           "title": "Bizim baxışımız",
@@ -61,26 +61,26 @@
       "hours": "saat",
       "minutes": "dəqiqə",
       "seconds": "saniyə",
-      "launched": "Realt AI istifadəyə verildi.",
+      "launched": "Nekreta istifadəyə verildi.",
       "waitlist": {
         "heading": "Gözləmə siyahısına qoşul",
-        "description": "E-poçtunu yaz, Realt AI istifadəyə veriləndə sənə yalnız bir mesaj göndərəcəyik.",
+        "description": "E-poçtunu yaz, Nekreta istifadəyə veriləndə sənə yalnız bir mesaj göndərəcəyik.",
         "placeholder": "E-poçt ünvanın",
         "button": "Qoşul",
         "sending": "Qoşulur…",
-        "success": "Siyahıdasan. Realt AI istifadəyə veriləndə sənə yazacağıq.",
+        "success": "Siyahıdasan. Nekreta istifadəyə veriləndə sənə yazacağıq.",
         "invalid": "Düzgün e-poçt ünvanı daxil et.",
         "error": "Nəsə səhv getdi. Yenidən cəhd et.",
         "consent": "E-poçtunu yalnız istifadəyə veriliş barədə xəbər vermək üçün istifadə edirik."
       }
     },
     "how": {
-      "heading": "Realt AI necə işləyir?",
-      "subheading": "Əksər axtarış xidmətləri sadəcə evləri göstərir. Realt AI səndən başlayır: nəyin vacib olduğunu öyrənir, onu dürüstcə ölçür və hər tövsiyəni izah edir.",
+      "heading": "Nekreta necə işləyir?",
+      "subheading": "Əksər axtarış xidmətləri sadəcə evləri göstərir. Nekreta səndən başlayır: nəyin vacib olduğunu öyrənir, onu dürüstcə ölçür və hər tövsiyəni izah edir.",
       "steps": {
         "describe": {
           "title": "Səni sadə dildə anlayır",
-          "description": "Danışdığın kimi yaz. Realt AI sənin öz sözlərindən büdcəni, işə yolu, sahəni, həyat tərzini və heç cür qəbul etmədiklərini çıxarır və onları strukturlaşdırılmış profilə çevirir."
+          "description": "Danışdığın kimi yaz. Nekreta sənin öz sözlərindən büdcəni, işə yolu, sahəni, həyat tərzini və heç cür qəbul etmədiklərini çıxarır və onları strukturlaşdırılmış profilə çevirir."
         },
         "weights": {
           "title": "Ən vacibini öyrənir",
@@ -88,7 +88,7 @@
         },
         "conflicts": {
           "title": "Ziddiyyətləri səndən əvvəl görür",
-          "description": "İki istək əks tərəflərə çəkəndə, Realt AI bunu dərhal deyir və seçməyə kömək edir, hər şeyə sahib ola biləcəyin kimi davranmır."
+          "description": "İki istək əks tərəflərə çəkəndə, Nekreta bunu dərhal deyir və seçməyə kömək edir, hər şeyə sahib ola biləcəyin kimi davranmır."
         },
         "score": {
           "title": "Hər evi şəffaf qiymətləndirir",
@@ -138,7 +138,7 @@
         },
         "report": {
           "title": "Qərar hesabatın",
-          "text": "Realt AI səni tanıdıqdan sonra sənə ən uyğun evlər, onların niyə uyğun olduğu və harada güzəştə getməli ola biləcəyin barədə hesabat alırsan. Onu yadda saxla və ya birlikdə yaşayacağın şəxslə paylaş.",
+          "text": "Nekreta səni tanıdıqdan sonra sənə ən uyğun evlər, onların niyə uyğun olduğu və harada güzəştə getməli ola biləcəyin barədə hesabat alırsan. Onu yadda saxla və ya birlikdə yaşayacağın şəxslə paylaş.",
           "label": "Ən yaxşı uyğunluğun 87% ilə eyvanlı işıqlı ikiotaqlı mənzil olduğu qərar hesabatı, lehinə və əleyhinə səbəblərlə, həmçinin 81% və 74% ilə daha iki seçim.",
           "visual": {
             "save": "Yadda saxla",
@@ -160,7 +160,7 @@
     },
     "finalCta": {
       "heading": "Bəs nəyi gözləyirsən? Xəyalındakı evi tap.",
-      "text": "Realt AI-yə sənin üçün nəyin vacib olduğunu demək cəmi bir neçə dəqiqə çəkir. Tamamilə pulsuz, gizli şərtlər yoxdur.",
+      "text": "Nekreta-yə sənin üçün nəyin vacib olduğunu demək cəmi bir neçə dəqiqə çəkir. Tamamilə pulsuz, gizli şərtlər yoxdur.",
       "steps": {
         "tell": "Nə istədiyini bizə de",
         "report": "Qərar hesabatını al",
@@ -169,12 +169,12 @@
       "button": "Başla"
     },
     "work": {
-      "heading": "Daşınmaz əmlakda işləyirsən? Realt AI Work-a bax.",
+      "heading": "Daşınmaz əmlakda işləyirsən? Nekreta Work-a bax.",
       "text": "Daşınmaz əmlak və tikinti şirkətlərinə gündəlik işdə kömək edən süni intellekt, avtomatlaşdırmadan daha ağıllı alətlərə qədər. İşin daha asan və sürətli olsun deyə.",
-      "text2": "Sahədəki işin böyük hissəsi eyni tapşırıqlara təkrar-təkrar gedir: məlumat toplamaq, sənəd hazırlamaq və eyni suallara cavab vermək. Realt AI Work bu hissələri öz üzərinə götürür ki, vaxtını həqiqətən sənə ehtiyac olan işlərə sərf edəsən.",
-      "status": "Hazırda hazırlanır: daşınmaz əmlak agentləri üçün Realt AI Work",
+      "text2": "Sahədəki işin böyük hissəsi eyni tapşırıqlara təkrar-təkrar gedir: məlumat toplamaq, sənəd hazırlamaq və eyni suallara cavab vermək. Nekreta Work bu hissələri öz üzərinə götürür ki, vaxtını həqiqətən sənə ehtiyac olan işlərə sərf edəsən.",
+      "status": "Hazırda hazırlanır: daşınmaz əmlak agentləri üçün Nekreta Work",
       "tablet": {
-        "label": "Müştəri görüşündə Realt AI Work olan planşet: agent müştərinin nə axtardığını yazır, Work ofisin ən uyğun üç obyektini seçir və hesabat müştəriyə göndərilir.",
+        "label": "Müştəri görüşündə Nekreta Work olan planşet: agent müştərinin nə axtardığını yazır, Work ofisin ən uyğun üç obyektini seçir və hesabat müştəriyə göndərilir.",
         "office": "Agentliyin",
         "nav": {
           "meeting": "Müştəri görüşü",
@@ -219,7 +219,7 @@
           "text": "Planlaşdırmadan təhvilə qədər daha ağıllı sənədləşmə və hər gün daha az təkrarlanan tapşırıq."
         }
       },
-      "instagram": "Realt AI Work-u Instagram-da izlə"
+      "instagram": "Nekreta Work-u Instagram-da izlə"
     }
   },
   "nav": {
@@ -227,8 +227,8 @@
     "findMyHome": "Evimi tap"
   },
   "footer": {
-    "tagline": "Realt AI evlərə baxmazdan əvvəl prioritetlərini anlamağa kömək edir.",
-    "copyright": "© {year} Realt AI. Bütün hüquqlar qorunur.",
+    "tagline": "Nekreta evlərə baxmazdan əvvəl prioritetlərini anlamağa kömək edir.",
+    "copyright": "© {year} Nekreta. Bütün hüquqlar qorunur.",
     "privacyLink": "Məxfilik siyasəti",
     "termsLink": "İstifadə şərtləri",
     "contactHeading": "Bizimlə əlaqə",
@@ -237,8 +237,8 @@
     "legalNav": "Hüquqi keçidlər"
   },
   "metadata": {
-    "title": "Realt AI – Mənzil barədə daha yaxşı qərarlar ver",
-    "description": "Realt AI prioritetlərini anlamağa, üstünlük və çatışmazlıqları ölçməyə və doğru evi inamla seçməyə kömək edən ağıllı qərar köməkçisidir."
+    "title": "Nekreta – Mənzil barədə daha yaxşı qərarlar ver",
+    "description": "Nekreta prioritetlərini anlamağa, üstünlük və çatışmazlıqları ölçməyə və doğru evi inamla seçməyə kömək edən ağıllı qərar köməkçisidir."
   },
   "common": {
     "skipToContent": "Əsas məzmuna keç"

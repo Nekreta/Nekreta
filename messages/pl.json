@@ -407,7 +407,7 @@
     }
   },
   "recommendations": {
-    "metaTitle": "Twój raport decyzyjny Realt",
+    "metaTitle": "Twój raport decyzyjny Nekreta",
     "metaDescription": "Pełna, zrozumiała analiza Twoich priorytetów, kompromisów i najlepiej dopasowanych nieruchomości.",
     "loading": "Przygotowujemy Twój raport decyzyjny…",
     "missing": {
@@ -895,7 +895,7 @@
       }
     },
     "header": {
-      "eyebrow": "Raport decyzyjny Realt",
+      "eyebrow": "Raport decyzyjny Nekreta",
       "heading": "Twoja decyzja, wyjaśniona",
       "subheading": "Nie strona z ogłoszeniami — pełna, uczciwa analiza tego, czego szukasz, gdzie to się wzajemnie wyklucza i co to oznacza na dłuższą metę.",
       "generatedOn": "Wygenerowano {date}",

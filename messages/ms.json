@@ -2,22 +2,22 @@
   "home": {
     "intro": {
       "heading": "Cari tempat di mana anda rasa dimiliki",
-      "text": "Realt AI diasaskan atas kepercayaan bahawa mencari rumah sepatutnya lebih daripada sekadar mencari tempat tinggal. Ia sepatutnya tentang menemui tempat di mana kehidupan benar-benar boleh berkembang.",
+      "text": "Nekreta diasaskan atas kepercayaan bahawa mencari rumah sepatutnya lebih daripada sekadar mencari tempat tinggal. Ia sepatutnya tentang menemui tempat di mana kehidupan benar-benar boleh berkembang.",
       "scroll": "Tatal ke bawah"
     },
     "hero": {
       "heading": "Sedang mencari rumah baharu? Anda berada di tempat yang betul.",
-      "paragraph1": "Sama ada anda mahu menyewa pangsapuri, membeli rumah pertama atau mencari tempat untuk bermula semula, Realt AI membantu anda sepanjang perjalanan mencari kediaman. Terokai kemungkinan baharu, temui kawasan yang sesuai dengan gaya hidup anda dan dapatkan bantuan mencari rumah yang benar-benar sesuai – bukan sahaja di atas kertas, tetapi juga dalam kehidupan seharian.",
-      "paragraph2": "Dan bahagian terbaik? Realt AI percuma sepenuhnya untuk pencari rumah. Tiada yuran tersembunyi, tiada naik taraf berbayar dan tiada kos tambahan. Kami di sini untuk membantu anda mencari tempat yang tepat – dan ia tidak sepatutnya menelan belanja walau satu sen.",
+      "paragraph1": "Sama ada anda mahu menyewa pangsapuri, membeli rumah pertama atau mencari tempat untuk bermula semula, Nekreta membantu anda sepanjang perjalanan mencari kediaman. Terokai kemungkinan baharu, temui kawasan yang sesuai dengan gaya hidup anda dan dapatkan bantuan mencari rumah yang benar-benar sesuai – bukan sahaja di atas kertas, tetapi juga dalam kehidupan seharian.",
+      "paragraph2": "Dan bahagian terbaik? Nekreta percuma sepenuhnya untuk pencari rumah. Tiada yuran tersembunyi, tiada naik taraf berbayar dan tiada kos tambahan. Kami di sini untuk membantu anda mencari tempat yang tepat – dan ia tidak sepatutnya menelan belanja walau satu sen.",
       "cta": "Cari rumah saya yang seterusnya"
     },
     "showcase": {
-      "label": "Komputer riba dan telefon yang memaparkan perbualan Realt AI yang sama. Seseorang menaip di mana dia mahu tinggal, mendapat padanan 87 peratus dan mengetahui bahawa aplikasi Realt AI hadir pada 15 Februari 2027.",
+      "label": "Komputer riba dan telefon yang memaparkan perbualan Nekreta yang sama. Seseorang menaip di mana dia mahu tinggal, mendapat padanan 87 peratus dan mengetahui bahawa aplikasi Nekreta hadir pada 15 Februari 2027.",
       "newSearch": "Carian baharu",
       "history": "Perbualan terkini",
       "syncedPhone": "Disegerakkan dengan telefon",
       "syncedLaptop": "Disegerakkan dengan komputer riba",
-      "placeholder": "Hantar mesej kepada Realt AI…",
+      "placeholder": "Hantar mesej kepada Nekreta…",
       "bestMatch": "Padanan terbaik",
       "home": "Pangsapuri satu bilik tidur yang cerah dengan balkoni",
       "homeFacts": "Södermalm · 54 m² · 3,950,000 kr",
@@ -26,7 +26,7 @@
         "q2": "Bagus. Anda mahu menyewa atau membeli?",
         "a2": "Membeli, satu bilik tidur dengan balkoni",
         "found": "Saya telah meneliti kediaman dan menemui yang paling sesuai untuk anda.",
-        "app": "Sebenarnya, satu rahsia: Realt AI akan hadir sebagai aplikasi untuk iPhone dan Android pada 15 Februari 2027. 📱"
+        "app": "Sebenarnya, satu rahsia: Nekreta akan hadir sebagai aplikasi untuk iPhone dan Android pada 15 Februari 2027. 📱"
       }
     },
     "about": {
@@ -35,11 +35,11 @@
       "cols": {
         "what": {
           "title": "Apa yang kami lakukan",
-          "text": "Realt AI memahami keperluan, bajet dan kehidupan harian anda, lalu mencari kediaman yang benar-benar sesuai untuk anda. Setiap cadangan diterangkan supaya anda tahu sebabnya."
+          "text": "Nekreta memahami keperluan, bajet dan kehidupan harian anda, lalu mencari kediaman yang benar-benar sesuai untuk anda. Setiap cadangan diterangkan supaya anda tahu sebabnya."
         },
         "money": {
           "title": "Cara kami menjana pendapatan",
-          "text": "Realt AI percuma dan akan kekal percuma untuk pencari rumah. Kami menjana pendapatan melalui kerjasama dengan ejen hartanah dan syarikat perumahan, bukan daripada anda."
+          "text": "Nekreta percuma dan akan kekal percuma untuk pencari rumah. Kami menjana pendapatan melalui kerjasama dengan ejen hartanah dan syarikat perumahan, bukan daripada anda."
         },
         "vision": {
           "title": "Visi kami",
@@ -61,26 +61,26 @@
       "hours": "jam",
       "minutes": "minit",
       "seconds": "saat",
-      "launched": "Realt AI telah dilancarkan.",
+      "launched": "Nekreta telah dilancarkan.",
       "waitlist": {
         "heading": "Sertai senarai menunggu",
-        "description": "Masukkan e-mel anda dan kami akan menghantar satu mesej sahaja apabila Realt AI dilancarkan.",
+        "description": "Masukkan e-mel anda dan kami akan menghantar satu mesej sahaja apabila Nekreta dilancarkan.",
         "placeholder": "Alamat e-mel anda",
         "button": "Sertai",
         "sending": "Sedang menyertai…",
-        "success": "Anda sudah dalam senarai. Kami akan menghantar e-mel apabila Realt AI dilancarkan.",
+        "success": "Anda sudah dalam senarai. Kami akan menghantar e-mel apabila Nekreta dilancarkan.",
         "invalid": "Sila masukkan alamat e-mel yang sah.",
         "error": "Sesuatu tidak kena. Sila cuba lagi.",
         "consent": "Kami hanya menggunakan e-mel anda untuk memaklumkan tentang pelancaran."
       }
     },
     "how": {
-      "heading": "Bagaimana Realt AI berfungsi?",
-      "subheading": "Kebanyakan perkhidmatan carian hanya menunjukkan kediaman. Realt AI bermula dengan anda: ia mempelajari apa yang penting, menimbangnya dengan jujur dan menerangkan setiap cadangan.",
+      "heading": "Bagaimana Nekreta berfungsi?",
+      "subheading": "Kebanyakan perkhidmatan carian hanya menunjukkan kediaman. Nekreta bermula dengan anda: ia mempelajari apa yang penting, menimbangnya dengan jujur dan menerangkan setiap cadangan.",
       "steps": {
         "describe": {
           "title": "Memahami anda dalam bahasa mudah",
-          "description": "Tulis seperti anda bercakap. Realt AI membaca bajet, perjalanan ke tempat kerja, keluasan, gaya hidup dan perkara yang langsung tidak boleh diterima daripada kata-kata anda sendiri, lalu menjadikannya profil yang tersusun."
+          "description": "Tulis seperti anda bercakap. Nekreta membaca bajet, perjalanan ke tempat kerja, keluasan, gaya hidup dan perkara yang langsung tidak boleh diterima daripada kata-kata anda sendiri, lalu menjadikannya profil yang tersusun."
         },
         "weights": {
           "title": "Mempelajari apa yang paling penting",
@@ -88,7 +88,7 @@
         },
         "conflicts": {
           "title": "Mengesan percanggahan sebelum anda",
-          "description": "Apabila dua kehendak bercanggah, Realt AI memberitahu anda serta-merta dan membantu anda memilih, bukannya berpura-pura anda boleh mendapat semuanya."
+          "description": "Apabila dua kehendak bercanggah, Nekreta memberitahu anda serta-merta dan membantu anda memilih, bukannya berpura-pura anda boleh mendapat semuanya."
         },
         "score": {
           "title": "Menilai setiap kediaman secara telus",
@@ -138,7 +138,7 @@
         },
         "report": {
           "title": "Laporan keputusan anda",
-          "text": "Apabila Realt AI mengenali anda, anda mendapat laporan tentang kediaman yang paling sesuai, sebab ia sesuai dan perkara yang mungkin perlu anda kompromi. Simpan atau kongsi dengan orang yang akan tinggal bersama anda.",
+          "text": "Apabila Nekreta mengenali anda, anda mendapat laporan tentang kediaman yang paling sesuai, sebab ia sesuai dan perkara yang mungkin perlu anda kompromi. Simpan atau kongsi dengan orang yang akan tinggal bersama anda.",
           "label": "Laporan keputusan dengan padanan terbaik iaitu pangsapuri dua bilik tidur yang cerah dengan balkoni pada 87%, dengan sebab menyokong dan menentang, serta dua lagi pilihan pada 81% dan 74%.",
           "visual": {
             "save": "Simpan",
@@ -160,7 +160,7 @@
     },
     "finalCta": {
       "heading": "Jadi, apa tunggu lagi? Cari rumah impian anda.",
-      "text": "Hanya perlu beberapa minit untuk memberitahu Realt AI apa yang penting bagi anda. Percuma sepenuhnya, tanpa syarat tersembunyi.",
+      "text": "Hanya perlu beberapa minit untuk memberitahu Nekreta apa yang penting bagi anda. Percuma sepenuhnya, tanpa syarat tersembunyi.",
       "steps": {
         "tell": "Beritahu kami apa yang anda mahu",
         "report": "Dapatkan laporan keputusan anda",
@@ -169,12 +169,12 @@
       "button": "Mula"
     },
     "work": {
-      "heading": "Bekerja dalam bidang hartanah? Lihat Realt AI Work.",
+      "heading": "Bekerja dalam bidang hartanah? Lihat Nekreta Work.",
       "text": "AI yang membantu syarikat hartanah dan pembinaan dalam kerja harian, daripada automasi hingga alat yang lebih pintar. Supaya kerja anda lebih mudah dan pantas.",
-      "text2": "Kebanyakan kerja dalam industri ini dihabiskan untuk tugas yang sama berulang kali: mengumpul maklumat, menyediakan dokumen dan menjawab soalan yang sama. Realt AI Work mengambil alih bahagian itu, supaya anda boleh menumpukan masa kepada perkara yang benar-benar memerlukan anda.",
-      "status": "Sedang dibangunkan: Realt AI Work untuk ejen hartanah",
+      "text2": "Kebanyakan kerja dalam industri ini dihabiskan untuk tugas yang sama berulang kali: mengumpul maklumat, menyediakan dokumen dan menjawab soalan yang sama. Nekreta Work mengambil alih bahagian itu, supaya anda boleh menumpukan masa kepada perkara yang benar-benar memerlukan anda.",
+      "status": "Sedang dibangunkan: Nekreta Work untuk ejen hartanah",
       "tablet": {
-        "label": "Tablet dengan Realt AI Work dalam mesyuarat pelanggan: ejen menaip apa yang dicari pelanggan, Work memilih tiga hartanah pejabat yang paling sesuai dan laporan dihantar kepada pelanggan.",
+        "label": "Tablet dengan Nekreta Work dalam mesyuarat pelanggan: ejen menaip apa yang dicari pelanggan, Work memilih tiga hartanah pejabat yang paling sesuai dan laporan dihantar kepada pelanggan.",
         "office": "Agensi anda",
         "nav": {
           "meeting": "Mesyuarat pelanggan",
@@ -219,7 +219,7 @@
           "text": "Dokumentasi yang lebih pintar dan kurang tugas berulang setiap hari, daripada perancangan hingga penyerahan."
         }
       },
-      "instagram": "Ikuti Realt AI Work di Instagram"
+      "instagram": "Ikuti Nekreta Work di Instagram"
     }
   },
   "nav": {
@@ -227,8 +227,8 @@
     "findMyHome": "Cari rumah saya"
   },
   "footer": {
-    "tagline": "Realt AI membantu anda memahami keutamaan anda sebelum melihat kediaman.",
-    "copyright": "© {year} Realt AI. Hak cipta terpelihara.",
+    "tagline": "Nekreta membantu anda memahami keutamaan anda sebelum melihat kediaman.",
+    "copyright": "© {year} Nekreta. Hak cipta terpelihara.",
     "privacyLink": "Dasar privasi",
     "termsLink": "Terma penggunaan",
     "contactHeading": "Hubungi kami",
@@ -237,8 +237,8 @@
     "legalNav": "Pautan undang-undang"
   },
   "metadata": {
-    "title": "Realt AI – Buat keputusan perumahan yang lebih baik",
-    "description": "Realt AI ialah pembantu keputusan pintar yang membantu anda memahami keutamaan, menimbang kebaikan dan keburukan, serta memilih kediaman yang tepat dengan yakin."
+    "title": "Nekreta – Buat keputusan perumahan yang lebih baik",
+    "description": "Nekreta ialah pembantu keputusan pintar yang membantu anda memahami keutamaan, menimbang kebaikan dan keburukan, serta memilih kediaman yang tepat dengan yakin."
   },
   "common": {
     "skipToContent": "Langkau ke kandungan utama"

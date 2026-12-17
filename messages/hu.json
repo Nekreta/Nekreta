@@ -2,22 +2,22 @@
   "home": {
     "intro": {
       "heading": "Találd meg a helyet, ahová tartozol",
-      "text": "A Realt AI abból a meggyőződésből született, hogy az otthonkeresés több kell legyen, mint egy lakóhely megtalálása. Egy olyan hely felfedezése, ahol az élet valóban kibontakozhat.",
+      "text": "A Nekreta abból a meggyőződésből született, hogy az otthonkeresés több kell legyen, mint egy lakóhely megtalálása. Egy olyan hely felfedezése, ahol az élet valóban kibontakozhat.",
       "scroll": "Görgess lejjebb"
     },
     "hero": {
       "heading": "Új otthont keresel? Jó helyen jársz.",
-      "paragraph1": "Akár lakást bérelnél, akár az első házadat vennéd meg, akár egy új kezdethez keresel helyet, a Realt AI végig segít az úton. Fedezz fel új lehetőségeket, találj az életstílusodhoz illő környékeket, és kapj segítséget egy olyan otthon megtalálásához, amely tényleg hozzád illik – nemcsak papíron, hanem a hétköznapokban is.",
-      "paragraph2": "És a legjobb? A Realt AI teljesen ingyenes a lakáskeresőknek. Nincsenek rejtett díjak, fizetős bővítések vagy extra költségek. Azért vagyunk itt, hogy segítsünk megtalálni a megfelelő helyet – és ez semmibe sem kerülhet neked.",
+      "paragraph1": "Akár lakást bérelnél, akár az első házadat vennéd meg, akár egy új kezdethez keresel helyet, a Nekreta végig segít az úton. Fedezz fel új lehetőségeket, találj az életstílusodhoz illő környékeket, és kapj segítséget egy olyan otthon megtalálásához, amely tényleg hozzád illik – nemcsak papíron, hanem a hétköznapokban is.",
+      "paragraph2": "És a legjobb? A Nekreta teljesen ingyenes a lakáskeresőknek. Nincsenek rejtett díjak, fizetős bővítések vagy extra költségek. Azért vagyunk itt, hogy segítsünk megtalálni a megfelelő helyet – és ez semmibe sem kerülhet neked.",
       "cta": "Következő otthonom keresése"
     },
     "showcase": {
-      "label": "Egy laptop és egy telefon ugyanazzal a Realt AI-csevegéssel. Valaki beírja, hol szeretne lakni, 87 százalékos egyezést kap, és megtudja, hogy a Realt AI alkalmazás 2027. február 15-én érkezik.",
+      "label": "Egy laptop és egy telefon ugyanazzal a Nekreta-csevegéssel. Valaki beírja, hol szeretne lakni, 87 százalékos egyezést kap, és megtudja, hogy a Nekreta alkalmazás 2027. február 15-én érkezik.",
       "newSearch": "Új keresés",
       "history": "Legutóbbi csevegések",
       "syncedPhone": "Szinkronizálva a telefonnal",
       "syncedLaptop": "Szinkronizálva a laptoppal",
-      "placeholder": "Írj a Realt AI-nak…",
+      "placeholder": "Írj a Nekreta-nak…",
       "bestMatch": "Legjobb egyezés",
       "home": "Világos egyszobás lakás erkéllyel",
       "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
@@ -26,7 +26,7 @@
         "q2": "Szuper. Bérelnél vagy vennél?",
         "a2": "Vennék, egy egyszobásat erkéllyel",
         "found": "Átnéztem a lakásokat, és megtaláltam azt, amelyik a legjobban illik hozzád.",
-        "app": "Egyébként egy titok: a Realt AI 2027. február 15-én alkalmazásként érkezik iPhone-ra és Androidra. 📱"
+        "app": "Egyébként egy titok: a Nekreta 2027. február 15-én alkalmazásként érkezik iPhone-ra és Androidra. 📱"
       }
     },
     "about": {
@@ -35,11 +35,11 @@
       "cols": {
         "what": {
           "title": "Mit csinálunk",
-          "text": "A Realt AI megérti az igényeidet, a költségvetésedet és a mindennapjaidat, és megtalálja azokat az otthonokat, amelyek valóban hozzád illenek. Minden ajánlást megindokol, így tudod, miért."
+          "text": "A Nekreta megérti az igényeidet, a költségvetésedet és a mindennapjaidat, és megtalálja azokat az otthonokat, amelyek valóban hozzád illenek. Minden ajánlást megindokol, így tudod, miért."
         },
         "money": {
           "title": "Hogyan keresünk pénzt",
-          "text": "A Realt AI ingyenes a lakáskeresőknek, és az is marad. Ingatlanközvetítőkkel és lakáscégekkel kötött partnerségekből élünk, sosem belőled."
+          "text": "A Nekreta ingyenes a lakáskeresőknek, és az is marad. Ingatlanközvetítőkkel és lakáscégekkel kötött partnerségekből élünk, sosem belőled."
         },
         "vision": {
           "title": "Jövőképünk",
@@ -61,26 +61,26 @@
       "hours": "óra",
       "minutes": "perc",
       "seconds": "másodperc",
-      "launched": "A Realt AI elindult.",
+      "launched": "A Nekreta elindult.",
       "waitlist": {
         "heading": "Iratkozz fel a várólistára",
-        "description": "Add meg az e-mail-címed, és egyetlen üzenetet küldünk, amikor a Realt AI elindul.",
+        "description": "Add meg az e-mail-címed, és egyetlen üzenetet küldünk, amikor a Nekreta elindul.",
         "placeholder": "E-mail-címed",
         "button": "Feliratkozom",
         "sending": "Feliratkozás…",
-        "success": "Rajta vagy a listán. Írunk, amikor a Realt AI elindul.",
+        "success": "Rajta vagy a listán. Írunk, amikor a Nekreta elindul.",
         "invalid": "Adj meg egy érvényes e-mail-címet.",
         "error": "Valami hiba történt. Próbáld újra.",
         "consent": "Az e-mail-címedet csak arra használjuk, hogy értesítsünk az indulásról."
       }
     },
     "how": {
-      "heading": "Hogyan működik a Realt AI?",
-      "subheading": "A legtöbb keresőszolgáltatás csak lakásokat mutat. A Realt AI veled kezdi: megtanulja, mi számít, őszintén súlyozza, és minden ajánlást megindokol.",
+      "heading": "Hogyan működik a Nekreta?",
+      "subheading": "A legtöbb keresőszolgáltatás csak lakásokat mutat. A Nekreta veled kezdi: megtanulja, mi számít, őszintén súlyozza, és minden ajánlást megindokol.",
       "steps": {
         "describe": {
           "title": "Egyszerű szavakkal is megért",
-          "description": "Írj úgy, ahogy beszélsz. A Realt AI a saját szavaidból kiolvassa a költségvetést, az ingázást, a méretet, az életstílust és a kizáró szempontokat, és rendezett profilt készít belőlük."
+          "description": "Írj úgy, ahogy beszélsz. A Nekreta a saját szavaidból kiolvassa a költségvetést, az ingázást, a méretet, az életstílust és a kizáró szempontokat, és rendezett profilt készít belőlük."
         },
         "weights": {
           "title": "Megtanulja, mi a legfontosabb",
@@ -88,7 +88,7 @@
         },
         "conflicts": {
           "title": "Előbb veszi észre az ellentmondásokat, mint te",
-          "description": "Ha két kívánság ellentétes irányba húz, a Realt AI azonnal szól, és segít választani, ahelyett, hogy úgy tenne, mintha mindent megkaphatnál."
+          "description": "Ha két kívánság ellentétes irányba húz, a Nekreta azonnal szól, és segít választani, ahelyett, hogy úgy tenne, mintha mindent megkaphatnál."
         },
         "score": {
           "title": "Átláthatóan értékel minden otthont",
@@ -138,7 +138,7 @@
         },
         "report": {
           "title": "A döntési jelentésed",
-          "text": "Amikor a Realt AI megismert, kapsz egy jelentést a hozzád leginkább illő otthonokról, arról, miért illenek hozzád, és miben kell esetleg kompromisszumot kötnöd. Mentsd el, vagy oszd meg azzal, akivel együtt fogsz lakni.",
+          "text": "Amikor a Nekreta megismert, kapsz egy jelentést a hozzád leginkább illő otthonokról, arról, miért illenek hozzád, és miben kell esetleg kompromisszumot kötnöd. Mentsd el, vagy oszd meg azzal, akivel együtt fogsz lakni.",
           "label": "Egy döntési jelentés, amelyben a legjobb egyezés egy világos, kéthálószobás, erkélyes lakás 87%-kal, a mellette és ellene szóló érvekkel, valamint két további lehetőség 81%-kal és 74%-kal.",
           "visual": {
             "save": "Mentés",
@@ -160,7 +160,7 @@
     },
     "finalCta": {
       "heading": "Mire vársz még? Találd meg álmaid otthonát.",
-      "text": "Pár perc az egész, hogy elmondd a Realt AI-nak, mi számít neked. Teljesen ingyenes, nincs apró betű.",
+      "text": "Pár perc az egész, hogy elmondd a Nekreta-nak, mi számít neked. Teljesen ingyenes, nincs apró betű.",
       "steps": {
         "tell": "Mondd el, mit szeretnél",
         "report": "Kapd meg a döntési jelentésed",
@@ -169,12 +169,12 @@
       "button": "Kezdjük"
     },
     "work": {
-      "heading": "Az ingatlanszakmában dolgozol? Nézd meg a Realt AI Workot.",
+      "heading": "Az ingatlanszakmában dolgozol? Nézd meg a Nekreta Workot.",
       "text": "Mesterséges intelligencia, amely az ingatlan- és építőipari cégeket segíti a napi munkában, az automatizálástól az okosabb eszközökig. Hogy a munkád egyszerűbb és gyorsabb legyen.",
-      "text2": "A szakmában a munka nagy része újra és újra ugyanazokkal a feladatokkal telik: információgyűjtés, dokumentumok összeállítása és ugyanazokra a kérdésekre adott válaszok. A Realt AI Work átveszi ezeket, így az idődet arra fordíthatod, amihez tényleg te kellesz.",
-      "status": "Most készül: Realt AI Work ingatlanközvetítőknek",
+      "text2": "A szakmában a munka nagy része újra és újra ugyanazokkal a feladatokkal telik: információgyűjtés, dokumentumok összeállítása és ugyanazokra a kérdésekre adott válaszok. A Nekreta Work átveszi ezeket, így az idődet arra fordíthatod, amihez tényleg te kellesz.",
+      "status": "Most készül: Nekreta Work ingatlanközvetítőknek",
       "tablet": {
-        "label": "Egy tablet Realt AI Workkel egy ügyféltalálkozón: a közvetítő beírja, mit keres az ügyfél, a Work kiválasztja az iroda három legjobban illő ingatlanát, és a jelentés eljut az ügyfélhez.",
+        "label": "Egy tablet Nekreta Workkel egy ügyféltalálkozón: a közvetítő beírja, mit keres az ügyfél, a Work kiválasztja az iroda három legjobban illő ingatlanát, és a jelentés eljut az ügyfélhez.",
         "office": "Az irodád",
         "nav": {
           "meeting": "Ügyféltalálkozó",
@@ -219,7 +219,7 @@
           "text": "Okosabb dokumentáció és kevesebb ismétlődő feladat a mindennapokban, a tervezéstől az átadásig."
         }
       },
-      "instagram": "Kövesd a Realt AI Workot az Instagramon"
+      "instagram": "Kövesd a Nekreta Workot az Instagramon"
     }
   },
   "nav": {
@@ -227,8 +227,8 @@
     "findMyHome": "Otthonom keresése"
   },
   "footer": {
-    "tagline": "A Realt AI segít megérteni a prioritásaidat, mielőtt lakásokat néznél.",
-    "copyright": "© {year} Realt AI. Minden jog fenntartva.",
+    "tagline": "A Nekreta segít megérteni a prioritásaidat, mielőtt lakásokat néznél.",
+    "copyright": "© {year} Nekreta. Minden jog fenntartva.",
     "privacyLink": "Adatvédelmi irányelvek",
     "termsLink": "Felhasználási feltételek",
     "contactHeading": "Kapcsolat",
@@ -237,8 +237,8 @@
     "legalNav": "Jogi hivatkozások"
   },
   "metadata": {
-    "title": "Realt AI – Hozz jobb lakhatási döntéseket",
-    "description": "A Realt AI egy intelligens döntéstámogató asszisztens, amely segít megérteni a prioritásaidat, mérlegelni az előnyöket és hátrányokat, és magabiztosan kiválasztani a megfelelő otthont."
+    "title": "Nekreta – Hozz jobb lakhatási döntéseket",
+    "description": "A Nekreta egy intelligens döntéstámogató asszisztens, amely segít megérteni a prioritásaidat, mérlegelni az előnyöket és hátrányokat, és magabiztosan kiválasztani a megfelelő otthont."
   },
   "common": {
     "skipToContent": "Ugrás a fő tartalomhoz"

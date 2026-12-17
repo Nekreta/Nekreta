@@ -2,22 +2,22 @@
   "home": {
     "intro": {
       "heading": "Luka esika oyo ozali koyoka ete ezali ya yo",
-      "text": "Realt AI esalemaki na kondima ete koluka ndako esengeli koleka kaka kozwa esika ya kofanda. Esengeli kozala kozwa esika oyo bomoi ekoki kofuluka solo.",
+      "text": "Nekreta esalemaki na kondima ete koluka ndako esengeli koleka kaka kozwa esika ya kofanda. Esengeli kozala kozwa esika oyo bomoi ekoki kofuluka solo.",
       "scroll": "Kitisa na nse"
     },
     "hero": {
       "heading": "Ozali koluka ndako ya sika? Ozali na esika ya malamu.",
-      "paragraph1": "Ezala olingi kofuta ndako, kosomba ndako na yo ya liboso to kozwa esika ya kobanda sika, Realt AI esalisaka yo na mobembo mobimba ya koluka esika ya kofanda. Talá makoki ya sika, luka bisika oyo ekokani na lolenge na yo ya bomoi mpe zwa lisalisi ya kozwa ndako oyo ebongi na yo solo – kaka na mokanda te, kasi mpe na bomoi ya mokolo na mokolo.",
-      "paragraph2": "Mpe eloko ya malamu koleka? Realt AI ezali ofele mobimba mpo na baluki ndako. Mbongo ya kobombama ezali te, bobongisi ya kofuta ezali te mpe mbongo ya kobakisa ezali te. Tozali awa mpo na kosalisa yo ozwa esika oyo ebongi – mpe esengeli te kosala yo ata santime moko.",
+      "paragraph1": "Ezala olingi kofuta ndako, kosomba ndako na yo ya liboso to kozwa esika ya kobanda sika, Nekreta esalisaka yo na mobembo mobimba ya koluka esika ya kofanda. Talá makoki ya sika, luka bisika oyo ekokani na lolenge na yo ya bomoi mpe zwa lisalisi ya kozwa ndako oyo ebongi na yo solo – kaka na mokanda te, kasi mpe na bomoi ya mokolo na mokolo.",
+      "paragraph2": "Mpe eloko ya malamu koleka? Nekreta ezali ofele mobimba mpo na baluki ndako. Mbongo ya kobombama ezali te, bobongisi ya kofuta ezali te mpe mbongo ya kobakisa ezali te. Tozali awa mpo na kosalisa yo ozwa esika oyo ebongi – mpe esengeli te kosala yo ata santime moko.",
       "cta": "Luka ndako na ngai oyo ekolanda"
     },
     "showcase": {
-      "label": "Ordinatere ya maboko mpe telefone oyo emonisi lisolo moko ya Realt AI. Moto moko akomi esika alingi kofanda, azwi bokokani ya 87 na nkama mpe ayebi ete application ya Realt AI ekoya na 15 Février 2027.",
+      "label": "Ordinatere ya maboko mpe telefone oyo emonisi lisolo moko ya Nekreta. Moto moko akomi esika alingi kofanda, azwi bokokani ya 87 na nkama mpe ayebi ete application ya Nekreta ekoya na 15 Février 2027.",
       "newSearch": "Boluki ya sika",
       "history": "Masolo ya sika",
       "syncedPhone": "Ekangisami na telefone",
       "syncedLaptop": "Ekangisami na ordinatere",
-      "placeholder": "Komela Realt AI…",
+      "placeholder": "Komela Nekreta…",
       "bestMatch": "Bokokani ya malamu koleka",
       "home": "Ndako ya pole na shambre moko ya kolala mpe balkó",
       "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
@@ -26,7 +26,7 @@
         "q2": "Malamu mingi. Olingi kofuta to kosomba?",
         "a2": "Kosomba, shambre moko ya kolala na balkó",
         "found": "Natali bandako mpe nazwi oyo ebongi na yo koleka.",
-        "app": "Na nzela, sekele moko: Realt AI ekoya lokola application mpo na iPhone mpe Android na 15 Février 2027. 📱"
+        "app": "Na nzela, sekele moko: Nekreta ekoya lokola application mpo na iPhone mpe Android na 15 Février 2027. 📱"
       }
     },
     "about": {
@@ -35,11 +35,11 @@
       "cols": {
         "what": {
           "title": "Oyo tosalaka",
-          "text": "Realt AI ezali koyeba bamposa na yo, mbongo na yo mpe bomoi na yo ya mokolo na mokolo, mpe ezali koluka bandako oyo ebongi na yo solo. Toli nyonso elimbolami mpo oyeba ntina."
+          "text": "Nekreta ezali koyeba bamposa na yo, mbongo na yo mpe bomoi na yo ya mokolo na mokolo, mpe ezali koluka bandako oyo ebongi na yo solo. Toli nyonso elimbolami mpo oyeba ntina."
         },
         "money": {
           "title": "Ndenge tozwaka mbongo",
-          "text": "Realt AI ezali ofele mpe ekotikala ofele mpo na baluki ndako. Tozwaka mbongo na nzela ya boyokani na bateki bandako mpe bakompanyi ya bandako, epai na yo soki moke te."
+          "text": "Nekreta ezali ofele mpe ekotikala ofele mpo na baluki ndako. Tozwaka mbongo na nzela ya boyokani na bateki bandako mpe bakompanyi ya bandako, epai na yo soki moke te."
         },
         "vision": {
           "title": "Emoneli na biso",
@@ -61,26 +61,26 @@
       "hours": "ngonga",
       "minutes": "miniti",
       "seconds": "sekonde",
-      "launched": "Realt AI efungwami.",
+      "launched": "Nekreta efungwami.",
       "waitlist": {
         "heading": "Kota na liste ya kozela",
-        "description": "Tyá email na yo mpe tokotindela yo nsango moko kaka ntango Realt AI ekofungwama.",
+        "description": "Tyá email na yo mpe tokotindela yo nsango moko kaka ntango Nekreta ekofungwama.",
         "placeholder": "Adrɛsi ya email na yo",
         "button": "Kota",
         "sending": "Ezali kokota…",
-        "success": "Ozali na liste. Tokotindela yo email ntango Realt AI ekofungwama.",
+        "success": "Ozali na liste. Tokotindela yo email ntango Nekreta ekofungwama.",
         "invalid": "Tyá adrɛsi ya email oyo ebongi.",
         "error": "Likambo moko esalemi mabe. Meka lisusu.",
         "consent": "Tosalelaka email na yo kaka mpo na koyebisa yo mpo na kofungola."
       }
     },
     "how": {
-      "heading": "Realt AI esalaka ndenge nini?",
-      "subheading": "Misala mingi ya boluki emonisaka kaka bandako. Realt AI ebandaka na yo: eyekolaka oyo ezali na ntina, emekaka yango na bosembo mpe elimbolaka toli nyonso.",
+      "heading": "Nekreta esalaka ndenge nini?",
+      "subheading": "Misala mingi ya boluki emonisaka kaka bandako. Nekreta ebandaka na yo: eyekolaka oyo ezali na ntina, emekaka yango na bosembo mpe elimbolaka toli nyonso.",
       "steps": {
         "describe": {
           "title": "Esosolaka yo na monoko ya pete",
-          "description": "Koma ndenge ozali koloba. Realt AI etangaka mbongo, mobembo ya kokende mosala, esika, lolenge ya bomoi mpe makambo oyo okondima soki moke te na maloba na yo moko, mpe ebongolaka yango profil oyo ebongisami."
+          "description": "Koma ndenge ozali koloba. Nekreta etangaka mbongo, mobembo ya kokende mosala, esika, lolenge ya bomoi mpe makambo oyo okondima soki moke te na maloba na yo moko, mpe ebongolaka yango profil oyo ebongisami."
         },
         "weights": {
           "title": "Eyekolaka oyo ezali na ntina koleka",
@@ -88,7 +88,7 @@
         },
         "conflicts": {
           "title": "Emonaka bokeseni liboso na yo",
-          "description": "Ntango bamposa mibale ezali kobenda na banzela ekeseni, Realt AI eyebisaka yo mbala moko mpe esalisaka yo opona, na esika ya komimonisa lokola okoki kozwa nyonso."
+          "description": "Ntango bamposa mibale ezali kobenda na banzela ekeseni, Nekreta eyebisaka yo mbala moko mpe esalisaka yo opona, na esika ya komimonisa lokola okoki kozwa nyonso."
         },
         "score": {
           "title": "Epesaka ndako nyonso pwɛ na polele",
@@ -138,7 +138,7 @@
         },
         "report": {
           "title": "Rapport na yo ya mokano",
-          "text": "Ntango Realt AI eyebi yo, okozwa rapport ya bandako oyo ebongi na yo koleka, ntina oyo ebongi mpe esika okoki kosala boyokani. Bomba yango to kabola yango na moto oyo okofanda na ye.",
+          "text": "Ntango Nekreta eyebi yo, okozwa rapport ya bandako oyo ebongi na yo koleka, ntina oyo ebongi mpe esika okoki kosala boyokani. Bomba yango to kabola yango na moto oyo okofanda na ye.",
           "label": "Rapport ya mokano esika bokokani ya malamu koleka ezali ndako ya pole na bashambre mibale ya kolala mpe balkó na 87%, na bantina ya kondima mpe ya koboya, mpe maponi mibale mosusu na 81% mpe 74%.",
           "visual": {
             "save": "Bomba",
@@ -160,7 +160,7 @@
     },
     "finalCta": {
       "heading": "Bongo ozali kozela nini? Luka ndako ya ndoto na yo.",
-      "text": "Ezwaka kaka miniti moke mpo na koyebisa Realt AI oyo ezali na ntina mpo na yo. Ofele mobimba, motambo ezali te.",
+      "text": "Ezwaka kaka miniti moke mpo na koyebisa Nekreta oyo ezali na ntina mpo na yo. Ofele mobimba, motambo ezali te.",
       "steps": {
         "tell": "Yebisa biso oyo olingi",
         "report": "Zwa rapport na yo ya mokano",
@@ -169,12 +169,12 @@
       "button": "Banda"
     },
     "work": {
-      "heading": "Osalaka na mosala ya bandako? Talá Realt AI Work.",
+      "heading": "Osalaka na mosala ya bandako? Talá Nekreta Work.",
       "text": "AI oyo esalisaka bakompanyi ya bandako mpe ya botongi na mosala ya mokolo na mokolo, banda na automatisation tii na bisaleli ya mayele. Mpo mosala na yo ezala pete mpe noki.",
-      "text2": "Mosala mingi na etape oyo ekendaka na misala moko mbala na mbala: kosangisa makambo, kobongisa mikanda mpe koyanola mituna moko. Realt AI Work ezwaka biteni wana, mpo okoka kosalela ntango na yo na makambo oyo esengeli yo solo.",
-      "status": "Sikoyo ezali kosalema: Realt AI Work mpo na bateki bandako",
+      "text2": "Mosala mingi na etape oyo ekendaka na misala moko mbala na mbala: kosangisa makambo, kobongisa mikanda mpe koyanola mituna moko. Nekreta Work ezwaka biteni wana, mpo okoka kosalela ntango na yo na makambo oyo esengeli yo solo.",
+      "status": "Sikoyo ezali kosalema: Nekreta Work mpo na bateki bandako",
       "tablet": {
-        "label": "Tablette na Realt AI Work na likita na mokiliya: moteki akomi oyo mokiliya alukaka, Work eponi biloko misato ya biro oyo ebongi koleka mpe rapport etindami epai ya mokiliya.",
+        "label": "Tablette na Nekreta Work na likita na mokiliya: moteki akomi oyo mokiliya alukaka, Work eponi biloko misato ya biro oyo ebongi koleka mpe rapport etindami epai ya mokiliya.",
         "office": "Agence na yo",
         "nav": {
           "meeting": "Likita na mokiliya",
@@ -219,7 +219,7 @@
           "text": "Mikanda ya mayele mpe misala moke ya kozongela mokolo na mokolo, banda na mwango tii na kopesa."
         }
       },
-      "instagram": "Landa Realt AI Work na Instagram"
+      "instagram": "Landa Nekreta Work na Instagram"
     }
   },
   "nav": {
@@ -227,8 +227,8 @@
     "findMyHome": "Luka ndako na ngai"
   },
   "footer": {
-    "tagline": "Realt AI esalisaka yo ososola makambo oyo otyaka liboso liboso otala bandako.",
-    "copyright": "© {year} Realt AI. Makoki nyonso ebatelami.",
+    "tagline": "Nekreta esalisaka yo ososola makambo oyo otyaka liboso liboso otala bandako.",
+    "copyright": "© {year} Nekreta. Makoki nyonso ebatelami.",
     "privacyLink": "Politiki ya sekele",
     "termsLink": "Mibeko ya kosalela",
     "contactHeading": "Kutana na biso",
@@ -237,8 +237,8 @@
     "legalNav": "Bansinga ya mibeko"
   },
   "metadata": {
-    "title": "Realt AI – Zwa mikano ya malamu mpo na ndako",
-    "description": "Realt AI ezali mosalisi ya mikano ya mayele oyo esalisaka yo ososola makambo oyo otyaka liboso, omeka malamu mpe mabe mpe opona ndako oyo ebongi na elikya."
+    "title": "Nekreta – Zwa mikano ya malamu mpo na ndako",
+    "description": "Nekreta ezali mosalisi ya mikano ya mayele oyo esalisaka yo ososola makambo oyo otyaka liboso, omeka malamu mpe mabe mpe opona ndako oyo ebongi na elikya."
   },
   "common": {
     "skipToContent": "Kende na makambo ya monene"

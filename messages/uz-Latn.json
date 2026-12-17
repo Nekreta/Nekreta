@@ -2,22 +2,22 @@
   "home": {
     "intro": {
       "heading": "O‘zingni uydagidek his qiladigan joyni top",
-      "text": "Realt AI uy qidirish shunchaki yashash uchun joy topishdan ko‘proq bo‘lishi kerak degan ishonch bilan tashkil etilgan. Bu hayot chinakamiga gullab-yashnashi mumkin bo‘lgan joyni kashf etish bo‘lishi kerak.",
+      "text": "Nekreta uy qidirish shunchaki yashash uchun joy topishdan ko‘proq bo‘lishi kerak degan ishonch bilan tashkil etilgan. Bu hayot chinakamiga gullab-yashnashi mumkin bo‘lgan joyni kashf etish bo‘lishi kerak.",
       "scroll": "Pastga aylantir"
     },
     "hero": {
       "heading": "Yangi uy qidiryapsanmi? To‘g‘ri joyga kelding.",
-      "paragraph1": "Kvartira ijaraga olmoqchimisan, birinchi uyingni sotib olmoqchimisan yoki hayotni yangidan boshlash uchun joy qidiryapsanmi, Realt AI uy qidirishning butun yo‘lida senga yordam beradi. Yangi imkoniyatlarni o‘rgan, turmush tarzingga mos mahallalarni top va senga chinakam mos keladigan uyni topishda yordam ol – faqat qog‘ozda emas, kundalik hayotda ham.",
-      "paragraph2": "Eng yaxshisi-chi? Realt AI uy qidiruvchilar uchun mutlaqo bepul. Yashirin to‘lovlar, pullik yangilanishlar va qo‘shimcha xarajatlar yo‘q. Biz senga to‘g‘ri joyni topishda yordam berish uchun shu yerdamiz – va bu senga bir tiyin ham turmasligi kerak.",
+      "paragraph1": "Kvartira ijaraga olmoqchimisan, birinchi uyingni sotib olmoqchimisan yoki hayotni yangidan boshlash uchun joy qidiryapsanmi, Nekreta uy qidirishning butun yo‘lida senga yordam beradi. Yangi imkoniyatlarni o‘rgan, turmush tarzingga mos mahallalarni top va senga chinakam mos keladigan uyni topishda yordam ol – faqat qog‘ozda emas, kundalik hayotda ham.",
+      "paragraph2": "Eng yaxshisi-chi? Nekreta uy qidiruvchilar uchun mutlaqo bepul. Yashirin to‘lovlar, pullik yangilanishlar va qo‘shimcha xarajatlar yo‘q. Biz senga to‘g‘ri joyni topishda yordam berish uchun shu yerdamiz – va bu senga bir tiyin ham turmasligi kerak.",
       "cta": "Keyingi uyimni top"
     },
     "showcase": {
-      "label": "Bir xil Realt AI suhbatini ko‘rsatayotgan noutbuk va telefon. Kimdir qayerda yashashni xohlashini yozadi, 87 foiz moslik oladi va Realt AI ilovasi 2027-yil 15-fevralda chiqishini bilib oladi.",
+      "label": "Bir xil Nekreta suhbatini ko‘rsatayotgan noutbuk va telefon. Kimdir qayerda yashashni xohlashini yozadi, 87 foiz moslik oladi va Nekreta ilovasi 2027-yil 15-fevralda chiqishini bilib oladi.",
       "newSearch": "Yangi qidiruv",
       "history": "So‘nggi suhbatlar",
       "syncedPhone": "Telefon bilan sinxronlandi",
       "syncedLaptop": "Noutbuk bilan sinxronlandi",
-      "placeholder": "Realt AI ga yoz…",
+      "placeholder": "Nekreta ga yoz…",
       "bestMatch": "Eng yaxshi moslik",
       "home": "Balkonli yorug‘ bir xonali kvartira",
       "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
@@ -26,7 +26,7 @@
         "q2": "Ajoyib. Ijaraga olmoqchimisan yoki sotib olmoqchimisan?",
         "a2": "Sotib olish, balkonli bitta yotoqxona",
         "found": "Men uylarni ko‘rib chiqdim va senga eng mosini topdim.",
-        "app": "Aytgancha, bir sir: Realt AI 2027-yil 15-fevralda iPhone va Android uchun ilova sifatida chiqadi. 📱"
+        "app": "Aytgancha, bir sir: Nekreta 2027-yil 15-fevralda iPhone va Android uchun ilova sifatida chiqadi. 📱"
       }
     },
     "about": {
@@ -35,11 +35,11 @@
       "cols": {
         "what": {
           "title": "Biz nima qilamiz",
-          "text": "Realt AI ehtiyojlaring, byudjeting va kundalik hayotingni tushunadi hamda senga chinakam mos keladigan uylarni topadi. Har bir tavsiya tushuntiriladi, shunda sababini bilasan."
+          "text": "Nekreta ehtiyojlaring, byudjeting va kundalik hayotingni tushunadi hamda senga chinakam mos keladigan uylarni topadi. Har bir tavsiya tushuntiriladi, shunda sababini bilasan."
         },
         "money": {
           "title": "Qanday daromad qilamiz",
-          "text": "Realt AI uy qidiruvchilar uchun bepul va bepul bo‘lib qoladi. Biz ko‘chmas mulk agentlari va uy-joy kompaniyalari bilan hamkorlikdan daromad qilamiz, hech qachon sendan emas."
+          "text": "Nekreta uy qidiruvchilar uchun bepul va bepul bo‘lib qoladi. Biz ko‘chmas mulk agentlari va uy-joy kompaniyalari bilan hamkorlikdan daromad qilamiz, hech qachon sendan emas."
         },
         "vision": {
           "title": "Bizning qarashimiz",
@@ -61,26 +61,26 @@
       "hours": "soat",
       "minutes": "daqiqa",
       "seconds": "soniya",
-      "launched": "Realt AI ishga tushdi.",
+      "launched": "Nekreta ishga tushdi.",
       "waitlist": {
         "heading": "Kutish ro‘yxatiga qo‘shil",
-        "description": "Elektron pochtangni kirit, Realt AI ishga tushganda senga faqat bitta xabar yuboramiz.",
+        "description": "Elektron pochtangni kirit, Nekreta ishga tushganda senga faqat bitta xabar yuboramiz.",
         "placeholder": "Elektron pochta manzilingiz",
         "button": "Qo‘shilish",
         "sending": "Qo‘shilmoqda…",
-        "success": "Sen ro‘yxatdasan. Realt AI ishga tushganda senga xat yozamiz.",
+        "success": "Sen ro‘yxatdasan. Nekreta ishga tushganda senga xat yozamiz.",
         "invalid": "To‘g‘ri elektron pochta manzilini kirit.",
         "error": "Nimadir xato ketdi. Qayta urinib ko‘r.",
         "consent": "Pochtangdan faqat ishga tushirish haqida xabar berish uchun foydalanamiz."
       }
     },
     "how": {
-      "heading": "Realt AI qanday ishlaydi?",
-      "subheading": "Aksariyat qidiruv xizmatlari shunchaki uylarni ko‘rsatadi. Realt AI sendan boshlaydi: nima muhimligini o‘rganadi, uni halol baholaydi va har bir tavsiyani tushuntiradi.",
+      "heading": "Nekreta qanday ishlaydi?",
+      "subheading": "Aksariyat qidiruv xizmatlari shunchaki uylarni ko‘rsatadi. Nekreta sendan boshlaydi: nima muhimligini o‘rganadi, uni halol baholaydi va har bir tavsiyani tushuntiradi.",
       "steps": {
         "describe": {
           "title": "Seni oddiy tilda tushunadi",
-          "description": "Gapirgandek yoz. Realt AI sening o‘z so‘zlaringdan byudjet, ishga yo‘l, maydon, turmush tarzi va mutlaqo qabul qilmaydigan narsalaringni aniqlab, ularni tuzilgan profilga aylantiradi."
+          "description": "Gapirgandek yoz. Nekreta sening o‘z so‘zlaringdan byudjet, ishga yo‘l, maydon, turmush tarzi va mutlaqo qabul qilmaydigan narsalaringni aniqlab, ularni tuzilgan profilga aylantiradi."
         },
         "weights": {
           "title": "Eng muhimini o‘rganadi",
@@ -88,7 +88,7 @@
         },
         "conflicts": {
           "title": "Ziddiyatlarni sendan oldin sezadi",
-          "description": "Ikki istak qarama-qarshi tomonga tortganda, Realt AI darhol aytadi va tanlashga yordam beradi, hammasiga ega bo‘lish mumkindek ko‘rsatmaydi."
+          "description": "Ikki istak qarama-qarshi tomonga tortganda, Nekreta darhol aytadi va tanlashga yordam beradi, hammasiga ega bo‘lish mumkindek ko‘rsatmaydi."
         },
         "score": {
           "title": "Har bir uyni shaffof baholaydi",
@@ -138,7 +138,7 @@
         },
         "report": {
           "title": "Qaror hisobotingiz",
-          "text": "Realt AI seni taniganidan keyin senga eng mos uylar, ular nega mos kelishi va qayerda murosaga borishing kerak bo‘lishi mumkinligi haqida hisobot olasan. Uni saqla yoki birga yashaydigan odam bilan ulash.",
+          "text": "Nekreta seni taniganidan keyin senga eng mos uylar, ular nega mos kelishi va qayerda murosaga borishing kerak bo‘lishi mumkinligi haqida hisobot olasan. Uni saqla yoki birga yashaydigan odam bilan ulash.",
           "label": "Eng yaxshi moslik 87% bilan balkonli yorug‘ ikki xonali kvartira bo‘lgan qaror hisoboti, foydasi va zarari sabablari bilan, hamda 81% va 74% bilan yana ikki variant.",
           "visual": {
             "save": "Saqlash",
@@ -160,7 +160,7 @@
     },
     "finalCta": {
       "heading": "Unda nimani kutyapsan? Orzuingdagi uyni top.",
-      "text": "Realt AI ga sen uchun nima muhimligini aytish bir necha daqiqa oladi, xolos. Mutlaqo bepul, yashirin shartlarsiz.",
+      "text": "Nekreta ga sen uchun nima muhimligini aytish bir necha daqiqa oladi, xolos. Mutlaqo bepul, yashirin shartlarsiz.",
       "steps": {
         "tell": "Nima xohlashingni ayt",
         "report": "Qaror hisobotingni ol",
@@ -169,12 +169,12 @@
       "button": "Boshlash"
     },
     "work": {
-      "heading": "Ko‘chmas mulk sohasida ishlaysanmi? Realt AI Work ga qara.",
+      "heading": "Ko‘chmas mulk sohasida ishlaysanmi? Nekreta Work ga qara.",
       "text": "Ko‘chmas mulk va qurilish kompaniyalariga kundalik ishda yordam beradigan sun’iy intellekt, avtomatlashtirishdan aqlliroq vositalargacha. Ishing osonroq va tezroq bo‘lishi uchun.",
-      "text2": "Sohadagi ishning katta qismi bir xil vazifalarga qayta-qayta ketadi: ma’lumot to‘plash, hujjatlar tayyorlash va bir xil savollarga javob berish. Realt AI Work bu qismlarni o‘z zimmasiga oladi, shunda vaqtingni chinakam senga muhtoj ishlarga sarflay olasan.",
-      "status": "Hozir ishlab chiqilmoqda: ko‘chmas mulk agentlari uchun Realt AI Work",
+      "text2": "Sohadagi ishning katta qismi bir xil vazifalarga qayta-qayta ketadi: ma’lumot to‘plash, hujjatlar tayyorlash va bir xil savollarga javob berish. Nekreta Work bu qismlarni o‘z zimmasiga oladi, shunda vaqtingni chinakam senga muhtoj ishlarga sarflay olasan.",
+      "status": "Hozir ishlab chiqilmoqda: ko‘chmas mulk agentlari uchun Nekreta Work",
       "tablet": {
-        "label": "Mijoz bilan uchrashuvda Realt AI Work o‘rnatilgan planshet: agent mijoz nima qidirayotganini yozadi, Work ofisning eng mos uchta obyektini tanlaydi va hisobot mijozga yuboriladi.",
+        "label": "Mijoz bilan uchrashuvda Nekreta Work o‘rnatilgan planshet: agent mijoz nima qidirayotganini yozadi, Work ofisning eng mos uchta obyektini tanlaydi va hisobot mijozga yuboriladi.",
         "office": "Agentliging",
         "nav": {
           "meeting": "Mijoz bilan uchrashuv",
@@ -219,7 +219,7 @@
           "text": "Rejalashtirishdan topshirishgacha, aqlliroq hujjatlashtirish va har kuni kamroq takroriy vazifalar."
         }
       },
-      "instagram": "Realt AI Work ni Instagramda kuzat"
+      "instagram": "Nekreta Work ni Instagramda kuzat"
     }
   },
   "nav": {
@@ -227,8 +227,8 @@
     "findMyHome": "Uyimni top"
   },
   "footer": {
-    "tagline": "Realt AI uylarni ko‘rishdan oldin ustuvorliklaringni tushunishga yordam beradi.",
-    "copyright": "© {year} Realt AI. Barcha huquqlar himoyalangan.",
+    "tagline": "Nekreta uylarni ko‘rishdan oldin ustuvorliklaringni tushunishga yordam beradi.",
+    "copyright": "© {year} Nekreta. Barcha huquqlar himoyalangan.",
     "privacyLink": "Maxfiylik siyosati",
     "termsLink": "Foydalanish shartlari",
     "contactHeading": "Biz bilan bog‘lan",
@@ -237,8 +237,8 @@
     "legalNav": "Huquqiy havolalar"
   },
   "metadata": {
-    "title": "Realt AI – Uy-joy bo‘yicha yaxshiroq qarorlar qabul qil",
-    "description": "Realt AI ustuvorliklaringni tushunishga, afzallik va kamchiliklarni baholashga hamda to‘g‘ri uyni ishonch bilan tanlashga yordam beradigan aqlli qaror yordamchisidir."
+    "title": "Nekreta – Uy-joy bo‘yicha yaxshiroq qarorlar qabul qil",
+    "description": "Nekreta ustuvorliklaringni tushunishga, afzallik va kamchiliklarni baholashga hamda to‘g‘ri uyni ishonch bilan tanlashga yordam beradigan aqlli qaror yordamchisidir."
   },
   "common": {
     "skipToContent": "Asosiy mazmunga o‘tish"

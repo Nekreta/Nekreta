@@ -2,22 +2,22 @@
   "home": {
     "intro": {
       "heading": "Tìm nơi bạn thuộc về",
-      "text": "Realt AI được thành lập với niềm tin rằng tìm nhà không chỉ là tìm một chỗ để ở. Đó phải là việc khám phá một nơi mà cuộc sống thật sự có thể nở hoa.",
+      "text": "Nekreta được thành lập với niềm tin rằng tìm nhà không chỉ là tìm một chỗ để ở. Đó phải là việc khám phá một nơi mà cuộc sống thật sự có thể nở hoa.",
       "scroll": "Cuộn xuống"
     },
     "hero": {
       "heading": "Bạn đang tìm nhà mới? Bạn đã đến đúng nơi.",
-      "paragraph1": "Dù bạn muốn thuê căn hộ, mua ngôi nhà đầu tiên hay tìm một nơi để bắt đầu lại, Realt AI đồng hành cùng bạn trên suốt hành trình tìm nhà. Khám phá những khả năng mới, tìm những khu vực hợp với lối sống của bạn và nhận trợ giúp để tìm một ngôi nhà thật sự phù hợp – không chỉ trên giấy tờ mà cả trong cuộc sống hằng ngày.",
-      "paragraph2": "Điều tuyệt nhất? Realt AI hoàn toàn miễn phí cho người tìm nhà. Không phí ẩn, không nâng cấp trả phí và không chi phí phát sinh. Chúng tôi ở đây để giúp bạn tìm đúng nơi – và điều đó không nên tốn của bạn đồng nào.",
+      "paragraph1": "Dù bạn muốn thuê căn hộ, mua ngôi nhà đầu tiên hay tìm một nơi để bắt đầu lại, Nekreta đồng hành cùng bạn trên suốt hành trình tìm nhà. Khám phá những khả năng mới, tìm những khu vực hợp với lối sống của bạn và nhận trợ giúp để tìm một ngôi nhà thật sự phù hợp – không chỉ trên giấy tờ mà cả trong cuộc sống hằng ngày.",
+      "paragraph2": "Điều tuyệt nhất? Nekreta hoàn toàn miễn phí cho người tìm nhà. Không phí ẩn, không nâng cấp trả phí và không chi phí phát sinh. Chúng tôi ở đây để giúp bạn tìm đúng nơi – và điều đó không nên tốn của bạn đồng nào.",
       "cta": "Tìm ngôi nhà tiếp theo của tôi"
     },
     "showcase": {
-      "label": "Một máy tính xách tay và một điện thoại hiển thị cùng một cuộc trò chuyện Realt AI. Ai đó nhập nơi họ muốn sống, nhận được mức phù hợp 87 phần trăm và biết rằng ứng dụng Realt AI sẽ ra mắt vào ngày 15 tháng 2 năm 2027.",
+      "label": "Một máy tính xách tay và một điện thoại hiển thị cùng một cuộc trò chuyện Nekreta. Ai đó nhập nơi họ muốn sống, nhận được mức phù hợp 87 phần trăm và biết rằng ứng dụng Nekreta sẽ ra mắt vào ngày 15 tháng 2 năm 2027.",
       "newSearch": "Tìm kiếm mới",
       "history": "Cuộc trò chuyện gần đây",
       "syncedPhone": "Đã đồng bộ với điện thoại",
       "syncedLaptop": "Đã đồng bộ với máy tính",
-      "placeholder": "Nhắn tin cho Realt AI…",
+      "placeholder": "Nhắn tin cho Nekreta…",
       "bestMatch": "Phù hợp nhất",
       "home": "Căn hộ một phòng ngủ sáng sủa có ban công",
       "homeFacts": "Södermalm · 54 m² · 3.950.000 kr",
@@ -26,7 +26,7 @@
         "q2": "Tuyệt. Bạn muốn thuê hay mua?",
         "a2": "Mua, căn một phòng ngủ có ban công",
         "found": "Tôi đã xem qua các căn nhà và tìm được căn phù hợp với bạn nhất.",
-        "app": "À, một bí mật nhé: Realt AI sẽ có ứng dụng cho iPhone và Android vào ngày 15 tháng 2 năm 2027. 📱"
+        "app": "À, một bí mật nhé: Nekreta sẽ có ứng dụng cho iPhone và Android vào ngày 15 tháng 2 năm 2027. 📱"
       }
     },
     "about": {
@@ -35,11 +35,11 @@
       "cols": {
         "what": {
           "title": "Chúng tôi làm gì",
-          "text": "Realt AI hiểu nhu cầu, ngân sách và cuộc sống hằng ngày của bạn, rồi tìm những ngôi nhà thật sự phù hợp. Mỗi gợi ý đều được giải thích, để bạn biết vì sao."
+          "text": "Nekreta hiểu nhu cầu, ngân sách và cuộc sống hằng ngày của bạn, rồi tìm những ngôi nhà thật sự phù hợp. Mỗi gợi ý đều được giải thích, để bạn biết vì sao."
         },
         "money": {
           "title": "Chúng tôi kiếm tiền thế nào",
-          "text": "Realt AI đang và sẽ luôn miễn phí cho người tìm nhà. Chúng tôi kiếm tiền từ hợp tác với môi giới bất động sản và công ty nhà ở, không bao giờ từ bạn."
+          "text": "Nekreta đang và sẽ luôn miễn phí cho người tìm nhà. Chúng tôi kiếm tiền từ hợp tác với môi giới bất động sản và công ty nhà ở, không bao giờ từ bạn."
         },
         "vision": {
           "title": "Tầm nhìn của chúng tôi",
@@ -61,26 +61,26 @@
       "hours": "giờ",
       "minutes": "phút",
       "seconds": "giây",
-      "launched": "Realt AI đã ra mắt.",
+      "launched": "Nekreta đã ra mắt.",
       "waitlist": {
         "heading": "Tham gia danh sách chờ",
-        "description": "Nhập email của bạn và chúng tôi sẽ gửi đúng một tin nhắn khi Realt AI ra mắt.",
+        "description": "Nhập email của bạn và chúng tôi sẽ gửi đúng một tin nhắn khi Nekreta ra mắt.",
         "placeholder": "Địa chỉ email của bạn",
         "button": "Tham gia",
         "sending": "Đang tham gia…",
-        "success": "Bạn đã có tên trong danh sách. Chúng tôi sẽ email cho bạn khi Realt AI ra mắt.",
+        "success": "Bạn đã có tên trong danh sách. Chúng tôi sẽ email cho bạn khi Nekreta ra mắt.",
         "invalid": "Vui lòng nhập địa chỉ email hợp lệ.",
         "error": "Đã có lỗi xảy ra. Vui lòng thử lại.",
         "consent": "Chúng tôi chỉ dùng email của bạn để báo tin ra mắt."
       }
     },
     "how": {
-      "heading": "Realt AI hoạt động thế nào?",
-      "subheading": "Hầu hết các công cụ tìm kiếm chỉ cho bạn xem nhà. Realt AI bắt đầu từ bạn: tìm hiểu điều gì quan trọng, cân nhắc một cách trung thực và giải thích mọi gợi ý.",
+      "heading": "Nekreta hoạt động thế nào?",
+      "subheading": "Hầu hết các công cụ tìm kiếm chỉ cho bạn xem nhà. Nekreta bắt đầu từ bạn: tìm hiểu điều gì quan trọng, cân nhắc một cách trung thực và giải thích mọi gợi ý.",
       "steps": {
         "describe": {
           "title": "Hiểu bạn bằng lời nói đơn giản",
-          "description": "Hãy viết như bạn nói. Realt AI đọc từ chính lời bạn ngân sách, quãng đường đi làm, diện tích, lối sống và những điều bạn tuyệt đối không chấp nhận, rồi biến chúng thành một hồ sơ có cấu trúc."
+          "description": "Hãy viết như bạn nói. Nekreta đọc từ chính lời bạn ngân sách, quãng đường đi làm, diện tích, lối sống và những điều bạn tuyệt đối không chấp nhận, rồi biến chúng thành một hồ sơ có cấu trúc."
         },
         "weights": {
           "title": "Hiểu điều gì quan trọng nhất",
@@ -88,7 +88,7 @@
         },
         "conflicts": {
           "title": "Phát hiện mâu thuẫn trước bạn",
-          "description": "Khi hai mong muốn kéo về hai hướng ngược nhau, Realt AI nói ngay và giúp bạn chọn, thay vì giả vờ rằng bạn có thể có tất cả."
+          "description": "Khi hai mong muốn kéo về hai hướng ngược nhau, Nekreta nói ngay và giúp bạn chọn, thay vì giả vờ rằng bạn có thể có tất cả."
         },
         "score": {
           "title": "Chấm điểm mọi ngôi nhà một cách minh bạch",
@@ -138,7 +138,7 @@
         },
         "report": {
           "title": "Báo cáo quyết định của bạn",
-          "text": "Khi Realt AI đã hiểu bạn, bạn nhận được báo cáo về những ngôi nhà phù hợp nhất, vì sao chúng phù hợp và bạn có thể phải nhượng bộ điều gì. Lưu lại hoặc chia sẻ với người sẽ sống cùng bạn.",
+          "text": "Khi Nekreta đã hiểu bạn, bạn nhận được báo cáo về những ngôi nhà phù hợp nhất, vì sao chúng phù hợp và bạn có thể phải nhượng bộ điều gì. Lưu lại hoặc chia sẻ với người sẽ sống cùng bạn.",
           "label": "Một báo cáo quyết định trong đó lựa chọn phù hợp nhất là căn hộ hai phòng ngủ sáng sủa có ban công với 87%, kèm lý do ủng hộ và phản đối, cùng hai lựa chọn khác với 81% và 74%.",
           "visual": {
             "save": "Lưu",
@@ -160,7 +160,7 @@
     },
     "finalCta": {
       "heading": "Vậy bạn còn chờ gì nữa? Hãy tìm ngôi nhà mơ ước.",
-      "text": "Chỉ mất vài phút để cho Realt AI biết điều gì quan trọng với bạn. Hoàn toàn miễn phí, không có điều kiện ẩn.",
+      "text": "Chỉ mất vài phút để cho Nekreta biết điều gì quan trọng với bạn. Hoàn toàn miễn phí, không có điều kiện ẩn.",
       "steps": {
         "tell": "Cho chúng tôi biết bạn muốn gì",
         "report": "Nhận báo cáo quyết định",
@@ -169,12 +169,12 @@
       "button": "Bắt đầu"
     },
     "work": {
-      "heading": "Bạn làm trong ngành bất động sản? Hãy xem Realt AI Work.",
+      "heading": "Bạn làm trong ngành bất động sản? Hãy xem Nekreta Work.",
       "text": "AI giúp các công ty bất động sản và xây dựng trong công việc hằng ngày, từ tự động hóa đến công cụ thông minh hơn. Để công việc của bạn dễ hơn và nhanh hơn.",
-      "text2": "Phần lớn công việc trong ngành là lặp đi lặp lại cùng một việc: thu thập thông tin, soạn hồ sơ và trả lời những câu hỏi giống nhau. Realt AI Work đảm nhận những phần đó, để bạn dành thời gian cho những việc thật sự cần đến bạn.",
-      "status": "Đang phát triển: Realt AI Work cho môi giới bất động sản",
+      "text2": "Phần lớn công việc trong ngành là lặp đi lặp lại cùng một việc: thu thập thông tin, soạn hồ sơ và trả lời những câu hỏi giống nhau. Nekreta Work đảm nhận những phần đó, để bạn dành thời gian cho những việc thật sự cần đến bạn.",
+      "status": "Đang phát triển: Nekreta Work cho môi giới bất động sản",
       "tablet": {
-        "label": "Máy tính bảng chạy Realt AI Work trong buổi gặp khách hàng: môi giới nhập điều khách đang tìm, Work chọn ba bất động sản phù hợp nhất của văn phòng và báo cáo được gửi cho khách.",
+        "label": "Máy tính bảng chạy Nekreta Work trong buổi gặp khách hàng: môi giới nhập điều khách đang tìm, Work chọn ba bất động sản phù hợp nhất của văn phòng và báo cáo được gửi cho khách.",
         "office": "Văn phòng của bạn",
         "nav": {
           "meeting": "Gặp khách hàng",
@@ -219,7 +219,7 @@
           "text": "Hồ sơ thông minh hơn và ít việc lặp lại hơn mỗi ngày, từ lập kế hoạch đến bàn giao."
         }
       },
-      "instagram": "Theo dõi Realt AI Work trên Instagram"
+      "instagram": "Theo dõi Nekreta Work trên Instagram"
     }
   },
   "nav": {
@@ -227,8 +227,8 @@
     "findMyHome": "Tìm nhà của tôi"
   },
   "footer": {
-    "tagline": "Realt AI giúp bạn hiểu các ưu tiên của mình trước khi xem nhà.",
-    "copyright": "© {year} Realt AI. Bảo lưu mọi quyền.",
+    "tagline": "Nekreta giúp bạn hiểu các ưu tiên của mình trước khi xem nhà.",
+    "copyright": "© {year} Nekreta. Bảo lưu mọi quyền.",
     "privacyLink": "Chính sách quyền riêng tư",
     "termsLink": "Điều khoản sử dụng",
     "contactHeading": "Liên hệ",
@@ -237,8 +237,8 @@
     "legalNav": "Liên kết pháp lý"
   },
   "metadata": {
-    "title": "Realt AI – Đưa ra quyết định nhà ở tốt hơn",
-    "description": "Realt AI là trợ lý ra quyết định thông minh giúp bạn hiểu các ưu tiên, cân nhắc ưu nhược điểm và tự tin chọn đúng ngôi nhà."
+    "title": "Nekreta – Đưa ra quyết định nhà ở tốt hơn",
+    "description": "Nekreta là trợ lý ra quyết định thông minh giúp bạn hiểu các ưu tiên, cân nhắc ưu nhược điểm và tự tin chọn đúng ngôi nhà."
   },
   "common": {
     "skipToContent": "Chuyển đến nội dung chính"

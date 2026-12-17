@@ -407,7 +407,7 @@
     }
   },
   "recommendations": {
-    "metaTitle": "تقرير قرار Realt الخاص بك",
+    "metaTitle": "تقرير قرار Nekreta الخاص بك",
     "metaDescription": "تحليل كامل وقابل للتفسير لأولوياتك والمفاضلات والعقارات الأنسب لك.",
     "loading": "جارٍ إعداد تقرير قرارك…",
     "missing": {
@@ -553,7 +553,7 @@
       "bestMatch": "الأنسب",
       "ofCount": "1 من {count} منازل",
       "compareLink": "اعرف السبب، وقارن مع الأخرى ←",
-      "scoreAria": "درجة Realt {score} من 100",
+      "scoreAria": "درجة Nekreta {score} من 100",
       "score": {
         "strong": "تطابق قوي مع ما أخبرتنا به.",
         "partial": "تطابق معقول، مع مفاضلات حقيقية تستحق المراجعة.",
@@ -895,12 +895,12 @@
       }
     },
     "header": {
-      "eyebrow": "تقرير قرار Realt",
+      "eyebrow": "تقرير قرار Nekreta",
       "heading": "قرارك، مشروحًا",
       "subheading": "ليست صفحة إعلانات — بل تحليل كامل وصادق لما تبحث عنه، وأين يتعارض مع نفسه، وما يعنيه على المدى الطويل.",
       "generatedOn": "أُنشئ في {date}",
       "print": "طباعة / حفظ بصيغة PDF",
-      "realtScoreLabel": "درجة Realt",
+      "realtScoreLabel": "درجة Nekreta",
       "realtScoreExplain": {
         "strong": "أفضل منزل متاح لك يناسب ما أخبرتنا به بقوة.",
         "partial": "أفضل منزل متاح لك مناسب بشكل معقول، مع مفاضلات حقيقية تستحق المراجعة.",

@@ -407,7 +407,7 @@
     }
   },
   "recommendations": {
-    "metaTitle": "Vaš Realt izvještaj o odluci",
+    "metaTitle": "Vaš Nekreta izvještaj o odluci",
     "metaDescription": "Potpuna, razumljiva analiza vaših prioriteta, kompromisa i najbolje odgovarajućih nekretnina.",
     "loading": "Pripremamo vaš izvještaj o odluci…",
     "missing": {
@@ -553,7 +553,7 @@
       "bestMatch": "NAJBOLJE PODUDARANJE",
       "ofCount": "1 od {count} domova",
       "compareLink": "Pogledajte zašto i usporedite s ostalima →",
-      "scoreAria": "Realt ocjena {score} od 100",
+      "scoreAria": "Nekreta ocjena {score} od 100",
       "score": {
         "strong": "Snažno podudaranje s onim što ste nam rekli.",
         "partial": "Razumno podudaranje, sa stvarnim kompromisima koje treba razmotriti.",
@@ -895,12 +895,12 @@
       }
     },
     "header": {
-      "eyebrow": "Realt izvještaj o odluci",
+      "eyebrow": "Nekreta izvještaj o odluci",
       "heading": "Vaša odluka, objašnjena",
       "subheading": "Nije stranica s oglasima — nego potpuna, iskrena analiza onoga šta tražite, gdje se to samo sebi proturječi i što to znači dugoročno.",
       "generatedOn": "Izrađeno {date}",
       "print": "Ispis / Sačuvaj kao PDF",
-      "realtScoreLabel": "Realt ocjena",
+      "realtScoreLabel": "Nekreta ocjena",
       "realtScoreExplain": {
         "strong": "Vaše najbolje dostupno podudaranje snažno odgovara onome što ste nam rekli.",
         "partial": "Vaše najbolje dostupno podudaranje razumno odgovara, sa stvarnim kompromisima koje vrijedi razmotriti.",

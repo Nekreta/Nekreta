@@ -2,22 +2,22 @@
   "home": {
     "intro": {
       "heading": "Shaka ahantu wumva ko ari ah'iwawe",
-      "text": "Realt AI yashinzwe ku myizerere y'uko gushaka inzu bikwiye kurenga gushaka aho kuba gusa. Bikwiye kuba ukuvumbura ahantu ubuzima bushobora gutera imbere by'ukuri.",
+      "text": "Nekreta yashinzwe ku myizerere y'uko gushaka inzu bikwiye kurenga gushaka aho kuba gusa. Bikwiye kuba ukuvumbura ahantu ubuzima bushobora gutera imbere by'ukuri.",
       "scroll": "Manuka hasi"
     },
     "hero": {
       "heading": "Urashaka inzu nshya? Uri ahantu hakwiye.",
-      "paragraph1": "Waba ushaka gukodesha inzu, kugura inzu yawe ya mbere cyangwa kubona aho gutangirira bundi bushya, Realt AI igufasha mu rugendo rwose rwo gushaka aho gutura. Shakisha amahirwe mashya, vumbura uturere duhuye n'imibereho yawe kandi ubone ubufasha bwo kubona inzu ikubereye by'ukuri – atari ku mpapuro gusa, ahubwo no mu buzima bwa buri munsi.",
-      "paragraph2": "Kandi icyiza kurusha ibindi? Realt AI ni ubuntu rwose ku bashaka inzu. Nta mafaranga yihishe, nta kuvugurura kwishyurwa kandi nta kiguzi cy'inyongera. Turi hano kugira ngo tugufashe kubona ahantu hakwiye – kandi ntibikwiye kugutwara n'igiceri na kimwe.",
+      "paragraph1": "Waba ushaka gukodesha inzu, kugura inzu yawe ya mbere cyangwa kubona aho gutangirira bundi bushya, Nekreta igufasha mu rugendo rwose rwo gushaka aho gutura. Shakisha amahirwe mashya, vumbura uturere duhuye n'imibereho yawe kandi ubone ubufasha bwo kubona inzu ikubereye by'ukuri – atari ku mpapuro gusa, ahubwo no mu buzima bwa buri munsi.",
+      "paragraph2": "Kandi icyiza kurusha ibindi? Nekreta ni ubuntu rwose ku bashaka inzu. Nta mafaranga yihishe, nta kuvugurura kwishyurwa kandi nta kiguzi cy'inyongera. Turi hano kugira ngo tugufashe kubona ahantu hakwiye – kandi ntibikwiye kugutwara n'igiceri na kimwe.",
       "cta": "Shaka inzu yanjye ikurikira"
     },
     "showcase": {
-      "label": "Mudasobwa igendanwa na telefone byerekana ikiganiro kimwe cya Realt AI. Umuntu yandika aho ashaka gutura, abona ubwuzuzanye bwa 87 ku ijana kandi amenya ko porogaramu ya Realt AI izaza ku wa 15 Gashyantare 2027.",
+      "label": "Mudasobwa igendanwa na telefone byerekana ikiganiro kimwe cya Nekreta. Umuntu yandika aho ashaka gutura, abona ubwuzuzanye bwa 87 ku ijana kandi amenya ko porogaramu ya Nekreta izaza ku wa 15 Gashyantare 2027.",
       "newSearch": "Gushakisha gushya",
       "history": "Ibiganiro bya vuba",
       "syncedPhone": "Byahujwe na telefone",
       "syncedLaptop": "Byahujwe na mudasobwa",
-      "placeholder": "Andikira Realt AI…",
+      "placeholder": "Andikira Nekreta…",
       "bestMatch": "Ihuye cyane",
       "home": "Inzu ifite urumuri y'icyumba kimwe cyo kuraramo ifite balikoni",
       "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
@@ -26,7 +26,7 @@
         "q2": "Ni byiza cyane. Ushaka gukodesha cyangwa kugura?",
         "a2": "Kugura, icyumba kimwe cyo kuraramo gifite balikoni",
         "found": "Narebye amazu kandi nabonye ikubereye kurusha izindi.",
-        "app": "Ikindi, ibanga: Realt AI izaza nka porogaramu ya iPhone na Android ku wa 15 Gashyantare 2027. 📱"
+        "app": "Ikindi, ibanga: Nekreta izaza nka porogaramu ya iPhone na Android ku wa 15 Gashyantare 2027. 📱"
       }
     },
     "about": {
@@ -35,11 +35,11 @@
       "cols": {
         "what": {
           "title": "Ibyo dukora",
-          "text": "Realt AI yumva ibyo ukeneye, ingengo y'imari yawe n'ubuzima bwawe bwa buri munsi, ikabona amazu akubereye by'ukuri. Buri nama irasobanurwa kugira ngo umenye impamvu."
+          "text": "Nekreta yumva ibyo ukeneye, ingengo y'imari yawe n'ubuzima bwawe bwa buri munsi, ikabona amazu akubereye by'ukuri. Buri nama irasobanurwa kugira ngo umenye impamvu."
         },
         "money": {
           "title": "Uko tubona amafaranga",
-          "text": "Realt AI ni ubuntu kandi izakomeza kuba ubuntu ku bashaka inzu. Tubona amafaranga binyuze mu bufatanye n'abakomisiyoneri b'amazu n'ibigo by'imiturire, ntabwo ari wowe na rimwe."
+          "text": "Nekreta ni ubuntu kandi izakomeza kuba ubuntu ku bashaka inzu. Tubona amafaranga binyuze mu bufatanye n'abakomisiyoneri b'amazu n'ibigo by'imiturire, ntabwo ari wowe na rimwe."
         },
         "vision": {
           "title": "Icyerekezo cyacu",
@@ -61,26 +61,26 @@
       "hours": "amasaha",
       "minutes": "iminota",
       "seconds": "amasegonda",
-      "launched": "Realt AI yatangijwe.",
+      "launched": "Nekreta yatangijwe.",
       "waitlist": {
         "heading": "Iyandikishe ku rutonde rwo gutegereza",
-        "description": "Andika imeyili yawe kandi tuzakoherereza ubutumwa bumwe gusa igihe Realt AI izatangizwa.",
+        "description": "Andika imeyili yawe kandi tuzakoherereza ubutumwa bumwe gusa igihe Nekreta izatangizwa.",
         "placeholder": "Aderesi yawe ya imeyili",
         "button": "Iyandikishe",
         "sending": "Biriyandikisha…",
-        "success": "Uri ku rutonde. Tuzakoherereza imeyili igihe Realt AI izatangizwa.",
+        "success": "Uri ku rutonde. Tuzakoherereza imeyili igihe Nekreta izatangizwa.",
         "invalid": "Andika aderesi ya imeyili nyayo.",
         "error": "Hari ikitagenze neza. Ongera ugerageze.",
         "consent": "Dukoresha imeyili yawe gusa kugira ngo tukumenyeshe ibyo gutangizwa."
       }
     },
     "how": {
-      "heading": "Realt AI ikora ite?",
-      "subheading": "Serivisi nyinshi zo gushakisha zikwereka amazu gusa. Realt AI itangirira kuri wowe: yiga ibyingenzi, ikabipima mu kuri kandi igasobanura buri nama.",
+      "heading": "Nekreta ikora ite?",
+      "subheading": "Serivisi nyinshi zo gushakisha zikwereka amazu gusa. Nekreta itangirira kuri wowe: yiga ibyingenzi, ikabipima mu kuri kandi igasobanura buri nama.",
       "steps": {
         "describe": {
           "title": "Ikumva mu rurimi rworoshye",
-          "description": "Andika nk'uko uvuga. Realt AI isoma ingengo y'imari, urugendo rujya ku kazi, umwanya, imibereho n'ibyo udashobora kwemera na gato mu magambo yawe, ikabihindura umwirondoro uteguwe."
+          "description": "Andika nk'uko uvuga. Nekreta isoma ingengo y'imari, urugendo rujya ku kazi, umwanya, imibereho n'ibyo udashobora kwemera na gato mu magambo yawe, ikabihindura umwirondoro uteguwe."
         },
         "weights": {
           "title": "Yiga ibyingenzi kurusha ibindi",
@@ -88,7 +88,7 @@
         },
         "conflicts": {
           "title": "Ibona amakimbirane mbere yawe",
-          "description": "Iyo ibyifuzo bibiri bikurura mu byerekezo bitandukanye, Realt AI ihita ikubwira kandi ikagufasha guhitamo, aho kwigira nk'aho ushobora kubona byose."
+          "description": "Iyo ibyifuzo bibiri bikurura mu byerekezo bitandukanye, Nekreta ihita ikubwira kandi ikagufasha guhitamo, aho kwigira nk'aho ushobora kubona byose."
         },
         "score": {
           "title": "Iha buri nzu amanota mu mucyo",
@@ -138,7 +138,7 @@
         },
         "report": {
           "title": "Raporo yawe y'icyemezo",
-          "text": "Iyo Realt AI ikumenye, ubona raporo y'amazu akubereye kurusha ayandi, impamvu akubereye n'aho ushobora gukenera kwemera ibikubangamira. Yibike cyangwa uyisangize umuntu muzabana.",
+          "text": "Iyo Nekreta ikumenye, ubona raporo y'amazu akubereye kurusha ayandi, impamvu akubereye n'aho ushobora gukenera kwemera ibikubangamira. Yibike cyangwa uyisangize umuntu muzabana.",
           "label": "Raporo y'icyemezo aho ihuye cyane ari inzu ifite urumuri y'ibyumba bibiri byo kuraramo ifite balikoni kuri 87%, n'impamvu zishyigikira n'izirwanya, n'andi mahitamo abiri kuri 81% na 74%.",
           "visual": {
             "save": "Bika",
@@ -160,7 +160,7 @@
     },
     "finalCta": {
       "heading": "None utegereje iki? Shaka inzu y'inzozi zawe.",
-      "text": "Bifata iminota mike gusa kubwira Realt AI ibyingenzi kuri wowe. Ubuntu rwose, nta mutego.",
+      "text": "Bifata iminota mike gusa kubwira Nekreta ibyingenzi kuri wowe. Ubuntu rwose, nta mutego.",
       "steps": {
         "tell": "Tubwire icyo ushaka",
         "report": "Bona raporo yawe y'icyemezo",
@@ -169,12 +169,12 @@
       "button": "Tangira"
     },
     "work": {
-      "heading": "Ukora mu by'amazu? Reba Realt AI Work.",
+      "heading": "Ukora mu by'amazu? Reba Nekreta Work.",
       "text": "AI ifasha ibigo by'amazu n'ubwubatsi mu kazi ka buri munsi, kuva ku kwikoresha kugeza ku bikoresho by'ubwenge. Kugira ngo akazi kawe koroshye kandi kihute.",
-      "text2": "Igice kinini cy'akazi muri uru rwego kijya ku mirimo imwe kenshi: gukusanya amakuru, gutegura inyandiko no gusubiza ibibazo bimwe. Realt AI Work ifata ibyo bice, kugira ngo ubashe gukoresha igihe cyawe ku bigukeneye by'ukuri.",
-      "status": "Ubu irimo gutegurwa: Realt AI Work y'abakomisiyoneri b'amazu",
+      "text2": "Igice kinini cy'akazi muri uru rwego kijya ku mirimo imwe kenshi: gukusanya amakuru, gutegura inyandiko no gusubiza ibibazo bimwe. Nekreta Work ifata ibyo bice, kugira ngo ubashe gukoresha igihe cyawe ku bigukeneye by'ukuri.",
+      "status": "Ubu irimo gutegurwa: Nekreta Work y'abakomisiyoneri b'amazu",
       "tablet": {
-        "label": "Tabuleti ifite Realt AI Work mu nama n'umukiriya: umukomisiyoneri yandika icyo umukiriya ashaka, Work ihitamo imitungo itatu y'ibiro ikwiye kurusha iyindi maze raporo ikoherezwa ku mukiriya.",
+        "label": "Tabuleti ifite Nekreta Work mu nama n'umukiriya: umukomisiyoneri yandika icyo umukiriya ashaka, Work ihitamo imitungo itatu y'ibiro ikwiye kurusha iyindi maze raporo ikoherezwa ku mukiriya.",
         "office": "Ikigo cyawe",
         "nav": {
           "meeting": "Inama n'umukiriya",
@@ -219,7 +219,7 @@
           "text": "Inyandiko z'ubwenge n'imirimo mike isubirwamo buri munsi, kuva ku igenamigambi kugeza ku itangwa."
         }
       },
-      "instagram": "Kurikira Realt AI Work kuri Instagram"
+      "instagram": "Kurikira Nekreta Work kuri Instagram"
     }
   },
   "nav": {
@@ -227,8 +227,8 @@
     "findMyHome": "Shaka inzu yanjye"
   },
   "footer": {
-    "tagline": "Realt AI igufasha kumva ibyo ushyira imbere mbere yo kureba amazu.",
-    "copyright": "© {year} Realt AI. Uburenganzira bwose burabitswe.",
+    "tagline": "Nekreta igufasha kumva ibyo ushyira imbere mbere yo kureba amazu.",
+    "copyright": "© {year} Nekreta. Uburenganzira bwose burabitswe.",
     "privacyLink": "Politiki y'ibanga",
     "termsLink": "Amabwiriza y'imikoreshereze",
     "contactHeading": "Twandikire",
@@ -237,8 +237,8 @@
     "legalNav": "Imiyoboro y'amategeko"
   },
   "metadata": {
-    "title": "Realt AI – Fata ibyemezo byiza ku by'amazu",
-    "description": "Realt AI ni umufasha w'ibyemezo w'ubwenge ugufasha kumva ibyo ushyira imbere, gupima ibyiza n'ibibi no guhitamo inzu ikwiye ufite icyizere."
+    "title": "Nekreta – Fata ibyemezo byiza ku by'amazu",
+    "description": "Nekreta ni umufasha w'ibyemezo w'ubwenge ugufasha kumva ibyo ushyira imbere, gupima ibyiza n'ibibi no guhitamo inzu ikwiye ufite icyizere."
   },
   "common": {
     "skipToContent": "Simbukira ku bikubiyemo by'ingenzi"

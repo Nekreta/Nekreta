@@ -2,22 +2,22 @@
   "home": {
     "intro": {
       "heading": "Panggihan tempat anu anjeun rasa milik anjeun",
-      "text": "Realt AI diadegkeun kalayan kayakinan yén néangan imah kudu leuwih ti saukur manggihan tempat pikeun cicing. Kudu ngeunaan manggihan tempat dimana kahirupan bisa mekar sabenerna.",
+      "text": "Nekreta diadegkeun kalayan kayakinan yén néangan imah kudu leuwih ti saukur manggihan tempat pikeun cicing. Kudu ngeunaan manggihan tempat dimana kahirupan bisa mekar sabenerna.",
       "scroll": "Gulung ka handap"
     },
     "hero": {
       "heading": "Keur néangan imah anyar? Anjeun aya di tempat anu pas.",
-      "paragraph1": "Naha anjeun hayang nyéwa apartemen, meuli imah munggaran atawa manggihan tempat pikeun ngamimitian anyar, Realt AI ngabantu anjeun salila lalampahan néangan tempat cicing. Jelajah kasempetan anyar, panggihan wewengkon anu cocog jeung gaya hirup anjeun sarta meunangkeun bantuan pikeun manggihan imah anu bener-bener pas – lain ngan dina kertas, tapi ogé dina kahirupan sapopoé.",
-      "paragraph2": "Jeung anu pangalusna? Realt AI gratis pisan pikeun anu néangan imah. Euweuh biaya disumputkeun, euweuh paningkatan mayar sarta euweuh biaya tambahan. Kami aya di dieu pikeun ngabantu anjeun manggihan tempat anu pas – sarta éta teu kudu ngaluarkeun duit sapeser ogé.",
+      "paragraph1": "Naha anjeun hayang nyéwa apartemen, meuli imah munggaran atawa manggihan tempat pikeun ngamimitian anyar, Nekreta ngabantu anjeun salila lalampahan néangan tempat cicing. Jelajah kasempetan anyar, panggihan wewengkon anu cocog jeung gaya hirup anjeun sarta meunangkeun bantuan pikeun manggihan imah anu bener-bener pas – lain ngan dina kertas, tapi ogé dina kahirupan sapopoé.",
+      "paragraph2": "Jeung anu pangalusna? Nekreta gratis pisan pikeun anu néangan imah. Euweuh biaya disumputkeun, euweuh paningkatan mayar sarta euweuh biaya tambahan. Kami aya di dieu pikeun ngabantu anjeun manggihan tempat anu pas – sarta éta teu kudu ngaluarkeun duit sapeser ogé.",
       "cta": "Panggihan imah kuring salajengna"
     },
     "showcase": {
-      "label": "Laptop jeung telepon anu némbongkeun obrolan Realt AI anu sarua. Aya jalma ngetik dimana manéhna hayang cicing, meunang kacocogan 87 persén sarta nyaho yén aplikasi Realt AI bakal datang tanggal 15 Pébruari 2027.",
+      "label": "Laptop jeung telepon anu némbongkeun obrolan Nekreta anu sarua. Aya jalma ngetik dimana manéhna hayang cicing, meunang kacocogan 87 persén sarta nyaho yén aplikasi Nekreta bakal datang tanggal 15 Pébruari 2027.",
       "newSearch": "Pamilarian anyar",
       "history": "Obrolan panganyarna",
       "syncedPhone": "Disinkronkeun jeung telepon",
       "syncedLaptop": "Disinkronkeun jeung laptop",
-      "placeholder": "Kirim pesen ka Realt AI…",
+      "placeholder": "Kirim pesen ka Nekreta…",
       "bestMatch": "Pangcocogna",
       "home": "Apartemen caang hiji kamar saré kalayan balkon",
       "homeFacts": "Södermalm · 54 m² · 3.950.000 kr",
@@ -26,7 +26,7 @@
         "q2": "Alus pisan. Anjeun hayang nyéwa atawa meuli?",
         "a2": "Meuli, hiji kamar saré kalayan balkon",
         "found": "Kuring geus mariksa imah-imah sarta manggihan anu pangcocogna pikeun anjeun.",
-        "app": "Ku jalan kitu, hiji rusiah: Realt AI bakal datang salaku aplikasi pikeun iPhone jeung Android tanggal 15 Pébruari 2027. 📱"
+        "app": "Ku jalan kitu, hiji rusiah: Nekreta bakal datang salaku aplikasi pikeun iPhone jeung Android tanggal 15 Pébruari 2027. 📱"
       }
     },
     "about": {
@@ -35,11 +35,11 @@
       "cols": {
         "what": {
           "title": "Naon anu kami lakukeun",
-          "text": "Realt AI ngarti kabutuhan, anggaran jeung kahirupan sapopoé anjeun, sarta manggihan imah anu bener-bener cocog pikeun anjeun. Unggal saran dijelaskeun sangkan anjeun nyaho alesanana."
+          "text": "Nekreta ngarti kabutuhan, anggaran jeung kahirupan sapopoé anjeun, sarta manggihan imah anu bener-bener cocog pikeun anjeun. Unggal saran dijelaskeun sangkan anjeun nyaho alesanana."
         },
         "money": {
           "title": "Kumaha kami meunang duit",
-          "text": "Realt AI gratis sarta bakal tetep gratis pikeun anu néangan imah. Kami meunang duit tina kamitraan jeung agén properti sarta pausahaan perumahan, moal pernah ti anjeun."
+          "text": "Nekreta gratis sarta bakal tetep gratis pikeun anu néangan imah. Kami meunang duit tina kamitraan jeung agén properti sarta pausahaan perumahan, moal pernah ti anjeun."
         },
         "vision": {
           "title": "Visi kami",
@@ -61,26 +61,26 @@
       "hours": "jam",
       "minutes": "menit",
       "seconds": "detik",
-      "launched": "Realt AI geus diluncurkeun.",
+      "launched": "Nekreta geus diluncurkeun.",
       "waitlist": {
         "heading": "Gabung kana daptar antosan",
-        "description": "Asupkeun email anjeun sarta kami bakal ngirim hiji pesen wungkul nalika Realt AI diluncurkeun.",
+        "description": "Asupkeun email anjeun sarta kami bakal ngirim hiji pesen wungkul nalika Nekreta diluncurkeun.",
         "placeholder": "Alamat email anjeun",
         "button": "Gabung",
         "sending": "Keur gabung…",
-        "success": "Anjeun geus aya dina daptar. Kami bakal ngirim email nalika Realt AI diluncurkeun.",
+        "success": "Anjeun geus aya dina daptar. Kami bakal ngirim email nalika Nekreta diluncurkeun.",
         "invalid": "Asupkeun alamat email anu valid.",
         "error": "Aya anu salah. Coba deui.",
         "consent": "Kami ngan ngagunakeun email anjeun pikeun ngabéjaan ngeunaan peluncuran."
       }
     },
     "how": {
-      "heading": "Kumaha Realt AI digawé?",
-      "subheading": "Lolobana layanan pamilarian ngan némbongkeun imah. Realt AI dimimitian ti anjeun: diajar naon anu penting, nimbang sacara jujur sarta ngajelaskeun unggal saran.",
+      "heading": "Kumaha Nekreta digawé?",
+      "subheading": "Lolobana layanan pamilarian ngan némbongkeun imah. Nekreta dimimitian ti anjeun: diajar naon anu penting, nimbang sacara jujur sarta ngajelaskeun unggal saran.",
       "steps": {
         "describe": {
           "title": "Ngarti anjeun dina basa basajan",
-          "description": "Tulis saperti anjeun ngomong. Realt AI maca anggaran, perjalanan ka kantor, rohangan, gaya hirup jeung hal anu pisan teu ditarima tina kecap anjeun sorangan, tuluy dijieun profil anu tertata."
+          "description": "Tulis saperti anjeun ngomong. Nekreta maca anggaran, perjalanan ka kantor, rohangan, gaya hirup jeung hal anu pisan teu ditarima tina kecap anjeun sorangan, tuluy dijieun profil anu tertata."
         },
         "weights": {
           "title": "Diajar naon anu pangpentingna",
@@ -88,7 +88,7 @@
         },
         "conflicts": {
           "title": "Ningali pasualan saméméh anjeun",
-          "description": "Nalika dua kahayang narik ka arah anu béda, Realt AI langsung ngabéjaan sarta ngabantu anjeun milih, tinimbang pura-pura anjeun bisa meunang sagala rupa."
+          "description": "Nalika dua kahayang narik ka arah anu béda, Nekreta langsung ngabéjaan sarta ngabantu anjeun milih, tinimbang pura-pura anjeun bisa meunang sagala rupa."
         },
         "score": {
           "title": "Méré skor unggal imah sacara transparan",
@@ -138,7 +138,7 @@
         },
         "report": {
           "title": "Laporan kaputusan anjeun",
-          "text": "Sanggeus Realt AI wawuh ka anjeun, anjeun meunang laporan imah anu pangcocogna, naha cocog sarta dimana meureun anjeun kudu kompromi. Simpen atawa bagikeun ka jalma anu bakal cicing bareng anjeun.",
+          "text": "Sanggeus Nekreta wawuh ka anjeun, anjeun meunang laporan imah anu pangcocogna, naha cocog sarta dimana meureun anjeun kudu kompromi. Simpen atawa bagikeun ka jalma anu bakal cicing bareng anjeun.",
           "label": "Laporan kaputusan anu pangcocogna nyaéta apartemen caang dua kamar saré kalayan balkon dina 87%, kalayan alesan pro jeung kontra, sarta dua pilihan séjén dina 81% jeung 74%.",
           "visual": {
             "save": "Simpen",
@@ -160,7 +160,7 @@
     },
     "finalCta": {
       "heading": "Jadi, naon anu diantosan? Panggihan imah impian anjeun.",
-      "text": "Ngan butuh sababaraha menit pikeun ngabéjaan Realt AI naon anu penting pikeun anjeun. Gratis pisan, euweuh jebakan.",
+      "text": "Ngan butuh sababaraha menit pikeun ngabéjaan Nekreta naon anu penting pikeun anjeun. Gratis pisan, euweuh jebakan.",
       "steps": {
         "tell": "Béjakeun naon anu anjeun hayangkeun",
         "report": "Kéngingkeun laporan kaputusan anjeun",
@@ -169,12 +169,12 @@
       "button": "Mimitian"
     },
     "work": {
-      "heading": "Damel di bidang properti? Tingali Realt AI Work.",
+      "heading": "Damel di bidang properti? Tingali Nekreta Work.",
       "text": "AI anu ngabantu pausahaan properti jeung konstruksi dina pagawéan sapopoé, ti otomatisasi nepi ka alat anu leuwih pinter. Sangkan pagawéan anjeun leuwih gampang jeung gancang.",
-      "text2": "Lolobana pagawéan di industri ieu béak ku tugas anu sarua deui jeung deui: ngumpulkeun informasi, nyiapkeun dokumén jeung ngajawab patarosan anu sarua. Realt AI Work nyokot alih bagian éta, sangkan anjeun bisa ngagunakeun waktu pikeun hal anu bener-bener butuh anjeun.",
-      "status": "Ayeuna keur dikembangkeun: Realt AI Work pikeun agén properti",
+      "text2": "Lolobana pagawéan di industri ieu béak ku tugas anu sarua deui jeung deui: ngumpulkeun informasi, nyiapkeun dokumén jeung ngajawab patarosan anu sarua. Nekreta Work nyokot alih bagian éta, sangkan anjeun bisa ngagunakeun waktu pikeun hal anu bener-bener butuh anjeun.",
+      "status": "Ayeuna keur dikembangkeun: Nekreta Work pikeun agén properti",
       "tablet": {
-        "label": "Tablet kalayan Realt AI Work dina rapat klien: agén ngetik naon anu dipilarian klien, Work milih tilu properti kantor anu pangcocogna sarta laporanana dikirim ka klien.",
+        "label": "Tablet kalayan Nekreta Work dina rapat klien: agén ngetik naon anu dipilarian klien, Work milih tilu properti kantor anu pangcocogna sarta laporanana dikirim ka klien.",
         "office": "Agénsi anjeun",
         "nav": {
           "meeting": "Rapat klien",
@@ -219,7 +219,7 @@
           "text": "Dokuméntasi anu leuwih pinter jeung tugas anu diulang-ulang leuwih saeutik unggal poé, ti perencanaan nepi ka serah terima."
         }
       },
-      "instagram": "Tuturkeun Realt AI Work di Instagram"
+      "instagram": "Tuturkeun Nekreta Work di Instagram"
     }
   },
   "nav": {
@@ -227,8 +227,8 @@
     "findMyHome": "Panggihan imah kuring"
   },
   "footer": {
-    "tagline": "Realt AI ngabantu anjeun ngarti prioritas anjeun saméméh ningali imah.",
-    "copyright": "© {year} Realt AI. Hak cipta ditangtayungan.",
+    "tagline": "Nekreta ngabantu anjeun ngarti prioritas anjeun saméméh ningali imah.",
+    "copyright": "© {year} Nekreta. Hak cipta ditangtayungan.",
     "privacyLink": "Kawijakan privasi",
     "termsLink": "Sarat pamakéan",
     "contactHeading": "Hubungi kami",
@@ -237,8 +237,8 @@
     "legalNav": "Tumbu hukum"
   },
   "metadata": {
-    "title": "Realt AI – Jieun kaputusan perumahan anu leuwih alus",
-    "description": "Realt AI mangrupa asistén kaputusan anu pinter anu ngabantu anjeun ngarti prioritas, nimbang kaunggulan jeung kakurangan, sarta milih imah anu pas kalayan yakin."
+    "title": "Nekreta – Jieun kaputusan perumahan anu leuwih alus",
+    "description": "Nekreta mangrupa asistén kaputusan anu pinter anu ngabantu anjeun ngarti prioritas, nimbang kaunggulan jeung kakurangan, sarta milih imah anu pas kalayan yakin."
   },
   "common": {
     "skipToContent": "Langsung ka eusi utama"

@@ -2,22 +2,22 @@
   "home": {
     "intro": {
       "heading": "Bakka kee ati kan kee akka taʼe sitti dhagaʼamu argadhu",
-      "text": "Realt AI kan hundeeffame amantii mana barbaaduun iddoo jireenyaa argachuu qofa caaluu qaba jedhuun. Iddoo jireenyi dhugumaan itti guddachuu dandaʼu argachuu taʼuu qaba.",
+      "text": "Nekreta kan hundeeffame amantii mana barbaaduun iddoo jireenyaa argachuu qofa caaluu qaba jedhuun. Iddoo jireenyi dhugumaan itti guddachuu dandaʼu argachuu taʼuu qaba.",
       "scroll": "Gara gadiitti sochoosi"
     },
     "hero": {
       "heading": "Mana haaraa barbaadaa jirtaa? Iddoo sirrii irra jirta.",
-      "paragraph1": "Mana kireeffachuu, mana kee isa jalqabaa bitachuu ykn iddoo haaraatti jalqabdu barbaaduu yoo barbaadde iyyuu, Realt AI imala barbaacha mana jireenyaa guutuu keessatti si gargaara. Carraawwan haaraa qoradhu, naannoowwan akkaataa jireenya keetii wajjin walsimatan argadhu, akkasumas mana dhugumaan siif taʼu argachuuf gargaarsa argadhu – waraqaa irratti qofa osoo hin taane, jireenya guyyaa guyyaa keessattis.",
-      "paragraph2": "Wanti hundarra gaariin hoo? Realt AI warra mana barbaadaniif guutummaatti bilisa. Kaffaltiin dhokataan hin jiru, fooyyessi kaffaltii qabu hin jiru, baasiin dabalataas hin jiru. Nuti iddoo sirrii akka argattu si gargaaruuf asi jirra – kanaafis saantima tokkollee baasuu hin qabdu.",
+      "paragraph1": "Mana kireeffachuu, mana kee isa jalqabaa bitachuu ykn iddoo haaraatti jalqabdu barbaaduu yoo barbaadde iyyuu, Nekreta imala barbaacha mana jireenyaa guutuu keessatti si gargaara. Carraawwan haaraa qoradhu, naannoowwan akkaataa jireenya keetii wajjin walsimatan argadhu, akkasumas mana dhugumaan siif taʼu argachuuf gargaarsa argadhu – waraqaa irratti qofa osoo hin taane, jireenya guyyaa guyyaa keessattis.",
+      "paragraph2": "Wanti hundarra gaariin hoo? Nekreta warra mana barbaadaniif guutummaatti bilisa. Kaffaltiin dhokataan hin jiru, fooyyessi kaffaltii qabu hin jiru, baasiin dabalataas hin jiru. Nuti iddoo sirrii akka argattu si gargaaruuf asi jirra – kanaafis saantima tokkollee baasuu hin qabdu.",
       "cta": "Mana koo itti aanu argadhu"
     },
     "showcase": {
-      "label": "Laaptooppii fi bilbila haasawa Realt AI tokkicha agarsiisan. Namni tokko eessa jiraachuu akka barbaadu barreessa, walsimannaa dhibbeentaa 87 argata, akkasumas appiin Realt AI Guraandhala 15, 2027 akka dhufu baraa.",
+      "label": "Laaptooppii fi bilbila haasawa Nekreta tokkicha agarsiisan. Namni tokko eessa jiraachuu akka barbaadu barreessa, walsimannaa dhibbeentaa 87 argata, akkasumas appiin Nekreta Guraandhala 15, 2027 akka dhufu baraa.",
       "newSearch": "Barbaacha haaraa",
       "history": "Haasawa dhihoo",
       "syncedPhone": "Bilbila wajjin walsimsiifame",
       "syncedLaptop": "Laaptooppii wajjin walsimsiifame",
-      "placeholder": "Realt AI tiif barreessi…",
+      "placeholder": "Nekreta tiif barreessi…",
       "bestMatch": "Walsimannaa caalu",
       "home": "Mana ifaa kutaa ciisichaa tokkoo fi balkoonii qabu",
       "homeFacts": "Södermalm · 54 m² · 3,950,000 kr",
@@ -26,7 +26,7 @@
         "q2": "Baayʼee gaarii. Kireeffachuu moo bitachuu barbaadda?",
         "a2": "Bitachuu, kutaa ciisichaa tokkoo fi balkoonii",
         "found": "Manneen ilaaleen isa siif caalaa walsimatu argadheera.",
-        "app": "Akkasumas, iccitii tokko: Realt AI Guraandhala 15, 2027 appii iPhone fi Android taʼee dhufa. 📱"
+        "app": "Akkasumas, iccitii tokko: Nekreta Guraandhala 15, 2027 appii iPhone fi Android taʼee dhufa. 📱"
       }
     },
     "about": {
@@ -35,11 +35,11 @@
       "cols": {
         "what": {
           "title": "Waan nuti hojjennu",
-          "text": "Realt AI fedhii, baajata fi jireenya guyyaa guyyaa kee hubatee manneen dhugumaan siif taʼan barbaada. Gorsi hundi ni ibsama, maaliif akka taʼe akka beektuuf."
+          "text": "Nekreta fedhii, baajata fi jireenya guyyaa guyyaa kee hubatee manneen dhugumaan siif taʼan barbaada. Gorsi hundi ni ibsama, maaliif akka taʼe akka beektuuf."
         },
         "money": {
           "title": "Akkamitti maallaqa argannu",
-          "text": "Realt AI warra mana barbaadaniif bilisa, bilisa taʼees itti fufa. Nuti hojii waliinii daldaltoota manaa fi dhaabbilee manaa wajjin qabnuun maallaqa argannna, siirraa gonkumaa miti."
+          "text": "Nekreta warra mana barbaadaniif bilisa, bilisa taʼees itti fufa. Nuti hojii waliinii daldaltoota manaa fi dhaabbilee manaa wajjin qabnuun maallaqa argannna, siirraa gonkumaa miti."
         },
         "vision": {
           "title": "Mulʼata keenya",
@@ -61,26 +61,26 @@
       "hours": "saʼaatii",
       "minutes": "daqiiqaa",
       "seconds": "sekondii",
-      "launched": "Realt AI eegaleera.",
+      "launched": "Nekreta eegaleera.",
       "waitlist": {
         "heading": "Tarree eegumsaatti makami",
-        "description": "Imeelii kee galchi, Realt AI yeroo eegalu ergaa tokko qofa siif ergina.",
+        "description": "Imeelii kee galchi, Nekreta yeroo eegalu ergaa tokko qofa siif ergina.",
         "placeholder": "Teessoo imeelii kee",
         "button": "Makami",
         "sending": "Makamaa jira…",
-        "success": "Tarree keessa jirta. Realt AI yeroo eegalu imeelii siif ergina.",
+        "success": "Tarree keessa jirta. Nekreta yeroo eegalu imeelii siif ergina.",
         "invalid": "Maaloo teessoo imeelii sirrii galchi.",
         "error": "Wanti tokko dogoggore. Irra deebiʼii yaali.",
         "consent": "Imeelii kee eegaluu isaa siif beeksisuuf qofa fayyadamna."
       }
     },
     "how": {
-      "heading": "Realt AI akkamitti hojjeta?",
-      "subheading": "Tajaajilli barbaachaa baayʼeen manneen qofa agarsiisu. Realt AI siin jalqaba: waan barbaachisaa taʼe barata, amanamummaan madaala, gorsa hundas ibsa.",
+      "heading": "Nekreta akkamitti hojjeta?",
+      "subheading": "Tajaajilli barbaachaa baayʼeen manneen qofa agarsiisu. Nekreta siin jalqaba: waan barbaachisaa taʼe barata, amanamummaan madaala, gorsa hundas ibsa.",
       "steps": {
         "describe": {
           "title": "Afaan salphaan si hubata",
-          "description": "Akkuma dubbattu barreessi. Realt AI jecha kee irraa baajata, imala hojii, bal'ina, akkaataa jireenyaa fi waan gonkumaa hin fudhanne dubbisee gara piroofaayilii qindaaʼeetti jijjiira."
+          "description": "Akkuma dubbattu barreessi. Nekreta jecha kee irraa baajata, imala hojii, bal'ina, akkaataa jireenyaa fi waan gonkumaa hin fudhanne dubbisee gara piroofaayilii qindaaʼeetti jijjiira."
         },
         "weights": {
           "title": "Waan hundarra barbaachisaa taʼe barata",
@@ -88,7 +88,7 @@
         },
         "conflicts": {
           "title": "Waldhabdee sirra dura arga",
-          "description": "Yeroo fedhiin lama kallattii faallaa harkisan, Realt AI battalumatti sitti hima, filachuuf si gargaara, waan hunda argachuu dandeessa jechuun of fakkeessuu mannaa."
+          "description": "Yeroo fedhiin lama kallattii faallaa harkisan, Nekreta battalumatti sitti hima, filachuuf si gargaara, waan hunda argachuu dandeessa jechuun of fakkeessuu mannaa."
         },
         "score": {
           "title": "Mana hundaaf qabxii iftoominaan kenna",
@@ -138,7 +138,7 @@
         },
         "report": {
           "title": "Gabaasa murtee keetii",
-          "text": "Yeroo Realt AI si beeku, gabaasa manneen siif caalaa taʼanii, maaliif akka taʼan fi eessatti waliigaltee gochuu akka siif barbaachisu argatta. Olkaaʼi ykn nama si wajjin jiraatu wajjin qoodi.",
+          "text": "Yeroo Nekreta si beeku, gabaasa manneen siif caalaa taʼanii, maaliif akka taʼan fi eessatti waliigaltee gochuu akka siif barbaachisu argatta. Olkaaʼi ykn nama si wajjin jiraatu wajjin qoodi.",
           "label": "Gabaasa murtee walsimannaan caalu mana ifaa kutaa ciisichaa lamaa fi balkoonii qabu %87 irratti taʼe, sababa deeggarsaa fi mormii wajjin, akkasumas filannoowwan biroo lama %81 fi %74 irratti.",
           "visual": {
             "save": "Olkaaʼi",
@@ -160,7 +160,7 @@
     },
     "finalCta": {
       "heading": "Egaa maal eegaa jirta? Mana abjuu keetii argadhu.",
-      "text": "Realt AI tiif waan siif barbaachisaa taʼe himuuf daqiiqaa muraasa qofa fudhata. Guutummaatti bilisa, haalli dhokataan hin jiru.",
+      "text": "Nekreta tiif waan siif barbaachisaa taʼe himuuf daqiiqaa muraasa qofa fudhata. Guutummaatti bilisa, haalli dhokataan hin jiru.",
       "steps": {
         "tell": "Waan barbaaddu nutti himi",
         "report": "Gabaasa murtee kee argadhu",
@@ -169,12 +169,12 @@
       "button": "Jalqabi"
     },
     "work": {
-      "heading": "Hojii manaa fi lafaa keessa hojjettaa? Realt AI Work ilaali.",
+      "heading": "Hojii manaa fi lafaa keessa hojjettaa? Nekreta Work ilaali.",
       "text": "AI dhaabbilee manaa fi ijaarsaa hojii guyyaa guyyaa keessatti gargaaru, ofumaan hojjechiisuu irraa hanga meeshaalee ogummaa qabanitti. Akka hojiin kee salphaa fi saffisaa taʼuuf.",
-      "text2": "Hojiin baayʼeen damee kana keessaa hojii wal fakkaatu irra deddeebiin dabra: odeeffannoo funaanuu, sanadoota qopheessuu fi gaaffiiwwan wal fakkaatan deebisuu. Realt AI Work kutaalee sana ni fudhata, akka ati yeroo kee waan dhugumaan si barbaadu irratti oolchituuf.",
-      "status": "Amma qophaaʼaa jira: Realt AI Work daldaltoota manaatiif",
+      "text2": "Hojiin baayʼeen damee kana keessaa hojii wal fakkaatu irra deddeebiin dabra: odeeffannoo funaanuu, sanadoota qopheessuu fi gaaffiiwwan wal fakkaatan deebisuu. Nekreta Work kutaalee sana ni fudhata, akka ati yeroo kee waan dhugumaan si barbaadu irratti oolchituuf.",
+      "status": "Amma qophaaʼaa jira: Nekreta Work daldaltoota manaatiif",
       "tablet": {
-        "label": "Taabileetii Realt AI Work qabu walgaʼii maamilaa irratti: daldalaan waan maamilli barbaadu barreessa, Work qabeenya waajjiraa sadan caalaa walsimatan fila, gabaasni maamilaaf ergama.",
+        "label": "Taabileetii Nekreta Work qabu walgaʼii maamilaa irratti: daldalaan waan maamilli barbaadu barreessa, Work qabeenya waajjiraa sadan caalaa walsimatan fila, gabaasni maamilaaf ergama.",
         "office": "Ejansii kee",
         "nav": {
           "meeting": "Walgaʼii maamilaa",
@@ -219,7 +219,7 @@
           "text": "Sanadeessuu ogummaa qabu fi hojii irra deddeebiʼamu xiqqaa guyyaa guyyaan, karoora irraa hanga dabarsuutti."
         }
       },
-      "instagram": "Realt AI Work Instagram irratti hordofi"
+      "instagram": "Nekreta Work Instagram irratti hordofi"
     }
   },
   "nav": {
@@ -227,8 +227,8 @@
     "findMyHome": "Mana koo argadhu"
   },
   "footer": {
-    "tagline": "Realt AI osoo manneen hin ilaalin dura dursa kee akka hubattu si gargaara.",
-    "copyright": "© {year} Realt AI. Mirgi hundi kan eegamedha.",
+    "tagline": "Nekreta osoo manneen hin ilaalin dura dursa kee akka hubattu si gargaara.",
+    "copyright": "© {year} Nekreta. Mirgi hundi kan eegamedha.",
     "privacyLink": "Imaammata iccitii",
     "termsLink": "Haala itti fayyadamaa",
     "contactHeading": "Nu quunnamaa",
@@ -237,8 +237,8 @@
     "legalNav": "Hidhannoo seeraa"
   },
   "metadata": {
-    "title": "Realt AI – Murtee mana jireenyaa caalaa gaarii godhi",
-    "description": "Realt AI gargaaraa murtee ogummaa qabu kan dursa kee akka hubattu, faayidaa fi miidhaa akka madaaltu fi mana sirrii amanamummaan akka filattu si gargaarudha."
+    "title": "Nekreta – Murtee mana jireenyaa caalaa gaarii godhi",
+    "description": "Nekreta gargaaraa murtee ogummaa qabu kan dursa kee akka hubattu, faayidaa fi miidhaa akka madaaltu fi mana sirrii amanamummaan akka filattu si gargaarudha."
   },
   "common": {
     "skipToContent": "Gara qabiyyee ijootti darbi"

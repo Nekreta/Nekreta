@@ -2,22 +2,22 @@
   "home": {
     "intro": {
       "heading": "Fumana sebaka seo o ikutlwang o le wa teng",
-      "text": "Realt AI e thehilwe ka tumelo ya hore ho batla ntlo ho lokela ho feta ho fumana sebaka sa ho dula feela. Ho lokela ho ba ho fumana sebaka moo bophelo bo ka atlehang ka nnete.",
+      "text": "Nekreta e thehilwe ka tumelo ya hore ho batla ntlo ho lokela ho feta ho fumana sebaka sa ho dula feela. Ho lokela ho ba ho fumana sebaka moo bophelo bo ka atlehang ka nnete.",
       "scroll": "Theosetsa tlase"
     },
     "hero": {
       "heading": "O batla lehae le letjha? O sebakeng se nepahetseng.",
-      "paragraph1": "Ebang o batla ho hira foleto, ho reka ntlo ya hao ya pele kapa ho fumana sebaka sa ho qala botjha, Realt AI e o thusa leetong lohle la ho batla bodulo. Hlahloba menyetla e metjha, fumana dibaka tse lumellanang le mokgwa wa hao wa bophelo, mme o fumane thuso ya ho fumana lehae le o loketseng ka nnete – e seng pampiring feela, empa le bophelong ba letsatsi le letsatsi.",
-      "paragraph2": "Mme ntho e ntle ka ho fetisisa? Realt AI ke mahala ka ho feletseng ho batho ba batlang matlo. Ha ho ditefello tse patilweng, ha ho dintlafatso tse lefellwang ebile ha ho ditjeho tse eketsehileng. Re mona ho o thusa ho fumana sebaka se nepahetseng – mme ha ho a lokela ho o bitsa le sente.",
+      "paragraph1": "Ebang o batla ho hira foleto, ho reka ntlo ya hao ya pele kapa ho fumana sebaka sa ho qala botjha, Nekreta e o thusa leetong lohle la ho batla bodulo. Hlahloba menyetla e metjha, fumana dibaka tse lumellanang le mokgwa wa hao wa bophelo, mme o fumane thuso ya ho fumana lehae le o loketseng ka nnete – e seng pampiring feela, empa le bophelong ba letsatsi le letsatsi.",
+      "paragraph2": "Mme ntho e ntle ka ho fetisisa? Nekreta ke mahala ka ho feletseng ho batho ba batlang matlo. Ha ho ditefello tse patilweng, ha ho dintlafatso tse lefellwang ebile ha ho ditjeho tse eketsehileng. Re mona ho o thusa ho fumana sebaka se nepahetseng – mme ha ho a lokela ho o bitsa le sente.",
       "cta": "Fumana lehae la ka le latelang"
     },
     "showcase": {
-      "label": "Laptop le fono tse bontshang moqoqo o tshwanang wa Realt AI. Motho o thaepa moo a batlang ho dula teng, o fumana ho tshwana ha diperesente tse 87 mme o utlwa hore app ya Realt AI e tla ka la 15 Hlakola 2027.",
+      "label": "Laptop le fono tse bontshang moqoqo o tshwanang wa Nekreta. Motho o thaepa moo a batlang ho dula teng, o fumana ho tshwana ha diperesente tse 87 mme o utlwa hore app ya Nekreta e tla ka la 15 Hlakola 2027.",
       "newSearch": "Patlo e ntjha",
       "history": "Meqoqo ya morao tjena",
       "syncedPhone": "E hokahantswe le fono",
       "syncedLaptop": "E hokahantswe le laptop",
-      "placeholder": "Ngolla Realt AI…",
+      "placeholder": "Ngolla Nekreta…",
       "bestMatch": "Ho tshwana ho hotle ka ho fetisisa",
       "home": "Foleto e kganyang ya kamore e le nngwe ya ho robala e nang le balkoni",
       "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
@@ -26,7 +26,7 @@
         "q2": "Ho hotle. O batla ho hira kapa ho reka?",
         "a2": "Ho reka, kamore e le nngwe ya ho robala e nang le balkoni",
         "found": "Ke shebile matlo mme ke fumane le o loketseng ka ho fetisisa.",
-        "app": "Ha e le hantle, lekunutu: Realt AI e tla e le app ya iPhone le Android ka la 15 Hlakola 2027. 📱"
+        "app": "Ha e le hantle, lekunutu: Nekreta e tla e le app ya iPhone le Android ka la 15 Hlakola 2027. 📱"
       }
     },
     "about": {
@@ -35,11 +35,11 @@
       "cols": {
         "what": {
           "title": "Seo re se etsang",
-          "text": "Realt AI e utlwisisa ditlhoko tsa hao, tekanyetso ya hao le bophelo ba hao ba letsatsi le letsatsi, mme e fumana matlo a o loketseng ka nnete. Tlhahiso e nngwe le e nngwe e a hlaloswa e le hore o tsebe lebaka."
+          "text": "Nekreta e utlwisisa ditlhoko tsa hao, tekanyetso ya hao le bophelo ba hao ba letsatsi le letsatsi, mme e fumana matlo a o loketseng ka nnete. Tlhahiso e nngwe le e nngwe e a hlaloswa e le hore o tsebe lebaka."
         },
         "money": {
           "title": "Kamoo re etsang tjhelete kateng",
-          "text": "Realt AI ke mahala mme e tla dula e le mahala ho batho ba batlang matlo. Re etsa tjhelete ka ditshebedisano le baemedi ba matlo le dikhampani tsa matlo, eseng ho wena ho hang."
+          "text": "Nekreta ke mahala mme e tla dula e le mahala ho batho ba batlang matlo. Re etsa tjhelete ka ditshebedisano le baemedi ba matlo le dikhampani tsa matlo, eseng ho wena ho hang."
         },
         "vision": {
           "title": "Pono ya rona",
@@ -61,26 +61,26 @@
       "hours": "dihora",
       "minutes": "metsotso",
       "seconds": "metsotswana",
-      "launched": "Realt AI e qadile.",
+      "launched": "Nekreta e qadile.",
       "waitlist": {
         "heading": "Kenela lenane la ho emela",
-        "description": "Kenya imeile ya hao mme re tla o romella molaetsa o le mong feela ha Realt AI e qala.",
+        "description": "Kenya imeile ya hao mme re tla o romella molaetsa o le mong feela ha Nekreta e qala.",
         "placeholder": "Aterese ya hao ya imeile",
         "button": "Kenela",
         "sending": "E a kenela…",
-        "success": "O lenaneng. Re tla o romella imeile ha Realt AI e qala.",
+        "success": "O lenaneng. Re tla o romella imeile ha Nekreta e qala.",
         "invalid": "Ka kopo kenya aterese ya imeile e nepahetseng.",
         "error": "Ho na le ho hong ho sa tsamaeang hantle. Leka hape.",
         "consent": "Re sebedisa imeile ya hao feela ho o tsebisa ka ho qalwa."
       }
     },
     "how": {
-      "heading": "Realt AI e sebetsa jwang?",
-      "subheading": "Ditshebeletso tse ngata tsa patlo di o bontsha matlo feela. Realt AI e qala ka wena: e ithuta se bohlokwa, e se lekanya ka botshepehi mme e hlalose tlhahiso e nngwe le e nngwe.",
+      "heading": "Nekreta e sebetsa jwang?",
+      "subheading": "Ditshebeletso tse ngata tsa patlo di o bontsha matlo feela. Nekreta e qala ka wena: e ithuta se bohlokwa, e se lekanya ka botshepehi mme e hlalose tlhahiso e nngwe le e nngwe.",
       "steps": {
         "describe": {
           "title": "E o utlwisisa ka puo e bonolo",
-          "description": "Ngola kamoo o buang kateng. Realt AI e bala tekanyetso, leeto la ho ya mosebetsing, sebaka, mokgwa wa bophelo le dintho tseo o sa di amoheleng ho hang mantsweng a hao, mme e di etsa profaele e hlophisitsweng."
+          "description": "Ngola kamoo o buang kateng. Nekreta e bala tekanyetso, leeto la ho ya mosebetsing, sebaka, mokgwa wa bophelo le dintho tseo o sa di amoheleng ho hang mantsweng a hao, mme e di etsa profaele e hlophisitsweng."
         },
         "weights": {
           "title": "E ithuta se bohlokwa ka ho fetisisa",
@@ -88,7 +88,7 @@
         },
         "conflicts": {
           "title": "E bona dikgohlano pele ho wena",
-          "description": "Ha ditakatso tse pedi di hulela ka mahlakoreng a fapaneng, Realt AI e o bolella hanghang mme e o thuse ho kgetha, ho ena le ho iketsa eka o ka fumana tsohle."
+          "description": "Ha ditakatso tse pedi di hulela ka mahlakoreng a fapaneng, Nekreta e o bolella hanghang mme e o thuse ho kgetha, ho ena le ho iketsa eka o ka fumana tsohle."
         },
         "score": {
           "title": "E fa ntlo e nngwe le e nngwe dintlha ka ho hlaka",
@@ -138,7 +138,7 @@
         },
         "report": {
           "title": "Tlaleho ya hao ya qeto",
-          "text": "Ha Realt AI e o tseba, o fumana tlaleho ya matlo a o loketseng ka ho fetisisa, hore na hobaneng a lokile le moo o ka hlokang ho inehela teng. E boloke kapa o e arolelane le motho eo o tla dula le yena.",
+          "text": "Ha Nekreta e o tseba, o fumana tlaleho ya matlo a o loketseng ka ho fetisisa, hore na hobaneng a lokile le moo o ka hlokang ho inehela teng. E boloke kapa o e arolelane le motho eo o tla dula le yena.",
           "label": "Tlaleho ya qeto moo ho tshwana ho hotle ka ho fetisisa e leng foleto e kganyang ya dikamore tse pedi tsa ho robala e nang le balkoni ho 87%, ka mabaka a ho tshehetsa le ho hanyetsa, le dikgetho tse ding tse pedi ho 81% le 74%.",
           "visual": {
             "save": "Boloka",
@@ -160,7 +160,7 @@
     },
     "finalCta": {
       "heading": "Jwale o emetse eng? Fumana lehae la ditoro tsa hao.",
-      "text": "Ho nka metsotso e seng mekae feela ho bolella Realt AI se bohlokwa ho wena. Mahala ka ho feletseng, ha ho maqiti.",
+      "text": "Ho nka metsotso e seng mekae feela ho bolella Nekreta se bohlokwa ho wena. Mahala ka ho feletseng, ha ho maqiti.",
       "steps": {
         "tell": "Re bolelle seo o se batlang",
         "report": "Fumana tlaleho ya hao ya qeto",
@@ -169,12 +169,12 @@
       "button": "Qala"
     },
     "work": {
-      "heading": "O sebetsa lefapheng la matlo? Sheba Realt AI Work.",
+      "heading": "O sebetsa lefapheng la matlo? Sheba Nekreta Work.",
       "text": "AI e thusang dikhampani tsa matlo le kaho mosebetsing wa letsatsi le letsatsi, ho tloha ho itsamaiseng ho isa ho disebediswa tse bohlale. E le hore mosebetsi wa hao o be bonolo le ho potlaka.",
-      "text2": "Boholo ba mosebetsi lefapheng lena bo ya mesebetsing e tshwanang kgafetsa: ho bokella tlhahisoleseding, ho lokisa ditokomane le ho araba dipotso tse tshwanang. Realt AI Work e nka dikarolo tseo, e le hore o ka sebedisa nako ya hao ho se o hlokang ka nnete.",
-      "status": "Jwale e ntse e ntlafatswa: Realt AI Work bakeng sa baemedi ba matlo",
+      "text2": "Boholo ba mosebetsi lefapheng lena bo ya mesebetsing e tshwanang kgafetsa: ho bokella tlhahisoleseding, ho lokisa ditokomane le ho araba dipotso tse tshwanang. Nekreta Work e nka dikarolo tseo, e le hore o ka sebedisa nako ya hao ho se o hlokang ka nnete.",
+      "status": "Jwale e ntse e ntlafatswa: Nekreta Work bakeng sa baemedi ba matlo",
       "tablet": {
-        "label": "Tablete e nang le Realt AI Work sebokeng le moreki: moemedi o thaepa seo moreki a se batlang, Work e kgetha thepa e meraro ya ofisi e loketseng ka ho fetisisa mme tlaleho e romelwa ho moreki.",
+        "label": "Tablete e nang le Nekreta Work sebokeng le moreki: moemedi o thaepa seo moreki a se batlang, Work e kgetha thepa e meraro ya ofisi e loketseng ka ho fetisisa mme tlaleho e romelwa ho moreki.",
         "office": "Ejensi ya hao",
         "nav": {
           "meeting": "Seboka le moreki",
@@ -219,7 +219,7 @@
           "text": "Ditokomane tse bohlale le mesebetsi e mmalwa e iphetang letsatsi le leng le le leng, ho tloha moralong ho isa ho nehelaneng."
         }
       },
-      "instagram": "Latela Realt AI Work ho Instagram"
+      "instagram": "Latela Nekreta Work ho Instagram"
     }
   },
   "nav": {
@@ -227,8 +227,8 @@
     "findMyHome": "Fumana lehae la ka"
   },
   "footer": {
-    "tagline": "Realt AI e o thusa ho utlwisisa dintho tseo o di beang pele pele o sheba matlo.",
-    "copyright": "© {year} Realt AI. Ditokelo tsohle di sireleditswe.",
+    "tagline": "Nekreta e o thusa ho utlwisisa dintho tseo o di beang pele pele o sheba matlo.",
+    "copyright": "© {year} Nekreta. Ditokelo tsohle di sireleditswe.",
     "privacyLink": "Leano la lekunutu",
     "termsLink": "Dipehelo tsa tshebediso",
     "contactHeading": "Ikopanye le rona",
@@ -237,8 +237,8 @@
     "legalNav": "Dihokelo tsa molao"
   },
   "metadata": {
-    "title": "Realt AI – Etsa diqeto tse betere tsa matlo",
-    "description": "Realt AI ke mothusi wa diqeto ya bohlale ya o thusang ho utlwisisa dintho tseo o di beang pele, ho lekanya melemo le mathata le ho kgetha lehae le nepahetseng ka boitshepo."
+    "title": "Nekreta – Etsa diqeto tse betere tsa matlo",
+    "description": "Nekreta ke mothusi wa diqeto ya bohlale ya o thusang ho utlwisisa dintho tseo o di beang pele, ho lekanya melemo le mathata le ho kgetha lehae le nepahetseng ka boitshepo."
   },
   "common": {
     "skipToContent": "Tlolela dikahare tse ka sehloohong"

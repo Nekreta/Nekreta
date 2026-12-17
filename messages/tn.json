@@ -2,22 +2,22 @@
   "home": {
     "intro": {
       "heading": "Bona lefelo le o ikutlwang o le wa lone",
-      "text": "Realt AI e tlhomilwe ka tumelo ya gore go batla ntlo go tshwanetse go feta go bona lefelo la go nna fela. Go tshwanetse go nna ka go bona lefelo le botshelo bo ka atlegang mo go lone tota.",
+      "text": "Nekreta e tlhomilwe ka tumelo ya gore go batla ntlo go tshwanetse go feta go bona lefelo la go nna fela. Go tshwanetse go nna ka go bona lefelo le botshelo bo ka atlegang mo go lone tota.",
       "scroll": "Sutisetsa kwa tlase"
     },
     "hero": {
       "heading": "O batla legae le lesha? O mo lefelong le le siameng.",
-      "paragraph1": "Le fa o batla go hira foleti, go reka ntlo ya gago ya ntlha kgotsa go bona lefelo la go simolola sesha, Realt AI e go thusa mo loetong lotlhe lwa go batla bonno. Tlhotlhomisa ditšhono tse dintšhwa, bona mafelo a a dumalanang le tsela ya gago ya botshelo, mme o bone thuso ya go bona legae le le go siametseng tota – e seng mo pampiring fela, mme le mo botshelong jwa letsatsi le letsatsi.",
-      "paragraph2": "Mme selo se se gaisang? Realt AI ke mahala ka botlalo go batho ba ba batlang matlo. Ga go na dituelo tse di fitlhegileng, ga go na dikgodiso tse di duelelwang e bile ga go na ditshenyegelo tse di oketsegileng. Re fano go go thusa go bona lefelo le le siameng – mme ga go a tshwanela go go tura le fa e le sente.",
+      "paragraph1": "Le fa o batla go hira foleti, go reka ntlo ya gago ya ntlha kgotsa go bona lefelo la go simolola sesha, Nekreta e go thusa mo loetong lotlhe lwa go batla bonno. Tlhotlhomisa ditšhono tse dintšhwa, bona mafelo a a dumalanang le tsela ya gago ya botshelo, mme o bone thuso ya go bona legae le le go siametseng tota – e seng mo pampiring fela, mme le mo botshelong jwa letsatsi le letsatsi.",
+      "paragraph2": "Mme selo se se gaisang? Nekreta ke mahala ka botlalo go batho ba ba batlang matlo. Ga go na dituelo tse di fitlhegileng, ga go na dikgodiso tse di duelelwang e bile ga go na ditshenyegelo tse di oketsegileng. Re fano go go thusa go bona lefelo le le siameng – mme ga go a tshwanela go go tura le fa e le sente.",
       "cta": "Bona legae la me le le latelang"
     },
     "showcase": {
-      "label": "Laptop le founu tse di bontshang puisano e e tshwanang ya Realt AI. Motho o kwala kwa a batlang go nna teng, o bona tshwano ya diperesente di le 87 mme o utlwa gore app ya Realt AI e tla ka di 15 Tlhakole 2027.",
+      "label": "Laptop le founu tse di bontshang puisano e e tshwanang ya Nekreta. Motho o kwala kwa a batlang go nna teng, o bona tshwano ya diperesente di le 87 mme o utlwa gore app ya Nekreta e tla ka di 15 Tlhakole 2027.",
       "newSearch": "Patlo e ntšhwa",
       "history": "Dipuisano tsa bosheng",
       "syncedPhone": "E tsamaisanngwe le founu",
       "syncedLaptop": "E tsamaisanngwe le laptop",
-      "placeholder": "Kwalela Realt AI…",
+      "placeholder": "Kwalela Nekreta…",
       "bestMatch": "Tshwano e e gaisang",
       "home": "Foleti e e phatsimang ya phaposi e le nngwe ya borobalo e e nang le balkoni",
       "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
@@ -26,7 +26,7 @@
         "q2": "Go siame thata. O batla go hira kgotsa go reka?",
         "a2": "Go reka, phaposi e le nngwe ya borobalo e e nang le balkoni",
         "found": "Ke lebile matlo mme ke bone le le go siametseng go gaisa.",
-        "app": "Ka tsela, sephiri: Realt AI e tla jaaka app ya iPhone le Android ka di 15 Tlhakole 2027. 📱"
+        "app": "Ka tsela, sephiri: Nekreta e tla jaaka app ya iPhone le Android ka di 15 Tlhakole 2027. 📱"
       }
     },
     "about": {
@@ -35,11 +35,11 @@
       "cols": {
         "what": {
           "title": "Se re se dirang",
-          "text": "Realt AI e tlhaloganya ditlhokego tsa gago, tekanyetsokabo ya gago le botshelo jwa gago jwa letsatsi le letsatsi, mme e bona matlo a a go siametseng tota. Tshitshinyo nngwe le nngwe e a tlhalosiwa gore o itse lebaka."
+          "text": "Nekreta e tlhaloganya ditlhokego tsa gago, tekanyetsokabo ya gago le botshelo jwa gago jwa letsatsi le letsatsi, mme e bona matlo a a go siametseng tota. Tshitshinyo nngwe le nngwe e a tlhalosiwa gore o itse lebaka."
         },
         "money": {
           "title": "Tsela e re dirang madi ka yone",
-          "text": "Realt AI ke mahala mme e tla nna e le mahala go batho ba ba batlang matlo. Re dira madi ka tirisanommogo le baemedi ba matlo le dikhampani tsa matlo, e seng mo go wena le ka motlha."
+          "text": "Nekreta ke mahala mme e tla nna e le mahala go batho ba ba batlang matlo. Re dira madi ka tirisanommogo le baemedi ba matlo le dikhampani tsa matlo, e seng mo go wena le ka motlha."
         },
         "vision": {
           "title": "Ponelopele ya rona",
@@ -61,26 +61,26 @@
       "hours": "diura",
       "minutes": "metsotso",
       "seconds": "metsotswana",
-      "launched": "Realt AI e simolotse.",
+      "launched": "Nekreta e simolotse.",
       "waitlist": {
         "heading": "Tsena mo lenaaneng la go leta",
-        "description": "Tsenya imeile ya gago mme re tla go romelela molaetsa o le mongwe fela fa Realt AI e simolola.",
+        "description": "Tsenya imeile ya gago mme re tla go romelela molaetsa o le mongwe fela fa Nekreta e simolola.",
         "placeholder": "Aterese ya gago ya imeile",
         "button": "Tsena",
         "sending": "E a tsena…",
-        "success": "O mo lenaaneng. Re tla go romelela imeile fa Realt AI e simolola.",
+        "success": "O mo lenaaneng. Re tla go romelela imeile fa Nekreta e simolola.",
         "invalid": "Tsweetswee tsenya aterese ya imeile e e siameng.",
         "error": "Sengwe ga se a tsamaya sentle. Leka gape.",
         "consent": "Re dirisa imeile ya gago fela go go itsise ka go simololwa."
       }
     },
     "how": {
-      "heading": "Realt AI e dira jang?",
-      "subheading": "Ditirelo di le dintsi tsa patlo di go bontsha matlo fela. Realt AI e simolola ka wena: e ithuta se se botlhokwa, e se lekanya ka boikanyego mme e tlhalose tshitshinyo nngwe le nngwe.",
+      "heading": "Nekreta e dira jang?",
+      "subheading": "Ditirelo di le dintsi tsa patlo di go bontsha matlo fela. Nekreta e simolola ka wena: e ithuta se se botlhokwa, e se lekanya ka boikanyego mme e tlhalose tshitshinyo nngwe le nngwe.",
       "steps": {
         "describe": {
           "title": "E go tlhaloganya ka puo e e motlhofo",
-          "description": "Kwala jaaka o bua. Realt AI e bala tekanyetsokabo, loeto lwa go ya kwa tirong, lefelo, tsela ya botshelo le dilo tse o sa di amogeleng gotlhelele mo mafokong a gago, mme e di dira porofaele e e rulaganeng."
+          "description": "Kwala jaaka o bua. Nekreta e bala tekanyetsokabo, loeto lwa go ya kwa tirong, lefelo, tsela ya botshelo le dilo tse o sa di amogeleng gotlhelele mo mafokong a gago, mme e di dira porofaele e e rulaganeng."
         },
         "weights": {
           "title": "E ithuta se se botlhokwa go gaisa",
@@ -88,7 +88,7 @@
         },
         "conflicts": {
           "title": "E bona dikgotlhang pele ga gago",
-          "description": "Fa dikeletso di le pedi di goga ka ditsela tse di farologaneng, Realt AI e go bolelela ka bonako mme e go thuse go tlhopha, go na le go itira jaaka o ka bona sengwe le sengwe."
+          "description": "Fa dikeletso di le pedi di goga ka ditsela tse di farologaneng, Nekreta e go bolelela ka bonako mme e go thuse go tlhopha, go na le go itira jaaka o ka bona sengwe le sengwe."
         },
         "score": {
           "title": "E naya ntlo nngwe le nngwe maduo ka go bonala",
@@ -138,7 +138,7 @@
         },
         "report": {
           "title": "Pegelo ya gago ya tshwetso",
-          "text": "Fa Realt AI e go itse, o bona pegelo ya matlo a a go siametseng go gaisa, gore ke ka ntlha yang a siame le kwa o ka tlhokang go ineela teng. E boloke kgotsa o e abelane le motho yo o tla nnang le ene.",
+          "text": "Fa Nekreta e go itse, o bona pegelo ya matlo a a go siametseng go gaisa, gore ke ka ntlha yang a siame le kwa o ka tlhokang go ineela teng. E boloke kgotsa o e abelane le motho yo o tla nnang le ene.",
           "label": "Pegelo ya tshwetso fa tshwano e e gaisang e leng foleti e e phatsimang ya diphaposi di le pedi tsa borobalo e e nang le balkoni ka 87%, ka mabaka a go tshegetsa le go ganetsa, le dikgetho tse dingwe di le pedi ka 81% le 74%.",
           "visual": {
             "save": "Boloka",
@@ -160,7 +160,7 @@
     },
     "finalCta": {
       "heading": "Jaanong o emetse eng? Bona legae la ditoro tsa gago.",
-      "text": "Go tsaya metsotso e se kae fela go bolelela Realt AI se se botlhokwa mo go wena. Mahala ka botlalo, ga go na maretlwa.",
+      "text": "Go tsaya metsotso e se kae fela go bolelela Nekreta se se botlhokwa mo go wena. Mahala ka botlalo, ga go na maretlwa.",
       "steps": {
         "tell": "Re bolelele se o se batlang",
         "report": "Bona pegelo ya gago ya tshwetso",
@@ -169,12 +169,12 @@
       "button": "Simolola"
     },
     "work": {
-      "heading": "O dira mo lephateng la matlo? Leba Realt AI Work.",
+      "heading": "O dira mo lephateng la matlo? Leba Nekreta Work.",
       "text": "AI e e thusang dikhampani tsa matlo le kago mo tirong ya letsatsi le letsatsi, go tswa mo go itiriseng go ya kwa didirisiwa tse di botlhale. Gore tiro ya gago e nne motlhofo le go itlhaganela.",
-      "text2": "Bontsi jwa tiro mo lephateng leno bo ya kwa ditirong tse di tshwanang gangwe le gape: go kokoanya tshedimosetso, go baakanya dikwalo le go araba dipotso tse di tshwanang. Realt AI Work e tsaya dikarolo tseo, gore o kgone go dirisa nako ya gago mo go se se go tlhokang tota.",
-      "status": "Jaanong e a tlhabololwa: Realt AI Work ya baemedi ba matlo",
+      "text2": "Bontsi jwa tiro mo lephateng leno bo ya kwa ditirong tse di tshwanang gangwe le gape: go kokoanya tshedimosetso, go baakanya dikwalo le go araba dipotso tse di tshwanang. Nekreta Work e tsaya dikarolo tseo, gore o kgone go dirisa nako ya gago mo go se se go tlhokang tota.",
+      "status": "Jaanong e a tlhabololwa: Nekreta Work ya baemedi ba matlo",
       "tablet": {
-        "label": "Tablete e e nang le Realt AI Work mo kopanong le moreki: moemedi o kwala se moreki a se batlang, Work e tlhopha dithoto tse tharo tsa ofisi tse di siameng go gaisa mme pegelo e romelwa kwa morekiing.",
+        "label": "Tablete e e nang le Nekreta Work mo kopanong le moreki: moemedi o kwala se moreki a se batlang, Work e tlhopha dithoto tse tharo tsa ofisi tse di siameng go gaisa mme pegelo e romelwa kwa morekiing.",
         "office": "Ejensi ya gago",
         "nav": {
           "meeting": "Kopano le moreki",
@@ -219,7 +219,7 @@
           "text": "Dikwalo tse di botlhale le ditiro tse di boelediwang di le mmalwa letsatsi le letsatsi, go tswa mo thulaganyong go ya kwa go neeleng."
         }
       },
-      "instagram": "Latela Realt AI Work mo Instagram"
+      "instagram": "Latela Nekreta Work mo Instagram"
     }
   },
   "nav": {
@@ -227,8 +227,8 @@
     "findMyHome": "Bona legae la me"
   },
   "footer": {
-    "tagline": "Realt AI e go thusa go tlhaloganya dilo tse o di bayang pele pele o leba matlo.",
-    "copyright": "© {year} Realt AI. Ditshwanelo tsotlhe di sireleditswe.",
+    "tagline": "Nekreta e go thusa go tlhaloganya dilo tse o di bayang pele pele o leba matlo.",
+    "copyright": "© {year} Nekreta. Ditshwanelo tsotlhe di sireleditswe.",
     "privacyLink": "Pholisi ya sephiri",
     "termsLink": "Dipeelo tsa tiriso",
     "contactHeading": "Ikgolaganye le rona",
@@ -237,8 +237,8 @@
     "legalNav": "Dikgolagano tsa molao"
   },
   "metadata": {
-    "title": "Realt AI – Dira ditshwetso tse di botoka tsa matlo",
-    "description": "Realt AI ke mothusi wa ditshwetso yo o botlhale yo o go thusang go tlhaloganya dilo tse o di bayang pele, go lekanya mesola le mathata le go tlhopha legae le le siameng ka boitshepo."
+    "title": "Nekreta – Dira ditshwetso tse di botoka tsa matlo",
+    "description": "Nekreta ke mothusi wa ditshwetso yo o botlhale yo o go thusang go tlhaloganya dilo tse o di bayang pele, go lekanya mesola le mathata le go tlhopha legae le le siameng ka boitshepo."
   },
   "common": {
     "skipToContent": "Tlolela kwa diteng tse dikgolo"

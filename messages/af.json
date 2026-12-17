@@ -2,22 +2,22 @@
   "home": {
     "intro": {
       "heading": "Vind die plek waar jy tuishoort",
-      "text": "Realt AI is gestig op die oortuiging dat om 'n huis te soek meer moet wees as net om 'n blyplek te vind. Dit moet gaan oor die ontdekking van 'n plek waar die lewe werklik kan floreer.",
+      "text": "Nekreta is gestig op die oortuiging dat om 'n huis te soek meer moet wees as net om 'n blyplek te vind. Dit moet gaan oor die ontdekking van 'n plek waar die lewe werklik kan floreer.",
       "scroll": "Rol af"
     },
     "hero": {
       "heading": "Soek jy 'n nuwe huis? Dan is jy op die regte plek.",
-      "paragraph1": "Of jy 'n woonstel wil huur, jou eerste huis wil koop of 'n plek soek om opnuut te begin, Realt AI help jou deur die hele huissoektog. Verken nuwe moontlikhede, ontdek woonbuurte wat by jou leefstyl pas en kry hulp om 'n huis te vind wat regtig reg voel – nie net op papier nie, maar ook in die alledaagse lewe.",
-      "paragraph2": "En die beste deel? Realt AI is heeltemal gratis vir huissoekers. Geen verborge fooie, geen betaalde opgraderings en geen ekstra koste nie. Ons is hier om jou te help om die regte plek te vind – en dit behoort jou nie 'n sent te kos nie.",
+      "paragraph1": "Of jy 'n woonstel wil huur, jou eerste huis wil koop of 'n plek soek om opnuut te begin, Nekreta help jou deur die hele huissoektog. Verken nuwe moontlikhede, ontdek woonbuurte wat by jou leefstyl pas en kry hulp om 'n huis te vind wat regtig reg voel – nie net op papier nie, maar ook in die alledaagse lewe.",
+      "paragraph2": "En die beste deel? Nekreta is heeltemal gratis vir huissoekers. Geen verborge fooie, geen betaalde opgraderings en geen ekstra koste nie. Ons is hier om jou te help om die regte plek te vind – en dit behoort jou nie 'n sent te kos nie.",
       "cta": "Vind my volgende huis"
     },
     "showcase": {
-      "label": "'n Skootrekenaar en 'n foon wat dieselfde Realt AI-klets wys. Iemand tik waar hy wil woon, kry 'n pasmaat van 87 persent en hoor dat die Realt AI-toep op 15 Februarie 2027 verskyn.",
+      "label": "'n Skootrekenaar en 'n foon wat dieselfde Nekreta-klets wys. Iemand tik waar hy wil woon, kry 'n pasmaat van 87 persent en hoor dat die Nekreta-toep op 15 Februarie 2027 verskyn.",
       "newSearch": "Nuwe soektog",
       "history": "Onlangse kletse",
       "syncedPhone": "Gesinkroniseer met foon",
       "syncedLaptop": "Gesinkroniseer met skootrekenaar",
-      "placeholder": "Stuur 'n boodskap aan Realt AI…",
+      "placeholder": "Stuur 'n boodskap aan Nekreta…",
       "bestMatch": "Beste pasmaat",
       "home": "Ligte eenslaapkamerwoonstel met balkon",
       "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
@@ -26,7 +26,7 @@
         "q2": "Uitstekend. Wil jy huur of koop?",
         "a2": "Koop, een slaapkamer met 'n balkon",
         "found": "Ek het deur die wonings gegaan en die een gevind wat die beste by jou pas.",
-        "app": "Terloops, 'n geheim: Realt AI kom as 'n toep vir iPhone en Android op 15 Februarie 2027. 📱"
+        "app": "Terloops, 'n geheim: Nekreta kom as 'n toep vir iPhone en Android op 15 Februarie 2027. 📱"
       }
     },
     "about": {
@@ -35,11 +35,11 @@
       "cols": {
         "what": {
           "title": "Wat ons doen",
-          "text": "Realt AI verstaan jou behoeftes, begroting en alledaagse lewe en vind wonings wat werklik by jou pas. Elke aanbeveling word verduidelik sodat jy weet hoekom."
+          "text": "Nekreta verstaan jou behoeftes, begroting en alledaagse lewe en vind wonings wat werklik by jou pas. Elke aanbeveling word verduidelik sodat jy weet hoekom."
         },
         "money": {
           "title": "Hoe ons geld maak",
-          "text": "Realt AI is en bly gratis vir huissoekers. Ons verdien geld deur vennootskappe met eiendomsagente en behuisingsmaatskappye, nooit deur jou nie."
+          "text": "Nekreta is en bly gratis vir huissoekers. Ons verdien geld deur vennootskappe met eiendomsagente en behuisingsmaatskappye, nooit deur jou nie."
         },
         "vision": {
           "title": "Ons visie",
@@ -61,26 +61,26 @@
       "hours": "uur",
       "minutes": "minute",
       "seconds": "sekondes",
-      "launched": "Realt AI is bekendgestel.",
+      "launched": "Nekreta is bekendgestel.",
       "waitlist": {
         "heading": "Sluit aan by die waglys",
-        "description": "Gee jou e-posadres en ons stuur een boodskap wanneer Realt AI bekendgestel word.",
+        "description": "Gee jou e-posadres en ons stuur een boodskap wanneer Nekreta bekendgestel word.",
         "placeholder": "Jou e-posadres",
         "button": "Sluit aan",
         "sending": "Sluit aan…",
-        "success": "Jy is op die lys. Ons stuur vir jou 'n e-pos wanneer Realt AI bekendgestel word.",
+        "success": "Jy is op die lys. Ons stuur vir jou 'n e-pos wanneer Nekreta bekendgestel word.",
         "invalid": "Gee asseblief 'n geldige e-posadres.",
         "error": "Iets het verkeerd geloop. Probeer asseblief weer.",
         "consent": "Ons gebruik jou e-posadres net om jou van die bekendstelling te vertel."
       }
     },
     "how": {
-      "heading": "Hoe werk Realt AI?",
-      "subheading": "Die meeste soekdienste wys jou net wonings. Realt AI begin by jou: dit leer wat saak maak, weeg dit eerlik op en verduidelik elke aanbeveling.",
+      "heading": "Hoe werk Nekreta?",
+      "subheading": "Die meeste soekdienste wys jou net wonings. Nekreta begin by jou: dit leer wat saak maak, weeg dit eerlik op en verduidelik elke aanbeveling.",
       "steps": {
         "describe": {
           "title": "Verstaan jou in gewone taal",
-          "description": "Skryf soos jy praat. Realt AI lees jou begroting, pendel, ruimte, leefstyl en volstrekte nee's uit jou eie woorde en maak dit 'n gestruktureerde profiel."
+          "description": "Skryf soos jy praat. Nekreta lees jou begroting, pendel, ruimte, leefstyl en volstrekte nee's uit jou eie woorde en maak dit 'n gestruktureerde profiel."
         },
         "weights": {
           "title": "Leer wat die meeste saak maak",
@@ -88,7 +88,7 @@
         },
         "conflicts": {
           "title": "Sien konflikte voor jy dit doen",
-          "description": "Wanneer twee wense in teenoorgestelde rigtings trek, sê Realt AI dit dadelik en help jou kies, eerder as om voor te gee jy kan alles kry."
+          "description": "Wanneer twee wense in teenoorgestelde rigtings trek, sê Nekreta dit dadelik en help jou kies, eerder as om voor te gee jy kan alles kry."
         },
         "score": {
           "title": "Gee elke woning 'n deursigtige telling",
@@ -138,7 +138,7 @@
         },
         "report": {
           "title": "Jou besluitverslag",
-          "text": "Wanneer Realt AI jou leer ken, kry jy 'n verslag met die wonings wat die beste pas, hoekom hulle pas en waar jy dalk moet toegee. Stoor dit of deel dit met die persoon saam met wie jy gaan woon.",
+          "text": "Wanneer Nekreta jou leer ken, kry jy 'n verslag met die wonings wat die beste pas, hoekom hulle pas en waar jy dalk moet toegee. Stoor dit of deel dit met die persoon saam met wie jy gaan woon.",
           "label": "'n Besluitverslag waar die beste pasmaat 'n ligte tweeslaapkamerwoonstel met balkon teen 87% is, met redes vir en teen, en nog twee keuses teen 81% en 74%.",
           "visual": {
             "save": "Stoor",
@@ -160,7 +160,7 @@
     },
     "finalCta": {
       "heading": "Waarvoor wag jy dan? Vind jou droomhuis.",
-      "text": "Dit neem net 'n paar minute om Realt AI te vertel wat vir jou saak maak. Heeltemal gratis, geen slaggate nie.",
+      "text": "Dit neem net 'n paar minute om Nekreta te vertel wat vir jou saak maak. Heeltemal gratis, geen slaggate nie.",
       "steps": {
         "tell": "Vertel ons wat jy wil hê",
         "report": "Kry jou besluitverslag",
@@ -169,12 +169,12 @@
       "button": "Begin"
     },
     "work": {
-      "heading": "Werk jy in eiendomme? Kyk na Realt AI Work.",
+      "heading": "Werk jy in eiendomme? Kyk na Nekreta Work.",
       "text": "KI wat eiendoms- en konstruksiemaatskappye in hul daaglikse werk help, van outomatisering tot slimmer gereedskap. Sodat jou werk makliker en vinniger word.",
-      "text2": "Die meeste werk in die bedryf gaan op aan dieselfde take keer op keer: inligting insamel, dokumente voorberei en dieselfde vrae beantwoord. Realt AI Work neem daardie dele oor, sodat jy jou tyd kan spandeer aan dit wat regtig jou nodig het.",
-      "status": "Nou in ontwikkeling: Realt AI Work vir eiendomsagente",
+      "text2": "Die meeste werk in die bedryf gaan op aan dieselfde take keer op keer: inligting insamel, dokumente voorberei en dieselfde vrae beantwoord. Nekreta Work neem daardie dele oor, sodat jy jou tyd kan spandeer aan dit wat regtig jou nodig het.",
+      "status": "Nou in ontwikkeling: Nekreta Work vir eiendomsagente",
       "tablet": {
-        "label": "'n Tablet met Realt AI Work in 'n kliëntvergadering: die agent tik wat die kliënt soek, Work kies die drie kantoor-eiendomme wat die beste pas en die verslag word aan die kliënt gestuur.",
+        "label": "'n Tablet met Nekreta Work in 'n kliëntvergadering: die agent tik wat die kliënt soek, Work kies die drie kantoor-eiendomme wat die beste pas en die verslag word aan die kliënt gestuur.",
         "office": "Jou agentskap",
         "nav": {
           "meeting": "Kliëntvergadering",
@@ -219,7 +219,7 @@
           "text": "Slimmer dokumentasie en minder herhalende take elke dag, van beplanning tot oorhandiging."
         }
       },
-      "instagram": "Volg Realt AI Work op Instagram"
+      "instagram": "Volg Nekreta Work op Instagram"
     }
   },
   "nav": {
@@ -227,8 +227,8 @@
     "findMyHome": "Vind my huis"
   },
   "footer": {
-    "tagline": "Realt AI help jou om jou prioriteite te verstaan voor jy na wonings kyk.",
-    "copyright": "© {year} Realt AI. Alle regte voorbehou.",
+    "tagline": "Nekreta help jou om jou prioriteite te verstaan voor jy na wonings kyk.",
+    "copyright": "© {year} Nekreta. Alle regte voorbehou.",
     "privacyLink": "Privaatheidsbeleid",
     "termsLink": "Gebruiksvoorwaardes",
     "contactHeading": "Kontak ons",
@@ -237,8 +237,8 @@
     "legalNav": "Regsskakels"
   },
   "metadata": {
-    "title": "Realt AI – Neem beter behuisingsbesluite",
-    "description": "Realt AI is 'n intelligente besluitassistent wat jou help om jou prioriteite te verstaan, voor- en nadele op te weeg en met selfvertroue die regte woning te kies."
+    "title": "Nekreta – Neem beter behuisingsbesluite",
+    "description": "Nekreta is 'n intelligente besluitassistent wat jou help om jou prioriteite te verstaan, voor- en nadele op te weeg en met selfvertroue die regte woning te kies."
   },
   "common": {
     "skipToContent": "Spring na hoofinhoud"

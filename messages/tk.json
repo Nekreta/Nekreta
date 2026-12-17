@@ -2,22 +2,22 @@
   "home": {
     "intro": {
       "heading": "Özüňi öýdäki ýaly duýjak ýeriňi tap",
-      "text": "Realt AI jaý gözlemek diňe ýaşamak üçin ýer tapmakdan has köp bolmaly diýen ynam bilen döredildi. Bu durmuşyň hakykatdan hem gülläp biljek ýerini açmak bolmaly.",
+      "text": "Nekreta jaý gözlemek diňe ýaşamak üçin ýer tapmakdan has köp bolmaly diýen ynam bilen döredildi. Bu durmuşyň hakykatdan hem gülläp biljek ýerini açmak bolmaly.",
       "scroll": "Aşak süýşür"
     },
     "hero": {
       "heading": "Täze jaý gözleýärsiňmi? Dogry ýere geldiň.",
-      "paragraph1": "Kwartira kärendesine almak, ilkinji jaýyňy satyn almak ýa-da täzeden başlamak üçin ýer tapmak isleýärsiňmi, Realt AI jaý gözlegiň ähli ýolunda saňa kömek edýär. Täze mümkinçilikleri öwren, durmuş ýörelgäňe laýyk etraplary tap we saňa hakykatdan laýyk jaýy tapmakda kömek al – diňe kagyz ýüzünde däl, gündelik durmuşda hem.",
-      "paragraph2": "Iň gowusy näme? Realt AI jaý gözleýänler üçin düýbünden mugt. Gizlin tölegler, tölegli täzelenmeler we goşmaça çykdajylar ýok. Biz saňa dogry ýeri tapmakda kömek etmek üçin şu ýerde – we munuň saňa bir teňňe-de düşmeli däl.",
+      "paragraph1": "Kwartira kärendesine almak, ilkinji jaýyňy satyn almak ýa-da täzeden başlamak üçin ýer tapmak isleýärsiňmi, Nekreta jaý gözlegiň ähli ýolunda saňa kömek edýär. Täze mümkinçilikleri öwren, durmuş ýörelgäňe laýyk etraplary tap we saňa hakykatdan laýyk jaýy tapmakda kömek al – diňe kagyz ýüzünde däl, gündelik durmuşda hem.",
+      "paragraph2": "Iň gowusy näme? Nekreta jaý gözleýänler üçin düýbünden mugt. Gizlin tölegler, tölegli täzelenmeler we goşmaça çykdajylar ýok. Biz saňa dogry ýeri tapmakda kömek etmek üçin şu ýerde – we munuň saňa bir teňňe-de düşmeli däl.",
       "cta": "Indiki jaýymy tap"
     },
     "showcase": {
-      "label": "Şol bir Realt AI söhbetdeşligini görkezýän noutbuk we telefon. Kimdir biri nirede ýaşamak isleýändigini ýazýar, 87 göterim gabat gelme alýar we Realt AI programmasynyň 2027-nji ýylyň 15-nji fewralynda çykjakdygyny bilýär.",
+      "label": "Şol bir Nekreta söhbetdeşligini görkezýän noutbuk we telefon. Kimdir biri nirede ýaşamak isleýändigini ýazýar, 87 göterim gabat gelme alýar we Nekreta programmasynyň 2027-nji ýylyň 15-nji fewralynda çykjakdygyny bilýär.",
       "newSearch": "Täze gözleg",
       "history": "Soňky söhbetdeşlikler",
       "syncedPhone": "Telefon bilen sinhronlandy",
       "syncedLaptop": "Noutbuk bilen sinhronlandy",
-      "placeholder": "Realt AI-a ýaz…",
+      "placeholder": "Nekreta-a ýaz…",
       "bestMatch": "Iň gowy gabat gelme",
       "home": "Balkonly ýagty bir otagly kwartira",
       "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
@@ -26,7 +26,7 @@
         "q2": "Ajaýyp. Kärendesine almak isleýärsiňmi ýa-da satyn almak?",
         "a2": "Satyn almak, balkonly bir ýatylýan otag",
         "found": "Men jaýlary gözden geçirdim we saňa iň laýygyny tapdym.",
-        "app": "Aýtmaga, bir syr: Realt AI 2027-nji ýylyň 15-nji fewralynda iPhone we Android üçin programma hökmünde çykar. 📱"
+        "app": "Aýtmaga, bir syr: Nekreta 2027-nji ýylyň 15-nji fewralynda iPhone we Android üçin programma hökmünde çykar. 📱"
       }
     },
     "about": {
@@ -35,11 +35,11 @@
       "cols": {
         "what": {
           "title": "Biz näme edýäris",
-          "text": "Realt AI isleglerini, býujetiňi we gündelik durmuşyňy düşünýär hem-de saňa hakykatdan laýyk jaýlary tapýar. Her bir maslahat düşündirilýär, şonda sebäbini bilýärsiň."
+          "text": "Nekreta isleglerini, býujetiňi we gündelik durmuşyňy düşünýär hem-de saňa hakykatdan laýyk jaýlary tapýar. Her bir maslahat düşündirilýär, şonda sebäbini bilýärsiň."
         },
         "money": {
           "title": "Nädip girdeji gazanýarys",
-          "text": "Realt AI jaý gözleýänler üçin mugt we mugt bolmagynda galar. Biz gozgalmaýan emläk agentleri we ýaşaýyş jaý kompaniýalary bilen hyzmatdaşlykdan girdeji gazanýarys, hiç haçan senden däl."
+          "text": "Nekreta jaý gözleýänler üçin mugt we mugt bolmagynda galar. Biz gozgalmaýan emläk agentleri we ýaşaýyş jaý kompaniýalary bilen hyzmatdaşlykdan girdeji gazanýarys, hiç haçan senden däl."
         },
         "vision": {
           "title": "Biziň garaýşymyz",
@@ -61,26 +61,26 @@
       "hours": "sagat",
       "minutes": "minut",
       "seconds": "sekunt",
-      "launched": "Realt AI işe girizildi.",
+      "launched": "Nekreta işe girizildi.",
       "waitlist": {
         "heading": "Garaşma sanawyna goşul",
-        "description": "E-poçtaňy giriz, Realt AI işe girizilende saňa diňe bir habar ugradarys.",
+        "description": "E-poçtaňy giriz, Nekreta işe girizilende saňa diňe bir habar ugradarys.",
         "placeholder": "E-poçta salgyň",
         "button": "Goşulmak",
         "sending": "Goşulýar…",
-        "success": "Sen sanawda. Realt AI işe girizilende saňa hat ýazarys.",
+        "success": "Sen sanawda. Nekreta işe girizilende saňa hat ýazarys.",
         "invalid": "Dogry e-poçta salgysyny giriz.",
         "error": "Bir zat ýalňyş boldy. Täzeden synanyş.",
         "consent": "E-poçtaňy diňe işe girizmek barada habar bermek üçin ulanýarys."
       }
     },
     "how": {
-      "heading": "Realt AI nähili işleýär?",
-      "subheading": "Gözleg hyzmatlarynyň köpüsi diňe jaýlary görkezýär. Realt AI senden başlaýar: nämäniň möhümdigini öwrenýär, ony dogruçyllyk bilen ölçeýär we her bir maslahaty düşündirýär.",
+      "heading": "Nekreta nähili işleýär?",
+      "subheading": "Gözleg hyzmatlarynyň köpüsi diňe jaýlary görkezýär. Nekreta senden başlaýar: nämäniň möhümdigini öwrenýär, ony dogruçyllyk bilen ölçeýär we her bir maslahaty düşündirýär.",
       "steps": {
         "describe": {
           "title": "Seni ýönekeý dilde düşünýär",
-          "description": "Gürleýşiň ýaly ýaz. Realt AI öz sözleriňden býujeti, işe ýoly, meýdany, durmuş ýörelgäňi we asla kabul etmeýän zatlaryňy anyklap, olary düzümleýin profile öwürýär."
+          "description": "Gürleýşiň ýaly ýaz. Nekreta öz sözleriňden býujeti, işe ýoly, meýdany, durmuş ýörelgäňi we asla kabul etmeýän zatlaryňy anyklap, olary düzümleýin profile öwürýär."
         },
         "weights": {
           "title": "Iň möhümini öwrenýär",
@@ -88,7 +88,7 @@
         },
         "conflicts": {
           "title": "Gapma-garşylyklary senden öň görýär",
-          "description": "Iki isleg garşylykly tarapa çekende, Realt AI muny derrew aýdýar we saýlamaga kömek edýär, hemme zada eýe bolup biljek ýaly görkezmeýär."
+          "description": "Iki isleg garşylykly tarapa çekende, Nekreta muny derrew aýdýar we saýlamaga kömek edýär, hemme zada eýe bolup biljek ýaly görkezmeýär."
         },
         "score": {
           "title": "Her jaýa aç-açan baha berýär",
@@ -138,7 +138,7 @@
         },
         "report": {
           "title": "Karar hasabatyň",
-          "text": "Realt AI seni tanandan soň, saňa iň laýyk jaýlar, olaryň näme üçin laýykdygy we nirede ylalaşyga gitmeli bolmagyň mümkindigi barada hasabat alýarsyň. Ony sakla ýa-da bile ýaşajak adamyň bilen paýlaş.",
+          "text": "Nekreta seni tanandan soň, saňa iň laýyk jaýlar, olaryň näme üçin laýykdygy we nirede ylalaşyga gitmeli bolmagyň mümkindigi barada hasabat alýarsyň. Ony sakla ýa-da bile ýaşajak adamyň bilen paýlaş.",
           "label": "Iň gowy gabat gelme 87% bilen balkonly ýagty iki otagly kwartira bolan karar hasabaty, peýdasy we zyýany boýunça sebäpleri bilen, şeýle hem 81% we 74% bilen ýene iki wariant.",
           "visual": {
             "save": "Saklamak",
@@ -160,7 +160,7 @@
     },
     "finalCta": {
       "heading": "Onda näme garaşýarsyň? Arzuwlaýan jaýyňy tap.",
-      "text": "Realt AI-a seniň üçin nämäniň möhümdigini aýtmak bary-ýogy birnäçe minut alýar. Düýbünden mugt, gizlin şertsiz.",
+      "text": "Nekreta-a seniň üçin nämäniň möhümdigini aýtmak bary-ýogy birnäçe minut alýar. Düýbünden mugt, gizlin şertsiz.",
       "steps": {
         "tell": "Näme isleýändigiňi bize aýt",
         "report": "Karar hasabatyňy al",
@@ -169,12 +169,12 @@
       "button": "Başla"
     },
     "work": {
-      "heading": "Gozgalmaýan emläk pudagynda işleýärsiňmi? Realt AI Work-a seret.",
+      "heading": "Gozgalmaýan emläk pudagynda işleýärsiňmi? Nekreta Work-a seret.",
       "text": "Gozgalmaýan emläk we gurluşyk kompaniýalaryna gündelik işde kömek edýän emeli aň, awtomatlaşdyrmadan has akylly gurallara çenli. Işiň aňsat we çalt bolar ýaly.",
-      "text2": "Pudakdaky işiň köp bölegi şol bir wezipelere gaýta-gaýta gidýär: maglumat toplamak, resminamalary taýýarlamak we şol bir soraglara jogap bermek. Realt AI Work şol bölekleri öz üstüne alýar, şonda wagtyňy hakykatdan saňa mätäç işlere sarp edip bilersiň.",
-      "status": "Häzir işlenip düzülýär: gozgalmaýan emläk agentleri üçin Realt AI Work",
+      "text2": "Pudakdaky işiň köp bölegi şol bir wezipelere gaýta-gaýta gidýär: maglumat toplamak, resminamalary taýýarlamak we şol bir soraglara jogap bermek. Nekreta Work şol bölekleri öz üstüne alýar, şonda wagtyňy hakykatdan saňa mätäç işlere sarp edip bilersiň.",
+      "status": "Häzir işlenip düzülýär: gozgalmaýan emläk agentleri üçin Nekreta Work",
       "tablet": {
-        "label": "Müşderi bilen duşuşykda Realt AI Work bolan planşet: agent müşderiniň näme gözleýändigini ýazýar, Work edaranyň iň laýyk üç obýektini saýlaýar we hasabat müşderä ugradylýar.",
+        "label": "Müşderi bilen duşuşykda Nekreta Work bolan planşet: agent müşderiniň näme gözleýändigini ýazýar, Work edaranyň iň laýyk üç obýektini saýlaýar we hasabat müşderä ugradylýar.",
         "office": "Seniň agentligiň",
         "nav": {
           "meeting": "Müşderi bilen duşuşyk",
@@ -219,7 +219,7 @@
           "text": "Meýilleşdirmekden tabşyrmaga çenli, has akylly resminamalaşdyrma we her gün azrak gaýtalanýan wezipeler."
         }
       },
-      "instagram": "Realt AI Work-y Instagram-da yzarla"
+      "instagram": "Nekreta Work-y Instagram-da yzarla"
     }
   },
   "nav": {
@@ -227,8 +227,8 @@
     "findMyHome": "Jaýymy tap"
   },
   "footer": {
-    "tagline": "Realt AI jaýlara seretmezden öň ileri tutýan zatlaryňy düşünmäge kömek edýär.",
-    "copyright": "© {year} Realt AI. Ähli hukuklar goralandyr.",
+    "tagline": "Nekreta jaýlara seretmezden öň ileri tutýan zatlaryňy düşünmäge kömek edýär.",
+    "copyright": "© {year} Nekreta. Ähli hukuklar goralandyr.",
     "privacyLink": "Gizlinlik syýasaty",
     "termsLink": "Ulanyş şertleri",
     "contactHeading": "Biz bilen habarlaş",
@@ -237,8 +237,8 @@
     "legalNav": "Hukuk salgylanmalary"
   },
   "metadata": {
-    "title": "Realt AI – Jaý barada has gowy karar kabul et",
-    "description": "Realt AI ileri tutýan zatlaryňy düşünmäge, artykmaçlyklary we kemçilikleri ölçemäge hem-de dogry jaýy ynam bilen saýlamaga kömek edýän akylly karar kömekçisidir."
+    "title": "Nekreta – Jaý barada has gowy karar kabul et",
+    "description": "Nekreta ileri tutýan zatlaryňy düşünmäge, artykmaçlyklary we kemçilikleri ölçemäge hem-de dogry jaýy ynam bilen saýlamaga kömek edýän akylly karar kömekçisidir."
   },
   "common": {
     "skipToContent": "Esasy mazmuna geç"

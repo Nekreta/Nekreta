@@ -50,7 +50,7 @@
       "syncedPhone": "Synkad med mobilen",
       "syncedLaptop": "Synkad med datorn",
       "placeholder": "Skriv till Nekreta…",
-      "today": "Idag",
+      "today": "I dag",
       "report": "Se rapport",
       "waitlist": "Anmäl dig till väntelistan",
       "bestMatch": "Bästa matchningen",
@@ -80,7 +80,7 @@
     },
     "intro": {
       "heading": "Hitta dit du hör hemma",
-      "text": "Nekreta grundades i tron att det att hitta ett hem ska handla om <b>mer än att hitta någonstans att bo</b>. Det ska handla om att upptäcka en plats där <b>livet verkligen kan ta form</b>.",
+      "text": "Nekreta grundades i tron att jakten på ett hem ska handla om <b>mer än att hitta någonstans att bo</b>. Den ska handla om att upptäcka en plats där <b>livet verkligen kan ta form</b>.",
       "panelTitle": "Mjukvara som förenar fastigheter med AI",
       "scroll": "Scrolla ner"
     },
@@ -141,13 +141,13 @@
       "hours": "timmar",
       "minutes": "minuter",
       "seconds": "sekunder",
-      "launched": "Nekreta är lanserat.",
+      "launched": "Nekreta har lanserats.",
       "waitlist": {
         "heading": "Gå med i väntelistan",
         "description": "Fyll i din e-postadress så skickar vi ett meddelande när Nekreta lanseras.",
         "placeholder": "Din e-postadress",
         "button": "Gå med",
-        "sending": "Går med…",
+        "sending": "Skickar…",
         "success": "Du står på listan. Vi mejlar dig när Nekreta lanseras.",
         "invalid": "Ange en giltig e-postadress.",
         "error": "Något gick fel. Försök igen.",
@@ -160,7 +160,7 @@
       "steps": {
         "describe": {
           "title": "Förstår dig med vanliga ord",
-          "description": "<b>Skriv som du pratar</b>. Nekreta läser av budget, pendling, yta, livsstil och det som är ett absolut nej i dina egna ord och gör om det till en <b>strukturerad profil</b>."
+          "description": "<b>Skriv som du pratar</b>. Nekreta läser av budget, pendling, yta, livsstil och det som är ett absolut nej ur det du skriver, och gör om det till en <b>strukturerad profil</b>."
         },
         "weights": {
           "title": "Lär sig vad som väger tyngst",
@@ -172,7 +172,7 @@
         },
         "score": {
           "title": "Poängsätter varje bostad, öppet",
-          "description": "Varje bostad får ett <b>matchningsbetyg</b> byggt på dina viktade prioriteringar, med skälen för och emot, så det finns <b>inga svarta lådor</b>."
+          "description": "Varje bostad får ett <b>matchningsbetyg</b> byggt på dina viktade prioriteringar, med skälen för och emot, så att det inte finns <b>några svarta lådor</b>."
         },
         "connect": {
           "title": "Kopplar dig till rätt aktörer",
@@ -225,7 +225,7 @@
         "report": {
           "title": "Din beslutsrapport",
           "text": "När Nekreta har lärt känna dig får du en rapport med <b>de bostäder som passar dig bäst</b>, <b>varför de passar</b> och vad du kanske får kompromissa med. Spara den eller dela den med den du ska bo med.",
-          "label": "En beslutsrapport där bästa matchningen är en ljus trea med balkong på 87 %, med skälen för och emot, och två fler alternativ på 81 % och 74 %.",
+          "label": "En beslutsrapport där bästa matchningen är en ljus trea med balkong på 87 %, med skälen för och emot, och två andra alternativ på 81 % och 74 %.",
           "visual": {
             "save": "Spara",
             "share": "Dela",
@@ -279,7 +279,7 @@
         "gym": "Gym",
         "friends": "Vänner",
         "minutes": "min",
-        "match": "96 % match",
+        "match": "96 % matchning",
         "address": "Storgatan 24",
         "city": "Malmö",
         "price": "4 250 000 kr",
@@ -357,7 +357,7 @@
     },
     "work": {
       "heading": "Inom fastighetsbranschen? Kika in på Nekreta Work.",
-      "text": "AI som hjälper företag inom <b>fastighets- och byggbranschen</b> med det dagliga arbetet, från automatisering till smartare verktyg. Så att ert jobb blir <b>enklare och går snabbare</b>.",
+      "text": "AI som hjälper företag inom <b>fastighets- och byggbranschen</b> med det dagliga arbetet, från automatisering till smartare verktyg, så att ert jobb blir <b>enklare och går snabbare</b>.",
       "text2": "Mycket av arbetet i branschen går åt till <b>samma moment om och om igen</b>: att samla in information, sammanställa underlag och svara på samma frågor. <b>Nekreta Work tar hand om de delarna</b>, så att ni kan lägga tiden på det som faktiskt kräver er.",
       "images": {
         "logo": "Nekreta Work-logotypen",
@@ -377,7 +377,7 @@
           "reports": "Rapporter"
         },
         "onlyOurs": "Bara kontorets bostäder",
-        "placeholder": "Beskriv vad kunden söker …",
+        "placeholder": "Beskriv vad kunden söker…",
         "request": "Familj med ett barn. Villa eller radhus, max 3,2 miljoner, nära skola och natur.",
         "found": "Tre av kontorets bostäder passar kunden. Här är de, bäst först.",
         "listings": {
@@ -1795,7 +1795,7 @@
       "title": "Logga in ditt mäklarkontor",
       "subtitle": "Använd namnet, koden och lösenordet ni fick från Nekreta.",
       "office": "Mäklarbyråns namn",
-      "officePlaceholder": "t.ex. Realt Testmäkleri",
+      "officePlaceholder": "t.ex. Nekreta Testmäkleri",
       "code": "Tillgångskod",
       "codePlaceholder": "XXXX-XXXX-XXXX",
       "password": "Lösenord",
@@ -2348,7 +2348,7 @@
     "metaTitle": "Snart här",
     "eyebrow": "Snart här",
     "title": "Vi lägger sista handen vid Nekreta",
-    "text": "Sökchatten öppnar den 1 februari 2027 kl. 10:00. Skriv upp dig på kölistan så får du veta först, och ett mejl när vi är live.",
+    "text": "Sökchatten öppnar den 1 februari 2027 kl. 10:00. Skriv upp dig på väntelistan, så får du veta det först och ett mejl så fort vi är live.",
     "back": "Till startsidan",
     "broker": "Mäklare? Logga in på Nekreta Work"
   }

@@ -2,22 +2,22 @@
   "home": {
     "intro": {
       "heading": "Rask vietą, kuriai priklausai",
-      "text": "Realt AI įkurta tikint, kad namų paieška turi būti daugiau nei vietos gyventi paieška. Tai turi būti atradimas vietos, kurioje gyvenimas iš tiesų gali skleistis.",
+      "text": "Nekreta įkurta tikint, kad namų paieška turi būti daugiau nei vietos gyventi paieška. Tai turi būti atradimas vietos, kurioje gyvenimas iš tiesų gali skleistis.",
       "scroll": "Slink žemyn"
     },
     "hero": {
       "heading": "Ieškai naujų namų? Esi tinkamoje vietoje.",
-      "paragraph1": "Nesvarbu, ar nori išsinuomoti butą, nusipirkti pirmąjį namą, ar rasti vietą naujai pradžiai, Realt AI padės visame kelyje. Atrask naujas galimybes, rask rajonus, tinkančius tavo gyvenimo būdui, ir gauk pagalbos ieškant namų, kurie tau iš tiesų tinka – ne tik popieriuje, bet ir kasdienybėje.",
-      "paragraph2": "O geriausia? Realt AI būsto ieškantiems yra visiškai nemokama. Jokių paslėptų mokesčių, mokamų patobulinimų ar papildomų išlaidų. Esame čia, kad padėtume tau rasti tinkamą vietą – ir tai neturėtų tau nieko kainuoti.",
+      "paragraph1": "Nesvarbu, ar nori išsinuomoti butą, nusipirkti pirmąjį namą, ar rasti vietą naujai pradžiai, Nekreta padės visame kelyje. Atrask naujas galimybes, rask rajonus, tinkančius tavo gyvenimo būdui, ir gauk pagalbos ieškant namų, kurie tau iš tiesų tinka – ne tik popieriuje, bet ir kasdienybėje.",
+      "paragraph2": "O geriausia? Nekreta būsto ieškantiems yra visiškai nemokama. Jokių paslėptų mokesčių, mokamų patobulinimų ar papildomų išlaidų. Esame čia, kad padėtume tau rasti tinkamą vietą – ir tai neturėtų tau nieko kainuoti.",
       "cta": "Rask mano kitus namus"
     },
     "showcase": {
-      "label": "Nešiojamasis kompiuteris ir telefonas su tuo pačiu Realt AI pokalbiu. Kažkas parašo, kur nori gyventi, gauna 87 procentų atitikimą ir sužino, kad Realt AI programėlė pasirodys 2027 m. vasario 15 d.",
+      "label": "Nešiojamasis kompiuteris ir telefonas su tuo pačiu Nekreta pokalbiu. Kažkas parašo, kur nori gyventi, gauna 87 procentų atitikimą ir sužino, kad Nekreta programėlė pasirodys 2027 m. vasario 15 d.",
       "newSearch": "Nauja paieška",
       "history": "Naujausi pokalbiai",
       "syncedPhone": "Sinchronizuota su telefonu",
       "syncedLaptop": "Sinchronizuota su kompiuteriu",
-      "placeholder": "Rašyk Realt AI…",
+      "placeholder": "Rašyk Nekreta…",
       "bestMatch": "Geriausias atitikimas",
       "home": "Šviesus vieno kambario butas su balkonu",
       "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
@@ -26,7 +26,7 @@
         "q2": "Puiku. Nori nuomotis ar pirkti?",
         "a2": "Pirkti, vieno kambario butą su balkonu",
         "found": "Peržiūrėjau būstus ir radau tą, kuris tau tinka geriausiai.",
-        "app": "Beje, paslaptis: Realt AI pasirodys kaip programėlė iPhone ir Android įrenginiams 2027 m. vasario 15 d. 📱"
+        "app": "Beje, paslaptis: Nekreta pasirodys kaip programėlė iPhone ir Android įrenginiams 2027 m. vasario 15 d. 📱"
       }
     },
     "about": {
@@ -35,11 +35,11 @@
       "cols": {
         "what": {
           "title": "Ką darome",
-          "text": "Realt AI supranta tavo poreikius, biudžetą ir kasdienybę ir randa būstus, kurie tau iš tiesų tinka. Kiekviena rekomendacija paaiškinama, kad žinotum kodėl."
+          "text": "Nekreta supranta tavo poreikius, biudžetą ir kasdienybę ir randa būstus, kurie tau iš tiesų tinka. Kiekviena rekomendacija paaiškinama, kad žinotum kodėl."
         },
         "money": {
           "title": "Kaip uždirbame",
-          "text": "Realt AI yra ir liks nemokama būsto ieškantiems. Uždirbame iš partnerystės su nekilnojamojo turto agentais ir būsto bendrovėmis, niekada iš tavęs."
+          "text": "Nekreta yra ir liks nemokama būsto ieškantiems. Uždirbame iš partnerystės su nekilnojamojo turto agentais ir būsto bendrovėmis, niekada iš tavęs."
         },
         "vision": {
           "title": "Mūsų vizija",
@@ -61,26 +61,26 @@
       "hours": "val.",
       "minutes": "min.",
       "seconds": "sek.",
-      "launched": "Realt AI startavo.",
+      "launched": "Nekreta startavo.",
       "waitlist": {
         "heading": "Prisijunk prie laukiančiųjų sąrašo",
-        "description": "Įvesk savo el. paštą ir atsiųsime vieną žinutę, kai Realt AI startuos.",
+        "description": "Įvesk savo el. paštą ir atsiųsime vieną žinutę, kai Nekreta startuos.",
         "placeholder": "Tavo el. pašto adresas",
         "button": "Prisijungti",
         "sending": "Prijungiama…",
-        "success": "Esi sąraše. Parašysime, kai Realt AI startuos.",
+        "success": "Esi sąraše. Parašysime, kai Nekreta startuos.",
         "invalid": "Įvesk galiojantį el. pašto adresą.",
         "error": "Kažkas nepavyko. Bandyk dar kartą.",
         "consent": "Tavo el. paštą naudojame tik tam, kad praneštume apie startą."
       }
     },
     "how": {
-      "heading": "Kaip veikia Realt AI?",
-      "subheading": "Dauguma paieškos paslaugų tiesiog rodo būstus. Realt AI pradeda nuo tavęs: sužino, kas svarbu, sąžiningai įvertina ir paaiškina kiekvieną rekomendaciją.",
+      "heading": "Kaip veikia Nekreta?",
+      "subheading": "Dauguma paieškos paslaugų tiesiog rodo būstus. Nekreta pradeda nuo tavęs: sužino, kas svarbu, sąžiningai įvertina ir paaiškina kiekvieną rekomendaciją.",
       "steps": {
         "describe": {
           "title": "Supranta tave paprastais žodžiais",
-          "description": "Rašyk taip, kaip kalbi. Realt AI iš tavo žodžių atpažįsta biudžetą, kelionę į darbą, erdvę, gyvenimo būdą ir tai, kas visiškai netinka, ir paverčia tai tvarkingu profiliu."
+          "description": "Rašyk taip, kaip kalbi. Nekreta iš tavo žodžių atpažįsta biudžetą, kelionę į darbą, erdvę, gyvenimo būdą ir tai, kas visiškai netinka, ir paverčia tai tvarkingu profiliu."
         },
         "weights": {
           "title": "Sužino, kas svarbiausia",
@@ -88,7 +88,7 @@
         },
         "conflicts": {
           "title": "Pastebi prieštaravimus anksčiau už tave",
-          "description": "Kai du norai traukia priešingomis kryptimis, Realt AI tuoj pat tai pasako ir padeda pasirinkti, užuot apsimetusi, kad gali turėti viską."
+          "description": "Kai du norai traukia priešingomis kryptimis, Nekreta tuoj pat tai pasako ir padeda pasirinkti, užuot apsimetusi, kad gali turėti viską."
         },
         "score": {
           "title": "Skaidriai įvertina kiekvieną būstą",
@@ -138,7 +138,7 @@
         },
         "report": {
           "title": "Tavo sprendimo ataskaita",
-          "text": "Kai Realt AI tave pažins, gausi ataskaitą su būstais, kurie tau tinka geriausiai, kodėl jie tinka ir kur gali tekti nusileisti. Išsaugok ją arba pasidalyk su žmogumi, su kuriuo gyvensi.",
+          "text": "Kai Nekreta tave pažins, gausi ataskaitą su būstais, kurie tau tinka geriausiai, kodėl jie tinka ir kur gali tekti nusileisti. Išsaugok ją arba pasidalyk su žmogumi, su kuriuo gyvensi.",
           "label": "Sprendimo ataskaita, kurioje geriausias atitikimas yra šviesus dviejų miegamųjų butas su balkonu 87 %, su priežastimis už ir prieš, ir dar du variantai po 81 % ir 74 %.",
           "visual": {
             "save": "Išsaugoti",
@@ -160,7 +160,7 @@
     },
     "finalCta": {
       "heading": "Tai ko lauki? Rask savo svajonių namus.",
-      "text": "Užtrunka vos kelias minutes papasakoti Realt AI, kas tau svarbu. Visiškai nemokamai, be jokių gudrybių.",
+      "text": "Užtrunka vos kelias minutes papasakoti Nekreta, kas tau svarbu. Visiškai nemokamai, be jokių gudrybių.",
       "steps": {
         "tell": "Papasakok, ko nori",
         "report": "Gauk sprendimo ataskaitą",
@@ -169,12 +169,12 @@
       "button": "Pradėti"
     },
     "work": {
-      "heading": "Dirbi nekilnojamojo turto srityje? Susipažink su Realt AI Work.",
+      "heading": "Dirbi nekilnojamojo turto srityje? Susipažink su Nekreta Work.",
       "text": "DI, padedantis nekilnojamojo turto ir statybos įmonėms kasdieniame darbe – nuo automatizavimo iki išmanesnių įrankių. Kad tavo darbas būtų lengvesnis ir greitesnis.",
-      "text2": "Didelė darbo dalis šioje srityje tenka tiems patiems pasikartojantiems darbams: informacijos rinkimui, dokumentų rengimui ir atsakymams į tuos pačius klausimus. Realt AI Work perima šias dalis, kad galėtum skirti laiką tam, kam iš tiesų reikia tavęs.",
-      "status": "Šiuo metu kuriama: Realt AI Work nekilnojamojo turto agentams",
+      "text2": "Didelė darbo dalis šioje srityje tenka tiems patiems pasikartojantiems darbams: informacijos rinkimui, dokumentų rengimui ir atsakymams į tuos pačius klausimus. Nekreta Work perima šias dalis, kad galėtum skirti laiką tam, kam iš tiesų reikia tavęs.",
+      "status": "Šiuo metu kuriama: Nekreta Work nekilnojamojo turto agentams",
       "tablet": {
-        "label": "Planšetė su Realt AI Work susitikime su klientu: agentas įveda, ko ieško klientas, Work atrenka tris labiausiai tinkančius agentūros būstus, o ataskaita išsiunčiama klientui.",
+        "label": "Planšetė su Nekreta Work susitikime su klientu: agentas įveda, ko ieško klientas, Work atrenka tris labiausiai tinkančius agentūros būstus, o ataskaita išsiunčiama klientui.",
         "office": "Tavo agentūra",
         "nav": {
           "meeting": "Susitikimas su klientu",
@@ -219,7 +219,7 @@
           "text": "Išmanesni dokumentai ir mažiau pasikartojančių užduočių kasdien – nuo planavimo iki perdavimo."
         }
       },
-      "instagram": "Sek Realt AI Work Instagram"
+      "instagram": "Sek Nekreta Work Instagram"
     }
   },
   "nav": {
@@ -227,8 +227,8 @@
     "findMyHome": "Rask mano namus"
   },
   "footer": {
-    "tagline": "Realt AI padeda suprasti tavo prioritetus dar prieš pradedant žiūrėti būstus.",
-    "copyright": "© {year} Realt AI. Visos teisės saugomos.",
+    "tagline": "Nekreta padeda suprasti tavo prioritetus dar prieš pradedant žiūrėti būstus.",
+    "copyright": "© {year} Nekreta. Visos teisės saugomos.",
     "privacyLink": "Privatumo politika",
     "termsLink": "Naudojimo sąlygos",
     "contactHeading": "Susisiek su mumis",
@@ -237,8 +237,8 @@
     "legalNav": "Teisinės nuorodos"
   },
   "metadata": {
-    "title": "Realt AI – Priimk geresnius sprendimus dėl būsto",
-    "description": "Realt AI yra išmanus sprendimų asistentas, padedantis suprasti tavo prioritetus, pasverti privalumus ir trūkumus bei užtikrintai pasirinkti tinkamą būstą."
+    "title": "Nekreta – Priimk geresnius sprendimus dėl būsto",
+    "description": "Nekreta yra išmanus sprendimų asistentas, padedantis suprasti tavo prioritetus, pasverti privalumus ir trūkumus bei užtikrintai pasirinkti tinkamą būstą."
   },
   "common": {
     "skipToContent": "Pereiti prie pagrindinio turinio"

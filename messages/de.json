@@ -2,22 +2,22 @@
   "home": {
     "intro": {
       "heading": "Finde den Ort, an den du gehörst",
-      "text": "Realt AI wurde aus der Überzeugung gegründet, dass es bei der Suche nach einem Zuhause um mehr gehen sollte als um einen Ort zum Wohnen. Es sollte darum gehen, einen Ort zu entdecken, an dem sich das Leben wirklich entfalten kann.",
+      "text": "Nekreta wurde aus der Überzeugung gegründet, dass es bei der Suche nach einem Zuhause um mehr gehen sollte als um einen Ort zum Wohnen. Es sollte darum gehen, einen Ort zu entdecken, an dem sich das Leben wirklich entfalten kann.",
       "scroll": "Nach unten scrollen"
     },
     "hero": {
       "heading": "Auf der Suche nach einem neuen Zuhause? Dann bist du hier genau richtig.",
-      "paragraph1": "Ob du eine Wohnung mieten, dein erstes Haus kaufen oder einen Ort für einen Neuanfang finden willst – Realt AI begleitet dich durch die gesamte Wohnungssuche. Entdecke neue Möglichkeiten, finde Gegenden, die zu deinem Lebensstil passen, und lass dir helfen, ein Zuhause zu finden, das sich für dich richtig anfühlt – nicht nur auf dem Papier, sondern im Alltag.",
-      "paragraph2": "Und das Beste? Realt AI ist für Wohnungssuchende komplett kostenlos. Keine versteckten Gebühren, keine kostenpflichtigen Upgrades und keine Zusatzkosten. Wir sind hier, um dir zu helfen, den richtigen Ort zu finden – und das soll dich nichts kosten.",
+      "paragraph1": "Ob du eine Wohnung mieten, dein erstes Haus kaufen oder einen Ort für einen Neuanfang finden willst – Nekreta begleitet dich durch die gesamte Wohnungssuche. Entdecke neue Möglichkeiten, finde Gegenden, die zu deinem Lebensstil passen, und lass dir helfen, ein Zuhause zu finden, das sich für dich richtig anfühlt – nicht nur auf dem Papier, sondern im Alltag.",
+      "paragraph2": "Und das Beste? Nekreta ist für Wohnungssuchende komplett kostenlos. Keine versteckten Gebühren, keine kostenpflichtigen Upgrades und keine Zusatzkosten. Wir sind hier, um dir zu helfen, den richtigen Ort zu finden – und das soll dich nichts kosten.",
       "cta": "Mein nächstes Zuhause finden"
     },
     "showcase": {
-      "label": "Ein Laptop und ein Handy mit demselben Realt AI-Chat. Jemand schreibt, wo er wohnen möchte, bekommt eine Übereinstimmung von 87 Prozent und erfährt, dass die Realt AI-App am 15. Februar 2027 erscheint.",
+      "label": "Ein Laptop und ein Handy mit demselben Nekreta-Chat. Jemand schreibt, wo er wohnen möchte, bekommt eine Übereinstimmung von 87 Prozent und erfährt, dass die Nekreta-App am 15. Februar 2027 erscheint.",
       "newSearch": "Neue Suche",
       "history": "Letzte Chats",
       "syncedPhone": "Mit dem Handy synchronisiert",
       "syncedLaptop": "Mit dem Laptop synchronisiert",
-      "placeholder": "Nachricht an Realt AI …",
+      "placeholder": "Nachricht an Nekreta …",
       "bestMatch": "Beste Übereinstimmung",
       "home": "Helle 2-Zimmer-Wohnung mit Balkon",
       "homeFacts": "Södermalm · 54 m² · 3.950.000 kr",
@@ -26,7 +26,7 @@
         "q2": "Super. Möchtest du mieten oder kaufen?",
         "a2": "Kaufen, eine 2-Zimmer-Wohnung mit Balkon",
         "found": "Ich habe die Wohnungen durchgesehen und die gefunden, die am besten zu dir passt.",
-        "app": "Übrigens, ein Geheimnis: Realt AI kommt am 15. Februar 2027 als App für iPhone und Android. 📱"
+        "app": "Übrigens, ein Geheimnis: Nekreta kommt am 15. Februar 2027 als App für iPhone und Android. 📱"
       }
     },
     "about": {
@@ -35,11 +35,11 @@
       "cols": {
         "what": {
           "title": "Was wir machen",
-          "text": "Realt AI versteht deine Bedürfnisse, dein Budget und deinen Alltag und findet die Wohnungen, die wirklich zu dir passen. Jede Empfehlung wird erklärt, damit du weißt, warum."
+          "text": "Nekreta versteht deine Bedürfnisse, dein Budget und deinen Alltag und findet die Wohnungen, die wirklich zu dir passen. Jede Empfehlung wird erklärt, damit du weißt, warum."
         },
         "money": {
           "title": "Wie wir Geld verdienen",
-          "text": "Realt AI ist und bleibt für Wohnungssuchende kostenlos. Wir verdienen an Partnerschaften mit Maklern und Wohnungsunternehmen, niemals an dir."
+          "text": "Nekreta ist und bleibt für Wohnungssuchende kostenlos. Wir verdienen an Partnerschaften mit Maklern und Wohnungsunternehmen, niemals an dir."
         },
         "vision": {
           "title": "Unsere Vision",
@@ -61,26 +61,26 @@
       "hours": "Stunden",
       "minutes": "Minuten",
       "seconds": "Sekunden",
-      "launched": "Realt AI ist gestartet.",
+      "launched": "Nekreta ist gestartet.",
       "waitlist": {
         "heading": "Auf die Warteliste",
-        "description": "Gib deine E-Mail-Adresse ein, und wir schicken dir eine einzige Nachricht, wenn Realt AI startet.",
+        "description": "Gib deine E-Mail-Adresse ein, und wir schicken dir eine einzige Nachricht, wenn Nekreta startet.",
         "placeholder": "Deine E-Mail-Adresse",
         "button": "Eintragen",
         "sending": "Wird eingetragen …",
-        "success": "Du stehst auf der Liste. Wir schreiben dir, wenn Realt AI startet.",
+        "success": "Du stehst auf der Liste. Wir schreiben dir, wenn Nekreta startet.",
         "invalid": "Bitte gib eine gültige E-Mail-Adresse ein.",
         "error": "Etwas ist schiefgelaufen. Bitte versuch es noch einmal.",
         "consent": "Wir nutzen deine E-Mail-Adresse nur, um dich über den Start zu informieren."
       }
     },
     "how": {
-      "heading": "Wie funktioniert Realt AI?",
-      "subheading": "Die meisten Suchdienste zeigen dir Wohnungen. Realt AI beginnt bei dir: Es lernt, was dir wichtig ist, gewichtet es ehrlich und erklärt jede Empfehlung.",
+      "heading": "Wie funktioniert Nekreta?",
+      "subheading": "Die meisten Suchdienste zeigen dir Wohnungen. Nekreta beginnt bei dir: Es lernt, was dir wichtig ist, gewichtet es ehrlich und erklärt jede Empfehlung.",
       "steps": {
         "describe": {
           "title": "Versteht dich in einfachen Worten",
-          "description": "Schreib so, wie du sprichst. Realt AI liest Budget, Arbeitsweg, Platz, Lebensstil und absolute No-Gos aus deinen eigenen Worten heraus und macht daraus ein strukturiertes Profil."
+          "description": "Schreib so, wie du sprichst. Nekreta liest Budget, Arbeitsweg, Platz, Lebensstil und absolute No-Gos aus deinen eigenen Worten heraus und macht daraus ein strukturiertes Profil."
         },
         "weights": {
           "title": "Lernt, was am meisten zählt",
@@ -88,7 +88,7 @@
         },
         "conflicts": {
           "title": "Erkennt Konflikte vor dir",
-          "description": "Wenn zwei Wünsche in entgegengesetzte Richtungen ziehen, sagt Realt AI es dir sofort und hilft dir bei der Wahl, statt so zu tun, als könntest du alles haben."
+          "description": "Wenn zwei Wünsche in entgegengesetzte Richtungen ziehen, sagt Nekreta es dir sofort und hilft dir bei der Wahl, statt so zu tun, als könntest du alles haben."
         },
         "score": {
           "title": "Bewertet jedes Zuhause, transparent",
@@ -138,7 +138,7 @@
         },
         "report": {
           "title": "Dein Entscheidungsbericht",
-          "text": "Sobald Realt AI dich kennengelernt hat, bekommst du einen Bericht mit den Wohnungen, die am besten zu dir passen, warum sie passen und wo du vielleicht Kompromisse machen musst. Speichere ihn oder teile ihn mit der Person, mit der du zusammenziehst.",
+          "text": "Sobald Nekreta dich kennengelernt hat, bekommst du einen Bericht mit den Wohnungen, die am besten zu dir passen, warum sie passen und wo du vielleicht Kompromisse machen musst. Speichere ihn oder teile ihn mit der Person, mit der du zusammenziehst.",
           "label": "Ein Entscheidungsbericht, in dem die beste Übereinstimmung eine helle 3-Zimmer-Wohnung mit Balkon bei 87 % ist, mit den Gründen dafür und dagegen, sowie zwei weitere Optionen bei 81 % und 74 %.",
           "visual": {
             "save": "Speichern",
@@ -160,7 +160,7 @@
     },
     "finalCta": {
       "heading": "Worauf wartest du also? Finde dein Traumzuhause.",
-      "text": "In wenigen Minuten erzählst du Realt AI, was dir wichtig ist. Komplett kostenlos, ohne Haken.",
+      "text": "In wenigen Minuten erzählst du Nekreta, was dir wichtig ist. Komplett kostenlos, ohne Haken.",
       "steps": {
         "tell": "Sag uns, was du willst",
         "report": "Erhalte deinen Entscheidungsbericht",
@@ -169,12 +169,12 @@
       "button": "Jetzt starten"
     },
     "work": {
-      "heading": "In der Immobilienbranche tätig? Wirf einen Blick auf Realt AI Work.",
+      "heading": "In der Immobilienbranche tätig? Wirf einen Blick auf Nekreta Work.",
       "text": "KI, die Unternehmen der Immobilien- und Baubranche bei der täglichen Arbeit unterstützt, von Automatisierung bis zu smarteren Werkzeugen. Damit deine Arbeit leichter und schneller wird.",
-      "text2": "Ein großer Teil der Arbeit in der Branche besteht aus immer denselben Aufgaben: Informationen sammeln, Unterlagen zusammenstellen und dieselben Fragen beantworten. Realt AI Work übernimmt diese Teile, damit du deine Zeit für das nutzen kannst, was wirklich dich braucht.",
-      "status": "Gerade in Arbeit: Realt AI Work für Immobilienmakler",
+      "text2": "Ein großer Teil der Arbeit in der Branche besteht aus immer denselben Aufgaben: Informationen sammeln, Unterlagen zusammenstellen und dieselben Fragen beantworten. Nekreta Work übernimmt diese Teile, damit du deine Zeit für das nutzen kannst, was wirklich dich braucht.",
+      "status": "Gerade in Arbeit: Nekreta Work für Immobilienmakler",
       "tablet": {
-        "label": "Ein Tablet mit Realt AI Work in einem Kundengespräch: Der Makler gibt ein, was der Kunde sucht, Work wählt die drei am besten passenden Objekte des Büros aus, und der Bericht geht an den Kunden.",
+        "label": "Ein Tablet mit Nekreta Work in einem Kundengespräch: Der Makler gibt ein, was der Kunde sucht, Work wählt die drei am besten passenden Objekte des Büros aus, und der Bericht geht an den Kunden.",
         "office": "Dein Maklerbüro",
         "nav": {
           "meeting": "Kundengespräch",
@@ -219,7 +219,7 @@
           "text": "Smartere Unterlagen und weniger wiederkehrende Aufgaben im Alltag, von der Planung bis zur Übergabe."
         }
       },
-      "instagram": "Folge Realt AI Work auf Instagram"
+      "instagram": "Folge Nekreta Work auf Instagram"
     }
   },
   "nav": {
@@ -227,8 +227,8 @@
     "findMyHome": "Mein Zuhause finden"
   },
   "footer": {
-    "tagline": "Realt AI hilft dir, deine Prioritäten zu verstehen, bevor du dir Wohnungen ansiehst.",
-    "copyright": "© {year} Realt AI. Alle Rechte vorbehalten.",
+    "tagline": "Nekreta hilft dir, deine Prioritäten zu verstehen, bevor du dir Wohnungen ansiehst.",
+    "copyright": "© {year} Nekreta. Alle Rechte vorbehalten.",
     "privacyLink": "Datenschutzerklärung",
     "termsLink": "Nutzungsbedingungen",
     "contactHeading": "Kontakt",
@@ -237,8 +237,8 @@
     "legalNav": "Rechtliche Links"
   },
   "metadata": {
-    "title": "Realt AI – Triff bessere Wohnentscheidungen",
-    "description": "Realt AI ist ein intelligenter Entscheidungsassistent, der dir hilft, deine Prioritäten zu verstehen, Vor- und Nachteile abzuwägen und sicher das richtige Zuhause zu wählen."
+    "title": "Nekreta – Triff bessere Wohnentscheidungen",
+    "description": "Nekreta ist ein intelligenter Entscheidungsassistent, der dir hilft, deine Prioritäten zu verstehen, Vor- und Nachteile abzuwägen und sicher das richtige Zuhause zu wählen."
   },
   "common": {
     "skipToContent": "Zum Hauptinhalt springen"

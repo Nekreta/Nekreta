@@ -172,7 +172,7 @@
         },
         "score": {
           "title": "Scores every home, transparently",
-          "description": "Each home gets a <b>match score</b> built from your weighted priorities, with the reasons for and against shown, so there are <b>no black boxes</b>."
+          "description": "Each home gets a <b>match score</b> built from your weighted priorities, showing the reasons for and against, so there are <b>no black boxes</b>."
         },
         "connect": {
           "title": "Connects you with the right providers",
@@ -357,7 +357,7 @@
     },
     "work": {
       "heading": "In the property business? Take a look at Nekreta Work.",
-      "text": "AI that helps companies in <b>property and construction</b> with their everyday work, from automation to smarter tools. So your job gets <b>easier and faster</b>.",
+      "text": "AI that helps companies in <b>property and construction</b> with their everyday work, from automation to smarter tools, so your job gets <b>easier and faster</b>.",
       "text2": "A lot of the work in the industry goes into <b>the same tasks over and over</b>: gathering information, putting together paperwork and answering the same questions. <b>Nekreta Work takes care of those parts</b>, so you can spend your time on what actually needs you.",
       "images": {
         "logo": "The Nekreta Work logo",
@@ -377,7 +377,7 @@
           "reports": "Reports"
         },
         "onlyOurs": "Only the office's homes",
-        "placeholder": "Describe what the client is looking for …",
+        "placeholder": "Describe what the client is looking for…",
         "request": "Family with one child. House or townhouse, max 3.2 million, close to a school and nature.",
         "found": "Three of the office's homes fit this client. Here they are, best first.",
         "listings": {
@@ -1795,7 +1795,7 @@
       "title": "Sign in your agency",
       "subtitle": "Use the name, code and password you received from Nekreta.",
       "office": "Agency name",
-      "officePlaceholder": "e.g. Realt Testmäkleri",
+      "officePlaceholder": "e.g. Nekreta Testmäkleri",
       "code": "Access code",
       "codePlaceholder": "XXXX-XXXX-XXXX",
       "password": "Password",

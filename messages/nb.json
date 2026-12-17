@@ -2,22 +2,22 @@
   "home": {
     "intro": {
       "heading": "Finn stedet der du hører hjemme",
-      "text": "Realt AI ble grunnlagt i troen på at det å finne et hjem skal handle om mer enn å finne et sted å bo. Det skal handle om å oppdage et sted der livet virkelig kan utfolde seg.",
+      "text": "Nekreta ble grunnlagt i troen på at det å finne et hjem skal handle om mer enn å finne et sted å bo. Det skal handle om å oppdage et sted der livet virkelig kan utfolde seg.",
       "scroll": "Rull ned"
     },
     "hero": {
       "heading": "Leter du etter et nytt hjem? Da har du kommet til rett sted.",
-      "paragraph1": "Enten du vil leie en leilighet, kjøpe ditt første hus eller finne et sted å starte på nytt, hjelper Realt AI deg gjennom hele boligreisen. Utforsk nye muligheter, oppdag områder som passer livsstilen din, og få hjelp til å finne et hjem som føles riktig for deg – ikke bare på papiret, men i hverdagen.",
-      "paragraph2": "Og det beste? Realt AI er helt gratis for deg som leter etter bolig. Ingen skjulte gebyrer, ingen betalte oppgraderinger og ingen ekstra kostnader. Vi er her for å hjelpe deg å finne rett sted – og det skal ikke koste deg noe.",
+      "paragraph1": "Enten du vil leie en leilighet, kjøpe ditt første hus eller finne et sted å starte på nytt, hjelper Nekreta deg gjennom hele boligreisen. Utforsk nye muligheter, oppdag områder som passer livsstilen din, og få hjelp til å finne et hjem som føles riktig for deg – ikke bare på papiret, men i hverdagen.",
+      "paragraph2": "Og det beste? Nekreta er helt gratis for deg som leter etter bolig. Ingen skjulte gebyrer, ingen betalte oppgraderinger og ingen ekstra kostnader. Vi er her for å hjelpe deg å finne rett sted – og det skal ikke koste deg noe.",
       "cta": "Finn mitt neste hjem"
     },
     "showcase": {
-      "label": "En bærbar PC og en mobil som viser den samme Realt AI-chatten. Noen skriver hvor de vil bo, får 87 prosent match og får vite at Realt AI-appen kommer 15. februar 2027.",
+      "label": "En bærbar PC og en mobil som viser den samme Nekreta-chatten. Noen skriver hvor de vil bo, får 87 prosent match og får vite at Nekreta-appen kommer 15. februar 2027.",
       "newSearch": "Nytt søk",
       "history": "Siste samtaler",
       "syncedPhone": "Synkronisert med mobilen",
       "syncedLaptop": "Synkronisert med PC-en",
-      "placeholder": "Skriv til Realt AI …",
+      "placeholder": "Skriv til Nekreta …",
       "bestMatch": "Beste match",
       "home": "Lys toroms med balkong",
       "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
@@ -26,7 +26,7 @@
         "q2": "Flott. Vil du leie eller kjøpe?",
         "a2": "Kjøpe, en toroms med balkong",
         "found": "Jeg har gått gjennom boligene og funnet den som passer deg best.",
-        "app": "Forresten, en hemmelighet: Realt AI kommer som app for iPhone og Android 15. februar 2027. 📱"
+        "app": "Forresten, en hemmelighet: Nekreta kommer som app for iPhone og Android 15. februar 2027. 📱"
       }
     },
     "about": {
@@ -35,11 +35,11 @@
       "cols": {
         "what": {
           "title": "Hva vi gjør",
-          "text": "Realt AI forstår behovene dine, budsjettet ditt og hverdagen din, og finner boligene som virkelig passer deg. Hver anbefaling forklares, så du vet hvorfor."
+          "text": "Nekreta forstår behovene dine, budsjettet ditt og hverdagen din, og finner boligene som virkelig passer deg. Hver anbefaling forklares, så du vet hvorfor."
         },
         "money": {
           "title": "Hvordan vi tjener penger",
-          "text": "Realt AI er og forblir gratis for deg som leter etter bolig. Vi tjener penger på samarbeid med eiendomsmeglere og boligselskaper, aldri på deg."
+          "text": "Nekreta er og forblir gratis for deg som leter etter bolig. Vi tjener penger på samarbeid med eiendomsmeglere og boligselskaper, aldri på deg."
         },
         "vision": {
           "title": "Vår visjon",
@@ -61,26 +61,26 @@
       "hours": "timer",
       "minutes": "minutter",
       "seconds": "sekunder",
-      "launched": "Realt AI er lansert.",
+      "launched": "Nekreta er lansert.",
       "waitlist": {
         "heading": "Bli med på ventelisten",
-        "description": "Skriv inn e-postadressen din, så sender vi deg én melding når Realt AI lanseres.",
+        "description": "Skriv inn e-postadressen din, så sender vi deg én melding når Nekreta lanseres.",
         "placeholder": "Din e-postadresse",
         "button": "Bli med",
         "sending": "Legger deg til …",
-        "success": "Du står på listen. Vi sender deg en e-post når Realt AI lanseres.",
+        "success": "Du står på listen. Vi sender deg en e-post når Nekreta lanseres.",
         "invalid": "Skriv inn en gyldig e-postadresse.",
         "error": "Noe gikk galt. Prøv igjen.",
         "consent": "Vi bruker bare e-postadressen din til å fortelle deg om lanseringen."
       }
     },
     "how": {
-      "heading": "Hvordan fungerer Realt AI?",
-      "subheading": "De fleste søketjenester viser deg boliger. Realt AI begynner med deg: den lærer hva som er viktig, vekter det ærlig og forklarer hver anbefaling.",
+      "heading": "Hvordan fungerer Nekreta?",
+      "subheading": "De fleste søketjenester viser deg boliger. Nekreta begynner med deg: den lærer hva som er viktig, vekter det ærlig og forklarer hver anbefaling.",
       "steps": {
         "describe": {
           "title": "Forstår deg med vanlige ord",
-          "description": "Skriv slik du snakker. Realt AI leser budsjett, pendling, plass, livsstil og absolutte nei fra dine egne ord og gjør dem om til en strukturert profil."
+          "description": "Skriv slik du snakker. Nekreta leser budsjett, pendling, plass, livsstil og absolutte nei fra dine egne ord og gjør dem om til en strukturert profil."
         },
         "weights": {
           "title": "Lærer hva som veier tyngst",
@@ -88,7 +88,7 @@
         },
         "conflicts": {
           "title": "Ser konflikter før du gjør det",
-          "description": "Når to ønsker trekker i hver sin retning, sier Realt AI det med en gang og hjelper deg å velge, i stedet for å late som du kan få alt."
+          "description": "Når to ønsker trekker i hver sin retning, sier Nekreta det med en gang og hjelper deg å velge, i stedet for å late som du kan få alt."
         },
         "score": {
           "title": "Gir hver bolig poeng, åpent",
@@ -138,7 +138,7 @@
         },
         "report": {
           "title": "Din beslutningsrapport",
-          "text": "Når Realt AI har blitt kjent med deg, får du en rapport med boligene som passer deg best, hvorfor de passer og hva du kanskje må inngå kompromiss om. Lagre den, eller del den med den du skal bo med.",
+          "text": "Når Nekreta har blitt kjent med deg, får du en rapport med boligene som passer deg best, hvorfor de passer og hva du kanskje må inngå kompromiss om. Lagre den, eller del den med den du skal bo med.",
           "label": "En beslutningsrapport der beste match er en lys treroms med balkong på 87 %, med grunnene for og imot, og to andre alternativer på 81 % og 74 %.",
           "visual": {
             "save": "Lagre",
@@ -160,7 +160,7 @@
     },
     "finalCta": {
       "heading": "Så hva venter du på? Finn drømmeboligen din.",
-      "text": "Det tar noen minutter å fortelle Realt AI hva som er viktig for deg. Helt gratis, ingen hake.",
+      "text": "Det tar noen minutter å fortelle Nekreta hva som er viktig for deg. Helt gratis, ingen hake.",
       "steps": {
         "tell": "Fortell hva du vil ha",
         "report": "Få beslutningsrapporten din",
@@ -169,12 +169,12 @@
       "button": "Kom i gang"
     },
     "work": {
-      "heading": "Jobber du i eiendomsbransjen? Ta en titt på Realt AI Work.",
+      "heading": "Jobber du i eiendomsbransjen? Ta en titt på Nekreta Work.",
       "text": "AI som hjelper selskaper i eiendoms- og byggbransjen med det daglige arbeidet, fra automatisering til smartere verktøy. Så jobben din blir enklere og går raskere.",
-      "text2": "Mye av arbeidet i bransjen går med til de samme oppgavene om og om igjen: å samle inn informasjon, sette sammen underlag og svare på de samme spørsmålene. Realt AI Work tar seg av de delene, så du kan bruke tiden på det som faktisk krever deg.",
-      "status": "Under arbeid akkurat nå: Realt AI Work for eiendomsmeglere",
+      "text2": "Mye av arbeidet i bransjen går med til de samme oppgavene om og om igjen: å samle inn informasjon, sette sammen underlag og svare på de samme spørsmålene. Nekreta Work tar seg av de delene, så du kan bruke tiden på det som faktisk krever deg.",
+      "status": "Under arbeid akkurat nå: Nekreta Work for eiendomsmeglere",
       "tablet": {
-        "label": "Et nettbrett med Realt AI Work i et kundemøte: megleren skriver hva kunden ser etter, Work velger ut de tre boligene på kontoret som passer best, og rapporten sendes til kunden.",
+        "label": "Et nettbrett med Nekreta Work i et kundemøte: megleren skriver hva kunden ser etter, Work velger ut de tre boligene på kontoret som passer best, og rapporten sendes til kunden.",
         "office": "Ditt meglerkontor",
         "nav": {
           "meeting": "Kundemøte",
@@ -219,7 +219,7 @@
           "text": "Smartere underlag og færre gjentatte oppgaver i hverdagen, fra planlegging til overlevering."
         }
       },
-      "instagram": "Følg Realt AI Work på Instagram"
+      "instagram": "Følg Nekreta Work på Instagram"
     }
   },
   "nav": {
@@ -227,8 +227,8 @@
     "findMyHome": "Finn mitt hjem"
   },
   "footer": {
-    "tagline": "Realt AI hjelper deg å forstå prioriteringene dine før du ser på boliger.",
-    "copyright": "© {year} Realt AI. Alle rettigheter forbeholdt.",
+    "tagline": "Nekreta hjelper deg å forstå prioriteringene dine før du ser på boliger.",
+    "copyright": "© {year} Nekreta. Alle rettigheter forbeholdt.",
     "privacyLink": "Personvernerklæring",
     "termsLink": "Brukervilkår",
     "contactHeading": "Kontakt oss",
@@ -237,8 +237,8 @@
     "legalNav": "Juridiske lenker"
   },
   "metadata": {
-    "title": "Realt AI – Ta bedre boligvalg",
-    "description": "Realt AI er en intelligent beslutningsassistent som hjelper deg å forstå prioriteringene dine, veie fordeler mot ulemper og trygt velge riktig bolig."
+    "title": "Nekreta – Ta bedre boligvalg",
+    "description": "Nekreta er en intelligent beslutningsassistent som hjelper deg å forstå prioriteringene dine, veie fordeler mot ulemper og trygt velge riktig bolig."
   },
   "common": {
     "skipToContent": "Gå til hovedinnholdet"

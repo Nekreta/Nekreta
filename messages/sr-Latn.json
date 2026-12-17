@@ -2,22 +2,22 @@
   "home": {
     "intro": {
       "heading": "Pronađi mesto kojem pripadaš",
-      "text": "Realt AI je osnovan iz uverenja da pronalaženje doma treba da bude više od pronalaženja mesta za život. Treba da bude otkrivanje mesta gde život zaista može da procveta.",
+      "text": "Nekreta je osnovan iz uverenja da pronalaženje doma treba da bude više od pronalaženja mesta za život. Treba da bude otkrivanje mesta gde život zaista može da procveta.",
       "scroll": "Skroluj nadole"
     },
     "hero": {
       "heading": "Tražiš novi dom? Na pravom si mestu.",
-      "paragraph1": "Bilo da želiš da iznajmiš stan, kupiš svoju prvu kuću ili pronađeš mesto za novi početak, Realt AI ti pomaže kroz ceo put do doma. Istraži nove mogućnosti, otkrij kvartove koji odgovaraju tvom načinu života i dobij pomoć da pronađeš dom koji ti zaista odgovara – ne samo na papiru, već i u svakodnevnom životu.",
-      "paragraph2": "A najbolje od svega? Realt AI je potpuno besplatan za one koji traže dom. Bez skrivenih troškova, bez plaćenih nadogradnji i bez dodatnih troškova. Tu smo da ti pomognemo da pronađeš pravo mesto – i to ne treba ništa da te košta.",
+      "paragraph1": "Bilo da želiš da iznajmiš stan, kupiš svoju prvu kuću ili pronađeš mesto za novi početak, Nekreta ti pomaže kroz ceo put do doma. Istraži nove mogućnosti, otkrij kvartove koji odgovaraju tvom načinu života i dobij pomoć da pronađeš dom koji ti zaista odgovara – ne samo na papiru, već i u svakodnevnom životu.",
+      "paragraph2": "A najbolje od svega? Nekreta je potpuno besplatan za one koji traže dom. Bez skrivenih troškova, bez plaćenih nadogradnji i bez dodatnih troškova. Tu smo da ti pomognemo da pronađeš pravo mesto – i to ne treba ništa da te košta.",
       "cta": "Pronađi moj sledeći dom"
     },
     "showcase": {
-      "label": "Laptop i telefon koji prikazuju isti Realt AI čet. Neko upisuje gde želi da živi, dobija poklapanje od 87 procenata i saznaje da Realt AI aplikacija stiže 15. februara 2027.",
+      "label": "Laptop i telefon koji prikazuju isti Nekreta čet. Neko upisuje gde želi da živi, dobija poklapanje od 87 procenata i saznaje da Nekreta aplikacija stiže 15. februara 2027.",
       "newSearch": "Nova pretraga",
       "history": "Nedavni četovi",
       "syncedPhone": "Sinhronizovano sa telefonom",
       "syncedLaptop": "Sinhronizovano sa laptopom",
-      "placeholder": "Piši Realt AI-ju…",
+      "placeholder": "Piši Nekreta-ju…",
       "bestMatch": "Najbolje poklapanje",
       "home": "Svetao dvosoban stan sa terasom",
       "homeFacts": "Södermalm · 54 m² · 3.950.000 kr",
@@ -26,7 +26,7 @@
         "q2": "Odlično. Da li želiš da iznajmiš ili kupiš?",
         "a2": "Da kupim, dvosoban stan sa terasom",
         "found": "Pregledao sam stanove i pronašao onaj koji ti najviše odgovara.",
-        "app": "Usput, jedna tajna: Realt AI stiže kao aplikacija za iPhone i Android 15. februara 2027. 📱"
+        "app": "Usput, jedna tajna: Nekreta stiže kao aplikacija za iPhone i Android 15. februara 2027. 📱"
       }
     },
     "about": {
@@ -35,11 +35,11 @@
       "cols": {
         "what": {
           "title": "Šta radimo",
-          "text": "Realt AI razume tvoje potrebe, tvoj budžet i tvoju svakodnevicu i pronalazi domove koji ti zaista odgovaraju. Svaka preporuka je objašnjena, pa znaš zašto."
+          "text": "Nekreta razume tvoje potrebe, tvoj budžet i tvoju svakodnevicu i pronalazi domove koji ti zaista odgovaraju. Svaka preporuka je objašnjena, pa znaš zašto."
         },
         "money": {
           "title": "Kako zarađujemo",
-          "text": "Realt AI jeste i ostaće besplatan za one koji traže dom. Zarađujemo kroz saradnju sa agentima za nekretnine i stambenim kompanijama, nikada od tebe."
+          "text": "Nekreta jeste i ostaće besplatan za one koji traže dom. Zarađujemo kroz saradnju sa agentima za nekretnine i stambenim kompanijama, nikada od tebe."
         },
         "vision": {
           "title": "Naša vizija",
@@ -61,26 +61,26 @@
       "hours": "sati",
       "minutes": "minuta",
       "seconds": "sekundi",
-      "launched": "Realt AI je pokrenut.",
+      "launched": "Nekreta je pokrenut.",
       "waitlist": {
         "heading": "Prijavi se na listu čekanja",
-        "description": "Unesi svoju imejl adresu i poslaćemo ti jednu poruku kada Realt AI bude pokrenut.",
+        "description": "Unesi svoju imejl adresu i poslaćemo ti jednu poruku kada Nekreta bude pokrenut.",
         "placeholder": "Tvoja imejl adresa",
         "button": "Prijavi se",
         "sending": "Prijavljivanje…",
-        "success": "Na listi si. Poslaćemo ti imejl kada Realt AI bude pokrenut.",
+        "success": "Na listi si. Poslaćemo ti imejl kada Nekreta bude pokrenut.",
         "invalid": "Unesi ispravnu imejl adresu.",
         "error": "Nešto nije u redu. Pokušaj ponovo.",
         "consent": "Tvoju imejl adresu koristimo samo da bismo te obavestili o pokretanju."
       }
     },
     "how": {
-      "heading": "Kako funkcioniše Realt AI?",
-      "subheading": "Većina pretraživača ti prikazuje nekretnine. Realt AI počinje od tebe: uči šta ti je važno, pošteno to vrednuje i objašnjava svaku preporuku.",
+      "heading": "Kako funkcioniše Nekreta?",
+      "subheading": "Većina pretraživača ti prikazuje nekretnine. Nekreta počinje od tebe: uči šta ti je važno, pošteno to vrednuje i objašnjava svaku preporuku.",
       "steps": {
         "describe": {
           "title": "Razume te običnim rečima",
-          "description": "Piši kao što pričaš. Realt AI iz tvojih reči izdvaja budžet, putovanje do posla, prostor, način života i ono što ne dolazi u obzir, i pravi od toga strukturisan profil."
+          "description": "Piši kao što pričaš. Nekreta iz tvojih reči izdvaja budžet, putovanje do posla, prostor, način života i ono što ne dolazi u obzir, i pravi od toga strukturisan profil."
         },
         "weights": {
           "title": "Uči šta je najvažnije",
@@ -88,7 +88,7 @@
         },
         "conflicts": {
           "title": "Uočava sukobe pre tebe",
-          "description": "Kada dve želje vuku u suprotnim pravcima, Realt AI ti to odmah kaže i pomaže ti da izabereš, umesto da se pretvara da možeš da imaš sve."
+          "description": "Kada dve želje vuku u suprotnim pravcima, Nekreta ti to odmah kaže i pomaže ti da izabereš, umesto da se pretvara da možeš da imaš sve."
         },
         "score": {
           "title": "Ocenjuje svaki dom, transparentno",
@@ -138,7 +138,7 @@
         },
         "report": {
           "title": "Tvoj izveštaj za odluku",
-          "text": "Kada te Realt AI upozna, dobijaš izveštaj sa domovima koji ti najviše odgovaraju, zašto odgovaraju i gde ćeš možda morati na kompromis. Sačuvaj ga ili ga podeli sa osobom sa kojom ćeš živeti.",
+          "text": "Kada te Nekreta upozna, dobijaš izveštaj sa domovima koji ti najviše odgovaraju, zašto odgovaraju i gde ćeš možda morati na kompromis. Sačuvaj ga ili ga podeli sa osobom sa kojom ćeš živeti.",
           "label": "Izveštaj za odluku u kojem je najbolje poklapanje svetao trosoban stan sa terasom od 87 %, sa razlozima za i protiv, i još dve opcije od 81 % i 74 %.",
           "visual": {
             "save": "Sačuvaj",
@@ -160,7 +160,7 @@
     },
     "finalCta": {
       "heading": "Pa šta čekaš? Pronađi dom iz snova.",
-      "text": "Za nekoliko minuta kažeš Realt AI-ju šta ti je važno. Potpuno besplatno, bez kvake.",
+      "text": "Za nekoliko minuta kažeš Nekreta-ju šta ti je važno. Potpuno besplatno, bez kvake.",
       "steps": {
         "tell": "Reci nam šta želiš",
         "report": "Dobij svoj izveštaj za odluku",
@@ -169,12 +169,12 @@
       "button": "Započni"
     },
     "work": {
-      "heading": "Radiš u oblasti nekretnina? Pogledaj Realt AI Work.",
+      "heading": "Radiš u oblasti nekretnina? Pogledaj Nekreta Work.",
       "text": "AI koji pomaže kompanijama iz oblasti nekretnina i građevine u svakodnevnom radu, od automatizacije do pametnijih alata. Da bi ti posao bio lakši i brži.",
-      "text2": "Veliki deo posla u ovoj oblasti odlazi na iste zadatke iznova i iznova: prikupljanje informacija, sastavljanje dokumentacije i odgovaranje na ista pitanja. Realt AI Work preuzima te delove, pa vreme možeš da posvetiš onome što zaista traži tebe.",
-      "status": "Trenutno u izradi: Realt AI Work za agente za nekretnine",
+      "text2": "Veliki deo posla u ovoj oblasti odlazi na iste zadatke iznova i iznova: prikupljanje informacija, sastavljanje dokumentacije i odgovaranje na ista pitanja. Nekreta Work preuzima te delove, pa vreme možeš da posvetiš onome što zaista traži tebe.",
+      "status": "Trenutno u izradi: Nekreta Work za agente za nekretnine",
       "tablet": {
-        "label": "Tablet sa Realt AI Work na sastanku sa klijentom: agent upisuje šta klijent traži, Work bira tri nekretnine agencije koje najbolje odgovaraju i izveštaj se šalje klijentu.",
+        "label": "Tablet sa Nekreta Work na sastanku sa klijentom: agent upisuje šta klijent traži, Work bira tri nekretnine agencije koje najbolje odgovaraju i izveštaj se šalje klijentu.",
         "office": "Tvoja agencija",
         "nav": {
           "meeting": "Sastanak sa klijentom",
@@ -219,7 +219,7 @@
           "text": "Pametnija dokumentacija i manje ponavljajućih zadataka u svakodnevnom radu, od planiranja do primopredaje."
         }
       },
-      "instagram": "Prati Realt AI Work na Instagramu"
+      "instagram": "Prati Nekreta Work na Instagramu"
     }
   },
   "nav": {
@@ -227,8 +227,8 @@
     "findMyHome": "Pronađi moj dom"
   },
   "footer": {
-    "tagline": "Realt AI ti pomaže da razumeš svoje prioritete pre nego što počneš da gledaš nekretnine.",
-    "copyright": "© {year} Realt AI. Sva prava zadržana.",
+    "tagline": "Nekreta ti pomaže da razumeš svoje prioritete pre nego što počneš da gledaš nekretnine.",
+    "copyright": "© {year} Nekreta. Sva prava zadržana.",
     "privacyLink": "Politika privatnosti",
     "termsLink": "Uslovi korišćenja",
     "contactHeading": "Kontaktiraj nas",
@@ -237,8 +237,8 @@
     "legalNav": "Pravni linkovi"
   },
   "metadata": {
-    "title": "Realt AI – Donosi bolje odluke o stanovanju",
-    "description": "Realt AI je pametan asistent za odlučivanje koji ti pomaže da razumeš svoje prioritete, odmeriš prednosti i mane i sigurno izabereš pravi dom."
+    "title": "Nekreta – Donosi bolje odluke o stanovanju",
+    "description": "Nekreta je pametan asistent za odlučivanje koji ti pomaže da razumeš svoje prioritete, odmeriš prednosti i mane i sigurno izabereš pravi dom."
   },
   "common": {
     "skipToContent": "Pređi na glavni sadržaj"

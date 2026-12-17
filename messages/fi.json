@@ -407,7 +407,7 @@
     }
   },
   "recommendations": {
-    "metaTitle": "Realt-päätösraporttisi",
+    "metaTitle": "Nekreta-päätösraporttisi",
     "metaDescription": "Kattava ja perusteltu erittely prioriteeteistasi, kompromisseistasi ja parhaiten sopivista kodeista.",
     "loading": "Päätösraporttiasi laaditaan…",
     "missing": {
@@ -553,7 +553,7 @@
       "bestMatch": "PARAS VAIHTOEHTO",
       "ofCount": "1/{count} kodista",
       "compareLink": "Katso miksi ja vertaa muihin →",
-      "scoreAria": "Realt-pisteet {score}/100",
+      "scoreAria": "Nekreta-pisteet {score}/100",
       "score": {
         "strong": "Vahva vastaavuus siihen, mitä kerroit.",
         "partial": "Kohtuullinen vastaavuus, jossa on todellisia kompromisseja harkittavaksi.",
@@ -895,12 +895,12 @@
       }
     },
     "header": {
-      "eyebrow": "Realt-päätösraportti",
+      "eyebrow": "Nekreta-päätösraportti",
       "heading": "Päätöksesi selitettynä",
       "subheading": "Ei ilmoitussivu — vaan kattava ja rehellinen erittely siitä, mitä etsit, missä se on ristiriidassa itsensä kanssa ja mitä se tarkoittaa pitkällä aikavälillä.",
       "generatedOn": "Luotu {date}",
       "print": "Tulosta / Tallenna PDF:nä",
-      "realtScoreLabel": "Realt-pisteet",
+      "realtScoreLabel": "Nekreta-pisteet",
       "realtScoreExplain": {
         "strong": "Paras saatavilla oleva vaihtoehtosi sopii vahvasti siihen, mitä kerroit.",
         "partial": "Paras saatavilla oleva vaihtoehtosi sopii kohtuullisesti, ja siinä on todellisia kompromisseja harkittavaksi.",

@@ -2,22 +2,22 @@
   "home": {
     "intro": {
       "heading": "Leia koht, kuhu sa kuulud",
-      "text": "Realt AI sündis veendumusest, et kodu leidmine peaks olema rohkem kui lihtsalt elukoha leidmine. See peaks olema sellise koha avastamine, kus elu saab tõeliselt õide puhkeda.",
+      "text": "Nekreta sündis veendumusest, et kodu leidmine peaks olema rohkem kui lihtsalt elukoha leidmine. See peaks olema sellise koha avastamine, kus elu saab tõeliselt õide puhkeda.",
       "scroll": "Keri alla"
     },
     "hero": {
       "heading": "Otsid uut kodu? Oled õiges kohas.",
-      "paragraph1": "Olgu sul plaanis üürida korter, osta oma esimene maja või leida koht uueks alguseks, Realt AI aitab sind kogu teekonna vältel. Avasta uusi võimalusi, leia sinu elustiiliga sobivaid piirkondi ja saa abi kodu leidmisel, mis tundub sulle tõeliselt õige – mitte ainult paberil, vaid ka igapäevaelus.",
-      "paragraph2": "Ja parim osa? Realt AI on koduotsijatele täiesti tasuta. Ei mingeid varjatud tasusid, tasulisi uuendusi ega lisakulusid. Oleme siin, et aidata sul leida õige koht – ja see ei tohiks sulle midagi maksma minna.",
+      "paragraph1": "Olgu sul plaanis üürida korter, osta oma esimene maja või leida koht uueks alguseks, Nekreta aitab sind kogu teekonna vältel. Avasta uusi võimalusi, leia sinu elustiiliga sobivaid piirkondi ja saa abi kodu leidmisel, mis tundub sulle tõeliselt õige – mitte ainult paberil, vaid ka igapäevaelus.",
+      "paragraph2": "Ja parim osa? Nekreta on koduotsijatele täiesti tasuta. Ei mingeid varjatud tasusid, tasulisi uuendusi ega lisakulusid. Oleme siin, et aidata sul leida õige koht – ja see ei tohiks sulle midagi maksma minna.",
       "cta": "Leia minu järgmine kodu"
     },
     "showcase": {
-      "label": "Sülearvuti ja telefon, mis näitavad sama Realt AI vestlust. Keegi kirjutab, kus ta tahab elada, saab 87-protsendilise vaste ja saab teada, et Realt AI rakendus ilmub 15. veebruaril 2027.",
+      "label": "Sülearvuti ja telefon, mis näitavad sama Nekreta vestlust. Keegi kirjutab, kus ta tahab elada, saab 87-protsendilise vaste ja saab teada, et Nekreta rakendus ilmub 15. veebruaril 2027.",
       "newSearch": "Uus otsing",
       "history": "Viimased vestlused",
       "syncedPhone": "Sünkroonitud telefoniga",
       "syncedLaptop": "Sünkroonitud sülearvutiga",
-      "placeholder": "Kirjuta Realt AI-le…",
+      "placeholder": "Kirjuta Nekreta-le…",
       "bestMatch": "Parim vaste",
       "home": "Valgusküllane ühetoaline balkoniga",
       "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
@@ -26,7 +26,7 @@
         "q2": "Suurepärane. Kas tahad üürida või osta?",
         "a2": "Osta, ühetoaline balkoniga",
         "found": "Vaatasin kodud läbi ja leidsin selle, mis sulle kõige paremini sobib.",
-        "app": "Muide, üks saladus: Realt AI tuleb rakendusena iPhone'ile ja Androidile 15. veebruaril 2027. 📱"
+        "app": "Muide, üks saladus: Nekreta tuleb rakendusena iPhone'ile ja Androidile 15. veebruaril 2027. 📱"
       }
     },
     "about": {
@@ -35,11 +35,11 @@
       "cols": {
         "what": {
           "title": "Mida me teeme",
-          "text": "Realt AI mõistab sinu vajadusi, eelarvet ja igapäevaelu ning leiab kodud, mis sulle tõeliselt sobivad. Iga soovitus on selgitatud, et teaksid, miks."
+          "text": "Nekreta mõistab sinu vajadusi, eelarvet ja igapäevaelu ning leiab kodud, mis sulle tõeliselt sobivad. Iga soovitus on selgitatud, et teaksid, miks."
         },
         "money": {
           "title": "Kuidas me raha teenime",
-          "text": "Realt AI on ja jääb koduotsijatele tasuta. Teenime partnerlustest kinnisvaramaaklerite ja elamuettevõtetega, mitte kunagi sinult."
+          "text": "Nekreta on ja jääb koduotsijatele tasuta. Teenime partnerlustest kinnisvaramaaklerite ja elamuettevõtetega, mitte kunagi sinult."
         },
         "vision": {
           "title": "Meie visioon",
@@ -61,26 +61,26 @@
       "hours": "tundi",
       "minutes": "minutit",
       "seconds": "sekundit",
-      "launched": "Realt AI on käivitunud.",
+      "launched": "Nekreta on käivitunud.",
       "waitlist": {
         "heading": "Liitu ootenimekirjaga",
-        "description": "Sisesta oma e-posti aadress ja saadame sulle ühe sõnumi, kui Realt AI käivitub.",
+        "description": "Sisesta oma e-posti aadress ja saadame sulle ühe sõnumi, kui Nekreta käivitub.",
         "placeholder": "Sinu e-posti aadress",
         "button": "Liitu",
         "sending": "Liitumine…",
-        "success": "Oled nimekirjas. Kirjutame sulle, kui Realt AI käivitub.",
+        "success": "Oled nimekirjas. Kirjutame sulle, kui Nekreta käivitub.",
         "invalid": "Sisesta kehtiv e-posti aadress.",
         "error": "Midagi läks valesti. Proovi uuesti.",
         "consent": "Kasutame sinu e-posti ainult selleks, et anda teada käivitamisest."
       }
     },
     "how": {
-      "heading": "Kuidas Realt AI töötab?",
-      "subheading": "Enamik otsinguteenuseid näitab sulle lihtsalt kodusid. Realt AI alustab sinust: õpib, mis on oluline, kaalub seda ausalt ja selgitab iga soovitust.",
+      "heading": "Kuidas Nekreta töötab?",
+      "subheading": "Enamik otsinguteenuseid näitab sulle lihtsalt kodusid. Nekreta alustab sinust: õpib, mis on oluline, kaalub seda ausalt ja selgitab iga soovitust.",
       "steps": {
         "describe": {
           "title": "Mõistab sind lihtsate sõnadega",
-          "description": "Kirjuta nii, nagu räägid. Realt AI loeb sinu enda sõnadest välja eelarve, tööle sõidu, ruumi, elustiili ja selle, mis ei tule kõne allagi, ning teeb neist korrastatud profiili."
+          "description": "Kirjuta nii, nagu räägid. Nekreta loeb sinu enda sõnadest välja eelarve, tööle sõidu, ruumi, elustiili ja selle, mis ei tule kõne allagi, ning teeb neist korrastatud profiili."
         },
         "weights": {
           "title": "Õpib, mis on kõige tähtsam",
@@ -88,7 +88,7 @@
         },
         "conflicts": {
           "title": "Märkab vastuolusid enne sind",
-          "description": "Kui kaks soovi tõmbavad eri suundades, ütleb Realt AI seda kohe ja aitab sul valida, selle asemel et teeselda, nagu saaksid kõik."
+          "description": "Kui kaks soovi tõmbavad eri suundades, ütleb Nekreta seda kohe ja aitab sul valida, selle asemel et teeselda, nagu saaksid kõik."
         },
         "score": {
           "title": "Hindab iga kodu läbipaistvalt",
@@ -138,7 +138,7 @@
         },
         "report": {
           "title": "Sinu otsuseraport",
-          "text": "Kui Realt AI on sind tundma õppinud, saad raporti kodudega, mis sulle kõige paremini sobivad, miks need sobivad ja milles peaksid ehk järele andma. Salvesta see või jaga seda inimesega, kellega koos elama hakkad.",
+          "text": "Kui Nekreta on sind tundma õppinud, saad raporti kodudega, mis sulle kõige paremini sobivad, miks need sobivad ja milles peaksid ehk järele andma. Salvesta see või jaga seda inimesega, kellega koos elama hakkad.",
           "label": "Otsuseraport, kus parim vaste on valgusküllane kahe magamistoaga korter balkoniga 87%-ga, koos poolt- ja vastuargumentidega, ning veel kaks valikut 81% ja 74%-ga.",
           "visual": {
             "save": "Salvesta",
@@ -160,7 +160,7 @@
     },
     "finalCta": {
       "heading": "Mida sa siis ootad? Leia oma unistuste kodu.",
-      "text": "Mõne minutiga saad Realt AI-le öelda, mis on sulle oluline. Täiesti tasuta, ilma konksuta.",
+      "text": "Mõne minutiga saad Nekreta-le öelda, mis on sulle oluline. Täiesti tasuta, ilma konksuta.",
       "steps": {
         "tell": "Ütle meile, mida tahad",
         "report": "Saa oma otsuseraport",
@@ -169,12 +169,12 @@
       "button": "Alusta"
     },
     "work": {
-      "heading": "Töötad kinnisvaravaldkonnas? Vaata Realt AI Worki.",
+      "heading": "Töötad kinnisvaravaldkonnas? Vaata Nekreta Worki.",
       "text": "Tehisintellekt, mis aitab kinnisvara- ja ehitusettevõtteid igapäevatöös, automatiseerimisest nutikamate tööriistadeni. Et su töö oleks lihtsam ja kiirem.",
-      "text2": "Suur osa valdkonna tööst kulub ikka ja jälle samadele ülesannetele: info kogumisele, dokumentide koostamisele ja samadele küsimustele vastamisele. Realt AI Work võtab need osad enda peale, et saaksid oma aja pühendada sellele, mis tõesti sind vajab.",
-      "status": "Praegu töös: Realt AI Work kinnisvaramaakleritele",
+      "text2": "Suur osa valdkonna tööst kulub ikka ja jälle samadele ülesannetele: info kogumisele, dokumentide koostamisele ja samadele küsimustele vastamisele. Nekreta Work võtab need osad enda peale, et saaksid oma aja pühendada sellele, mis tõesti sind vajab.",
+      "status": "Praegu töös: Nekreta Work kinnisvaramaakleritele",
       "tablet": {
-        "label": "Tahvelarvuti Realt AI Workiga kliendikohtumisel: maakler kirjutab, mida klient otsib, Work valib büroo kolm kõige sobivamat kodu ja raport saadetakse kliendile.",
+        "label": "Tahvelarvuti Nekreta Workiga kliendikohtumisel: maakler kirjutab, mida klient otsib, Work valib büroo kolm kõige sobivamat kodu ja raport saadetakse kliendile.",
         "office": "Sinu büroo",
         "nav": {
           "meeting": "Kliendikohtumine",
@@ -219,7 +219,7 @@
           "text": "Nutikamad dokumendid ja vähem korduvaid ülesandeid igapäevatöös, planeerimisest üleandmiseni."
         }
       },
-      "instagram": "Jälgi Realt AI Worki Instagramis"
+      "instagram": "Jälgi Nekreta Worki Instagramis"
     }
   },
   "nav": {
@@ -227,8 +227,8 @@
     "findMyHome": "Leia minu kodu"
   },
   "footer": {
-    "tagline": "Realt AI aitab sul mõista oma prioriteete enne, kui kodusid vaatama hakkad.",
-    "copyright": "© {year} Realt AI. Kõik õigused kaitstud.",
+    "tagline": "Nekreta aitab sul mõista oma prioriteete enne, kui kodusid vaatama hakkad.",
+    "copyright": "© {year} Nekreta. Kõik õigused kaitstud.",
     "privacyLink": "Privaatsuspoliitika",
     "termsLink": "Kasutustingimused",
     "contactHeading": "Võta meiega ühendust",
@@ -237,8 +237,8 @@
     "legalNav": "Õiguslikud lingid"
   },
   "metadata": {
-    "title": "Realt AI – Tee paremaid eluasemeotsuseid",
-    "description": "Realt AI on nutikas otsustusabiline, mis aitab sul mõista oma prioriteete, kaaluda plusse ja miinuseid ning valida enesekindlalt õige kodu."
+    "title": "Nekreta – Tee paremaid eluasemeotsuseid",
+    "description": "Nekreta on nutikas otsustusabiline, mis aitab sul mõista oma prioriteete, kaaluda plusse ja miinuseid ning valida enesekindlalt õige kodu."
   },
   "common": {
     "skipToContent": "Liigu põhisisu juurde"

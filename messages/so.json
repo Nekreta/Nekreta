@@ -407,7 +407,7 @@
     }
   },
   "recommendations": {
-    "metaTitle": "Warbixintaada Go'aanka Realt",
+    "metaTitle": "Warbixintaada Go'aanka Nekreta",
     "metaDescription": "Faahfaahin dhammaystiran oo la sharxi karo oo ku saabsan mudnaantaada, tanaasulaadka iyo guryaha kuugu habboon.",
     "loading": "Waxaa la diyaarinayaa warbixinta go'aankaaga…",
     "missing": {
@@ -553,7 +553,7 @@
       "bestMatch": "KAN UGU HABBOON",
       "ofCount": "1 ka mid ah {count} guri",
       "compareLink": "Eeg sababta, oo la barbar dhig kuwa kale →",
-      "scoreAria": "Dhibcaha Realt {score} ka mid ah 100",
+      "scoreAria": "Dhibcaha Nekreta {score} ka mid ah 100",
       "score": {
         "strong": "Ku habboonaan xooggan oo ku saabsan waxaad noo sheegtay.",
         "partial": "Ku habboonaan macquul ah, oo leh tanaasulaad dhab ah oo mudan in dib loo eego.",
@@ -895,12 +895,12 @@
       }
     },
     "header": {
-      "eyebrow": "Warbixinta Go'aanka Realt",
+      "eyebrow": "Warbixinta Go'aanka Nekreta",
       "heading": "Go'aankaaga, oo la sharxay",
       "subheading": "Ma aha bog xayeysiisyo — waa faahfaahin dhammaystiran oo daacad ah oo ku saabsan waxaad raadinayso, halka ay isku diidayso, iyo waxa ay ka dhigan tahay muddada dheer.",
       "generatedOn": "Waxaa la sameeyay {date}",
       "print": "Daabac / U kaydi PDF",
-      "realtScoreLabel": "Dhibcaha Realt",
+      "realtScoreLabel": "Dhibcaha Nekreta",
       "realtScoreExplain": {
         "strong": "Gurigaaga ugu habboon ee la heli karo wuxuu si xooggan ugu habboon yahay waxaad noo sheegtay.",
         "partial": "Gurigaaga ugu habboon ee la heli karo wuu macquul yahay, oo leh tanaasulaad dhab ah oo mudan in dib loo eego.",

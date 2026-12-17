@@ -2,22 +2,22 @@
   "home": {
     "intro": {
       "heading": "Su'e le nofoaga e te lagona ai o lou",
-      "text": "Na faavaeina Realt AI i luga o le talitonuga e tatau ona sili atu le su'eina o se fale nai lo le na o le mauaina o se nofoaga e nofo ai. E tatau ona faatatau i le mauaina o se nofoaga e mafai ai ona olaola moni le olaga.",
+      "text": "Na faavaeina Nekreta i luga o le talitonuga e tatau ona sili atu le su'eina o se fale nai lo le na o le mauaina o se nofoaga e nofo ai. E tatau ona faatatau i le mauaina o se nofoaga e mafai ai ona olaola moni le olaga.",
       "scroll": "Ta'avale i lalo"
     },
     "hero": {
       "heading": "O e su'e se fale fou? O lo'o e i le nofoaga sa'o.",
-      "paragraph1": "Pe e te mana'o e mautotogi se fale mautotogi, faatau lou fale muamua pe su'e se nofoaga e amata fou ai, o le a fesoasoani Realt AI ia te oe i le malaga atoa o le su'eina o se nofoaga e nofo ai. Su'esu'e avanoa fou, su'e nofoaga e fetaui ma lou olaga ma maua se fesoasoani e su'e ai se fale e fetaui moni ia te oe – e le gata i luga o pepa, ae faapea foi i le olaga i aso uma.",
-      "paragraph2": "Ae o le mea e sili ona lelei? E fua fua atoa Realt AI mo i latou o lo'o su'e fale. E leai ni totogi natia, leai ni faaleleiga e totogi ma leai ni tupe faaopoopo. O lo'o matou i inei e fesoasoani ia te oe e maua le nofoaga sa'o – ma e le tatau ona e totogia se sene e tasi.",
+      "paragraph1": "Pe e te mana'o e mautotogi se fale mautotogi, faatau lou fale muamua pe su'e se nofoaga e amata fou ai, o le a fesoasoani Nekreta ia te oe i le malaga atoa o le su'eina o se nofoaga e nofo ai. Su'esu'e avanoa fou, su'e nofoaga e fetaui ma lou olaga ma maua se fesoasoani e su'e ai se fale e fetaui moni ia te oe – e le gata i luga o pepa, ae faapea foi i le olaga i aso uma.",
+      "paragraph2": "Ae o le mea e sili ona lelei? E fua fua atoa Nekreta mo i latou o lo'o su'e fale. E leai ni totogi natia, leai ni faaleleiga e totogi ma leai ni tupe faaopoopo. O lo'o matou i inei e fesoasoani ia te oe e maua le nofoaga sa'o – ma e le tatau ona e totogia se sene e tasi.",
       "cta": "Su'e lo'u fale e soso'o ai"
     },
     "showcase": {
-      "label": "O se komepiuta feavea'i ma se telefoni o lo'o faaali ai le talanoaga lava e tasi a Realt AI. E tusi e se tasi le mea e mana'o e nofo ai, maua le fetaui e 87 pasene ma iloa ai o le a sau le polokalame a Realt AI i le aso 15 Fepuari 2027.",
+      "label": "O se komepiuta feavea'i ma se telefoni o lo'o faaali ai le talanoaga lava e tasi a Nekreta. E tusi e se tasi le mea e mana'o e nofo ai, maua le fetaui e 87 pasene ma iloa ai o le a sau le polokalame a Nekreta i le aso 15 Fepuari 2027.",
       "newSearch": "Su'esu'ega fou",
       "history": "Talanoaga talu ai nei",
       "syncedPhone": "Ua fesootai ma le telefoni",
       "syncedLaptop": "Ua fesootai ma le komepiuta",
-      "placeholder": "Tusi ia Realt AI…",
+      "placeholder": "Tusi ia Nekreta…",
       "bestMatch": "Sili ona fetaui",
       "home": "Fale mautotogi malamalama e tasi le potu moe ma le faapaologa",
       "homeFacts": "Södermalm · 54 m² · 3,950,000 kr",
@@ -26,7 +26,7 @@
         "q2": "Manaia. E te mana'o e mautotogi pe faatau?",
         "a2": "Faatau, e tasi le potu moe ma le faapaologa",
         "found": "Ua ou va'ai i fale ma ua ou maua le tasi e sili ona fetaui ia te oe.",
-        "app": "Ae, o se mealilo: o le a sau Realt AI o se polokalame mo iPhone ma Android i le aso 15 Fepuari 2027. 📱"
+        "app": "Ae, o se mealilo: o le a sau Nekreta o se polokalame mo iPhone ma Android i le aso 15 Fepuari 2027. 📱"
       }
     },
     "about": {
@@ -35,11 +35,11 @@
       "cols": {
         "what": {
           "title": "Mea matou te faia",
-          "text": "E malamalama Realt AI i ou mana'oga, lau paketi ma lou olaga i aso uma, ma su'e fale e fetaui moni ia te oe. E faamatala fautuaga uma ina ia e iloa ai le mafuaaga."
+          "text": "E malamalama Nekreta i ou mana'oga, lau paketi ma lou olaga i aso uma, ma su'e fale e fetaui moni ia te oe. E faamatala fautuaga uma ina ia e iloa ai le mafuaaga."
         },
         "money": {
           "title": "Le auala matou te maua ai tupe",
-          "text": "E fua fua Realt AI ma o le a tumau pea ona fua fua mo i latou o lo'o su'e fale. Matou te maua tupe e ala i le galulue faatasi ma sui faatau fale ma kamupani o fale, ae le mai ia te oe."
+          "text": "E fua fua Nekreta ma o le a tumau pea ona fua fua mo i latou o lo'o su'e fale. Matou te maua tupe e ala i le galulue faatasi ma sui faatau fale ma kamupani o fale, ae le mai ia te oe."
         },
         "vision": {
           "title": "La matou va'aiga",
@@ -61,26 +61,26 @@
       "hours": "itula",
       "minutes": "minute",
       "seconds": "sekone",
-      "launched": "Ua faalauiloaina Realt AI.",
+      "launched": "Ua faalauiloaina Nekreta.",
       "waitlist": {
         "heading": "Auai i le lisi faatali",
-        "description": "Tu'u lau imeli ma o le a matou auina atu na o le tasi le savali pe a faalauiloaina Realt AI.",
+        "description": "Tu'u lau imeli ma o le a matou auina atu na o le tasi le savali pe a faalauiloaina Nekreta.",
         "placeholder": "Lau tuatusi imeli",
         "button": "Auai",
         "sending": "O lo'o auai…",
-        "success": "O lo'o e i le lisi. O le a matou imeli atu pe a faalauiloaina Realt AI.",
+        "success": "O lo'o e i le lisi. O le a matou imeli atu pe a faalauiloaina Nekreta.",
         "invalid": "Fa'amolemole tu'u se tuatusi imeli sa'o.",
         "error": "Ua iai se mea na sese. Toe taumafai.",
         "consent": "Matou te faaaogaina lau imeli na o le logo atu ia te oe e uiga i le faalauiloaina."
       }
     },
     "how": {
-      "heading": "E faapefea ona galue Realt AI?",
-      "subheading": "O le tele o auaunaga su'esu'e e na ona faaali atu fale. E amata Realt AI ia te oe: a'oa'o mea taua, fua faamaoni ma faamatala fautuaga uma.",
+      "heading": "E faapefea ona galue Nekreta?",
+      "subheading": "O le tele o auaunaga su'esu'e e na ona faaali atu fale. E amata Nekreta ia te oe: a'oa'o mea taua, fua faamaoni ma faamatala fautuaga uma.",
       "steps": {
         "describe": {
           "title": "E malamalama ia te oe i se gagana faigofie",
-          "description": "Tusi e pei ona e tautala ai. E faitau e Realt AI lau paketi, malaga i le galuega, avanoa, lou olaga ma mea e te le taliaina lava mai au lava upu, ma liliu ai i se faamatalaga faatulagaina."
+          "description": "Tusi e pei ona e tautala ai. E faitau e Nekreta lau paketi, malaga i le galuega, avanoa, lou olaga ma mea e te le taliaina lava mai au lava upu, ma liliu ai i se faamatalaga faatulagaina."
         },
         "weights": {
           "title": "E a'oa'o mea e sili ona taua",
@@ -88,7 +88,7 @@
         },
         "conflicts": {
           "title": "E va'ai i feteenaiga a'o le'i va'ai i ai oe",
-          "description": "A toso mana'oga e lua i itu eseese, e ta'u atu loa e Realt AI ma fesoasoani ia te oe e filifili, nai lo le faafoliga e mafai ona e maua mea uma."
+          "description": "A toso mana'oga e lua i itu eseese, e ta'u atu loa e Nekreta ma fesoasoani ia te oe e filifili, nai lo le faafoliga e mafai ona e maua mea uma."
         },
         "score": {
           "title": "E tu'u togi manino i fale uma",
@@ -138,7 +138,7 @@
         },
         "report": {
           "title": "Lau lipoti o le faaiuga",
-          "text": "A iloa oe e Realt AI, e te maua se lipoti o fale e sili ona fetaui, pe aisea e fetaui ai ma le mea atonu e te mana'omia ai ona fetuuna'i. Teu pe faasoa atu i le tagata e te nonofo faatasi.",
+          "text": "A iloa oe e Nekreta, e te maua se lipoti o fale e sili ona fetaui, pe aisea e fetaui ai ma le mea atonu e te mana'omia ai ona fetuuna'i. Teu pe faasoa atu i le tagata e te nonofo faatasi.",
           "label": "O se lipoti o le faaiuga e sili ona fetaui ai se fale mautotogi malamalama e lua potu moe ma le faapaologa i le 87%, faatasi ai ma mafuaaga e lagolago ai ma tete'e ai, ma isi filifiliga e lua i le 81% ma le 74%.",
           "visual": {
             "save": "Teu",
@@ -160,7 +160,7 @@
     },
     "finalCta": {
       "heading": "O le a la le mea o e faatali ai? Su'e le fale o au miti.",
-      "text": "E na o ni nai minute e ta'u atu ai ia Realt AI mea e taua ia te oe. Fua fua atoa, leai se mailei.",
+      "text": "E na o ni nai minute e ta'u atu ai ia Nekreta mea e taua ia te oe. Fua fua atoa, leai se mailei.",
       "steps": {
         "tell": "Ta'u mai le mea e te mana'o ai",
         "report": "Maua lau lipoti o le faaiuga",
@@ -169,12 +169,12 @@
       "button": "Amata"
     },
     "work": {
-      "heading": "E te galue i fanua ma fale? Va'ai Realt AI Work.",
+      "heading": "E te galue i fanua ma fale? Va'ai Nekreta Work.",
       "text": "AI e fesoasoani i kamupani o fale ma fausaga i galuega i aso uma, mai le otometi i meafaigaluega e sili atu ona atamai. Ina ia faigofie ma vave lau galuega.",
-      "text2": "O le tele o galuega i lenei pisinisi e alu i galuega tutusa i taimi uma: aoina faamatalaga, sauniuni pepa ma tali fesili tutusa. E ave e Realt AI Work na vaega, ina ia mafai ona e faaaogaina lou taimi i mea e mana'omia moni ai oe.",
-      "status": "O lo'o atia'e nei: Realt AI Work mo sui faatau fale",
+      "text2": "O le tele o galuega i lenei pisinisi e alu i galuega tutusa i taimi uma: aoina faamatalaga, sauniuni pepa ma tali fesili tutusa. E ave e Nekreta Work na vaega, ina ia mafai ona e faaaogaina lou taimi i mea e mana'omia moni ai oe.",
+      "status": "O lo'o atia'e nei: Nekreta Work mo sui faatau fale",
       "tablet": {
-        "label": "O se papa komepiuta ma Realt AI Work i se fonotaga ma se tagata faatau: e tusi e le sui le mea o lo'o su'e e le tagata faatau, e filifili e Work meatotino e tolu a le ofisa e sili ona fetaui ma auina atu le lipoti i le tagata faatau.",
+        "label": "O se papa komepiuta ma Nekreta Work i se fonotaga ma se tagata faatau: e tusi e le sui le mea o lo'o su'e e le tagata faatau, e filifili e Work meatotino e tolu a le ofisa e sili ona fetaui ma auina atu le lipoti i le tagata faatau.",
         "office": "Lau ofisa",
         "nav": {
           "meeting": "Fonotaga ma le tagata faatau",
@@ -219,7 +219,7 @@
           "text": "Pepa e sili atu ona atamai ma itiiti galuega toe faia i aso uma, mai le fuafuaga i le tuuina atu."
         }
       },
-      "instagram": "Mulimuli ia Realt AI Work i Instagram"
+      "instagram": "Mulimuli ia Nekreta Work i Instagram"
     }
   },
   "nav": {
@@ -227,8 +227,8 @@
     "findMyHome": "Su'e lo'u fale"
   },
   "footer": {
-    "tagline": "E fesoasoani Realt AI ia te oe e malamalama i au mea muamua a'o le'i va'ai i fale.",
-    "copyright": "© {year} Realt AI. Ua puipuia aia tatau uma.",
+    "tagline": "E fesoasoani Nekreta ia te oe e malamalama i au mea muamua a'o le'i va'ai i fale.",
+    "copyright": "© {year} Nekreta. Ua puipuia aia tatau uma.",
     "privacyLink": "Faiga faavae tumaoti",
     "termsLink": "Tuutuuga o le faaaogaina",
     "contactHeading": "Faafesootai mai",
@@ -237,8 +237,8 @@
     "legalNav": "So'oga faaletulafono"
   },
   "metadata": {
-    "title": "Realt AI – Fai ni faaiuga sili atu e uiga i fale",
-    "description": "O Realt AI o se fesoasoani atamai i faaiuga e fesoasoani ia te oe e malamalama i au mea muamua, fua aoga ma mea le lelei ma filifili le fale sa'o ma le mautinoa."
+    "title": "Nekreta – Fai ni faaiuga sili atu e uiga i fale",
+    "description": "O Nekreta o se fesoasoani atamai i faaiuga e fesoasoani ia te oe e malamalama i au mea muamua, fua aoga ma mea le lelei ma filifili le fale sa'o ma le mautinoa."
   },
   "common": {
     "skipToContent": "Oso i le anotusi autu"

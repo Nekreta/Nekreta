@@ -2,22 +2,22 @@
   "home": {
     "intro": {
       "heading": "Tadiavo ny toerana tsapanao ho anao",
-      "text": "Naorina ny Realt AI noho ny finoana fa ny fitadiavana trano dia tokony ho mihoatra noho ny fahitana toerana hipetrahana fotsiny. Tokony ho fahitana toerana ahafahan'ny fiainana miroborobo tokoa izany.",
+      "text": "Naorina ny Nekreta noho ny finoana fa ny fitadiavana trano dia tokony ho mihoatra noho ny fahitana toerana hipetrahana fotsiny. Tokony ho fahitana toerana ahafahan'ny fiainana miroborobo tokoa izany.",
       "scroll": "Midina"
     },
     "hero": {
       "heading": "Mitady trano vaovao ve ianao? Tonga amin'ny toerana mety ianao.",
-      "paragraph1": "Na te hanofa trano ianao, na te hividy ny tranonao voalohany, na mitady toerana hanombohana indray, manampy anao mandritra ny dia rehetra amin'ny fitadiavana fonenana ny Realt AI. Jereo ireo fahafahana vaovao, tadiavo ireo faritra mifanaraka amin'ny fomba fiainanao ary mahazoa fanampiana hahitana trano tena mety aminao – tsy amin'ny taratasy ihany, fa amin'ny fiainana andavanandro koa.",
-      "paragraph2": "Ary ny tsara indrindra? Maimaimpoana tanteraka ho an'ireo mpitady trano ny Realt AI. Tsy misy sarany miafina, tsy misy fanatsarana aloa ary tsy misy fandaniana fanampiny. Eto izahay hanampy anao hahita ny toerana mety – ary tsy tokony handany na dia ariary iray aza ianao.",
+      "paragraph1": "Na te hanofa trano ianao, na te hividy ny tranonao voalohany, na mitady toerana hanombohana indray, manampy anao mandritra ny dia rehetra amin'ny fitadiavana fonenana ny Nekreta. Jereo ireo fahafahana vaovao, tadiavo ireo faritra mifanaraka amin'ny fomba fiainanao ary mahazoa fanampiana hahitana trano tena mety aminao – tsy amin'ny taratasy ihany, fa amin'ny fiainana andavanandro koa.",
+      "paragraph2": "Ary ny tsara indrindra? Maimaimpoana tanteraka ho an'ireo mpitady trano ny Nekreta. Tsy misy sarany miafina, tsy misy fanatsarana aloa ary tsy misy fandaniana fanampiny. Eto izahay hanampy anao hahita ny toerana mety – ary tsy tokony handany na dia ariary iray aza ianao.",
       "cta": "Tadiavo ny tranoko manaraka"
     },
     "showcase": {
-      "label": "Solosaina finday sy telefaona mampiseho resaka Realt AI mitovy. Misy olona manoratra izay toerana tiany hipetrahana, mahazo fifanarahana 87 isan-jato ary mahafantatra fa ho avy amin'ny 15 Febroary 2027 ny rindranasa Realt AI.",
+      "label": "Solosaina finday sy telefaona mampiseho resaka Nekreta mitovy. Misy olona manoratra izay toerana tiany hipetrahana, mahazo fifanarahana 87 isan-jato ary mahafantatra fa ho avy amin'ny 15 Febroary 2027 ny rindranasa Nekreta.",
       "newSearch": "Fikarohana vaovao",
       "history": "Resaka farany",
       "syncedPhone": "Mifandray amin'ny telefaona",
       "syncedLaptop": "Mifandray amin'ny solosaina",
-      "placeholder": "Soraty ho an'ny Realt AI…",
+      "placeholder": "Soraty ho an'ny Nekreta…",
       "bestMatch": "Mifanaraka indrindra",
       "home": "Trano mazava misy efitra fatoriana iray sy lavarangana",
       "homeFacts": "Södermalm · 54 m² · 3 950 000 kr",
@@ -26,7 +26,7 @@
         "q2": "Tsara be. Te hanofa sa te hividy ianao?",
         "a2": "Hividy, efitra fatoriana iray misy lavarangana",
         "found": "Nojereko ireo trano ary hitako ilay mety aminao indrindra.",
-        "app": "Raha ny marina, tsiambaratelo iray: ho tonga ho rindranasa ho an'ny iPhone sy Android ny Realt AI amin'ny 15 Febroary 2027. 📱"
+        "app": "Raha ny marina, tsiambaratelo iray: ho tonga ho rindranasa ho an'ny iPhone sy Android ny Nekreta amin'ny 15 Febroary 2027. 📱"
       }
     },
     "about": {
@@ -35,11 +35,11 @@
       "cols": {
         "what": {
           "title": "Ny ataonay",
-          "text": "Mahatakatra ny filanao, ny teti-bolanao ary ny fiainanao andavanandro ny Realt AI, ary mahita trano tena mety aminao. Hazavaina ny torohevitra tsirairay mba hahafantaranao ny antony."
+          "text": "Mahatakatra ny filanao, ny teti-bolanao ary ny fiainanao andavanandro ny Nekreta, ary mahita trano tena mety aminao. Hazavaina ny torohevitra tsirairay mba hahafantaranao ny antony."
         },
         "money": {
           "title": "Ny fomba ahazoanay vola",
-          "text": "Maimaimpoana ary hijanona ho maimaimpoana ho an'ireo mpitady trano ny Realt AI. Mahazo vola amin'ny fiaraha-miasa amin'ireo mpanelanelana trano sy orinasa mpanome trano izahay, tsy aminao mihitsy."
+          "text": "Maimaimpoana ary hijanona ho maimaimpoana ho an'ireo mpitady trano ny Nekreta. Mahazo vola amin'ny fiaraha-miasa amin'ireo mpanelanelana trano sy orinasa mpanome trano izahay, tsy aminao mihitsy."
         },
         "vision": {
           "title": "Ny vinanay",
@@ -61,26 +61,26 @@
       "hours": "ora",
       "minutes": "minitra",
       "seconds": "segondra",
-      "launched": "Nanomboka ny Realt AI.",
+      "launched": "Nanomboka ny Nekreta.",
       "waitlist": {
         "heading": "Midira amin'ny lisitra fiandrasana",
-        "description": "Ampidiro ny mailakao ary hafatra iray monja no handefasanay anao rehefa manomboka ny Realt AI.",
+        "description": "Ampidiro ny mailakao ary hafatra iray monja no handefasanay anao rehefa manomboka ny Nekreta.",
         "placeholder": "Ny adiresy mailakao",
         "button": "Midira",
         "sending": "Miditra…",
-        "success": "Ao amin'ny lisitra ianao. Handefa mailaka aminao izahay rehefa manomboka ny Realt AI.",
+        "success": "Ao amin'ny lisitra ianao. Handefa mailaka aminao izahay rehefa manomboka ny Nekreta.",
         "invalid": "Ampidiro adiresy mailaka marina.",
         "error": "Nisy zavatra tsy nety. Andramo indray.",
         "consent": "Ampiasainay fotsiny ny mailakao hampahafantarana anao ny fanombohana."
       }
     },
     "how": {
-      "heading": "Ahoana no fiasan'ny Realt AI?",
-      "subheading": "Ny ankamaroan'ny tolotra fikarohana dia mampiseho trano fotsiny. Manomboka aminao ny Realt AI: mianatra izay zava-dehibe, mandanja izany amim-pahamarinana ary manazava ny torohevitra tsirairay.",
+      "heading": "Ahoana no fiasan'ny Nekreta?",
+      "subheading": "Ny ankamaroan'ny tolotra fikarohana dia mampiseho trano fotsiny. Manomboka aminao ny Nekreta: mianatra izay zava-dehibe, mandanja izany amim-pahamarinana ary manazava ny torohevitra tsirairay.",
       "steps": {
         "describe": {
           "title": "Mahatakatra anao amin'ny fiteny tsotra",
-          "description": "Soraty toy ny fitenenanao. Vakian'ny Realt AI avy amin'ny teninao ny teti-bola, ny dia mankany am-piasana, ny habaka, ny fomba fiainana ary ireo zavatra tsy ekenao mihitsy, ary avadiny ho mombamomba voarafitra."
+          "description": "Soraty toy ny fitenenanao. Vakian'ny Nekreta avy amin'ny teninao ny teti-bola, ny dia mankany am-piasana, ny habaka, ny fomba fiainana ary ireo zavatra tsy ekenao mihitsy, ary avadiny ho mombamomba voarafitra."
         },
         "weights": {
           "title": "Mianatra izay zava-dehibe indrindra",
@@ -88,7 +88,7 @@
         },
         "conflicts": {
           "title": "Mahita fifanoherana mialoha anao",
-          "description": "Rehefa misintona amin'ny lalana mifanohitra ny faniriana roa, milaza aminao avy hatrany ny Realt AI ary manampy anao hisafidy, fa tsy mody manao hoe azonao daholo ny zavatra rehetra."
+          "description": "Rehefa misintona amin'ny lalana mifanohitra ny faniriana roa, milaza aminao avy hatrany ny Nekreta ary manampy anao hisafidy, fa tsy mody manao hoe azonao daholo ny zavatra rehetra."
         },
         "score": {
           "title": "Manome isa mangarahara ho an'ny trano tsirairay",
@@ -138,7 +138,7 @@
         },
         "report": {
           "title": "Ny tatitry ny fanapahan-kevitrao",
-          "text": "Rehefa mahafantatra anao ny Realt AI, mahazo tatitra momba ireo trano mety indrindra ianao, ny antony mahamety azy ary izay mety tsy maintsy hanaovanao marimaritra iraisana. Tehirizo izany na zarao amin'ilay olona hiara-mipetraka aminao.",
+          "text": "Rehefa mahafantatra anao ny Nekreta, mahazo tatitra momba ireo trano mety indrindra ianao, ny antony mahamety azy ary izay mety tsy maintsy hanaovanao marimaritra iraisana. Tehirizo izany na zarao amin'ilay olona hiara-mipetraka aminao.",
           "label": "Tatitry ny fanapahan-kevitra izay ny mifanaraka indrindra dia trano mazava misy efitra fatoriana roa sy lavarangana amin'ny 87%, miaraka amin'ny antony manohana sy manohitra, ary safidy roa hafa amin'ny 81% sy 74%.",
           "visual": {
             "save": "Tehirizo",
@@ -160,7 +160,7 @@
     },
     "finalCta": {
       "heading": "Inona ary no andrasanao? Tadiavo ny trano nofinofinao.",
-      "text": "Minitra vitsivitsy monja no ilaina hilazana amin'ny Realt AI izay zava-dehibe aminao. Maimaimpoana tanteraka, tsy misy fandrika.",
+      "text": "Minitra vitsivitsy monja no ilaina hilazana amin'ny Nekreta izay zava-dehibe aminao. Maimaimpoana tanteraka, tsy misy fandrika.",
       "steps": {
         "tell": "Lazao aminay izay tianao",
         "report": "Raiso ny tatitry ny fanapahan-kevitrao",
@@ -169,12 +169,12 @@
       "button": "Manomboka"
     },
     "work": {
-      "heading": "Miasa amin'ny sehatry ny trano ve ianao? Jereo ny Realt AI Work.",
+      "heading": "Miasa amin'ny sehatry ny trano ve ianao? Jereo ny Nekreta Work.",
       "text": "AI manampy ny orinasa mpivarotra trano sy mpanorina amin'ny asa andavanandro, manomboka amin'ny fanaovana ho azy ka hatramin'ny fitaovana hendry kokoa. Mba ho mora sy haingana kokoa ny asanao.",
-      "text2": "Ny ankamaroan'ny asa amin'ity sehatra ity dia lany amin'ny asa mitovy imbetsaka: manangona fampahalalana, manomana antontan-taratasy ary mamaly fanontaniana mitovy. Raisin'ny Realt AI Work ireo ampahany ireo, mba hahafahanao mampiasa ny fotoananao amin'izay tena mila anao.",
-      "status": "Ankehitriny am-panamboarana: Realt AI Work ho an'ny mpanelanelana trano",
+      "text2": "Ny ankamaroan'ny asa amin'ity sehatra ity dia lany amin'ny asa mitovy imbetsaka: manangona fampahalalana, manomana antontan-taratasy ary mamaly fanontaniana mitovy. Raisin'ny Nekreta Work ireo ampahany ireo, mba hahafahanao mampiasa ny fotoananao amin'izay tena mila anao.",
+      "status": "Ankehitriny am-panamboarana: Nekreta Work ho an'ny mpanelanelana trano",
       "tablet": {
-        "label": "Takelaka misy Realt AI Work amin'ny fivoriana amin'ny mpanjifa: manoratra izay tadiavin'ny mpanjifa ny mpanelanelana, misafidy fananana telo mety indrindra an'ny birao ny Work ary alefa any amin'ny mpanjifa ny tatitra.",
+        "label": "Takelaka misy Nekreta Work amin'ny fivoriana amin'ny mpanjifa: manoratra izay tadiavin'ny mpanjifa ny mpanelanelana, misafidy fananana telo mety indrindra an'ny birao ny Work ary alefa any amin'ny mpanjifa ny tatitra.",
         "office": "Ny masoivohonao",
         "nav": {
           "meeting": "Fivoriana amin'ny mpanjifa",
@@ -219,7 +219,7 @@
           "text": "Antontan-taratasy hendry kokoa sy asa miverimberina vitsy kokoa isan'andro, manomboka amin'ny fandrindrana ka hatramin'ny fanolorana."
         }
       },
-      "instagram": "Araho ny Realt AI Work ao amin'ny Instagram"
+      "instagram": "Araho ny Nekreta Work ao amin'ny Instagram"
     }
   },
   "nav": {
@@ -227,8 +227,8 @@
     "findMyHome": "Tadiavo ny tranoko"
   },
   "footer": {
-    "tagline": "Manampy anao hahatakatra ny laharam-pahamehanao ny Realt AI alohan'ny hijerenao trano.",
-    "copyright": "© {year} Realt AI. Zo rehetra voatokana.",
+    "tagline": "Manampy anao hahatakatra ny laharam-pahamehanao ny Nekreta alohan'ny hijerenao trano.",
+    "copyright": "© {year} Nekreta. Zo rehetra voatokana.",
     "privacyLink": "Politikan'ny tsiambaratelo",
     "termsLink": "Fepetra fampiasana",
     "contactHeading": "Mifandraisa aminay",
@@ -237,8 +237,8 @@
     "legalNav": "Rohy ara-dalàna"
   },
   "metadata": {
-    "title": "Realt AI – Mandraisa fanapahan-kevitra tsara kokoa momba ny trano",
-    "description": "Mpanampy hendry amin'ny fanapahan-kevitra ny Realt AI izay manampy anao hahatakatra ny laharam-pahamehanao, handanja ny tombony sy ny fatiantoka ary hisafidy ny trano mety amim-pahatokiana."
+    "title": "Nekreta – Mandraisa fanapahan-kevitra tsara kokoa momba ny trano",
+    "description": "Mpanampy hendry amin'ny fanapahan-kevitra ny Nekreta izay manampy anao hahatakatra ny laharam-pahamehanao, handanja ny tombony sy ny fatiantoka ary hisafidy ny trano mety amim-pahatokiana."
   },
   "common": {
     "skipToContent": "Mankany amin'ny votoaty lehibe"
