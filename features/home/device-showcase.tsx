@@ -7,7 +7,7 @@ import { useTranslations } from "next-intl";
 import { cn } from "@/lib/utils";
 
 /**
- * A laptop and a phone side by side, both showing Nekreta in light mode with
+ * A laptop and a phone side by side (or the phone alone, with `phoneOnly`), both showing Nekreta in light mode with
  * the same conversation: what is typed on the phone shows up on the laptop at
  * the same moment. It ends with Nekreta letting slip that the app is coming.
  *
@@ -242,7 +242,13 @@ function Synced({ label }: { label: string }) {
   );
 }
 
-export function DeviceShowcase({ className }: { className?: string }) {
+/** The phone alone (used on phones next to the text): 248 x 500 plus its shadow. */
+const PHONE_WIDTH = 248;
+const PHONE_HEIGHT = 500;
+
+export function DeviceShowcase({ className, phoneOnly = false }: { className?: string; phoneOnly?: boolean }) {
+  const stageWidth = phoneOnly ? PHONE_WIDTH : STAGE_WIDTH;
+  const stageHeight = phoneOnly ? PHONE_HEIGHT : STAGE_HEIGHT;
   const t = useTranslations("home.showcase");
   const boxRef = useRef<HTMLDivElement>(null);
   const [scale, setScale] = useState(0.6);
@@ -256,7 +262,7 @@ export function DeviceShowcase({ className }: { className?: string }) {
     if (!box) return;
     const resize = new ResizeObserver(() => {
       // Laptop and phone are always shown together; the stage just scales to fit.
-      setScale(box.clientWidth / STAGE_WIDTH);
+      setScale(box.clientWidth / stageWidth);
     });
     resize.observe(box);
     // Plays while on screen; stops and resets once it has left the screen completely.
@@ -270,7 +276,7 @@ export function DeviceShowcase({ className }: { className?: string }) {
       resize.disconnect();
       view.disconnect();
     };
-  }, []);
+  }, [stageWidth]);
 
   const shown = useConversation(seen, still, answers);
 
@@ -280,55 +286,64 @@ export function DeviceShowcase({ className }: { className?: string }) {
       role="img"
       aria-label={t("label")}
       className={cn("motion-ok relative w-full", className)}
-      style={{ aspectRatio: `${STAGE_WIDTH} / ${STAGE_HEIGHT}` }}
+      style={{ aspectRatio: `${stageWidth} / ${stageHeight}` }}
     >
       <div
         className="absolute top-0 left-0 origin-top-left"
         style={{
-          width: STAGE_WIDTH,
-          height: STAGE_HEIGHT,
+          width: stageWidth,
+          height: stageHeight,
           transform: `scale(${scale})`,
         }}
         aria-hidden="true"
       >
-        {/* Soft light behind the devices. */}
-        <div className={cn("absolute inset-x-10 top-16 bottom-6 rounded-full bg-white/10 blur-3xl dark:bg-white/5")} />
+        {!phoneOnly && (
+          <>
+            {/* Soft light behind the devices. */}
+            <div className={cn("absolute inset-x-10 top-16 bottom-6 rounded-full bg-white/10 blur-3xl dark:bg-white/5")} />
 
-        {/* Laptop: screen, thin bezel, and an aluminium base. */}
-        <div className="absolute top-5 left-0" style={{ width: 760 }}>
-          <div className="rounded-t-[22px] rounded-b-md bg-neutral-900 p-[11px] shadow-2xl ring-1 ring-neutral-700">
-            <div className="relative flex h-[452px] overflow-hidden rounded-[10px] bg-white">
-              <span className="absolute top-0 left-1/2 z-10 h-3.5 w-24 -translate-x-1/2 rounded-b-lg bg-neutral-900" />
-              {/* Sidebar, as in the real chat. */}
-              <div className="flex w-44 shrink-0 flex-col gap-2 border-r border-neutral-100 bg-neutral-50 p-3 pt-6">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src="/images/nekreta-logo-black.png" alt="" className="mb-2 h-3.5 w-auto self-start" />
-                <span className="rounded-lg bg-white px-2 py-1.5 text-[12px] font-medium text-neutral-800 shadow-sm">
-                  {t("newSearch")}
-                </span>
-                <span className="mt-2 text-[12px] font-semibold tracking-wide text-neutral-500 uppercase">
-                  {t("history")}
-                </span>
-                <span className="truncate rounded-lg px-2 py-1 text-[12px] text-neutral-600">{t("lines.a1")}</span>
+            {/* Laptop: screen, thin bezel, and an aluminium base. */}
+            <div className="absolute top-5 left-0" style={{ width: 760 }}>
+              <div className="rounded-t-[22px] rounded-b-md bg-neutral-900 p-[11px] shadow-2xl ring-1 ring-neutral-700">
+                <div className="relative flex h-[452px] overflow-hidden rounded-[10px] bg-white">
+                  <span className="absolute top-0 left-1/2 z-10 h-3.5 w-24 -translate-x-1/2 rounded-b-lg bg-neutral-900" />
+                  {/* Sidebar, as in the real chat. */}
+                  <div className="flex w-44 shrink-0 flex-col gap-2 border-r border-neutral-100 bg-neutral-50 p-3 pt-6">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img src="/images/nekreta-logo-black.png" alt="" className="mb-2 h-3.5 w-auto self-start" />
+                    <span className="rounded-lg bg-white px-2 py-1.5 text-[12px] font-medium text-neutral-800 shadow-sm">
+                      {t("newSearch")}
+                    </span>
+                    <span className="mt-2 text-[12px] font-semibold tracking-wide text-neutral-500 uppercase">
+                      {t("history")}
+                    </span>
+                    <span className="truncate rounded-lg px-2 py-1 text-[12px] text-neutral-600">{t("lines.a1")}</span>
+                  </div>
+                  <div className="flex min-w-0 flex-1 flex-col">
+                    <div className="flex items-center justify-between border-b border-neutral-100 px-6 py-2.5">
+                      <span className="text-[12px] font-semibold text-neutral-800">Nekreta Assistant</span>
+                      <Synced label={t("syncedPhone")} />
+                    </div>
+                    <div className="min-h-0 flex-1">
+                      <Chat shown={shown} compact={false} answers={answers} />
+                    </div>
+                  </div>
+                </div>
               </div>
-              <div className="flex min-w-0 flex-1 flex-col">
-                <div className="flex items-center justify-between border-b border-neutral-100 px-6 py-2.5">
-                  <span className="text-[12px] font-semibold text-neutral-800">Nekreta Assistant</span>
-                  <Synced label={t("syncedPhone")} />
-                </div>
-                <div className="min-h-0 flex-1">
-                  <Chat shown={shown} compact={false} answers={answers} />
-                </div>
+              <div className="relative mx-auto -mt-px h-4 w-[860px] -translate-x-[50px] rounded-b-2xl bg-gradient-to-b from-neutral-300 to-neutral-400 shadow-lg">
+                <span className="absolute top-0 left-1/2 h-1.5 w-28 -translate-x-1/2 rounded-b-lg bg-neutral-400/80" />
               </div>
             </div>
-          </div>
-          <div className="relative mx-auto -mt-px h-4 w-[860px] -translate-x-[50px] rounded-b-2xl bg-gradient-to-b from-neutral-300 to-neutral-400 shadow-lg">
-            <span className="absolute top-0 left-1/2 h-1.5 w-28 -translate-x-1/2 rounded-b-lg bg-neutral-400/80" />
-          </div>
-        </div>
+          </>
+        )}
 
         {/* Phone in front, to the right. */}
-        <div className="absolute top-[118px] right-0 h-[500px] w-[248px] rounded-[46px] bg-neutral-900 p-[9px] shadow-2xl ring-1 ring-neutral-600">
+        <div
+          className={cn(
+            "absolute h-[500px] w-[248px] rounded-[46px] bg-neutral-900 p-[9px] shadow-2xl ring-1 ring-neutral-600",
+            phoneOnly ? "top-0 left-0" : "top-[118px] right-0",
+          )}
+        >
           <div className="relative flex h-full flex-col overflow-hidden rounded-[38px] bg-white">
             <span className="absolute top-2.5 left-1/2 z-10 h-[22px] w-[78px] -translate-x-1/2 rounded-full bg-neutral-900" />
             <div className="flex items-center justify-between px-6 pt-3 text-[10px] font-semibold text-neutral-900">

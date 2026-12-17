@@ -1,10 +1,10 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { ChevronDown, Globe } from "lucide-react";
+import { ChevronDown } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 
-import { LanguageList } from "@/components/language-list";
+import { Flag, LanguageList } from "@/components/language-list";
 import { Button } from "@/components/ui/button";
 import { getLanguage } from "@/i18n/languages";
 import { usePathname, useRouter } from "@/i18n/navigation";
@@ -43,8 +43,11 @@ export function LanguageMenu() {
         aria-expanded={open}
         aria-label={t("label")}
         onClick={() => setOpen((value) => !value)}
+        // Grey in dark mode, like the boxes in the chat.
+        className="dark:bg-neutral-800 dark:text-white dark:hover:bg-neutral-700"
       >
-        <Globe className="h-4 w-4" aria-hidden="true" />
+        {/* The flag of the language the site is shown in, instead of a globe. */}
+        <Flag flag={getLanguage(locale)?.flag ?? "gb"} className="text-[15px]" />
         <span className="hidden max-w-36 truncate sm:inline">{getLanguage(locale)?.name ?? locale}</span>
         <ChevronDown className="h-3.5 w-3.5" aria-hidden="true" />
       </Button>
@@ -53,7 +56,7 @@ export function LanguageMenu() {
         <div
           role="dialog"
           aria-label={t("label")}
-          className="absolute right-0 top-full z-50 mt-2 w-[min(20rem,calc(100vw-2rem))] rounded-xl border border-border bg-popover p-2 shadow-lg"
+          className="motion-ok absolute right-0 top-full z-50 mt-2 w-[min(20rem,calc(100vw-2rem))] rounded-xl border border-border bg-popover p-2 shadow-lg origin-top-right pop-down"
         >
           <LanguageList
             autoFocus

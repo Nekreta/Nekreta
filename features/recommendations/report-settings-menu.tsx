@@ -67,7 +67,7 @@ export function ReportSettingsMenu() {
         <div
           role="menu"
           aria-label={t("settings")}
-          className="absolute right-0 top-full z-50 mt-2 w-72 rounded-xl border border-border bg-popover p-1.5 shadow-lg"
+          className="motion-ok pop-down absolute right-0 top-full z-50 mt-2 w-72 origin-top-right rounded-xl border border-border bg-popover p-1.5 shadow-lg"
         >
           <p className={headingClass}>{t("settingsLanguage")}</p>
           <LanguageList

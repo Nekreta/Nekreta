@@ -65,16 +65,30 @@
         "app": "Förresten, en hemlighet: Nekreta kommer som app till iPhone och Android den 15 februari 2027. 📱"
       }
     },
+    "backToTop": "Till toppen",
+    "sectionNav": {
+      "toggle": "Utforska sidan",
+      "label": "Delar av sidan",
+      "start": "Nytt hem",
+      "about": "Om oss",
+      "launch": "Lansering",
+      "work": "Nekreta Work",
+      "partner": "Samarbete",
+      "how": "Processen",
+      "features": "Funktioner",
+      "get-started": "Kom igång"
+    },
     "intro": {
       "heading": "Hitta dit du hör hemma",
-      "text": "Nekreta grundades i tron att det att hitta ett hem ska handla om mer än att hitta någonstans att bo. Det ska handla om att upptäcka en plats där livet verkligen kan ta form.",
+      "text": "Nekreta grundades i tron att det att hitta ett hem ska handla om <b>mer än att hitta någonstans att bo</b>. Det ska handla om att upptäcka en plats där <b>livet verkligen kan ta form</b>.",
+      "panelTitle": "Mjukvara som förenar fastigheter med AI",
       "scroll": "Scrolla ner"
     },
     "badge": "En AI-first beslutsassistent",
     "hero": {
       "heading": "Letar du efter ett nytt hem? Du har hittat rätt.",
-      "paragraph1": "Oavsett om du vill hyra en lägenhet, köpa ditt första hus eller hitta en plats att börja om på, hjälper Nekreta dig genom hela bostadsresan. Utforska nya möjligheter, upptäck områden som passar din livsstil och få hjälp att hitta ett boende som känns rätt för dig — inte bara på papper, utan i vardagen.",
-      "paragraph2": "Och det bästa av allt? Nekreta är helt gratis för dig som söker boende. Inga dolda avgifter, inga betalda uppgraderingar eller extra kostnader. Vi är här för att hjälpa dig hitta rätt — och det ska inte behöva kosta dig någonting.",
+      "paragraph1": "Oavsett om du vill hyra en lägenhet, köpa ditt första hus eller hitta en plats att börja om på, hjälper Nekreta dig genom <b>hela bostadsresan</b>. Utforska nya möjligheter, upptäck <b>områden som passar din livsstil</b> och få hjälp att hitta ett boende som <b>känns rätt för dig</b> — inte bara på papper, utan i vardagen.",
+      "paragraph2": "Och det bästa av allt? Nekreta är <b>helt gratis</b> för dig som söker boende. <b>Inga dolda avgifter</b>, inga betalda uppgraderingar eller extra kostnader. Vi är här för att hjälpa dig hitta rätt — och <b>det ska inte behöva kosta dig någonting</b>.",
       "cta": "Hitta mitt nästa hem",
       "images": {
         "apartment": "Modernt flerbostadshus mot blå himmel",
@@ -97,15 +111,15 @@
       "cols": {
         "what": {
           "title": "Vad vi gör",
-          "text": "Nekreta förstår dina behov, din ekonomi och din vardag, och hittar bostäderna som verkligen passar dig. Varje rekommendation förklaras, så att du vet varför."
+          "text": "Nekreta <b>förstår dina behov, din ekonomi och din vardag</b>, och hittar bostäderna som verkligen passar dig. <b>Varje rekommendation förklaras</b>, så att du vet varför."
         },
         "money": {
           "title": "Hur vi tjänar pengar",
-          "text": "Nekreta är och förblir gratis för dig som söker bostad. Vi tjänar pengar på samarbeten med mäklare och bostadsföretag, aldrig på dig."
+          "text": "Nekreta <b>är och förblir gratis</b> för dig som söker bostad. Vi tjänar pengar på samarbeten med mäklare och bostadsföretag, <b>aldrig på dig</b>."
         },
         "vision": {
           "title": "Vår vision",
-          "text": "Vi började med studenter och unga vuxna. Nu bygger vi för hela bostadsmarknaden, först i Sverige och sedan i resten av världen."
+          "text": "Vi började med studenter och unga vuxna. Nu bygger vi för <b>hela bostadsmarknaden</b>, först i Sverige och sedan i <b>resten av världen</b>."
         }
       },
       "statement": "Vi bygger det smartaste sättet att hitta dit du hör hemma.",
@@ -142,31 +156,31 @@
     },
     "how": {
       "heading": "Hur fungerar Nekreta?",
-      "subheading": "De flesta söktjänster visar bostäder. Nekreta börjar med dig: den lär sig vad som är viktigt, väger det ärligt och förklarar varje rekommendation.",
+      "subheading": "De flesta söktjänster visar bostäder. <b>Nekreta börjar med dig</b>: den lär sig vad som är viktigt, väger det ärligt och förklarar varje rekommendation.",
       "steps": {
         "describe": {
           "title": "Förstår dig med vanliga ord",
-          "description": "Skriv som du pratar. Nekreta läser av budget, pendling, yta, livsstil och det som är ett absolut nej i dina egna ord och gör om det till en strukturerad profil."
+          "description": "<b>Skriv som du pratar</b>. Nekreta läser av budget, pendling, yta, livsstil och det som är ett absolut nej i dina egna ord och gör om det till en <b>strukturerad profil</b>."
         },
         "weights": {
           "title": "Lär sig vad som väger tyngst",
-          "description": "Alla önskemål väger inte lika. Dina prioriteringar blir vikter, så att det du bryr dig mest om styr resultatet."
+          "description": "Alla önskemål väger inte lika. Dina prioriteringar blir vikter, så att <b>det du bryr dig mest om styr resultatet</b>."
         },
         "conflicts": {
           "title": "Ser konflikter före dig",
-          "description": "När två önskemål drar åt olika håll berättar Nekreta det direkt och hjälper dig välja, i stället för att låtsas att du kan få allt."
+          "description": "När två önskemål drar åt olika håll <b>berättar Nekreta det direkt</b> och hjälper dig välja, i stället för att låtsas att du kan få allt."
         },
         "score": {
           "title": "Poängsätter varje bostad, öppet",
-          "description": "Varje bostad får ett matchningsbetyg byggt på dina viktade prioriteringar, med skälen för och emot, så det finns inga svarta lådor."
+          "description": "Varje bostad får ett <b>matchningsbetyg</b> byggt på dina viktade prioriteringar, med skälen för och emot, så det finns <b>inga svarta lådor</b>."
         },
         "connect": {
           "title": "Kopplar dig till rätt aktörer",
-          "description": "Relevanta bostäder kommer från mäklarbyråer, fastighetsbolag och bostadsplattformar som passar din profil."
+          "description": "Relevanta bostäder kommer från <b>mäklarbyråer, fastighetsbolag och bostadsplattformar</b> som passar din profil."
         },
         "free": {
           "title": "Gratis för dig, alltid",
-          "description": "Att söka med Nekreta kostar ingenting. Vi tjänar pengar på affärspartnerskap, aldrig på människor som söker bostad."
+          "description": "Att söka med Nekreta <b>kostar ingenting</b>. Vi tjänar pengar på affärspartnerskap, <b>aldrig på människor som söker bostad</b>."
         }
       },
       "visual": {
@@ -200,7 +214,7 @@
       "spotlight": {
         "area": {
           "title": "Utforska livet runt bostaden",
-          "text": "Se hur långt det är till jobbet, gymmet och vännerna, och vad som finns runt hörnet: mataffärer, parker och kollektivtrafik. Allt på en karta, innan du går på visning.",
+          "text": "Se hur långt det är till <b>jobbet, gymmet och vännerna</b>, och vad som finns runt hörnet: mataffärer, parker och kollektivtrafik. Allt på en karta, <b>innan du går på visning</b>.",
           "label": "En karta med en bostad i mitten och restider till jobbet (22 min), gymmet (6 min) och vänner (15 min), plus mataffärer, parker och kollektivtrafik i närheten.",
           "filters": {
             "groceries": "Mataffärer",
@@ -210,7 +224,7 @@
         },
         "report": {
           "title": "Din beslutsrapport",
-          "text": "När Nekreta har lärt känna dig får du en rapport med de bostäder som passar dig bäst, varför de passar och vad du kanske får kompromissa med. Spara den eller dela den med den du ska bo med.",
+          "text": "När Nekreta har lärt känna dig får du en rapport med <b>de bostäder som passar dig bäst</b>, <b>varför de passar</b> och vad du kanske får kompromissa med. Spara den eller dela den med den du ska bo med.",
           "label": "En beslutsrapport där bästa matchningen är en ljus trea med balkong på 87 %, med skälen för och emot, och två fler alternativ på 81 % och 74 %.",
           "visual": {
             "save": "Spara",
@@ -310,7 +324,7 @@
     "partner": {
       "eyebrow": "Samarbete",
       "heading": "Vill ni samarbeta med Nekreta?",
-      "text": "Är ni mäklare, fastighetsbolag, bostadsplattform eller något annat företag i bostadsbranschen? Berätta vem ni är, så hör vi av oss.",
+      "text": "Är ni mäklare, fastighetsbolag, bostadsplattform eller något annat företag i bostadsbranschen? <b>Berätta vem ni är</b>, så hör vi av oss.",
       "name": "Ditt namn",
       "company": "Företag",
       "email": "E-post",
@@ -326,7 +340,7 @@
       "heading": "Så vad väntar du på? Hitta ditt drömboende.",
       "paragraph1": "Det tar bara några minuter att berätta för Nekreta vad som är viktigt för dig. Skriv med egna ord, svara på ett par snabba frågor och se hur dina prioriteringar formar de bostäder som passar dig bäst.",
       "paragraph2": "Och återigen: Nekreta är helt gratis för dig som söker bostad. Inga dolda avgifter, inga betalda uppgraderingar, ingen hake. Det finns ingen bra anledning att låta bli att prova. Det värsta som kan hända är att du förstår dina egna prioriteringar lite bättre, och det bästa är att du hittar platsen där du hör hemma.",
-      "text": "Det tar några minuter att berätta vad som är viktigt för dig. Helt gratis, ingen hake.",
+      "text": "Det tar några minuter att berätta vad som är viktigt för dig. <b>Helt gratis, ingen hake.</b>",
       "steps": {
         "tell": "Berätta vad du vill ha",
         "report": "Få din beslutsrapport",
@@ -343,8 +357,8 @@
     },
     "work": {
       "heading": "Inom fastighetsbranschen? Kika in på Nekreta Work.",
-      "text": "AI som hjälper företag inom fastighets- och byggbranschen med det dagliga arbetet, från automatisering till smartare verktyg. Så att ert jobb blir enklare och går snabbare.",
-      "text2": "Mycket av arbetet i branschen går åt till samma moment om och om igen: att samla in information, sammanställa underlag och svara på samma frågor. Nekreta Work tar hand om de delarna, så att ni kan lägga tiden på det som faktiskt kräver er.",
+      "text": "AI som hjälper företag inom <b>fastighets- och byggbranschen</b> med det dagliga arbetet, från automatisering till smartare verktyg. Så att ert jobb blir <b>enklare och går snabbare</b>.",
+      "text2": "Mycket av arbetet i branschen går åt till <b>samma moment om och om igen</b>: att samla in information, sammanställa underlag och svara på samma frågor. <b>Nekreta Work tar hand om de delarna</b>, så att ni kan lägga tiden på det som faktiskt kräver er.",
       "images": {
         "logo": "Nekreta Work-logotypen",
         "skyscrapers": "Höga kontorsbyggnader i glas sedda underifrån",
@@ -389,15 +403,15 @@
         "soon": "Kommer snart",
         "agents": {
           "title": "Mäklare",
-          "text": "Ett AI-stöd i kundmötet som matchar kunden mot kontorets egna bostäder och tar fram en rapport att skicka hem."
+          "text": "Ett AI-stöd i kundmötet som <b>matchar kunden mot kontorets egna bostäder</b> och tar fram en rapport att skicka hem."
         },
         "property": {
           "title": "Fastighetsbolag och förvaltare",
-          "text": "Hjälp med uthyrning, hyresgästers frågor och underlag, så att mer tid går till själva förvaltningen."
+          "text": "Hjälp med <b>uthyrning, hyresgästers frågor och underlag</b>, så att mer tid går till själva förvaltningen."
         },
         "build": {
           "title": "Bygg",
-          "text": "Smartare underlag och färre upprepade moment i vardagen, från planering till överlämning."
+          "text": "Smartare underlag och <b>färre upprepade moment</b> i vardagen, från planering till överlämning."
         }
       },
       "instagram": "Följ Nekreta Work på Instagram",

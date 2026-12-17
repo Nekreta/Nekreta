@@ -95,7 +95,7 @@ export function PartnerForm() {
         <button
           type="submit"
           disabled={status === "sending"}
-          className="inline-flex items-center rounded-full bg-foreground px-7 py-3.5 text-base font-semibold text-background transition-opacity hover:opacity-90 disabled:opacity-60"
+          className="inline-flex items-center rounded-full bg-foreground px-7 py-3.5 text-base font-semibold text-background transition-[opacity,background-color] hover:opacity-90 disabled:opacity-60 dark:bg-neutral-800 dark:text-white dark:hover:bg-neutral-700 dark:hover:opacity-100"
         >
           {status === "sending" ? t("sending") : t("submit")}
         </button>

@@ -87,7 +87,7 @@ export function WaitlistForm() {
         <button
           type="submit"
           disabled={status === "loading"}
-          className="inline-flex shrink-0 items-center gap-2 rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-black transition-opacity hover:opacity-90 disabled:opacity-60"
+          className="inline-flex shrink-0 items-center gap-2 rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-black transition-[opacity,background-color] hover:opacity-90 disabled:opacity-60 dark:bg-neutral-800 dark:text-white dark:hover:bg-neutral-700 dark:hover:opacity-100"
         >
           {status === "loading" ? t("sending") : t("button")}
           <ArrowRight className="h-4 w-4" aria-hidden="true" />

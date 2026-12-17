@@ -5,6 +5,7 @@ import { Gauge, MessageSquareText, Scale, SlidersHorizontal, TriangleAlert } fro
 import { useTranslations } from "next-intl";
 
 import { introFont } from "@/features/home/intro-font";
+import { highlight } from "@/features/home/highlight";
 import { ScrollRise, useCountUp, useLoop, useTyping } from "@/features/home/motion";
 import { cn } from "@/lib/utils";
 
@@ -247,8 +248,8 @@ export function HowItWorks() {
   }, []);
 
   return (
-    <section ref={sectionRef} aria-labelledby="how-heading" className="motion-ok">
-      <div className="mx-auto max-w-6xl px-4 py-24 sm:px-6">
+    <section ref={sectionRef} id="how" aria-labelledby="how-heading" className="motion-ok scroll-mt-24">
+      <div className="mx-auto max-w-6xl px-4 py-24 sm:px-6 max-lg:py-12">
         <div className="mx-auto max-w-2xl text-center">
           <h2
             id="how-heading"
@@ -256,7 +257,7 @@ export function HowItWorks() {
           >
             {t("heading")}
           </h2>
-          <p className="mt-4 text-muted-foreground">{t("subheading")}</p>
+          <p className="mt-4 text-muted-foreground">{t.rich("subheading", { b: highlight })}</p>
         </div>
 
         <div className="mt-16 lg:grid lg:grid-cols-2 lg:gap-20">
@@ -275,13 +276,15 @@ export function HowItWorks() {
               >
                 <div className="flex items-center gap-4">
                   <span className={`${introFont.className} text-4xl tracking-[0.06em] text-muted-foreground/60`}>
-                    {String(index + 1).padStart(2, "0")}
+                    {/* Phones and tablets: 1, 2, 3 … Computers: 01, 02, 03 … as before. */}
+                    <span className="lg:hidden">{index + 1}</span>
+                    <span className="hidden lg:inline">{String(index + 1).padStart(2, "0")}</span>
                   </span>
                   <Icon className="h-5 w-5 text-muted-foreground" aria-hidden="true" />
                 </div>
                 <h3 className="mt-4 text-2xl font-semibold tracking-tight sm:text-3xl">{t(`steps.${key}.title`)}</h3>
                 <p className="mt-3 max-w-md text-lg leading-relaxed text-muted-foreground">
-                  {t(`steps.${key}.description`)}
+                  {t.rich(`steps.${key}.description`, { b: highlight })}
                 </p>
                 {/* Small screens: the picture right under its step. */}
                 <ScrollRise className="mt-8 lg:hidden">

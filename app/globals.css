@@ -247,6 +247,11 @@
   80% { transform: translateX(3px); }
   90% { transform: translateX(-2px); }
 }
+/* Homepage intro window: the code scrolls slowly upwards. */
+@keyframes code-scroll {
+  from { transform: translateY(0); }
+  to { transform: translateY(-50%); }
+}
 /* Homepage visuals: a screen that floats slowly up and down. */
 @keyframes float {
   0%, 100% { transform: translateY(0); }
@@ -279,3 +284,43 @@
 .page-slide {
   animation: page-slide-in 320ms cubic-bezier(0.22, 1, 0.36, 1) both;
 }
+
+/* Phones and tablets: text fields are at least 16px, so the phone (iPhone Safari) doesn't zoom in
+   when you tap into one, and the page stays exactly as it is. Computers are not affected. */
+@media (max-width: 1023.98px) {
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+  textarea,
+  select {
+    font-size: 16px !important;
+  }
+}
+
+/* Menus and dialogs everywhere (site, chat, Nekreta Work, report) open like a motion graphic:
+   they grow out of the button that opened them, slide a little and blur into focus with a soft spring.
+   pop-down: opens below its button. pop-up: opens above. pop-side: opens to the side. pop-center: dialogs.
+   Each also carries .motion-ok so it plays even when the computer asks for less motion. */
+@keyframes pop-down {
+  from { opacity: 0; transform: translateY(-10px) scale(0.92); filter: blur(8px); }
+  to { opacity: 1; transform: none; filter: none; }
+}
+@keyframes pop-up {
+  from { opacity: 0; transform: translateY(10px) scale(0.92); filter: blur(8px); }
+  to { opacity: 1; transform: none; filter: none; }
+}
+@keyframes pop-side {
+  from { opacity: 0; transform: translateX(-10px) scale(0.92); filter: blur(8px); }
+  to { opacity: 1; transform: none; filter: none; }
+}
+@keyframes pop-center {
+  from { opacity: 0; transform: scale(0.9); filter: blur(10px); }
+  to { opacity: 1; transform: none; filter: none; }
+}
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.pop-down { animation: pop-down 0.5s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.pop-up { animation: pop-up 0.5s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.pop-side { animation: pop-side 0.5s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.pop-center { animation: pop-center 0.5s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.fade-in { animation: fade-in 0.35s ease-out both; }

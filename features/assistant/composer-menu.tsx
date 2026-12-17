@@ -180,7 +180,7 @@ export function ComposerMenu({
       />
 
       {open && (
-        <div className="absolute bottom-full left-0 z-50 mb-3">
+        <div className="motion-ok pop-up absolute bottom-full left-0 z-50 mb-3 origin-bottom-left">
           {/* Window 1: menu rows. */}
           <div className={panelClass}>
             {/* Nekreta Work: the other versions of Nekreta. */}
@@ -198,7 +198,7 @@ export function ComposerMenu({
               </button>
               {shown === "work" && (
                 <div className={subClass}>
-                  <div role="menu" aria-label={pictureLabel} className={panelClass}>
+                  <div role="menu" aria-label={pictureLabel} className={`motion-ok pop-side origin-left ${panelClass}`}>
                     {options.map((option) => {
                       const OptionIcon = option.icon;
                       return (
@@ -235,7 +235,7 @@ export function ComposerMenu({
               </button>
               {shown === "files" && (
                 <div className={subClass}>
-                  <div role="menu" aria-label={t("files")} className={panelClass}>
+                  <div role="menu" aria-label={t("files")} className={`motion-ok pop-side origin-left ${panelClass}`}>
                     <button type="button" role="menuitem" onClick={() => fileRef.current?.click()} className={itemClass}>
                       <ImagePlus className="h-5 w-5 shrink-0" aria-hidden="true" />
                       <span className="min-w-0 flex-1 truncate">{t("filesImages")}</span>

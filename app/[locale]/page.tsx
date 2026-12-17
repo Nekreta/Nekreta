@@ -7,6 +7,10 @@ import { Button } from "@/components/ui/button";
 import { Countdown } from "@/features/home/countdown";
 import { DeviceShowcase } from "@/features/home/device-showcase";
 import { introFont } from "@/features/home/intro-font";
+import { CodeSkyline } from "@/features/home/code-skyline";
+import { SectionMenu } from "@/features/home/section-menu";
+import { highlight } from "@/features/home/highlight";
+import { BackToTop } from "@/features/home/back-to-top";
 import { HowItWorks } from "@/features/home/how-it-works";
 import { KeyFeatures } from "@/features/home/key-features";
 import { PartnerForm } from "@/features/home/partner-form";
@@ -21,61 +25,71 @@ export default function Home() {
       <section
         id="intro"
         aria-labelledby="intro-heading"
-        className="relative -mt-20 flex h-[100svh] w-full items-center overflow-hidden bg-black text-white sm:-mt-[5.25rem]"
+        className="relative -mt-20 flex h-[100svh] w-full items-center overflow-hidden bg-background text-foreground sm:-mt-[5.25rem]"
       >
-        {/* Background: the same city park by day in light mode and late in the evening in dark mode. */}
-        <Image
-          src="/images/intro/park-hero-day.jpg"
-          alt=""
-          fill
-          priority
-          sizes="100vw"
-          className="object-cover object-[60%_50%] dark:hidden"
-        />
-        <Image
-          src="/images/intro/park-hero-night.jpg"
-          alt=""
-          fill
-          priority
-          sizes="100vw"
-          className="hidden object-cover object-[60%_50%] dark:block"
-        />
-        {/* Darker on the left so the white text stays readable, and a soft vignette like looking out of a window. */}
-        <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-r from-black/75 via-black/40 to-transparent dark:from-black/65 dark:via-black/15" />
-        <div aria-hidden="true" className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-black/50 to-transparent dark:from-black" />
-        <div aria-hidden="true" className="absolute inset-0 shadow-[inset_0_0_140px_40px_rgba(0,0,0,0.35)] dark:shadow-[inset_0_0_140px_40px_rgba(0,0,0,0.75)]" />
-        <div className="relative mx-auto w-full max-w-7xl px-6 sm:px-10">
-          {/* The text stays in the left half so it never runs over the building on the right, in every language. */}
-          <div className="max-w-full lg:max-w-[44%]">
+        {/* Phones only: the city-and-code window becomes the background behind the heading.
+            Faded into the page at the top (behind the menu) and softly darkened so the text stays easy to read. */}
+        <div aria-hidden="true" className="absolute inset-0 lg:hidden">
+          <CodeSkyline />
+          <div className="absolute inset-0 bg-gradient-to-b from-background from-25% via-background/60 via-55% to-background/75" />
+        </div>
+        {/* Section menu like SpaceX, right under the bar: one or two words per part of the page,
+            kept in the left column so it stays clear of the window. */}
+        <div className="absolute inset-x-0 top-[5.75rem] z-10 sm:top-[6.5rem]">
+          <div className="mx-auto w-full max-w-7xl px-6 sm:px-10">
+            <SectionMenu />
+          </div>
+        </div>
+        <div className="relative mx-auto flex w-full max-w-7xl items-center justify-between gap-12 px-6 sm:px-10">
+          {/* Text on the left, in every language. */}
+          <div className="max-w-full lg:max-w-[40%]">
             <h1
               id="intro-heading"
-              className={`${introFont.className} text-[clamp(2rem,4.2vw,3.75rem)] leading-[1.2] tracking-[0.12em] text-balance uppercase [overflow-wrap:anywhere] hyphens-auto`}
+              className={`${introFont.className} text-[clamp(2rem,4.2vw,3.75rem)] leading-[1.2] tracking-[0.12em] text-balance uppercase [overflow-wrap:anywhere] hyphens-auto max-lg:[text-shadow:0_0_10px_rgba(0,0,0,0.35),0_0_2px_#fff,0_0_8px_#fff,0_0_20px_#fff,0_0_40px_#fff,0_0_70px_#fff] max-lg:dark:[text-shadow:0_0_10px_rgba(255,255,255,0.75),0_0_22px_rgba(255,255,255,0.35),0_0_2px_#000,0_0_14px_#000,0_0_36px_#000,0_0_70px_#000]`}
             >
               {t("intro.heading")}
             </h1>
-            <p className="mt-6 max-w-md text-base font-medium leading-relaxed text-white [overflow-wrap:anywhere] [text-shadow:0_1px_3px_rgba(0,0,0,0.75),0_2px_14px_rgba(0,0,0,0.55)] sm:text-lg">{t("intro.text")}</p>
+            <p className="mt-6 max-w-md text-base font-medium leading-relaxed text-muted-foreground [overflow-wrap:anywhere] sm:text-lg max-lg:font-semibold max-lg:text-foreground max-lg:[text-shadow:0_0_2px_#fff,0_0_8px_#fff,0_0_18px_#fff,0_0_36px_#fff] max-lg:dark:[text-shadow:0_0_8px_rgba(255,255,255,0.55),0_0_2px_#000,0_0_10px_#000,0_0_24px_#000,0_0_48px_#000]">{t.rich("intro.text", { b: highlight })}</p>
+          </div>
+          {/* Right: a tall window split by a line into a top part (20%) and a bottom part (80%). Content comes later. */}
+          <div
+            className="hidden h-[72svh] max-h-[760px] w-[54%] shrink-0 flex-col overflow-hidden rounded-[2rem] border border-border bg-[#f4f6fa] shadow-[0_30px_80px_-30px_rgba(0,0,0,0.25)] lg:flex dark:bg-[#090b0f]"
+          >
+            <div className="flex basis-[20%] items-center px-8 xl:px-10">
+              <p className={`${introFont.className} text-[clamp(0.95rem,1.35vw,1.3rem)] leading-snug tracking-[0.14em] text-balance uppercase`}>
+                {t("intro.panelTitle")}
+              </p>
+            </div>
+            <div className="h-px shrink-0 bg-border" />
+            <div className="min-h-0 basis-[80%]">
+              <CodeSkyline />
+            </div>
           </div>
         </div>
         {/* A quiet hint to scroll on, at the bottom of the screen. */}
         <a
           href="#start"
-          className="group absolute bottom-8 left-1/2 flex -translate-x-1/2 flex-col items-center gap-2 text-[11px] font-medium tracking-[0.3em] text-white/70 uppercase transition-colors hover:text-white"
+          className="group absolute bottom-8 left-1/2 flex -translate-x-1/2 flex-col items-center gap-2 text-[11px] font-medium tracking-[0.3em] text-muted-foreground uppercase transition-colors hover:text-foreground"
         >
           {t("intro.scroll")}
           <ChevronDown className="h-5 w-5 motion-safe:animate-bounce" aria-hidden="true" />
         </a>
       </section>
-      <section id="start" className="mx-auto grid scroll-mt-24 min-h-[calc(100svh-5rem)] max-w-7xl items-center gap-12 px-4 py-16 sm:px-6 sm:py-24 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]">
+      <section id="start" className="mx-auto grid scroll-mt-24 min-h-[calc(100svh-5rem)] max-w-7xl items-center gap-12 px-4 py-16 sm:px-6 sm:py-24 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] max-lg:min-h-0 max-lg:gap-6 max-lg:pb-6">
         <div className="text-left">
           <h2 className={`${introFont.className} text-3xl font-normal leading-[1.2] tracking-[0.06em] text-balance sm:text-4xl`}>
             {t("hero.heading")}
           </h2>
-          <div className="mt-6 space-y-4 text-lg leading-relaxed text-muted-foreground">
-            <p>{t("hero.paragraph1")}</p>
-            <p>{t("hero.paragraph2")}</p>
+          <div className="mt-6 space-y-4 text-lg leading-relaxed text-muted-foreground max-lg:flow-root">
+            {/* Phones and tablets: only the phone, on the right next to the first paragraph. The text flows
+                around it and the rest of the paragraph continues underneath in full width. */}
+            <DeviceShowcase phoneOnly className="float-right mb-3 ml-4 mt-1 w-[42%] max-w-[220px] lg:hidden" />
+            {/* lg:!mt-0 keeps the computer layout exactly as before (the phone above is hidden there). */}
+            <p className="lg:!mt-0">{t.rich("hero.paragraph1", { b: highlight })}</p>
+            <p>{t.rich("hero.paragraph2", { b: highlight })}</p>
           </div>
           <div className="mt-10">
-            <Button asChild size="lg">
+            <Button asChild size="lg" className="dark:bg-neutral-800 dark:text-white dark:hover:bg-neutral-700">
               <Link href="/assistant">
                 {t("hero.cta")}
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -83,13 +97,13 @@ export default function Home() {
             </Button>
           </div>
         </div>
-        {/* On phones the picture goes edge to edge so the laptop and phone are bigger. */}
-        <DeviceShowcase className="-mx-4 w-[calc(100%+2rem)] sm:mx-0 sm:w-full" />
+        {/* Computers: laptop and phone side by side. Phones and tablets show only the phone, next to the text. */}
+        <DeviceShowcase className="hidden lg:block" />
       </section>
 
       {/* About us: one big statement, three short columns and three key figures. */}
       <section id="about" aria-labelledby="about-heading" className="scroll-mt-24">
-        <div className="mx-auto max-w-6xl px-4 py-24 sm:px-6 sm:py-32">
+        <div className="mx-auto max-w-6xl px-4 py-24 sm:px-6 sm:py-32 max-lg:pt-12">
           <p className="text-xs font-medium tracking-[0.35em] text-muted-foreground uppercase">{t("about.eyebrow")}</p>
           <h2
             id="about-heading"
@@ -102,20 +116,20 @@ export default function Home() {
             {(["what", "money", "vision"] as const).map((key) => (
               <div key={key}>
                 <h3 className="text-sm font-semibold tracking-wide">{t(`about.cols.${key}.title`)}</h3>
-                <p className="mt-3 leading-relaxed text-muted-foreground">{t(`about.cols.${key}.text`)}</p>
+                <p className="mt-3 leading-relaxed text-muted-foreground">{t.rich(`about.cols.${key}.text`, { b: highlight })}</p>
               </div>
             ))}
           </div>
 
-          <dl className="mt-20 grid gap-10 sm:grid-cols-3">
+          <dl className="mt-20 grid gap-10 sm:grid-cols-3 max-lg:mt-12 max-sm:grid-cols-3 max-sm:gap-3">
             {(["free", "launch", "ai"] as const).map((key) => (
               <div key={key}>
                 <dt className="sr-only">{t(`about.stats.${key}Label`)}</dt>
                 <dd>
-                  <span className={`${introFont.className} block text-5xl tracking-[0.06em] sm:text-6xl`}>
+                  <span className={`${introFont.className} block text-5xl tracking-[0.06em] sm:text-6xl max-sm:text-[1.7rem] max-sm:tracking-[0.04em]`}>
                     {t(`about.stats.${key}Value`)}
                   </span>
-                  <span aria-hidden="true" className="mt-3 block text-sm text-muted-foreground">
+                  <span aria-hidden="true" className="mt-3 block text-sm text-muted-foreground max-sm:mt-2 max-sm:text-[11px] max-sm:leading-snug">
                     {t(`about.stats.${key}Label`)}
                   </span>
                 </dd>
@@ -132,7 +146,7 @@ export default function Home() {
 
       {/* Realt AI Work (for estate agents): being built step by step. */}
       <section id="work" aria-labelledby="work-heading" className="scroll-mt-24">
-        <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-24">
+        <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-24 max-lg:pb-8">
           <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
             <div>
               <p className="text-xs font-medium tracking-[0.35em] text-muted-foreground uppercase">{t("work.eyebrow")}</p>
@@ -143,15 +157,18 @@ export default function Home() {
                 {t("work.heading")}
               </h2>
               <div className="mt-5 max-w-[28rem] space-y-4 text-lg text-muted-foreground text-pretty">
-                <p>{t("work.text")}</p>
-                <p>{t("work.text2")}</p>
+                <p>{t.rich("work.text", { b: highlight })}</p>
+                {/* Phones and tablets: the screen sits between the two paragraphs. */}
+                <WorkTablet className="!my-8 lg:hidden" />
+                <p>{t.rich("work.text2", { b: highlight })}</p>
               </div>
               <p className="mt-6 inline-flex items-center gap-2 rounded-full border border-border px-3 py-1 text-sm font-medium">
                 <span aria-hidden="true" className="size-2 rounded-full bg-emerald-500" />
                 {t("work.status")}
               </p>
             </div>
-            <WorkTablet />
+            {/* Computers: the screen beside the text, as before. */}
+            <WorkTablet className="hidden lg:block" />
           </div>
 
           {/* Where Work is going: estate agents now, the rest of the industry next. */}
@@ -179,7 +196,7 @@ export default function Home() {
                       {t(`work.industries.${key}.title`)}
                     </p>
                     <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                      {t(`work.industries.${key}.text`)}
+                      {t.rich(`work.industries.${key}.text`, { b: highlight })}
                     </p>
                   </li>
                 );
@@ -205,14 +222,14 @@ export default function Home() {
 
       {/* For companies: a short form to start a conversation about working together. */}
       <section id="partner" aria-labelledby="partner-heading" className="scroll-mt-24">
-        <div className="mx-auto max-w-3xl px-4 py-24 text-center sm:px-6 sm:py-32">
+        <div className="mx-auto max-w-3xl px-4 py-24 text-center sm:px-6 sm:py-32 max-lg:py-12">
           <h2
             id="partner-heading"
             className={`${introFont.className} mt-4 text-3xl font-normal leading-[1.2] tracking-[0.06em] text-balance sm:text-4xl`}
           >
             {t("partner.heading")}
           </h2>
-          <p className="mx-auto mt-5 max-w-xl text-lg leading-relaxed text-muted-foreground">{t("partner.text")}</p>
+          <p className="mx-auto mt-5 max-w-xl text-lg leading-relaxed text-muted-foreground">{t.rich("partner.text", { b: highlight })}</p>
           <div className="mt-12">
             <PartnerForm />
           </div>
@@ -224,6 +241,7 @@ export default function Home() {
 
       {/* The end: a home with its lights on, the kind of place you are looking for. */}
       <section
+        id="get-started"
         aria-labelledby="final-cta-heading"
         className="relative isolate mb-6 flex h-[85svh] min-h-[600px] items-center overflow-hidden bg-black text-white mx-3 rounded-[2rem] sm:mx-6 sm:rounded-[2.5rem] dark:mx-0 dark:rounded-none dark:mb-0 dark:h-[100svh] dark:min-h-[640px]"
       >
@@ -254,10 +272,10 @@ export default function Home() {
           >
             {t("finalCta.heading")}
           </h2>
-          <p className="mx-auto mt-6 max-w-xl text-lg leading-relaxed text-white/80">{t("finalCta.text")}</p>
+          <p className="mx-auto mt-6 max-w-xl text-lg leading-relaxed text-white/80">{t.rich("finalCta.text", { b: highlight })}</p>
           <Link
             href="/assistant"
-            className="mt-10 inline-flex items-center gap-2 rounded-full bg-white px-7 py-3.5 text-base font-semibold text-black transition-opacity hover:opacity-90"
+            className="mt-10 inline-flex items-center gap-2 rounded-full bg-white px-7 py-3.5 text-base font-semibold text-black transition-[opacity,background-color] hover:opacity-90 dark:bg-neutral-800 dark:text-white dark:hover:bg-neutral-700 dark:hover:opacity-100"
           >
             {t("finalCta.button")}
             <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -276,6 +294,8 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Phones and tablets: a button at the very bottom that takes you back to the top. */}
+      <BackToTop label={t("backToTop")} className="lg:hidden" />
     </div>
   );
 }

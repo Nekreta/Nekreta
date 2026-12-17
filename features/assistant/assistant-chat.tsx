@@ -1827,7 +1827,7 @@ export function AssistantChat({
         {menuOpen && (
           <div
             role="menu"
-            className="absolute right-1 top-full z-30 mt-1 w-44 rounded-xl border border-border bg-popover p-1 text-sm shadow-lg"
+            className="motion-ok pop-down absolute right-1 top-full z-30 mt-1 w-44 origin-top-right rounded-xl border border-border bg-popover p-1 text-sm shadow-lg"
           >
             <button
               type="button"

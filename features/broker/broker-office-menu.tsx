@@ -66,7 +66,7 @@ export function BrokerOfficeMenu({ office, onSignOut, compact = false }: { offic
         <div
           role="menu"
           aria-label={t("menuLabel")}
-          className={compact ? "absolute bottom-0 left-full z-50 ml-2 w-60 rounded-xl border border-border bg-background p-1.5 shadow-lg" : "absolute bottom-full left-0 right-0 z-50 mb-2 rounded-xl border border-border bg-background p-1.5 shadow-lg"}
+          className={compact ? "motion-ok pop-side origin-bottom-left absolute bottom-0 left-full z-50 ml-2 w-60 rounded-xl border border-border bg-background p-1.5 shadow-lg" : "motion-ok pop-up origin-bottom absolute bottom-full left-0 right-0 z-50 mb-2 rounded-xl border border-border bg-background p-1.5 shadow-lg"}
         >
           <div className="flex items-center gap-3 px-3 py-2">
             <OfficeAvatar name={office.name} />

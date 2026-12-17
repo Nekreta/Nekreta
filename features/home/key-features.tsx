@@ -5,6 +5,7 @@ import { Bookmark, Briefcase, Bus, Dumbbell, House, Share2, ShoppingBasket, Tree
 import { useTranslations } from "next-intl";
 
 import { introFont } from "@/features/home/intro-font";
+import { highlight } from "@/features/home/highlight";
 import { ScrollRise, useCountUp, useLoop } from "@/features/home/motion";
 import { cn } from "@/lib/utils";
 
@@ -374,7 +375,7 @@ function Spotlight({
   children,
 }: {
   title: string;
-  text: string;
+  text: ReactNode;
   label: string;
   flip?: boolean;
   tall?: boolean;
@@ -402,8 +403,8 @@ export function KeyFeatures() {
   const t = useTranslations("home.features");
 
   return (
-    <section aria-labelledby="features-heading">
-      <div className="mx-auto max-w-6xl px-4 py-24 sm:px-6">
+    <section id="features" aria-labelledby="features-heading" className="scroll-mt-24">
+      <div className="mx-auto max-w-6xl px-4 py-24 sm:px-6 max-lg:py-12">
         <div className="mx-auto max-w-2xl text-center">
           <h2
             id="features-heading"
@@ -414,12 +415,12 @@ export function KeyFeatures() {
         </div>
 
         <div className="mt-16 space-y-24 sm:space-y-32">
-          <Spotlight title={t("spotlight.area.title")} text={t("spotlight.area.text")} label={t("spotlight.area.label")}>
+          <Spotlight title={t("spotlight.area.title")} text={t.rich("spotlight.area.text", { b: highlight })} label={t("spotlight.area.label")}>
             {(on) => <AreaMap on={on} />}
           </Spotlight>
           <Spotlight
             title={t("spotlight.report.title")}
-            text={t("spotlight.report.text")}
+            text={t.rich("spotlight.report.text", { b: highlight })}
             label={t("spotlight.report.label")}
             flip
             tall
