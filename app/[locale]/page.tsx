@@ -186,7 +186,7 @@ export default function Home() {
               })}
             </ul>
             <a
-              href="https://www.instagram.com/realtaiwork/"
+              href="https://www.instagram.com/nekretawork/"
               target="_blank"
               rel="noopener noreferrer"
               className="mt-8 inline-flex items-center gap-2 text-sm font-medium underline-offset-4 hover:underline"
