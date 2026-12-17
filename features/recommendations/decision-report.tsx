@@ -607,6 +607,16 @@ export function DecisionReport({ shared }: { shared?: SharedReportView } = {}) {
       <div className="mx-auto max-w-6xl space-y-20 px-4 pb-16 pt-8 sm:px-8 sm:pt-12 print:space-y-10">
         {/* 1. The decision in one minute */}
         <section aria-labelledby="decision-heading">
+          {/* Back to where the report came from: the chat for seekers, Nekreta Work for brokers. */}
+          {!shared && (
+            <Link
+              href={isBroker ? "/broker" : "/assistant"}
+              className="group mb-6 inline-flex items-center gap-2 rounded-full text-[15px] font-medium text-muted-foreground transition-colors hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring print:hidden"
+            >
+              <ArrowLeft className="h-4 w-4 transition-transform group-hover:-translate-x-0.5" aria-hidden="true" />
+              {t("backToChat")}
+            </Link>
+          )}
           <h1 id="decision-heading" className="max-w-4xl text-3xl font-semibold leading-tight tracking-tight sm:text-5xl">
             {tr(headingKey, { title: best?.property.title ?? "", count: firstSteps.length })}
           </h1>

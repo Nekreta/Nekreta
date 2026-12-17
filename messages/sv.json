@@ -540,6 +540,7 @@
     }
   },
   "recommendations": {
+    "backToChat": "Tillbaka till chatten",
     "metaTitle": "Din Nekreta-beslutsrapport",
     "metaDescription": "En komplett, förklarbar genomgång av dina prioriteringar, avvägningar och bäst matchande bostäder.",
     "loading": "Bygger din beslutsrapport…",

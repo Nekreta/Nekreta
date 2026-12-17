@@ -540,6 +540,7 @@
     }
   },
   "recommendations": {
+    "backToChat": "Back to the chat",
     "metaTitle": "Your Nekreta Decision Report",
     "metaDescription": "A complete, explainable breakdown of your priorities, trade-offs, and best-matching properties.",
     "loading": "Building your decision report…",
