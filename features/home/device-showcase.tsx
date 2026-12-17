@@ -48,7 +48,11 @@ function useConversation(start: boolean, still: boolean, answers: Record<"a1" | 
       setShown({ lines: SCRIPT.length, typing: false, draft: "" });
       return;
     }
-    if (!start) return;
+    if (!start) {
+      // Off screen: start from an empty chat next time it comes into view.
+      setShown({ lines: 0, typing: false, draft: "" });
+      return;
+    }
     let cancelled = false;
     const timers: number[] = [];
     const wait = (ms: number) =>
@@ -255,9 +259,12 @@ export function DeviceShowcase({ className }: { className?: string }) {
       setScale(box.clientWidth / STAGE_WIDTH);
     });
     resize.observe(box);
+    // Plays while on screen; stops and resets once it has left the screen completely.
     const view = new IntersectionObserver(([entry]) => {
-      if (entry?.isIntersecting) setSeen(true);
-    }, { threshold: 0.3 });
+      if (!entry) return;
+      if (entry.intersectionRatio >= 0.3) setSeen(true);
+      else if (!entry.isIntersecting) setSeen(false);
+    }, { threshold: [0, 0.3] });
     view.observe(box);
     return () => {
       resize.disconnect();
@@ -272,7 +279,7 @@ export function DeviceShowcase({ className }: { className?: string }) {
       ref={boxRef}
       role="img"
       aria-label={t("label")}
-      className={cn("relative w-full", className)}
+      className={cn("motion-ok relative w-full", className)}
       style={{ aspectRatio: `${STAGE_WIDTH} / ${STAGE_HEIGHT}` }}
     >
       <div

@@ -232,7 +232,7 @@ export default function Home() {
           alt=""
           fill
           sizes="100vw"
-          className="-z-10 object-cover object-[40%_50%] motion-safe:animate-[cta-drift_30s_ease-in-out_infinite_alternate]"
+          className="motion-ok -z-10 object-cover object-[40%_50%] animate-[cta-drift_24s_ease-in-out_infinite_alternate]"
         />
         <div
           aria-hidden="true"

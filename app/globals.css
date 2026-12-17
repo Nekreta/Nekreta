@@ -131,9 +131,10 @@
    app relies on animation to convey information, so shrinking every
    transition/animation to effectively nothing is always safe. */
 @media (prefers-reduced-motion: reduce) {
-  *:not(.motion-ok),
-  *:not(.motion-ok)::before,
-  *:not(.motion-ok)::after {
+  /* .motion-ok opts an element and everything inside it out (gentle homepage animations). */
+  *:not(.motion-ok):not(.motion-ok *),
+  *:not(.motion-ok):not(.motion-ok *)::before,
+  *:not(.motion-ok):not(.motion-ok *)::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
@@ -237,6 +238,19 @@
     transform: none;
     opacity: 1;
   }
+}
+
+/* Homepage visuals: a gentle push-pull between two conflicting wishes. */
+@keyframes nudge {
+  0%, 60%, 100% { transform: translateX(0); }
+  70% { transform: translateX(-3px); }
+  80% { transform: translateX(3px); }
+  90% { transform: translateX(-2px); }
+}
+/* Homepage visuals: a screen that floats slowly up and down. */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
 }
 
 /* Final section: the photo drifts very slowly, like a camera breathing. */

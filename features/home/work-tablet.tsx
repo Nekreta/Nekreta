@@ -37,7 +37,11 @@ function useMeeting(start: boolean, still: boolean, request: string): Shown {
       setShown({ step: LAST_STEP, draft: "", typing: false });
       return;
     }
-    if (!start) return;
+    if (!start) {
+      // Off screen: start from an empty chat next time it comes into view.
+      setShown({ step: 0, draft: "", typing: false });
+      return;
+    }
     let cancelled = false;
     const timers: number[] = [];
     const wait = (ms: number) =>
@@ -108,20 +112,23 @@ export function WorkTablet({ className }: { className?: string }) {
   const endRef = useRef<HTMLDivElement>(null);
   const [scale, setScale] = useState(0.6);
   const [seen, setSeen] = useState(false);
-  const [still, setStill] = useState(false);
+  // Always plays: the meeting is the point of this section.
+  const still = false;
   const [request] = useState(() => t("request"));
 
   useEffect(() => {
-    setStill(window.matchMedia("(prefers-reduced-motion: reduce)").matches);
     const box = boxRef.current;
     if (!box) return;
     const resize = new ResizeObserver(() => setScale(box.clientWidth / STAGE_WIDTH));
     resize.observe(box);
+    // Plays while on screen; stops and resets once it has left the screen completely.
     const view = new IntersectionObserver(
       ([entry]) => {
-        if (entry?.isIntersecting) setSeen(true);
+        if (!entry) return;
+        if (entry.intersectionRatio >= 0.3) setSeen(true);
+        else if (!entry.isIntersecting) setSeen(false);
       },
-      { threshold: 0.3 },
+      { threshold: [0, 0.3] },
     );
     view.observe(box);
     return () => {
@@ -148,7 +155,7 @@ export function WorkTablet({ className }: { className?: string }) {
       ref={boxRef}
       role="img"
       aria-label={t("label")}
-      className={cn("relative w-full", className)}
+      className={cn("motion-ok relative w-full", className)}
       style={{ aspectRatio: `${STAGE_WIDTH} / ${STAGE_HEIGHT}` }}
     >
       <div
@@ -219,7 +226,7 @@ export function WorkTablet({ className }: { className?: string }) {
                   shown.step >= 3 + index ? (
                     <div
                       key={key}
-                      className="flex items-center gap-3 rounded-2xl border border-neutral-200 bg-white p-2.5 shadow-sm motion-safe:animate-[count-in_0.4s_ease-out]"
+                      className="flex items-center gap-3 rounded-2xl border border-neutral-200 bg-white p-2.5 shadow-sm animate-[count-in_0.4s_ease-out]"
                     >
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img src={image} alt="" className="h-12 w-16 shrink-0 rounded-xl object-cover" />
