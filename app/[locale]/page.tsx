@@ -23,22 +23,22 @@ export default function Home() {
         aria-labelledby="intro-heading"
         className="relative -mt-20 flex h-[100svh] w-full items-center overflow-hidden bg-black text-white sm:-mt-[5.25rem]"
       >
-        {/* Background: a city skyline by day in light mode and by night in dark mode. */}
+        {/* Background: the same city park by day in light mode and late in the evening in dark mode. */}
         <Image
-          src="/images/intro/skyline-day.jpg"
+          src="/images/intro/park-hero-day.jpg"
           alt=""
           fill
           priority
           sizes="100vw"
-          className="object-cover object-[50%_60%] dark:hidden"
+          className="object-cover object-[60%_50%] dark:hidden"
         />
         <Image
-          src="/images/intro/hero-night.jpg"
+          src="/images/intro/park-hero-night.jpg"
           alt=""
           fill
           priority
           sizes="100vw"
-          className="hidden object-cover object-[60%_60%] dark:block"
+          className="hidden object-cover object-[60%_50%] dark:block"
         />
         {/* Darker on the left so the white text stays readable, and a soft vignette like looking out of a window. */}
         <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-r from-black/75 via-black/40 to-transparent dark:from-black/65 dark:via-black/15" />
@@ -53,7 +53,7 @@ export default function Home() {
             >
               {t("intro.heading")}
             </h1>
-            <p className="mt-6 max-w-md text-base leading-relaxed text-white/80 [overflow-wrap:anywhere] sm:text-lg">{t("intro.text")}</p>
+            <p className="mt-6 max-w-md text-base font-medium leading-relaxed text-white [overflow-wrap:anywhere] [text-shadow:0_1px_3px_rgba(0,0,0,0.75),0_2px_14px_rgba(0,0,0,0.55)] sm:text-lg">{t("intro.text")}</p>
           </div>
         </div>
         {/* A quiet hint to scroll on, at the bottom of the screen. */}
