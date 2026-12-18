@@ -276,9 +276,7 @@ export function HowItWorks() {
               >
                 <div className="flex items-center gap-4">
                   <span className={`${introFont.className} text-4xl tracking-[0.06em] text-muted-foreground/60`}>
-                    {/* Phones and tablets: 1, 2, 3 … Computers: 01, 02, 03 … as before. */}
-                    <span className="lg:hidden">{index + 1}</span>
-                    <span className="hidden lg:inline">{String(index + 1).padStart(2, "0")}</span>
+                    {index + 1}
                   </span>
                   <Icon className="h-5 w-5 text-muted-foreground" aria-hidden="true" />
                 </div>

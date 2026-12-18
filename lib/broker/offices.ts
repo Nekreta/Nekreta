@@ -113,6 +113,36 @@ export async function findOffice(id: string): Promise<BrokerOfficeInfo | null> {
   return error || !data ? null : toInfo(data);
 }
 
+/* ---------- Activity ---------- */
+
+/** Minutes between "last active" updates, so every page load does not write to the database. */
+const SEEN_THROTTLE_MINUTES = 15;
+
+/** Notes a successful sign-in (time and count). Never blocks or breaks the sign-in. */
+export async function recordLogin(id: string): Promise<void> {
+  if (!UUID.test(id) || !isSupabaseConfigured()) return;
+  try {
+    await getSupabaseClient().rpc("record_broker_login", { office: id });
+  } catch {
+    // Activity is only for follow-up; a failure here must not stop the agency.
+  }
+}
+
+/** Notes that a signed-in agency is using Nekreta Work, at most every 15 minutes. */
+export async function recordSeen(id: string): Promise<void> {
+  if (!UUID.test(id) || !isSupabaseConfigured()) return;
+  const cutoff = new Date(Date.now() - SEEN_THROTTLE_MINUTES * 60_000).toISOString();
+  try {
+    await getSupabaseClient()
+      .from(TABLE)
+      .update({ last_seen_at: new Date().toISOString() })
+      .eq("id", id)
+      .or(`last_seen_at.is.null,last_seen_at.lt.${cutoff}`);
+  } catch {
+    // Same as above: never break the page over activity tracking.
+  }
+}
+
 /* ---------- Admin ---------- */
 
 function toAdmin(row: OfficeRow): BrokerOfficeAdmin {

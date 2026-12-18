@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
 
-import { verifyOffice } from "@/lib/broker/offices";
+import { recordLogin, recordSeen, verifyOffice } from "@/lib/broker/offices";
 import {
   BROKER_COOKIE,
   BROKER_SESSION_SECONDS,
@@ -31,6 +31,7 @@ const cookieOptions = {
 export async function GET(request: Request) {
   const office = await brokerFromRequest(request);
   if (!office) return NextResponse.json({ office: null }, { status: 401 });
+  await recordSeen(office.id);
   return NextResponse.json({ office });
 }
 
@@ -52,6 +53,7 @@ export async function POST(request: Request) {
   const office = await verifyOffice(parsed.data.name, parsed.data.code, parsed.data.password);
   const token = office ? createBrokerSession(office.id) : null;
   if (!office || !token) return NextResponse.json({ error: "invalid" }, { status: 401 });
+  await recordLogin(office.id);
 
   const response = NextResponse.json({ office });
   response.cookies.set(BROKER_COOKIE, token, { ...cookieOptions, maxAge: BROKER_SESSION_SECONDS });
